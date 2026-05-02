@@ -148,43 +148,96 @@ is: **post body has the story, first comment carries the link.**
 
 ## Post body (no link — link goes in first comment)
 
-> Replit's 10-Year Buildathon shipped 2,200+ public projects in a single
-> 24-hour window. Hard for the team to judge, hard for builders to find each
-> other, hard for anyone trying to learn from the corpus.
+> Replit just turned 10. To celebrate, they made @Replit Agent free for 24
+> hours and ran a buildathon with $100K+ in prizes. The result: 4,000+
+> projects submitted in a single day.
 >
-> So I open-sourced a community tool to help: an LLM-searchable wiki of every
-> submission (built on Andrej Karpathy's LLM Wiki pattern — raw JSON,
-> grep-friendly markdown clusters, schema docs), plus a continuous watcher
-> that polls the public API every 5 minutes for the next 24 hours and logs
-> every change — new projects, edits, score updates, awards as they land.
+> By the time you read this, the public gallery has well over 2,200 of those
+> projects live. Each one is a screenshot, a tagline, and a demo link
+> behind seeded random pagination. Beautiful for browsing one or two — but
+> useless if you're a judge trying to shortlist, a builder looking for
+> people working on similar problems, or anyone hoping to actually
+> *understand* what shipped.
 >
-> 22 themes covering AI agents, healthtech, education, B2B SaaS, dev tools,
-> finance, accessibility, and more. Each project lives in exactly one theme
-> as a grep-friendly section with full description, demo URL, tags, and
-> creator. Every project's full per-API record is in raw/ for anyone who
-> wants to build on top of this — train a small model, build a UI, run
-> sentiment, whatever.
+> So this weekend I open-sourced a small community tool to help everyone
+> make sense of it.
 >
-> MIT-licensed. Fork it, point your favorite agent at the wiki/, build on top.
+> 𝗪𝗵𝗮𝘁 𝗶𝘁 𝗶𝘀
 >
-> Repo link in the comments 👇
+> A live, LLM-searchable wiki of every project submitted to the public Replit
+> buildathons (Replit 10-Year + Agent 4 — 2,278 projects and counting at the
+> time of writing). Built on Andrej Karpathy's "LLM Wiki" pattern: raw JSON
+> in one place, grep-friendly markdown clustered into 22 themes, schema docs
+> Claude can read, the whole thing point-an-agent-at-it queryable.
 >
-> Hat tip to the @Replit team for running an open public API on the
-> buildathon — made all of this possible without any scraping hacks.
+> Plus a continuous watcher that polls the public API every 5 minutes for
+> the next 24 hours and writes an append-only event log of every change —
+> new projects landing, descriptions edited, scores updating, awards being
+> assigned. The wiki rebuilds automatically whenever something moves.
+>
+> 𝗪𝗵𝗼 𝗶𝘁'𝘀 𝗳𝗼𝗿
+>
+> • 𝗝𝘂𝗱𝗴𝗲𝘀 — every submission readable in one place by theme, creator, or tag
+> • 𝗕𝘂𝗶𝗹𝗱𝗲𝗿𝘀 — find the other people working in your space; see what
+>    "voice agent" or "Stripe-paywalled diagnostic" actually looks like
+>    repeated 50 times across a corpus
+> • 𝗥𝗲𝘀𝗲𝗮𝗿𝗰𝗵𝗲𝗿𝘀 𝗮𝗻𝗱 𝗲𝗱𝘂𝗰𝗮𝘁𝗼𝗿𝘀 — a snapshot of what 4,000 indie builders
+>    decided was worth shipping the day Replit Agent went free
+> • 𝗙𝘂𝘁𝘂𝗿𝗲 𝗯𝘂𝗶𝗹𝗱𝗮𝘁𝗵𝗼𝗻 𝗰𝗼𝗵𝗼𝗿𝘁𝘀 — concrete examples to learn from
+>
+> 𝗪𝗵𝗮𝘁'𝘀 𝗶𝗻 𝘁𝗵𝗲 𝗰𝗼𝗿𝗽𝘂𝘀
+>
+> Top clusters: AI agents (280), B2B SaaS (206), education (198), healthtech
+> (185), finance (120), games (112), creative tools (88). The long tail is
+> wild — a Socratic AI debugger that refuses to reveal the bug, a literacy
+> app for deaf students with full ASL mode, a revenue-leak diagnostic that
+> ships to a Stripe paywall on day one, a real-time collaborative
+> brainstorming platform with structured methodologies (SCAMPER, SWOT,
+> Brainwriting 6-3-5). Strong representation from India, MENA, and
+> sub-Saharan Africa — many submissions are pointed at non-US markets.
+>
+> 𝗛𝗼𝘄 𝘁𝗼 𝘂𝘀𝗲 𝗶𝘁
+>
+> Clone the repo, open the wiki/ folder in Claude Code (or your favorite
+> code agent), and ask. CLAUDE.md tells the agent how the layout works and
+> how to cite findings. Sample queries: "what AI debugging tools were
+> submitted to the 10-Year?", "three healthtech projects aimed at deaf or
+> hard-of-hearing users?", "any agentic projects using Stripe + Replit
+> Agent?". Plain grep works too — every project's full description is in
+> markdown.
+>
+> 𝗪𝗵𝘆 𝗜 𝗯𝘂𝗶𝗹𝘁 𝘁𝗵𝗶𝘀
+>
+> A weekend project on the day Agent went free — both as a working example
+> of what an AI agent and a few thousand lines of Python can produce, and
+> because watching the buildathon gallery spin up was a reminder of how much
+> creative energy gets lost in noise. The corpus deserved better navigation.
+>
+> Thanks to Jeremy Fritzhand and the team at VentureStudio @ Ahmedabad
+> University for the ongoing nudge to ship in public. And huge thanks to
+> the @Replit team for running an open public API — none of this would have
+> been possible without it.
+>
+> 𝗥𝗲𝗽𝗼 𝗹𝗶𝗻𝗸 𝗶𝗻 𝘁𝗵𝗲 𝗰𝗼𝗺𝗺𝗲𝗻𝘁𝘀 👇 — MIT-licensed. Fork it, build on it,
+> point your favorite agent at it. Issues and PRs welcome.
 >
 > Tagging: @Amjad Masad @Matt Palmer @Suraj Sharma @Faris Masad
 > @Andrej Karpathy @Jeremy Fritzhand @VentureStudio @Ahmedabad University
 > @Anthropic @Google Cloud @RevenueCat
 >
-> #Replit #Buildathon #OpenSource #LLM #ClaudeCode #Karpathy
+> #Replit #Buildathon #OpenSource #LLM #ClaudeCode #Karpathy #VibeCoding
 
 ## First comment
 
 > 🔗 https://github.com/adoistic/replit-buildathon-wiki
 >
-> Code, scrape, wiki, and the live event log — all there. Issues and PRs
-> welcome. Built this as a community thing for everyone trying to make sense
-> of 2,200+ buildathon submissions.
+> Code, scrape, the LLM wiki, the live event log — all open and MIT-licensed.
+> Issues and PRs welcome.
+>
+> If you're a 10-Year Buildathon submitter and your project's record looks
+> off, the watcher is still running and will pick up your edits within
+> 5 minutes. If you'd like to be highlighted in the synthesis/notable-builds
+> page, drop me a line.
 
 ## Suggested LinkedIn handles — verify before posting
 
