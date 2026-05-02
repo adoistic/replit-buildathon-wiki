@@ -189,99 +189,66 @@ neutral-reporter tell.
 >
 > Thanks to Jeremy Fritzhand and the team at VentureStudio at Ahmedabad
 > University for the steady push to ship in public, and to the Replit team
-> for running an actually open public API. Repo link in the first comment.
-> MIT-licensed, do whatever you want with it.
->
-> Tagging: Amjad Masad, Matt Palmer, Suraj Sharma, Faris Masad,
-> Andrej Karpathy, Jeremy Fritzhand, VentureStudio, Ahmedabad University,
-> Anthropic, Google Cloud, RevenueCat.
+> for running an actually open public API. Repo link and credits in the
+> first comment. MIT-licensed, do whatever you want with it.
 >
 > #Replit #Buildathon #OpenSource #LLM #ClaudeCode
 
-### Tag placement — pick one
+The body is intentionally tag-free. Cleaner read, and the closing line
+"credits in the first comment" gives readers a reason to expand the
+comments — which is the surface where the real signal lives.
 
-The LinkedIn composer resolves tags as you type "@" + name; the four
-options below are different **placement strategies** for the same set of
-people. Pick whichever fits your voice. All four use the same body copy
-above; only the tag positions change.
+## First comment (link + all tags)
 
-**Option 1 — Tags woven into the prose** (most natural; recommended)
+This is what the user clicks through to. It carries both the canonical
+URL and every @-mention so each tagged person gets a clean notification
+that points at the actual artifact.
 
-Replace these three lines in the body with their tagged equivalents, and
-delete the "Tagging:" line at the bottom:
-
-| Original line | Tagged version |
-|---|---|
-| `Andrej Karpathy's LLM Wiki pattern` | `@Andrej Karpathy's LLM Wiki pattern` |
-| `Thanks to Jeremy Fritzhand and the team at VentureStudio at Ahmedabad University` | `Thanks to @Jeremy Fritzhand and the team at @VentureStudio at @Ahmedabad University` |
-| `to the Replit team for running an actually open public API` | `to the @Replit team — @Amjad Masad, @Matt Palmer, @Suraj Sharma, @Faris Masad — for running an actually open public API` |
-
-Optional: drop the partner orgs (@Anthropic / @Google Cloud / @RevenueCat)
-into the opening sentence so they're acknowledged where they belong:
-> Replit just turned 10. They made @Replit Agent free for 24 hours, with
-> @Anthropic, @Google Cloud, and @RevenueCat as partners, and ran a
-> buildathon with $100K in prizes.
-
-This reads as a builder's note, not a tag-bomb.
-
-**Option 2 — Tags as a closing line** (current draft, more visible)
-
-Keep the body as written. The closing `Tagging:` line surfaces every name
-in one place. Lower friction for the reader, but reads more "marketing-y".
-
-**Option 3 — No tags, soft launch** (for posting privately or DM-first)
-
-Delete the `Tagging:` line entirely. Post the body as a personal note. DM
-the link to the people in the table below before posting publicly so they
-hear from you, not from a notification. Then re-post (or repost-with-thoughts)
-when one of them engages.
-
-**Option 4 — Tier the tags**
-
-Body tags only the people who actively ran the buildathon (the smallest
-high-signal set). Closing line lists organizations:
-
-> ...thanks to @Jeremy Fritzhand and the team at @VentureStudio at
-> @Ahmedabad University for the steady push to ship in public, and to
-> @Amjad Masad, @Matt Palmer, and the @Replit team for running an actually
-> open public API.
+> The repo: https://github.com/adoistic/replit-buildathon-wiki
 >
-> Built during the @Replit × @Anthropic × @Google Cloud × @RevenueCat
-> 10-Year Buildathon. Repo link in the first comment. MIT-licensed.
+> Credits and notifications, since this is a community thing — thanks to
+> @Andrej Karpathy for the LLM Wiki pattern this is built on, to
+> @Jeremy Fritzhand and @VentureStudio at @Ahmedabad University for the
+> steady push to ship in public, and to @Amjad Masad, @Matt Palmer,
+> @Suraj Sharma, @Faris Masad and the @Replit team for running an open
+> public API and a 10-year buildathon worth showing up for. With
+> @Anthropic, @Google Cloud, and @RevenueCat as partners.
+>
+> If you submitted a project and the record looks off, the watcher is
+> still running and will pick up your edits within five minutes.
 
-### Tag-set templates
+## Tag-set templates
 
-Copy-paste these into the body or closing line based on which audience you
-want notified.
+If you want to swap who gets tagged, drop one of these into the comment in
+place of the credits paragraph above. The composer resolves each `@` name
+against LinkedIn's directory as you type — confirm against the URL table
+below before selecting from the dropdown.
 
 ```
-[FULL — every person + every org]
-@Amjad Masad @Matt Palmer @Suraj Sharma @Faris Masad
-@Andrej Karpathy @Jeremy Fritzhand
-@VentureStudio @Ahmedabad University
-@Replit @Anthropic @Google Cloud @RevenueCat
+[FULL — every person and every org, in the credits-style sentence above]
+@Andrej Karpathy · @Jeremy Fritzhand · @VentureStudio · @Ahmedabad University ·
+@Amjad Masad · @Matt Palmer · @Suraj Sharma · @Faris Masad · @Replit ·
+@Anthropic · @Google Cloud · @RevenueCat
 
 [REPLIT-ONLY — just the people running the buildathon]
-@Amjad Masad @Matt Palmer @Suraj Sharma @Faris Masad @Replit
+@Amjad Masad · @Matt Palmer · @Suraj Sharma · @Faris Masad · @Replit
 
-[ECOSYSTEM — the people who'd care most about the wiki pattern]
-@Andrej Karpathy @Jeremy Fritzhand @VentureStudio @Ahmedabad University
+[ECOSYSTEM — Karpathy + Ahmedabad context]
+@Andrej Karpathy · @Jeremy Fritzhand · @VentureStudio · @Ahmedabad University
 
-[PARTNERS — Replit team + corporate partners only]
-@Replit @Anthropic @Google Cloud @RevenueCat
+[PARTNERS — Replit + corporate sponsors only]
+@Replit · @Anthropic · @Google Cloud · @RevenueCat
 ```
 
-## First comment (link only, no tags)
+### Note on the algorithm tradeoff
 
-> https://github.com/adoistic/replit-buildathon-wiki
->
-> If you submitted a project and the record looks off, the watcher is still
-> running and will pick up your edits within five minutes.
-
-LinkedIn algorithm note: tags belong in the body, not the comment. The
-"link in first comment" rule is for outbound URLs, not for spreading tag
-notifications. Doubling tags between body and comment is flagged as
-engagement bait and gets downweighted.
+LinkedIn's algorithm has historically favored body-tags over comment-tags
+(comment-tagging at scale used to be flagged as engagement bait). In 2026
+that signal is softer than it was, and the cleaner body reads better
+enough that it's a reasonable trade. If reach matters more than
+readability for a particular post, move the credits paragraph back into
+the body. Either way, do not duplicate the same tag in body and comment —
+that's still flagged.
 
 ## Suggested LinkedIn handles — verify before posting
 
