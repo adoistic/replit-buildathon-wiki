@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "68b8ff6d-a350-4748-8dc0-c70c2b80bd4b",
   "name": "AI SKILL ANALYZER",
   "description": "\ud83d\ude80 From Idea \u2192 Working Web App\n\nI noticed a common problem among engineering students:\n\ud83d\udc49 We learn many things\u2026 but don\u2019t know if our skills match industry expectations.\n\nSo I built a solution.\n\n\ud83d\udca1 **AI Engineering Skill Analyzer (Web App)**\n\nThis tool helps students evaluate their skills based on their specific engineering domain.\n\n---\n\n\ud83c\udfaf What makes this project useful?\n\n\u2714 Domain-based analysis (CSE, IT, ECE, EEE, Mechanical, Mechatronics, Civil, E&I)\n\u2714 Calculates a real-time skill match score\n\u2714 Identifies missing industry-relevant skills\n\u2714 Provides clear suggestions to improve\n\u2714 Displays results in a clean, colorful web dashboard\n\n---\n\n\u2699\ufe0f Tech Stack:\nPython | Flask | HTML | CSS\n\n---\n\n\ud83c\udf10 Live Demo: [Add your deployed link here]\n\ud83d\udcbb GitHub: [Add your repo link here]\n\n---\n\n\ud83e\udde0 What I focused on while building this:\n\n* Solving a real-world student problem\n* Keeping the system simple but useful\n* Building something practical, not just theoretical\n\n---\n\n\ud83d\ude80 Next improvements I\u2019m working on:\n\n* Resume (PDF) skill extraction\n* AI-based personalized recommendations\n* Interactive dashboard with charts\n\n---\n\nI\u2019m actively looking for opportunities to apply my skills in real-world projects and internships.\n\nIf you have suggestions or feedback, I\u2019d love to hear them \ud83d\udc47\n\n#Python #Flask #AI #Engineering #Mechatronics #StudentDeveloper #Innovation #OpenToWork\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T16:26:11.719Z",
   "updatedAt": "2026-04-06T16:30:14.719Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-49866047",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIQ6FyKUd6KfnCfx3Z0_jPu03zEdllF0cXh9AaMKZCiHe7S9KQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

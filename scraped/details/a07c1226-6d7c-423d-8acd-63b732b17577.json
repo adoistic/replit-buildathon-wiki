@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a07c1226-6d7c-423d-8acd-63b732b17577",
   "name": "SafeShift",
   "description": "We help smaller industrial teams build world-class safety awareness using real incident data.\n\nSafeShift is a safety awareness platform designed for small and mid-sized industrial teams. It uses real-world incident data to generate short, discussion-based safety scenarios tailored to each operation.\n\nInstead of relying on infrequent incidents or generic training, SafeShift brings continuous safety awareness into daily or weekly meetings. Teams review realistic scenarios, reflect on root causes, and reinforce the mindset that the most important job is going home safe.\n\nThe platform adapts to each facility using a simple assessment and allows teams to log near misses, capture learnings, and build a living safety culture. ",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:05:58.843Z",
   "updatedAt": "2026-04-10T17:00:04.327Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Tommy KluCo",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

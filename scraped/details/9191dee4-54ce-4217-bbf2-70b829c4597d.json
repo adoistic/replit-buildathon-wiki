@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9191dee4-54ce-4217-bbf2-70b829c4597d",
   "name": "Altervia",
   "description": "Altervia is a creator community platform where your followers and supporters are more than just numbers on a screen; they become part of your world. Altervia is a living 3D landscape where every avatar you see represents a real person, a genuine follower or subscriber, who is already part of this community. \n\nThe land is expanding, and the world is being built. Each new follower and subscriber contributes to this growth, bringing us closer to completing the vision.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:24:16.098Z",
   "createdAt": "2026-05-02T12:24:15.428Z",
   "updatedAt": "2026-05-02T12:55:36.259Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Keoni Keanu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIdiFmoj9UEv1hQIqwr0UFsvrSH6mNs4dKU1twnfvZiwyhLQw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:24:16.098Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

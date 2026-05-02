@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "62fccfa8-5b37-4651-9ec2-e240db02ea55",
   "name": "PromptShield AI",
   "description": "\ud83d\udee1\ufe0f PromptShield AI: Securing the Human-to-AI Interface\nThe \"Why\": The Hidden Risk in Every LLM App\nIn 2026, AI is no longer just for chat; it\u2019s integrated into databases and customer workflows. However, every \"system prompt\" a developer writes is a potential security hole. Standard prompts are vulnerable to Prompt Injection, where attackers trick the AI into ignoring its rules or leaking sensitive data. If your AI handles real data, a weak prompt isn't just a bug\u2014it\u2019s a liability.\n\nThe \"What\": Automated Red-Teaming for Developers\nPromptShield AI is a security layer for AI engineers. Think of it as \"SonarLint for LLM Prompts.\" It allows you to \"Red-Team\" your instructions before they reach production. Instead of guessing how an attacker might bypass your safeguards, PromptShield simulates the attack for you, stress-testing against the most common 2026 injection vectors:\n\nRoleplay Jailbreaks: Tricking the AI into a \"God Mode\" persona.\n\nInstruction Overriding: The \"Ignore previous instructions\" attack.\n\nXML/Delimiter Escaping: Using formatting to sneak past guardrails.\n\nHow It Works\n\nVulnerability Scanning: Paste your prompt; our engine runs an adversarial simulation to find weaknesses.\n\nThreat Grading: Receive an instant security posture (CRITICAL, MODERATE, or SECURE) based on bypass ease.\n\nStructural Hardening: PromptShield doesn't just find holes\u2014it patches them. It outputs a hardened version of your prompt using \"Instruction Isolation\" (XML delimiters, refusal blocks, and priority overrides) that are mathematically harder for an LLM to ignore.\n\nThe Impact\nPrompt Injection is the \"New SQL Injection\" of the AI era. As we move toward autonomous agents, separating untrusted user input from trusted system logic is the #1 engineering challenge. PromptShield AI bridges this gap, allowing developers to deploy with confidence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T13:37:38.108Z",
   "updatedAt": "2026-04-17T14:30:57.868Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rehanarvi1605",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKv21iSGwC2Z9QgrxkPgJjxaRNDv1jssbupcfmLRhAHZfP_q4-G=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

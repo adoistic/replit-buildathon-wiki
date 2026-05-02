@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4d14e9d0-f32e-488b-9c0a-864989e13deb",
   "name": "Innovalince",
   "description": "Innovalince is an AI-driven resilience intelligence platform that combines innovation and risk management to help organizations anticipate, respond to, and recover from disruptions in real time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:34:58.034Z",
   "createdAt": "2026-05-02T14:34:57.165Z",
   "updatedAt": "2026-05-02T15:05:37.122Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mohamed Yousif",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJXNW8kG2vjOuTUml9BQJJP8p7mhbL5N0UfJKk7rfu7ysul_c5j=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:34:58.034Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

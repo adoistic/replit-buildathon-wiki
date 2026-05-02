@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "387c0046-d6b7-47e7-9e35-844f134e2b57",
   "name": "Minivoid",
   "description": "Minivoid is a shareable personal canvas that anyone can use to collect and showcase their favorite songs, films, games, quotes, photos, and links.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T20:04:13.419Z",
   "updatedAt": "2026-04-16T20:10:34.097Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Zoe Chin",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsaVrx5OOULx3lFGFI61o-DERPiGQyyLpW1z3_BGy1eP6w_VGD4A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

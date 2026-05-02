@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "93465dae-0caf-4467-bc85-28544a73955e",
   "name": "Alheesai",
   "description": "Ai",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:03:10.755Z",
   "createdAt": "2026-05-02T14:03:09.904Z",
   "updatedAt": "2026-05-02T14:05:25.595Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Kalaf Alhees",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIo1JUgDnh7leqpEj2NRKEVfEe11eD48oc8_9AhRj6kFapQNjI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:03:10.755Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

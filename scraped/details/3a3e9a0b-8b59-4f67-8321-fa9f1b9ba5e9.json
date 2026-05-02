@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3a3e9a0b-8b59-4f67-8321-fa9f1b9ba5e9",
   "name": "Closed Fist - Your AI Subscription Tracker",
   "description": "- Track and optimize all your AI subscriptions in one place\n- Get at-a-glance view of any subscription's benefits\n- Get quota/limit exhaustion and renewal alerts \n- Compare and identify subscriptions with better benefits\n- Eliminate low-value/high-cost/less-used subscriptions",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:18:38.798Z",
   "createdAt": "2026-05-02T12:18:37.955Z",
   "updatedAt": "2026-05-02T19:28:57.097Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mugdha V",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774535041699_958801b9863b5b93e449dabd1338923d.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:38.798Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

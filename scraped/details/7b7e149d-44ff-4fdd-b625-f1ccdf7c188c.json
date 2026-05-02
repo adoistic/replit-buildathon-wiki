@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7b7e149d-44ff-4fdd-b625-f1ccdf7c188c",
   "name": "Habit Forge",
   "description": "Habit Forge is a minimalist habit-building companion designed for busy lives. Inspired by Atomic Habits and Japanese philosophy, it helps you create lasting change through small, consistent actions. With gentle motivation, smart tracking, and a focus on simplicity, Habit Forge turns daily intentions into powerful lifelong habits.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:20:49.838Z",
   "createdAt": "2026-05-02T13:20:49.004Z",
   "updatedAt": "2026-05-02T15:31:22.283Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nawaz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLZt4EAU-FMCkgUoHjxxFL6IBvoSbnOAKCprEBSbw049nrXZA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:20:49.838Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

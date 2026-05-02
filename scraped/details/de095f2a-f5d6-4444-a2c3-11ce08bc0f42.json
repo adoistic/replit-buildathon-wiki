@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "de095f2a-f5d6-4444-a2c3-11ce08bc0f42",
   "name": "Kavach: Your AI Guardian",
   "description": "Kavach: Your AI-Powered Personal Safety ShieldKavach (meaning \u201carmor\u201d) is a cutting-edge personal safety application built with Next.js, Firebase, and Google\u2019s Gemini AI (via Genkit). It transforms the smartphone from a passive tool into a proactive safety companion, focusing on speed, clarity, and intelligent assistance during high-pressure situations.Core CapabilitiesInstant SOS Activation: A one-tap emergency trigger that notifies contacts, shares live location tracking, and maintains a persistent \"emergency mode\" to prevent accidental cancellation.AI Threat Detection: Using Gemini 2.5 Flash, the app analyzes short audio samples to identify distress signals like screams, breaking glass, or aggressive speech, providing users with immediate threat assessments.Real-Time Geolocation: Integrated with Google Maps, Kavach offers continuous, high-accuracy tracking so emergency contacts can monitor movements in real time.Family Dashboard: A \"single-tap\" communication system allowing users to send instant status updates (e.g., \"I'm safe,\" \"Call me now\") without the need to type.Community Safety Network: A collaborative layer where users report and receive alerts about nearby incidents or suspicious activity.Technical ArchitectureComponentTechnologyFrontendNext.js 15, React, Tailwind CSS, ShadCN UIBackendFirebase Auth & Firestore (Real-time data)Artificial IntelligenceGoogle Genkit & Gemini 2.5 FlashIcons & UILucide ReactWhy Kavach Stands OutUnlike traditional safety apps that rely solely on manual input, Kavach utilizes contextual AI to understand the environment. Its design philosophy prioritizes minimal interaction, ensuring the UI remains functional under extreme stress. Privacy is maintained by limiting audio analysis to short samples and securing all data through Firebase.The Future of KavachFuture updates aim to expand the ecosystem through:Wearable integration and voice-activated SOS.Predictive alerts based on historical data patterns.Offline functionality ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:08:06.024Z",
   "createdAt": "2026-05-02T17:08:05.189Z",
   "updatedAt": "2026-05-02T17:40:24.460Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-58544205",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:08:06.024Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

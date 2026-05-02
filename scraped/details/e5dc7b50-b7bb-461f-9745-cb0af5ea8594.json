@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e5dc7b50-b7bb-461f-9745-cb0af5ea8594",
   "name": "Ancient Grove OS",
   "description": "AI command center for heritage farming \u2014 built to help ancient olive groves survive a changing climate.\n\nMany traditional groves contain trees that are hundreds to over a thousand years old. These trees are not just crops; they are living archives of agricultural knowledge. For centuries, farmers have learned to read signals from the grove: the first autumn rain, the wild understory, fig and carob companion trees, rainfed Ba\u2019al cultivation, stone terraces, harvest timing, and the quality of oil pressed within hours.\n\nClimate change is making those signals harder to trust without measurement. Rainfall arrives later and more violently, drought stress intensifies, pest pressure shifts, and inherited practices need to be preserved, tested, and adapted.\n\nThis system turns heritage farming knowledge into a modern data layer. It tracks each grove, tree, satellite observation, field inspection, harvest event, olive box, oil batch, lab result, and traditional rule in one shared database. Managers get an intelligence dashboard for tree health, satellite alerts, terrace risk, harvest readiness, and lab-quality traceability. Field workers get a mobile app for monitoring tasks and harvest-season tree-to-oil tracking.\n\nThe goal is not to replace traditional knowledge. The goal is to give heritage farming a modern interface \u2014 one that helps growers document what ancient groves already know, validate it with data, and make better decisions for the next century.\n\nThis is not generic farm management software. It is ancient-tree stewardship software for heritage agriculture.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:15:17.569Z",
   "createdAt": "2026-05-02T12:15:16.895Z",
   "updatedAt": "2026-05-02T12:34:28.907Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Basma Khalaf",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJCOA3xpKiYkzaMd0qv8hT3pxMFqRwrCFGzLEmwWj4wUN3ERJUnxA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:17.569Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

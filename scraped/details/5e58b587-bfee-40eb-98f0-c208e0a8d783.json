@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5e58b587-bfee-40eb-98f0-c208e0a8d783",
   "name": "CTOR ABSTARCT GAME",
   "description": "A toroidal strategy game for human and AI intelligence.\n\nCTOR is a next-generation abstract strategy game played on a toroidal board. It's intentionally more challenging than Go and is designed to develop collaborative thinking systems based on AI agents. Through this competition, we aim to improve our working prototype in terms of design and the heuristic algorithm of the AI \u200b\u200bbot.\n\nThe first fully functional MVP was built on Claude (see Public Landing Page). https://luminous-marzipan-e6de40.netlify.app/ \nSecond MVP was build on Replit:\nhttps://ctor-game-mvp--vlad287.replit.app/\nMVP was build on VO/Versel \nhttps://a-ivs-h-vercel-j2ggfop68-bva5-7066s-projects.vercel.app/\n\nRules and gameplay overview  \n(Languages: English, German, Spanish, Chinese, Russian, French)\nhttps://www.youtube.com/watch?v=5wl9Fhs6gRU\n\nOfficial game site:  \nhttps://ctorgame.com/\n\nDocumentation & README:  \nhttps://github.com/CTOR-Labs/\n\nThis is a working prototype that will be updated daily. MVP Lovable\nhttps://torus-game-play.lovable.app/\n\nStage 1. choosing a prototyping platform (MVP). (26-march)\nStage 2. March 27 - April 2\nImproving the interface.\nhttps://ctor-antigravity-v1.netlify.app/\n\nDebugging the bot's heuristic algorithm.\nResult (as of April 2)\n\nOn April 9th, we completed the prototype. We're deliberately not making a commercial version, and we encourage everyone to try the product and provide feedback.\n\nThanks to the Replit team for such a wonderful contest; we'll definitely use the services for our second product.\nhttps://github.com/CTOR-Labs/CTOR-H-H\n\nDr. Bronn, Inventor CTOR GAME\nhttps://ctorgame.com/\nhttps://www.facebook.com/CTORGAMEIN\n### \n\nP.S. CTOR Federation\nProgress is here: \nhttps://github.com/CTOR-Labs/CTOR-H-AI\n\n\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1 CTOR\u2011H-H Human\u2011vs\u2011Human matches used as a baseline for strategic behavior and intuition. \ud83d\udc49  https://github.com/CTOR-Labs/CTOR-H-H\n\n\ud83e\uddd1\u200d\ud83e\udd16 CTOR\u2011H-AI Hybrid Human\u2011vs\u2011AI matches \u2014 the core track for studying hybrid cognition. \ud83d\udc49 https://github.com/CTOR-Labs/",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:08:50.251Z",
   "updatedAt": "2026-04-10T07:47:29.821Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Vladimir Bronnikov",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKGMQfqEfayZ1tuwgeGIL18Mu3JBzGJRG4938-2Y3c2_2T1jw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 3100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

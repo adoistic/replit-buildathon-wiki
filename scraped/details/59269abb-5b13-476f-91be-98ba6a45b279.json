@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "59269abb-5b13-476f-91be-98ba6a45b279",
   "name": "Hunarconneta",
   "description": "Is graphic mein upar app ka naam hai aur niche teen card hain jo aapke main idea ko samjhate hain: 'Local Jobs', 'Smart Skill Match', aur 'One-Tap Apply'. Yeh ek professional concept image hai.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T03:47:55.933Z",
   "updatedAt": "2026-04-09T18:06:10.769Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Shubhamjamge639",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJidZb01MfMfIDdIo8nhEvb9oxd4wkU6EFUiEv66niEfV0uag=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 4753,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

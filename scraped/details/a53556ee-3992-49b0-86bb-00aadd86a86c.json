@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a53556ee-3992-49b0-86bb-00aadd86a86c",
   "name": "Tommi",
   "description": "A smart grocery and meal planning app that starts with what you buy and builds meals that use every ingredient with zero waste. Health-score your products before you buy them, store what's in your fridge, and get AI-generated recipes that match your goal. Whether that's high protein, weight loss, or vegetarian. No more forgotten groceries rotting in the back of the fridge. No more staring at random ingredients with no idea what to cook. Buy smart. Waste nothing. Eat well.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:18:21.288Z",
   "updatedAt": "2026-04-10T16:51:47.859Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Dante Simon",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 1350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

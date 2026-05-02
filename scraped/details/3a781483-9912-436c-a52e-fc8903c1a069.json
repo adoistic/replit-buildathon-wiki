@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3a781483-9912-436c-a52e-fc8903c1a069",
   "name": "Scam Baiter AI",
   "description": "Voice Agent That Wastes Scammers' Time\n\n\ud83c\udfaf The Concept\n\nAn AI voice agent that answers spam calls and texts, pretending to be the perfect victim while wasting scammers' time with absurd conversations, powered by real-time web research to make responses even more convincing and hilarious.\n\n\ud83d\udd25 Why This Will Go VIRAL\n\nRevenge Fantasy - Everyone hates scammers, watching them get trolled is satisfying\nComedy Gold - The interactions will be genuinely hilarious\nSocial Good - Actually fights scam operations by wasting their time",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:17:00.930Z",
   "updatedAt": "2026-03-28T17:11:32.479Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-31766219",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 3550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

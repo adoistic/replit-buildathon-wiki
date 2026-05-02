@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
   "name": "The Hive (Previously Engineering Launchpad)",
   "description": "The Hive is a platform for engineering students who actually build things. A place to document your projects, compete in real competitions, connect with other builders, and build a portfolio that matters to recruiters.\n\nCoding hackathons and developer platforms are everywhere. Hardware engineering students have almost nothing. No online competitions, no central place to showcase projects, no community built for them. The Hive changes that.\n\nThe Log: A project diary where students document builds as they happen. Weekly streaks keep them consistent.\n\nGroups: Create groups with friends or project teams. Leaderboards track who's actually building.\n\nProfiles: Every build, log entry, and competition result in one place. We're building this into a shareable portfolio site where students can track recruiter clicks. Your GitHub, but for real world projects.\n\nCompetitions: Sponsored buildathons across Mechanical, Electronic, and AIoT categories. Judged 70/30 by an engineer panel and community vote. Every competitor documents their build on social media.\n\nQ&A Events: Live sessions with experienced engineers. Next up: former CTO of Redwire.\n\nUniversity Chapters: 2 Chapters launching with more coming soon. The Hive on campuses with a global community behind them.\n\nTraction:\n- 4,700+ engineering students on Discord\n- 50,000+ combined social following\n- 500+ students waitlisted for Summer 2026 buildathon (May 18 - Aug 10)\n- PCBWay sponsorship finalizing, other sponsors in conversation\n- Won Week 1 of Replit Agent 4 Buildathon out of 4,000+ projects\n- Every dollar of that prize went back into The Hive",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 81,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:20:03.772Z",
   "updatedAt": "2026-04-17T17:19:15.152Z",
   "tags": [
@@ -47,6 +47,72 @@
     "displayName": "Diego Renteria",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocISAQgGCI_6RE5BJ_1R-8-rxqvDAY5KTZ6D68nM5keGPcRNKA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "cd6de5e9-d69b-4fb2-8f9c-1bb1f48e4b0b",
+      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+      "prizeId": "5460840d-b7d1-4be6-bf61-2cac66016bda",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:19:24.244Z",
+      "prize": {
+        "id": "5460840d-b7d1-4be6-bf61-2cac66016bda",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Overall Winner",
+        "description": "Cash Prize",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$10,000",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 4,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 0,
+        "createdAt": "2026-03-26T18:56:51.397Z"
+      }
+    },
+    {
+      "id": "47509413-7dcd-40f0-981f-055df5c77150",
+      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
+      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-03-28T18:01:13.044Z",
+      "prize": {
+        "id": "006f4aee-54d3-41e0-9237-33371287715e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 1st Place",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$3,500 Cash",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 11,
+        "createdAt": "2026-03-26T18:56:52.400Z"
+      }
+    }
+  ],
+  "favoriteCount": 81,
+  "bucksTotal": 35713,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +332,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "55725259",
@@ -283,66 +348,6 @@
       "displayName": "Engineering Launchpad",
       "profileImageUrl": "https://storage.googleapis.com/replit/images/1776310246848_4325d5cdb5e998ab9a30c12821cc7d4d.png",
       "inviteId": "3ef7c992-5cd7-4ee4-aae3-d715e8144c59"
-    }
-  ],
-  "awards": [
-    {
-      "id": "cd6de5e9-d69b-4fb2-8f9c-1bb1f48e4b0b",
-      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
-      "prizeId": "5460840d-b7d1-4be6-bf61-2cac66016bda",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T17:19:24.244Z",
-      "prize": {
-        "id": "5460840d-b7d1-4be6-bf61-2cac66016bda",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Overall Winner",
-        "description": "Cash Prize",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$10,000",
-        "categoryTag": null,
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 4,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 0,
-        "createdAt": "2026-03-26T18:56:51.397Z"
-      }
-    },
-    {
-      "id": "47509413-7dcd-40f0-981f-055df5c77150",
-      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
-      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
-      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-03-28T18:01:13.044Z",
-      "prize": {
-        "id": "006f4aee-54d3-41e0-9237-33371287715e",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 1st Place",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$3,500 Cash",
-        "categoryTag": null,
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 11,
-        "createdAt": "2026-03-26T18:56:52.400Z"
-      }
     }
   ]
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bdf4645e-38e6-413a-8e4e-6bdd622b255d",
   "name": "HireScreen",
   "description": "AI-powered applicant screening built in 24 hours.\n\nHireScreen helps hiring managers instantly evaluate candidates without manual resume reviews. Instead of reading dozens of applications, recruiters generate role-specific screening questions, share a simple link, and receive automatically scored candidates with structured insights.\n\nCandidates complete a short, guided flow, and their responses are analyzed using AI to produce a clear score, strengths, and a summary. On the dashboard, hiring managers can instantly compare applicants, review answers, and make faster decisions.\n\nKey features:\n\nAI-generated screening questions from job description\nCandidate submission flow with step-by-step UX\nAutomatic scoring and summarization using AI\nReal-time candidate feed (live updates without refresh)\nClean ATS-style dashboard for quick evaluation\nAI-generated hiring brief summarizing top candidates\n\nBuilt for speed, clarity, and decision-making HireScreen turns hours of screening into minutes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:09:35.235Z",
   "createdAt": "2026-05-02T12:09:34.465Z",
   "updatedAt": "2026-05-02T12:19:42.634Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-58515696",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJfraDzriREVUZGb8cVIROE5Ql_BYrS1yPUGm6pibxAGcfQ2w=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:35.235Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

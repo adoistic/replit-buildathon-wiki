@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6b20e9b8-df3c-441d-8437-21d1f251113c",
   "name": "GrandMoments",
   "description": "An activity generator that helps grandparents and grandchildren (or any two generations) find meaningful things to do together \u2014 where each person teaches the other something. Grandma shares a traditional skill; the grandkid teaches her something modern. Built by a nonprofit CEO with zero coding experience using Replit Agent.\n\nProof of concept: I already shipped Camp Grandma (playcampgrandma.com) \u2014 a browser game that explores the same intergenerational exchange concept. Based on an actual camp my organization ran.  GrandMoments is the real-world, practical version: a quick-input tool that generates a personalized activity with instructions, materials, and conversation starters.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 54,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:11:37.134Z",
   "updatedAt": "2026-04-16T19:25:57.387Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "P Parker",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK6mE77d4N3cGHs07hFaE3choOlmAJLarAAljitXxyAEv2wiQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 54,
+  "bucksTotal": 15230,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

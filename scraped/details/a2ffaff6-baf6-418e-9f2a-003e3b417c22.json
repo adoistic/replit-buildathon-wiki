@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a2ffaff6-baf6-418e-9f2a-003e3b417c22",
   "name": "Youth Sports Fundraising OS",
   "description": "Youth Sports Fundraising\n\nA coach/team can:\n\n1. Buy a campaign for $19.99\n2. Create a fundraiser page\n3. Add team name, sport, goal, story, image/logo\n4. Get a public share link\n5. Accept donations through Stripe\n6. See donors/progress\n7. Campaign expires after 90 days",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:10:37.511Z",
   "createdAt": "2026-05-02T16:10:36.640Z",
   "updatedAt": "2026-05-02T16:39:41.821Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jim Bennett",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLTDYISSW3w6lo4TGAG5i0HW1pUN57XqmNBXiu6EVAMz7iafw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:10:37.511Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1c532893-9b8f-4055-a477-a2846e737fd8",
   "name": "Textory",
   "description": "Textory transforms everyday conversations into stories, books, and songs. By using AI, it takes real text messages and turns them into meaningful, creative content that people can read, listen to, and keep forever. Whether it is a relationship, a friendship, or a moment in time, Textory helps preserve it in a way that feels personal and lasting.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:03.561Z",
   "updatedAt": "2026-04-10T16:58:27.775Z",
   "tags": [
@@ -33,6 +33,13 @@
     "displayName": "OnRope Pro",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 125,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -216,7 +223,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

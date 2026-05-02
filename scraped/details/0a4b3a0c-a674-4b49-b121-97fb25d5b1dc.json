@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0a4b3a0c-a674-4b49-b121-97fb25d5b1dc",
   "name": "Storymaker",
   "description": "Every family has a story to tell. Storymaker is the first AI-powered platform that lets parents create original, illustrated children's stories \u2014 shaped by their own faith, culture, and values. Not generic. Not one-size-fits-all. Yours.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:49:41.756Z",
   "updatedAt": "2026-04-09T18:44:54.772Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Abdulla Alali",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 4650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

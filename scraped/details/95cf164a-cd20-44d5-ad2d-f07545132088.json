@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "95cf164a-cd20-44d5-ad2d-f07545132088",
   "name": "RegNav Pro \u2014 EU Regulatory Intelligence Platform",
   "description": "RegNav Pro turns 15 years of EU compliance expertise into a 90-second\ncompliance assessment. Built in 24 hours using Replit Agent \u2014 23 prompts,\n3 cooperating AI agents, zero lines typed manually.\n\nWHAT IT DOES:\nEnter your company profile \u2192 three AI agents analyse DORA, NIS2, and GDPR\nrequirements \u2192 you get a colour-coded compliance score, prioritised gap\nanalysis, a 5-step remediation roadmap, deep-dive legal risk analysis per\ngap, and a downloadable 12-page PDF audit report.\n\nTHE THREE AGENTS:\nAgent 1 (Compliance Analyst): scores your company against real EU regulatory\nrequirements \u2014 DORA Article 5, 9, 17, 28, NIS2 Article 21, GDPR Article 30.\nAgent 2 (Action Advisor): builds a prioritised remediation roadmap.\nAgent 3 (Legal Risk Analyst): analyses fine risk and references enforcement precedents.\n\nHOW REPLIT AGENT WAS USED:\n23 distinct prompts over 24 hours. Each prompt built iteratively on the previous.\nThe most creative moment: Prompt 18 asked Agent to review and fix its own code \u2014\nidentifying technical debt, security concerns, and performance issues it had created.\nAgent as collaborator, not just code generator.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:13:56.332Z",
   "createdAt": "2026-05-02T12:13:55.687Z",
   "updatedAt": "2026-05-02T15:59:26.140Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Manoj mallick",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777724210718_17533c97e73e44e94318f8e807438a61.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:56.332Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

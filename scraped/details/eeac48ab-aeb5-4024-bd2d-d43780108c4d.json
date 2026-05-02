@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "eeac48ab-aeb5-4024-bd2d-d43780108c4d",
   "name": "ScopeSnap",
   "description": "The app helps users turn jobsite photos, voice notes, text notes, and plan screenshots into formal change orders. Core flows: create project, upload field evidence, transcribe voice notes, summarize scope change, estimate labor and material and time impact, generate client-ready change order, export PDF, and track approval status in a dashboard. Use a clean modern UI with mobile-first field capture and a desktop PM dashboard. Create a landing page, auth, demo workspace with sample projects, and a simple database schema for users, projects, field entries, change orders, and approvals. Prioritize a polished demo over enterprise depth.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:08:42.045Z",
   "updatedAt": "2026-04-16T13:23:17.887Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Craig Crisp",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1776289306775_2839ca0101b4fbef7479962f3986c999.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 3200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

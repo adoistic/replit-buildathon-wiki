@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e3ab17d4-20d9-4d9e-8422-32abd87ce2df",
   "name": "The Nanny App",
   "description": "The nanny app is a platform to connect parents with nannies across turkiye. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:56:07.470Z",
   "updatedAt": "2026-04-10T16:26:30.360Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Abdur Rehman",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1675,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56591684",
@@ -232,6 +238,5 @@
       "profileImageUrl": null,
       "inviteId": "a72d6ba8-e095-44a7-bdda-e1d1c0e0db84"
     }
-  ],
-  "awards": []
+  ]
 }

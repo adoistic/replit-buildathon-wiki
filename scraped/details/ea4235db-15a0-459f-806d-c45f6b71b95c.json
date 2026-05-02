@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ea4235db-15a0-459f-806d-c45f6b71b95c",
   "name": "Borrowly",
   "description": "Borrowly is an AI-powered rental marketplace that lets people borrow everyday items from others nearby instead of buying them.\n\nUsers can list items as renters or search using natural language as borrowers (e.g., \u201ccheap tripod for weekend\u201d). The platform uses AI to improve discovery through semantic search and to suggest optimal pricing for listings.\n\nBorrowly aims to reduce unnecessary purchases, promote sustainability, and make access to items faster and more affordable.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:46:00.389Z",
   "updatedAt": "2026-03-27T05:54:53.689Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Trishita Dhara",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

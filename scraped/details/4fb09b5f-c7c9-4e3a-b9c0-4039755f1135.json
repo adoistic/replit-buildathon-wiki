@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4fb09b5f-c7c9-4e3a-b9c0-4039755f1135",
   "name": "AI-Powered Carousel Generation",
   "description": "Create stunning carousels in seconds\nTurn any topic into a beautiful LinkedIn or Instagram carousel with AI. 4 templates, brand-matched styles, instant export.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T17:09:18.630Z",
   "updatedAt": "2026-04-07T17:16:10.132Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Marcel M\u00fcller",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

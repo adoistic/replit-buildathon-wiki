@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3ee71ae8-3f1a-405e-b900-b94ad1599617",
   "name": "CLINICAL REASONING COPILOT",
   "description": "MedDebate AI\nWhat This Is\n\nMedDebate AI is not a chatbot.\nIt is a new paradigm for clinical reasoning.\n\nIt is a structured, user-centered clinical reasoning platform powered by multiple AI agents that actively debate, challenge, and refine diagnostic hypotheses in real time, mimicking how expert physicians think together. The system is designed with a strong focus on clarity, usability, and accessibility, ensuring a smooth and intuitive user experience while minimizing cognitive load.\n\nCore Innovation: Multi-Agent Reasoning\n\nInstead of generating a single answer, the system orchestrates multiple specialized agents:\n\nAgent 1: Initial Diagnosis : proposes hypotheses\nAgent 2: Critical Reviewer : challenges assumptions and identifies risks\nAgent 3: Synthesizer : consolidates a balanced, reasoned conclusion\n\nThis creates transparent, dynamic reasoning :  not a black-box output :  allowing users to observe how conclusions are formed through structured debate.\n\nBuilt-in Patient Data Anonymization\n\nA key differentiator is the real-time anonymization module:\n\nAutomatically removes identifiable patient information\nProvides a visual and animated transformation to demonstrate the process\nEnsures strong privacy protection and builds user trust\n\nThis is not an add-on :  it is a core part of the system\u2019s design.\n\nDecision Traceability (Explainability by Design)\n\nEvery output is fully traceable:\n\nEach agent\u2019s reasoning is visible step-by-step\nConflicts and disagreements between hypotheses are explicit\nFinal conclusions are justified, not just generated\n\nThis allows users to audit the reasoning process, not just read the result.\n\nRAG Architecture (Reliability Layer)\n\nThe system integrates Retrieval-Augmented Generation (RAG) to improve reliability:\n\nRetrieves relevant medical knowledge from trusted sources\nInjects verified context into each agent\u2019s reasoning\nGrounds responses in evidence rather than pure generation\n\nThis significantly reduces hallucinations and strengthens clinical ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:34:27.741Z",
   "updatedAt": "2026-04-14T04:03:41.495Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "sami bahig",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 2250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "57476d7c-f924-4132-9217-6ed802e51528",
   "name": "BoriCollective",
   "description": "BoriCollective is a marketplace for Artisans and Vendors of Unique and Bespoke products who are based in Puerto Rico. They can sell their goods to any purchaser on the island or abroad. BoriCollective aims to support small artisans, artists and entrepreneurs on the island with an easy to use platform with large reach and great customer experience.\n\nArtisans and artists should be focused on their craft, BoriCollective helps busy crafters with exposure; via a digital storefront, marketing with digital and Out of Home advertising for the platform  and logistics tools to track orders, manage inventory and send bulk communications to their most loyal followers. \n\nBoriCollective is a digital marketplace where the Puerto Rican experience is always only a tap away.\n\nBoriCollective's two revenue channels are the nominal monthly membership fees that vendors pay to be featured on the platform. And a percentage that is paid by the consumer as a processing fee. Vendor membership start at $10 a month. Processing fees are 2.5% of the total sale before tax.\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:07:24.908Z",
   "updatedAt": "2026-04-10T17:09:35.932Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Jared Bernhart",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLqPU8X87WDqK0yNgX78nw4vU6TMaTWIHQxT6dPwojeAUXHuMPr=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

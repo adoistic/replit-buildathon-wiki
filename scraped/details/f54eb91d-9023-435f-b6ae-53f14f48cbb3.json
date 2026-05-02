@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f54eb91d-9023-435f-b6ae-53f14f48cbb3",
   "name": "Competitive Scan",
   "description": "Map the market. Predict where it\u2019s going. \n\nAI moves fast, markets flip, and products ship weekly, yet most teams still can\u2019t keep up with what competitors are doing, so strategy relies on stale decks, gut calls, and incomplete views of the market, which Vantage fixes with live AI-powered competitive scans that map your landscape, track every move, and surface white space in minutes.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:26:08.080Z",
   "updatedAt": "2026-04-10T16:45:58.823Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michael Moreno",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774369722400_6724baeb25689857f5479b12fa7a74df.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

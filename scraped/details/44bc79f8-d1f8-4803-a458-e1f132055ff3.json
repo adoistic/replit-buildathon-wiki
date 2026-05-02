@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "44bc79f8-d1f8-4803-a458-e1f132055ff3",
   "name": "Memorizer",
   "description": "THE PROBLEM\n\nPeople have material they need to remember \u2014 notes, definitions, lists, key concepts \u2014 but they don\u2019t know how to study it effectively.\nSo they do what feels natural: they re-read it. Maybe highlight it. Maybe read it again the night before.\nIt doesn\u2019t work. Re-reading creates the illusion of knowing without building real memory. The result: they forget, they blank, they underperform \u2014 despite putting in the time.\n\n\nTHE SOLUTION\nAn app that takes any text a person needs to memorise, and automatically turns it into a personalised set of daily practice activities \u2014 built on the science of how memory actually works.\n\nThe user does three things:\n1. Paste (or upload, or photograph) their text\n2. Set the date they need to know it by\n3. Follow today\u2019s activities\n\nThe app does the rest: it applies spaced repetition, active recall, and other proven techniques behind the scenes \u2014 generating activities like flashcards, fill-in-the-blank, free recall, and more \u2014 adapted daily based on what the deadline requires and how the user is progressing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:26:52.454Z",
   "updatedAt": "2026-04-07T11:16:10.743Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gregory",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

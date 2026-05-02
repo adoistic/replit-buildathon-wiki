@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "14cdfbbb-597b-4c10-900e-cca4b1086835",
   "name": "Hello",
   "description": "Ready to take your orders ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:47:29.044Z",
   "updatedAt": "2026-03-26T07:58:38.683Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Niroj Tamang",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

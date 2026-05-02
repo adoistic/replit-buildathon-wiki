@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2d4dee71-9bda-4ce8-a650-bc12ec20cd38",
   "name": "Proof of Life",
   "description": "Proof of Life helps builders turn a chaotic 24-hour sprint into a judge-ready public proof page.\n\nThe app lets users document their starting point, milestones, blockers, breakthroughs, screenshots, final demo, and Replit link. It then generates a polished public page with a visual progress timeline, before/after story, judge summary, and 60-second demo script.\n\nI built it because hackathon judging often depends on whether progress is visible. Builders may accomplish a lot, but by the end of the sprint their story is scattered. Proof of Life packages the evidence into a clear narrative: what existed before, what exists now, and what changed in between.\n\nThe product itself is also a live example of the idea: it began as a concept for documenting buildathon progress and became a working app that documents its own creation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:32:32.137Z",
   "createdAt": "2026-05-02T12:32:31.320Z",
   "updatedAt": "2026-05-02T18:12:51.549Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Martin Vandeursen",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1764594152702_9d4e91ada1da9ceec85424af2555eb82.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:32:32.137Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

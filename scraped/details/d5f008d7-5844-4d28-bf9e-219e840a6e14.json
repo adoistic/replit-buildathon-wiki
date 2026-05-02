@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d5f008d7-5844-4d28-bf9e-219e840a6e14",
   "name": "TrainTrack",
   "description": "TrainTrack is a strength and conditioning management platform designed for sports teams. It replaces spreadsheets by providing a centralized dashboard where coaches can schedule training sessions, assign workouts, track attendance, and analyze team performance, while athletes can log their workouts, review past sessions, and monitor their training progress.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T23:39:36.016Z",
   "updatedAt": "2026-03-28T01:09:45.363Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Niki",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJWtZHS27lEpnFDfRuonB25EKe3-LFmbjUhK82Ct9rFt7Y6hQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "63339816-4c2e-480b-9f9f-5cd701df39de",
   "name": "ThoughtFLow",
   "description": "ThoughtFlow\nYour Second Brain That Never Forgets Where You Were Thinking\n Close the app. Reopen. Same thought. Zero friction.\nWeek 1 Checkpoint \u2013 Explore Phase (Submitted March 26, 2026)\nHello Replit Buildathon judges, fellow builders, and anyone who has ever lost their train of thought the moment they closed a notes app. My name is Devarshee from Bengaluru, and I am building ThoughtFlow \u2013 a personal knowledge operating system that goes far beyond traditional note-taking tools. This is not just another second-brain app that stores data in pretty folders. ThoughtFlow is designed from the ground up to model, preserve, and instantly restore your exact mental flow state every single time you return to the app. It captures what you were thinking, why you were thinking it, the connections you were drawing, the open questions you had left hanging, and even the subtle momentum of your creative or analytical process.\nThe core idea came from a very real daily frustration I face as a developer and lifelong learner. I spend hours researching AI agents, product ideas, or complex technical concepts. I jot down notes in Notion, voice memos in WhatsApp, PDFs from research papers, screenshots of brilliant threads on X, and half-finished thoughts in random text files. The information is there, but the context is lost. Every time I reopen my notes, I waste precious minutes asking myself: \u201cWhere was I going with this?\u201d \u201cWhat decision was I about to make?\u201d \u201cHow did these three ideas connect yesterday?\u201d That friction kills momentum, breaks deep work sessions, and turns what should be a seamless thinking partner into a fragmented mess. I realized that the next evolution of personal knowledge management is not better search or prettier graphs \u2013 it is true thought resumption. ThoughtFlow solves exactly that.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:14:28.214Z",
   "updatedAt": "2026-04-09T18:47:56.036Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "dev",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 2070,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8fcc5145-9182-4177-8800-624c73818d95",
   "name": "YieldPilot",
   "description": "YieldPilot is a multi-chain crypto platform that helps users grow their assets automatically without needing deep technical knowledge.\n\nInstead of manually navigating complex DeFi tools, users choose from simple strategy options \u2014 Conservative, Balanced, or Aggressive \u2014 and YieldPilot handles the execution behind the scenes while keeping users in full control.\n\nFor beginners, YieldPilot acts like a guided investing assistant, making it easy to understand where funds go, how they grow, and how to get started with crypto step by step.\n\nFor experienced users, it functions as a portfolio management layer across Cronos and Base, combining lending, liquidity providing, and yield strategies into a single, streamlined interface.\n\nKey features include:\n\nAutomated strategy execution\nMulti-strategy portfolio management\nProfit protection with built-in \u201cProfit Guard\u201d\nFlexible claiming and reinvestment options\nFull transparency before every transaction\nReferral-based earnings system\n\nYieldPilot simplifies DeFi while preserving control, helping users grow and manage their crypto more efficiently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:27:48.310Z",
   "updatedAt": "2026-03-25T02:52:51.373Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Joshua Koontz",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

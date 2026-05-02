@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "60cfd284-b75d-460c-ba8b-90ed2bba86d9",
   "name": "After Life",
   "description": "A secure digital legacy platform that empowers individuals to catalog all of their assets \u2014 bank accounts, real estate, investments, vehicles, valuables, and more \u2014 across any country in one private, encrypted vault. Users designate up to three trusted relatives or friends as recipients, who will only receive access to the vault after the user's passing is confirmed by the platform. To verify the user is still alive, After Life sends periodic check-in reminders every 3 or 6 months via the app or email, requiring a simple one-tap confirmation. Users also configure how many consecutive missed check-ins \u2014 such as two or three \u2014 must occur before the system concludes they have passed away and automatically delivers their asset profile to their chosen recipients. After Life solves a deeply human problem: ensuring that the people you love never have to search the world for what you left behind.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:52:05.506Z",
   "updatedAt": "2026-04-02T23:17:24.507Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Nasser Al Ali",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJY6oYf9cZDIb5erNrBplsBq8v8pBxbMs6I5MclzOha9nEJtQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

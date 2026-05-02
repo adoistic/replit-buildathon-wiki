@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "65e161a8-76ac-43cf-8bb0-aeb62b4ec471",
   "name": "LuminaHealth",
   "description": "LuminaHealth is a sovereign health system architecture designed to transform South Sudan\u2019s healthcare landscape through a data-driven, 7-tier governance model. It merges international best practices with local realities to ensure universal access while fostering innovation.\n\nCore Framework\nThe system operates on a foundational formula: Universal Access, Regulated Competition, Digital Integration, Outcome-Based Financing, Community Treatment Mandate, and County Hospital Backbone.\n\nKey Structural Pillars\n\u2022\tDual-Track Architecture: A Universal Public Free Track provides essential care to all citizens via tax and donor funding, while a Regulated Private Paid Track allows for employer-based schemes and supplementary specialized care.\n\u2022\tThe 7-Tier Hierarchy: Logic is mapped across all levels: Global, National (Juba), Regional, State, County, Payam, and Boma.\n\u2022\tOperational Backbone: County Hospitals are the primary secondary care hubs, while Boma Health Teams are legally mandated to provide protocol-based community treatment for malaria, pneumonia, and diarrhoea, rather than acting only as referral agents.\n\u2022\tDigital Sovereignty: Powered by a National EHR and Smart Health Cards, the system features \"offline-first\" synchronization to ensure continuity of care in remote Bomas and Payams.\n\nFinancial Flow\nFunding moves from a National Health Risk Pool through equity-adjusted allocations down to County Capitation Pools, funding Boma incentives and PHCC operating grants based on outcomes and service delivery.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:10:59.146Z",
   "createdAt": "2026-05-02T13:10:58.272Z",
   "updatedAt": "2026-05-02T13:52:17.928Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Jeff Okello",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:10:59.146Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

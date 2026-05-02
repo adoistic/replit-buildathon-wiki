@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "039267a4-c1ab-432d-bbff-6fa95185e341",
   "name": "ReliefOps Lite",
   "description": "ReliefOps Lite is a mobile-first Progressive Web App designed to help grassroots soup kitchens and community aid groups run more efficiently with limited resources.\nAcross many communities, food programs operate using fragmented tools like WhatsApp, manual tracking and guesswork - leading to wasted donations, poor coordination and inconsistent meal planning.\nReliefOps Lite brings structure to this process by enabling organizations to:\nLog and categorize donations (food, clothing, cash)\nAutomatically track inventory and allocation (distribute vs resale)\nGenerate simple meal plans based on available ingredients\nCoordinate volunteers through a lightweight task system\nMeasure real-world impact through live dashboards\nBuilt for speed, accessibility and low-end devices, the app works as a Progressive Web App and requires no complex setup.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:44:30.290Z",
   "createdAt": "2026-05-02T12:44:29.631Z",
   "updatedAt": "2026-05-02T16:44:03.377Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Marcus Ramden",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:44:30.290Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

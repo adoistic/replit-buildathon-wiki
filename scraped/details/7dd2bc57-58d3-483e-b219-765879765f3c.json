@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7dd2bc57-58d3-483e-b219-765879765f3c",
   "name": "JL elektro \u2014 A CRM for electricians",
   "description": "A simple tool for electricians to create wiring diagrams, store project details, and keep everything in one place. It saves time, replaces messy paperwork, and makes it easy to find any job info late",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:35:04.817Z",
   "updatedAt": "2026-04-02T15:41:35.051Z",
   "tags": [
@@ -33,6 +33,13 @@
     "displayName": "Maksims Kusnarevs",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774383718618_7d15769357ec1b84ecabbd2b4bc2613e.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 4363,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -234,7 +241,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

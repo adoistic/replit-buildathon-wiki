@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5d09b572-7f25-4fe7-8885-ea719e1ccceb",
   "name": "AgentOS",
   "description": "AgentOS is the world's first AI-native operating system \u2014 a browser-based Linux desktop where intelligence isn't an app you open, it's the entire experience. Speak or type a command and watch as the system reshapes itself in real time: generating fully functional web applications from a single sentence, reskinning the entire OS to match any aesthetic you can imagine \u2014 from NERV Evangelion to Barbie to deep space cyberpunk \u2014 and controlling a live Linux desktop, all through natural conversation. No menus to memorize. No install wizards. No friction. Just say what you need and the system builds it, themes it, and runs it \u2014 instantly. AgentOS doesn't assist you. It becomes whatever you need it to be. Speak it. Build it. Live it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:12:56.846Z",
   "updatedAt": "2026-03-25T03:35:38.379Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ken Goyarola",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770137684072_71e3b75b465171744ac910385c087f4d.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

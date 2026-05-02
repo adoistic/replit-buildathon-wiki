@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f852d0b6-4908-49e9-a1ed-c8c052e93290",
   "name": "SEO Hub",
   "description": "A full-featured SEO SaaS platform built with Laravel. Track keyword rankings, run site audits, analyze backlinks, generate AI-powered content, and manage your entire SEO workflow \u2014 all in one place. Includes team collaboration, white-label agency tools, multi-plan billing, and a complete admin panel.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 26,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:40:12.105Z",
   "updatedAt": "2026-03-27T02:32:04.571Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "M Aqeel",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJHafV4p2KOAkWdVjqqKyppTyoIXZB-OtV1KvnES1PBYQ1CkY8=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 26,
+  "bucksTotal": 12538,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

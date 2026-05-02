@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "72f877ff-553c-4cd6-94e3-82f75d92ff76",
   "name": "Orbit",
   "description": "A mobile-first personal relationship manager for serious connectors. Orbit helps you track every person you meet, log interactions, set follow-up cadences, and measure relationship health, so your network never goes cold.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:11:43.485Z",
   "updatedAt": "2026-04-10T17:00:50.531Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Payton Lenz",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1767469105269_3e77e3c39e58f14cd4bcd2951285ed59.png"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 4800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

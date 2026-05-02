@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "09ed3637-cdd8-44f7-9e4e-ef896a355dc6",
   "name": "Vibescape",
   "description": "Vibescape is all about how u feel explore rhe universe unlocking achievements new aurus and more",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:02:33.449Z",
   "createdAt": "2026-05-02T12:02:32.692Z",
   "updatedAt": "2026-05-02T15:13:58.158Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Satoshi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLxJETQEojlMjnUD_ib5BtrsuM0AwMjCPwUtAxD6RI7H7uD-IpI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:33.449Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

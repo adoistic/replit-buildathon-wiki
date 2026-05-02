@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "379f7f60-1d47-4f71-8417-2f0433ab3d59",
   "name": "Vaiis",
   "description": "Visual ai interface. The first of our enrichment series. These features aim to help improve, inspire, and elevate while reducing decision fatigue by leveraging AI for people.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T16:45:25.699Z",
   "updatedAt": "2026-03-29T19:14:47.162Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Niel Chen",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK5jjuj7bRHYVIZmnZNmhHTtjMrSQT932S5ol4aBFkbTse59TtT=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "48416710",
@@ -221,6 +227,5 @@
       "profileImageUrl": "https://storage.googleapis.com/replit/images/1774677784613_4c1bb6193d0a34d90a4e10efcc3e449a.jpeg",
       "inviteId": "81f64154-6276-466e-8a41-26f6e6c9c514"
     }
-  ],
-  "awards": []
+  ]
 }

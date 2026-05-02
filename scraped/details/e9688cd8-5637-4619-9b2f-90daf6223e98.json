@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e9688cd8-5637-4619-9b2f-90daf6223e98",
   "name": "MYGRA",
   "description": "MYGRA is an AI-powered GRC platform for African organizations that automates compliance, enables continuous security monitoring, and allows vCISOs to deliver remote cybersecurity leadership. The platform also provides AI readiness assessment and governance monitoring for organizations adopting AI technologies.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T22:43:38.430Z",
   "updatedAt": "2026-04-17T12:28:00.078Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "simon Kingori",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIT9ruzTo8wP3tG2IyoRBdsMTN8h6fGLPhJh_DDWlZe2a-OaQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

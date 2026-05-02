@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "50828024-0fb8-4e06-b1ca-9c7a2ac356d9",
   "name": "With-AI Secure Workspace",
   "description": "With-AI Secure Workspace is a privacy-first enterprise AI platform that lets teams use powerful AI models through a governed interface with masking, secure routing, and auditability built in.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:30:17.892Z",
   "updatedAt": "2026-03-27T16:52:02.523Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "With AI",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1420,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

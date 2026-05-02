@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "435a8308-e5eb-4ae5-ad12-a2dec72c9243",
   "name": "Timeline Bible",
   "description": "Timeline Bible is an interactive web and mobile app that transforms biblical study into a visual, immersive experience. Instead of reading events in a linear format, users explore Scripture, world history, and extra-biblical context through a zoomable timeline and interactive map. By combining time, geography, and historical data, the app helps users clearly see how biblical events connect within the broader story of the world.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:02:15.311Z",
   "createdAt": "2026-05-02T13:02:14.466Z",
   "updatedAt": "2026-05-02T15:16:07.577Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hopewell T Stanlake",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKdbiZxo_NGzb_1Yl9YkM3v6d2vhgI6V_qCrlr7XsHcUHHQRxnB=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:02:15.311Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

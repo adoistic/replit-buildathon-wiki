@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ea909eb6-fb97-48c0-a038-60abf7d4a3d6",
   "name": "Happenin",
   "description": "Happenin is a one stop event planning and execution website - Plan event, Discover events, Book tickets, Interact and much more",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:41.950Z",
   "createdAt": "2026-05-02T12:00:41.163Z",
   "updatedAt": "2026-05-02T14:31:29.613Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Himjyoti Debnath",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL8skDj9F0kx8_h2uLVDCUGN6e6ix7KrHvQhcIOkUOJXmE7ymj_=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:41.950Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

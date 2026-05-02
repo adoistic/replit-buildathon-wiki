@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e5b5efc0-4166-479a-8714-9161e79dc3f9",
   "name": "Desi AI Story Battle - Live a Dastaan",
   "description": "AI-powered Hinglish interactive story game with full Bollywood drama. \n\nFeatures:\n\u2705 Drama Meter - tracks story twists\n\u2705 Sanskaar Meter - desi family values score  \n\u2705 WhatsApp Share Button - viral potential\n\u2705 Hot Pink + Gold + Dark Indigo Bollywood UI\n\nBuilt in 15 minutes with Replit Agent Free for 10 Year Buildathon 2026. Play your story, live a Dastaan!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:07:19.283Z",
   "createdAt": "2026-05-02T13:07:18.587Z",
   "updatedAt": "2026-05-02T13:30:10.385Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nibedita sharma",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI9y-C4-M6nVUUBCjdBjGQV6wO8SOUd8Xcy2c8bDfgo8QH85nrw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:07:19.283Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

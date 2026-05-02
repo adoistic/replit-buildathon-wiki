@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "46e7e442-edd1-4ed2-978a-024e96e110fb",
   "name": "Watan \u2014 WhatsApp Clinic Manager for Arabic World",
   "description": "Watan transforms any Arabic clinic into a smart digital \nbusiness in minutes \u2014 no technical knowledge required.\n\n\ud83c\udfe5 THE PROBLEM:\n400 million Arabic speakers. Most clinics still use paper, \npen, and phone calls to manage appointments. Receptionists \nget overwhelmed. Patients wait. Appointments get lost.\n\n\ud83d\udca1 THE SOLUTION:\nPatients simply send a WhatsApp message in Arabic:\n\"\u0627\u0628\u064a \u0627\u062d\u062c\u0632 \u0645\u0648\u0639\u062f\"\nWatan's AI understands, books the appointment, confirms \nit, and sends reminders \u2014 all automatically in Arabic.\n\n\u2705 WHAT WE BUILT:\n- Smart Arabic WhatsApp bot (books appointments 24/7)\n- Beautiful RTL Arabic dashboard for doctors\n- Patient management & history tracking\n- Real-time appointment status updates\n- Daily analytics and reports\n- Built entirely with Replit Agent in under 2 hours\n\n\ud83c\udfaf WHY IT WINS:\nNo app download. No training. No change in patient habits.\nJust WhatsApp \u2014 the app every Arab already uses every day.\n\nBuilt for the Arab world. Built with Replit. Built in 2 hours.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:04:44.157Z",
   "createdAt": "2026-05-02T12:04:43.046Z",
   "updatedAt": "2026-05-02T12:13:45.729Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Malekjoher35",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKbVep04lbPTY00dzT--tj9m6kBknfPXsFHmG9fLmYG1K74oA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:04:44.157Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

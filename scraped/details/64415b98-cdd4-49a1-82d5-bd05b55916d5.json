@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "64415b98-cdd4-49a1-82d5-bd05b55916d5",
   "name": "Fuel Station Hub",
   "description": "This hub is to make a one stop centre for petron dealer in malaysia in assisting their business",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:43:15.699Z",
   "createdAt": "2026-05-02T12:43:14.841Z",
   "updatedAt": "2026-05-02T12:46:51.662Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Azham Ariff",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLzQtsJzIM7MaWfOTKcNLlWqbgSoKC3-b10bBe6-PSJB6ynGbI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:43:15.699Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

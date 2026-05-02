@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4136bc8e-bb38-477e-821b-ad0d1a87cc83",
   "name": "Piano Note Tutor",
   "description": "This app allows you to practice notes on the piano. It presents you with notes on both hands after you select what note range you want and what style you want to practice with, a standard wait until I play the note, or notes that slide across the staff across the screen for you to play at a selected speed. The app recognizes the notes you play, shows you where your note was on the staff (red if wrong and green if right) and then keeps presenting you with notes until you choose to finish by clicking the finish button. It then presents you with statistics about each note and the amount you got correct or incorrect for each note. It was made for a beginners of the piano (like myself) simply to practice playing and to offer whatever challenge level you need.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:53:28.840Z",
   "createdAt": "2026-05-02T18:53:28.164Z",
   "updatedAt": "2026-05-02T19:11:46.311Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-3548315",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI58nlq0VPnkMcIhvuKISDFb6BEDSuTJJ5G4d6aA3htJDhgb7S7=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:53:28.840Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

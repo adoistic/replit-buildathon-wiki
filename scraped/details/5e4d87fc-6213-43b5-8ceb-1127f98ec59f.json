@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5e4d87fc-6213-43b5-8ceb-1127f98ec59f",
   "name": "Course Navigator",
   "description": "The app allows a student to compare university courses side by side aligned to their professional profile or navigate university course handbooks in a more accessible format",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:24:42.385Z",
   "createdAt": "2026-05-02T12:24:41.747Z",
   "updatedAt": "2026-05-02T14:42:50.882Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "George P",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:24:42.385Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

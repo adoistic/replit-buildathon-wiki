@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "84338307-40ef-4ad6-af8a-c2335bc3ed9a",
   "name": "Arena Of Ascension",
   "description": "Arena of Ascension is a co-op workout RPG where every rep you log in the real world deals damage to a fantasy boss. Built entirely on Replit, the app combines an Expo + React Native mobile/web frontend with a Node.js/Express API and PostgreSQL database  all developed and deployed through the platform. Players choose from 30+ unlockable classes, team up in real-time co-op parties, and earn gear, gold, and XP by completing actual exercises. The core design challenge was making fitness intrinsically motivating: instead of step counters or streaks, every workout session is a boss fight your party wins or loses together based on how hard you train.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:04:23.418Z",
   "updatedAt": "2026-04-16T13:24:54.323Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Robert Kozak",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIjAgpBEHOgaF-DgS2yk9-0vj5UQJeBwqhoH83WlKCJJuNp4g=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

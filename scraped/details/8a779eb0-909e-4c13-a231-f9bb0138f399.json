@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8a779eb0-909e-4c13-a231-f9bb0138f399",
   "name": "Crate Escapes",
   "description": "Crate Escapes are unique shipping container stays designed to support the traveler's vibe. For example, One of our stays is called The Canopy. It's for the traveler who is seeking to disconnect from the stress of modern life. The canopy is located in the forest where it's quiet. Nothing but the visitor and the beautiful nature that can be seen through the giant windows throughout the container or sitting out in front of the fire with a glass of wine, having no place to be other than present.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:17:24.359Z",
   "createdAt": "2026-05-02T15:17:23.550Z",
   "updatedAt": "2026-05-02T15:50:22.339Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "boomboombetty",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKFW89zrQMPNPiX3gSq_zOdZeraalXo4Aumpf5cm6wnpv_Dq-k=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:17:24.359Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

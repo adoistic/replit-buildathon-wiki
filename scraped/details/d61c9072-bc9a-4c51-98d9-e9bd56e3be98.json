@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d61c9072-bc9a-4c51-98d9-e9bd56e3be98",
   "name": "AI-Driven Clinical Decision Support System for MDR-TB",
   "description": "This project presents an intelligent, end-to-end clinical decision support system designed to improve the diagnosis and treatment of Multi-Drug Resistant Tuberculosis (MDR-TB), with a strong focus on Indian patient populations.\n\nThe system integrates genomic data analysis, machine learning, and clinical metadata to deliver precise, personalized treatment recommendations. It begins by ingesting and standardizing genetic data (such as VCF/FASTA files) from laboratory outputs, followed by extracting mutation-based features specific to Indian TB strains. These genetic insights are then combined with patient-specific clinical information\u2014including age, BMI, treatment history, and comorbidities\u2014to form a comprehensive patient profile.\n\nAt its core, a machine learning\u2013based predictive engine evaluates drug resistance probabilities for first-line and second-line TB medications. Building on these predictions, a pharmacogenomic optimizer recommends tailored drug regimens aligned with national guidelines, ensuring both effectiveness and safety.\n\nTo enhance trust and clinical adoption, the system incorporates Explainable AI (XAI) techniques that provide clear, human-readable justifications for each prediction. Additionally, it ensures data privacy, compliance, and auditability through secure handling of patient information.\n\nThe platform is delivered via a user-friendly web dashboard for doctors and pathology labs, enabling seamless interaction, report generation, and decision-making. As an extended capability, the system also includes a geo-surveillance module that visualizes the spread of drug-resistant TB strains, supporting public health monitoring and policy decisions.\n\nOverall, this solution aims to bridge the gap between genomic research and clinical practice, enabling faster, more accurate, and personalized MDR-TB treatment while contributing to large-scale epidemiological insights.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:00:31.489Z",
   "createdAt": "2026-05-02T12:00:30.752Z",
   "updatedAt": "2026-05-02T12:17:15.725Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Hemang Dubey",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFf31dK7Lz9_2AcfnvqpEpV_6q28Kzr_6AK0N0cGPr6K9ETA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:31.489Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

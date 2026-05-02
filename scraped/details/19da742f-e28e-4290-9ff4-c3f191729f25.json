@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "19da742f-e28e-4290-9ff4-c3f191729f25",
   "name": "Winnbat",
   "description": "Vacation rental platform in algeria market",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:39:50.917Z",
   "createdAt": "2026-05-02T12:39:50.273Z",
   "updatedAt": "2026-05-02T12:45:07.567Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Harizi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJc-aSwA2ghTkAHcWxb-oXrftC0SYcE0dWWMPZ4-Mvg_ePEut2piw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:39:50.917Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

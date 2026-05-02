@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "17395126-09a0-4c92-94d9-2d11f6f33773",
   "name": "Flipwit: Crack the Clue",
   "description": "Six doors. Six cryptic clues. One hidden word. How many clues do you need?\n\nFlipwit is a word puzzle game built around clever, witty clues that will make you laugh, groan, and kick yourself when the answer clicks.\n\nEach round, you face six sealed doors. Behind every door hides a cryptic clue; a playful riddle, a sly double meaning, or a groan-worthy pun and they all point to the same secret word. Tap a door to flip it open, read the clue, and take your best guess. The fewer clues you need, the higher you score.\n\nThink the secret word is ELEVATOR? The clues might be \"Changes stories all the time,\" \"Boring music,\" and \"Usually gets shafted.\" Get it on the first clue and you're a genius. Need all six? Hey, at least you got there.\n\nA 30-second timer keeps the pressure on. Hesitate too long and the next door flips on its own. Guess wrong and keep trying - but the clock doesn't care about your feelings.\n\nWhat makes Flipwit different:\n- Every clue is handcrafted wordplay \u2014 no random trivia, no multiple choice, no filler. Just pure lateral thinking and the satisfying rush when a clue that seemed impossible suddenly makes perfect sense.\n- Whether you're killing five minutes on the bus or settling in for a full session, Flipwit is the word game for people who love language, puns, double meanings, and that moment where your brain finally connects the dots.\n- FUN FACT: All secret word and clue sets were written by an actual human being! No AI was used because these were actually written years before LLMs became ubiquitous. \n\nHundreds of cards. Zero ads. All wit.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:26:28.571Z",
   "updatedAt": "2026-04-10T15:38:58.962Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Rockwell Rutter",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIQbc4c99p-iCTz83__6UoEdUW9TqLqqYVwG3R5HLMXpNdaCut9=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 2900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

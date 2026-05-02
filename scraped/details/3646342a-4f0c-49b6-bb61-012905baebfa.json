@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3646342a-4f0c-49b6-bb61-012905baebfa",
   "name": "FollowUpOS (Sales follow-up automation system)",
   "description": "Never let a lead go cold. FollowUpOS tracks your outreach, schedules reminders, and sequences follow-ups so you close more deals with less mental overhead.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:40:16.620Z",
   "createdAt": "2026-05-02T13:40:15.945Z",
   "updatedAt": "2026-05-02T13:56:06.589Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Fabian Janiszewski",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:40:16.620Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

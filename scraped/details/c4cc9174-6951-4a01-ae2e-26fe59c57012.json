@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c4cc9174-6951-4a01-ae2e-26fe59c57012",
   "name": "Eternal Applicant",
   "description": "Eternal Applicant helps job seekers stop wasting time re-entering the same information on every application by letting them build one detailed master profile and use it everywhere. Users can upload their resume to instantly prefill key sections, save reusable answers to common application questions, and autofill job forms across the web\u2014turning a repetitive, frustrating process into something fast, organized, and actually manageable.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T16:09:12.544Z",
   "updatedAt": "2026-04-10T16:18:40.318Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Colin Lynch",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKm4w2M4GeXssNm0lfMzp_isGsXusQJEbIOjjoUyUHzOBYBBA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

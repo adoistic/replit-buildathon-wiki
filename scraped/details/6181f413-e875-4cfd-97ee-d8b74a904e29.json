@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6181f413-e875-4cfd-97ee-d8b74a904e29",
   "name": "UnderLens",
   "description": "See the math beneath anything. Upload a photo, describe a phenomenon, or paste a dataset. Underlens reveals the mathematical model hiding underneath and explains it at exactly your level. Powered by a custom C++ fitting engine with 15 mathematical model families, formal logic analysis for proofs and arguments, and adaptive explanations from casual to real analysis depth.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:23:33.467Z",
   "updatedAt": "2026-03-27T11:25:01.883Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Dylan Beasley",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 710,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

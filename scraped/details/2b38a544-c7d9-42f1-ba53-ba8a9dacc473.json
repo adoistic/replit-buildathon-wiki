@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2b38a544-c7d9-42f1-ba53-ba8a9dacc473",
   "name": "RESmartAgent AI",
   "description": "agents, teams, brokerages, and real estate-focused agencies.\n\nRegister as a new user at the sales page:\nhttps://RESmartAgentAI.com\n\nor Try logging into the Demo account that has live DATA in it;\n\nDemo: demo@resmartagent.ai / Demo1234!\n\nDEMO VIDEO AT PLAYLIST:\nhttps://www.youtube.com/watch?v=ACb-n4oeAAo&list=PLMFnKNlip7vQWYp2Cr2P8MJNoxbyVrzN3\n\n\n\nIt brings CRM, marketing, and analytics into one unified system\u2014allowing users to generate leads, automate follow-ups, and track performance across both online and offline channels.\n\nAt its core is RESmart CRM AI, a smart CRM that manages contacts, tracks lead sources, automates communication, and uses AI to improve engagement and conversions.\n\nThe platform also includes REAnalytics, a centralized analytics engine that tracks the full customer journey\u2014While providing insights into campaign performance, attribution, and ROI.\n\nRE-Smart QR AI connects offline marketing to digital funnels by enabling dynamic QR codes with scan tracking, lead capture, and campaign attribution, turning postcards, flyers, and signage into measurable assets.\n\nFuture modules will expand the platform into a complete marketing ecosystem, including:\n\nA Single Property Website Builder for listing-specific lead generation (COMPLETED AHEAD OF SCHEDULE)\nA Postcard Mailer Module with integrated tracking and targeting\nAn Online Flyer Module for digital promotions and lead capture\nAn AI-powered Social Post Creator for consistent content marketing\n\nTogether, these modules create a connected system where every interaction\u2014from mail to mobile\u2014feeds into one platform.\n\nRESmart CRM AI is not just a CRM\u2014it\u2019s a complete real estate marketing and conversion engine.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:49:12.761Z",
   "updatedAt": "2026-04-15T22:11:50.749Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Leon Williams",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 1503,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

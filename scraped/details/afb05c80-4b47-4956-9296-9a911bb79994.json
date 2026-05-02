@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "afb05c80-4b47-4956-9296-9a911bb79994",
   "name": "QantaraMCP - AI powered hosted MCP server platform",
   "description": "\nQantaraMCP is a hosted SaaS platform that turns any MySQL or PostgreSQL database into a fully documented, AI-powered MCP server \u2014 automatically. Connect your database, describe what your application does, and within minutes you have a live HTTPS endpoint and API key ready to plug into Claude, Cursor, or any MCP-compatible agent.\n\nThe outcome\n\nA SaaS founder can now connect their application database, describe what their product does, and have a working customer support agent and internal analyst agent running in minutes \u2014 with no new backend code, no infrastructure to manage, and no AI engineer required.\n\nThat's what Qantara means. It's Arabic for bridge (\u0642\u0646\u0637\u0631\u0629). A bridge between your data and the AI agents that need it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T16:13:46.345Z",
   "updatedAt": "2026-04-02T19:50:58.769Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ruknuddin Hamza",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

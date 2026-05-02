@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8c469c4f-9c34-411e-97a1-6e2a30abe22e",
   "name": "AccesNow",
   "description": "Today,\nMillions of people with disabilities face difficulties in their daily mobility.\nFinding an accessible place or a suitable route remains a challenge.\n\nWe created AccessNow,\na simple and intelligent application that makes it easy to locate accessible places,\nget adapted routes, and share real-time information with a community.\n\nThanks to an accessible interface, a voice mode, and artificial intelligence,\nAccessNow improves autonomy, safety, and inclusion.\n\nOur goal is simple: to make every journey easier and every city more accessible for everyone.\n\nStrengths:\n\nClear and intuitive interface:\nThe map quickly displays accessible places with distinct icons for wheelchair users, visual impairments, hearing impairments, etc.\nThe buttons are large and clearly labeled (search, adapted route, voice mode).\n\nFilters by type of disability:\nUsers can filter by mobility, vision, or hearing, making the search more targeted.\n\nDetailed information for each place:\nPresentation of facilities (ramps, accessible toilets, hearing loops).\nReviews from other users, useful for assessing real usability.\n\nIssue reporting:\nAllows users to report obstacles or urgent needs, helping keep information up to date.\n\nKey considerations for it to work effectively:\n\nReliable and up-to-date database:\nThe application will only be valuable if accessibility information is accurate and regularly verified.\n\nVoice mode:\nUseful for visually impaired users, but it requires a robust and multilingual voice recognition system depending on the target market.\n\nAdapted routing:\nRoute calculation must take into account real obstacles and terrain (e.g., steep slopes, inaccessible sidewalks).\n\nCommunity adoption:\nUsers need to actively report issues and contribute information to keep the platform useful and relevant.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T08:12:36.361Z",
   "updatedAt": "2026-03-27T09:55:10.749Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "saucy",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 613,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

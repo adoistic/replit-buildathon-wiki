@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "78c0d5a7-b24d-4bdb-8d99-61e16c0f7799",
   "name": "SkillSwap \u2013 Help Neighbors'. Build Trust. Earn Credits",
   "description": "About this project:\nSkillSwap is a Mobile app & web-based local economy platform where neighbors trade services using \"Credits\" instead of money. It formalizes the \"I'll scratch your back, you scratch mine\" concept for the modern era.\n\n\nThe Problem:\nMany people need help with small, infrequent tasks (fixing a leaky faucet, hem a pair of pants, 30 minutes of conversational Spanish practice) but cannot afford to hire a professional. Conversely, many people have valuable skills but no easy way to monetize them locally.\n\n\nWhat it Does:\nUsers create a profile listing what they can offer and what they need (Platform divides them \"what they can offer\" & \"what they need\" into sections). The platform uses a this system: if you spend any hour helping a neighbor fix their Wi-Fi, you earn Credit just as you would earn the money, e.g. If you weave hair and someone booked you, you visit their place, do the job and get paid for 15$, that amount he paid you he also needs to put that on the software for your deliverance into credits, as 15$ to present the actual money you were paid, so you get money & credits from the system. You can then spend that  15$ Credit to have another neighbor walk your dog. The AI acts as the matchmaker and ledger.\n\nThe core idea is about exchanging services using Credits, which will improve your ranking, more credit more ranking. And users' can tip one another with .\n\nHere's how SkillSwap allows users to get real-world value:\n\nThe platform should primarily use a credit-based system. Credits earned from completing tasks should boost a user's profile visibility within their local area, enhancing trust. emphasizing \"Time Credits\" as a trust and reputation score, focusing on building reliable local networks.\n\nCredits are great for fostering community and sharing, some tasks require materials (like plumbing parts or art supplies) or highly specialized skills that people expect to be paid for in cash, so you are paid in cash and also on credits. A hybrid system",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T06:11:06.756Z",
   "updatedAt": "2026-03-27T06:17:45.357Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Isaya Amos",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIy6ZbDDeuCbfEXPkr_o-5kLot2pZa190iQFTcJC24w9wix2eVY=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "02d26c80-9beb-447a-a9e5-bbf321b61f77",
   "name": "LifeQuest",
   "description": "A personalized life mission system where each person has their own unique \"game\" based on their real-life goals and challenges. The bodybuilder's daily objectives might be completely different from the busy mom's, but both are working through their own mission. i guess think solo-leveling but with your own unique lifestyle setting.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:27:01.792Z",
   "createdAt": "2026-05-02T12:27:00.945Z",
   "updatedAt": "2026-05-02T15:44:42.099Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ibrahim Shuaibu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIDcGdx2McJFlL9HH20nYvj51QdgZDg9ElsnZT1qDugTwfitg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:27:01.792Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

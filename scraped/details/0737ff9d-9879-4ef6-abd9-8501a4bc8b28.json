@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0737ff9d-9879-4ef6-abd9-8501a4bc8b28",
   "name": "Locovery",
   "description": "Locovery is the local operating system for your community by reimagining local synergy for individuals, professionals, businesses, communities, and experiences while powering meaningful connections around you.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-05-02T12:01:18.312Z",
   "updatedAt": "2026-05-02T12:20:19.636Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "The TAG Firm",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "11717240-eb90-41c0-8f54-281555ec0e14",
   "name": "Vibe Check",
   "description": "Vibe Check kills the endless 'where should we go?' group chat debate. One person creates a session and shares a code. \nEveryone joins, sets their budget, cuisine, vibe, and dealbreakers, then a countdown timer starts ticking. When time's up, AI searches the web for real venues that match the group's overlapping preferences and ranks them #1 to #3, with personalised notes explaining why each spot works for each person. \nNo sign-up, no app download, just a link and a decision.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:10:11.847Z",
   "updatedAt": "2026-04-09T18:42:18.778Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Andreas Arghyrou",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

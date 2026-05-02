@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d0e9aef6-b044-4660-bcc3-8b5e85ce6895",
   "name": "Power Forward Creative Economy",
   "description": "is an advisory and production company operating at the intersection of storytelling, culture, and social impact. We harness the influence of artists, athletes, filmmakers, and cultural leaders to drive meaningful change around the world.\n\nThrough high-impact campaigns, strategic partnerships, and original content, we amplify critical global issues and translate creative influence into action. Power Forward builds purpose-driven initiatives for talent and institutions, develops platforms that elevate underrepresented voices, and produces programming\u2014from podcasts to global convenings\u2014that engages audiences and inspires solutions.\n\nAt our core, we transform creativity into a catalyst for awareness, engagement, and measurable social change\u2014bridging culture, community, and impact to move the world forward.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:55:12.410Z",
   "createdAt": "2026-05-02T13:55:11.483Z",
   "updatedAt": "2026-05-02T18:35:31.119Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Menna",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL4LGMuheuet22xblLZXiBd4C7wLw7uS2mwwr80weqYsUGIQuZVyQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:55:12.410Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2c759943-5871-4803-919d-14bcc86636f3",
   "name": "Agora",
   "description": "My sister and I have this funny thing at the dinner table.\n\nSomeone asks a would you rather and two hours later we're still there. Cold food. Everyone talking over each other. Nobody agreeing on anything.\n\nShe's always coming up with the kind of question where you pick an answer and immediately need to defend it. You do. They bring up a point and you're right back at square one. Where one person says \"wait, but what if-\" and the whole table's acting like they have a philosophy degree.\n\nWe always end up running out of good questions. So we created a never ending shared experience you can play with your friends and family.\n\nAgora: a multiplayer philosophical would you rather, built in one day for the Replit Buildathon.\n\nHere's how it works:\n\u2192 create a room, share a code with your friends\n\u2192 pick what you want to think about: consciousness, morality, time, identity, meaning...\n\u2192 an AI drops a dilemma designed to split the room\n\u2192 everyone votes at the same time\n\u2192 the results animate live \n\u2192 now you have to explain yourself\n\nBuilt with FastAPI, WebSockets, React, and Anthropic's Claude Haiku for question generation. No database, rooms are ephemeral by design. When the gathering ends, it's gone.\n\nThe design is intentional too, to feel like a debate.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:56:21.396Z",
   "createdAt": "2026-05-02T14:56:20.737Z",
   "updatedAt": "2026-05-02T18:16:54.401Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "agentjakey",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:56:21.396Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

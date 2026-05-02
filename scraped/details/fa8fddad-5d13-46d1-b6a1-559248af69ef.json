@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fa8fddad-5d13-46d1-b6a1-559248af69ef",
   "name": "Reality Simulator",
   "description": "Reality Simulator is a self-improvement and visualization app that helps users emotionally and visually experience their desired future before it happens. The app combines AI-generated future scenes, future-self identity prompts, guided visualization sessions, and progress tracking to create a highly engaging daily transformation habit.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T03:30:25.482Z",
   "updatedAt": "2026-04-07T04:27:52.726Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Sujal",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJBfyTb_gEtGjdh8Eyb1eLSDYvT_eKZNrppFiQl1bynm_cUaw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

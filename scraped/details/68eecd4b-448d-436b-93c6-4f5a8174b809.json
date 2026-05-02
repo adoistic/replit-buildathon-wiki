@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "68eecd4b-448d-436b-93c6-4f5a8174b809",
   "name": "Mayday!",
   "description": "Most AI models treat winner-written history and peer-reviewed scholarship as equally valid. The propaganda gets the same score as the peer-reviewed research. MAYDAY fixes that.\nMAYDAY is a source-grounded debate tool that weights its sources deliberately \u2014 toward the historians, economists, and thinkers who followed the evidence wherever it led, named what they found, and were proved right by history.\nAsk a question or paste a talking point. Get a structured, sourced rebuttal in seconds. Share it. Help people learn and Win the argument.\nThe name is intentional \u2014 three times over. In Atwood's dystopia, MAYDAY is the name of the resistance \u2014 a covert network passing forbidden knowledge to people living under a regime built on lies. May 1st is Workers' Day \u2014 a reminder that every right you take for granted was fought for. And MAYDAY is a distress call. Help is here.\nComing soon: The Arena \u2014 a progressive AI and a conservative AI debate the same question. The verdict is delivered not by either side but by the principles of analytical philosophy pioneered by Bertrand Russell. Logical consistency. Empirical adequacy. Clarity of argument. The evidence speaks. We just apply the standard.\nBuilt in 24 hours on Replit. Powered by Claude. Facts take sides.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:28.016Z",
   "createdAt": "2026-05-02T12:02:27.086Z",
   "updatedAt": "2026-05-02T12:25:39.085Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ashwin Richard",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJ-5VULaRee7Ue7n6bQCd-9x25NVjuUlH0ac-jm1pNhAHIsw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:28.016Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

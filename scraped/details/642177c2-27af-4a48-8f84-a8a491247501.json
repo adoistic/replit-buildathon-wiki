@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "642177c2-27af-4a48-8f84-a8a491247501",
   "name": "WorkVault",
   "description": "WorkVault is a persistence and retrieval system for AI-generated thinking.\n\nEvery serious AI user has experienced this: you generate something valuable in chat, and then it\u2019s gone \u2014 buried, fragmented, or recreated from scratch later.\n\nThe problem isn\u2019t idea generation. It\u2019s retention.\n\nWorkVault captures outputs from AI conversations, structures them into clean, versioned documents, and makes them searchable by meaning across time. Instead of losing work inside chat history, users build a durable, searchable body of knowledge.\n\nThis project focuses on a simple but critical loop:\ncapture \u2192 structure \u2192 store \u2192 retrieve\n\nThe goal is not to produce more content, but to prevent cognitive loss and enable work to compound over time.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:08:03.002Z",
   "updatedAt": "2026-03-27T09:23:00.292Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Eric Martell",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bc0c28b1-f797-4cec-9d77-be7d227cb686",
   "name": "Putt and Bowl",
   "description": "Combining Mini-Putt with Bowling.  6 Holes, 6 pins and three attempts to reach your highest score. Watch out for the obstacles that change with every hole. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:57:04.905Z",
   "createdAt": "2026-05-02T13:57:04.047Z",
   "updatedAt": "2026-05-02T16:32:54.565Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Steve Kania",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWUNNuBQwtByAWOWvhZolQYKvrDnqcUyc4FId_Sg2W5fazgr3wxw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:57:04.905Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

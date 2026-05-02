@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "215dbfd0-61ab-4da2-afb9-0e23388440e0",
   "name": "ChaiLedger",
   "description": "ChaiLedger is a simple app designed for local tea shopkeepers to manage customer credit accounts digitally.\n\nIn India, many tea vendors serve regular customers on credit and maintain handwritten diaries for each customer. This process becomes difficult to manage, error-prone, and lacks transparency.\n\nChaiLedger solves this by bringing everything into one place. Shopkeepers can easily record daily purchases, track balances, and manage multiple customers without maintaining physical diaries. Customers can view their transactions in real time, ensuring complete transparency.\n\nThe app also supports prepaid coupon systems, where customers can purchase credits in advance and use them over time. Additionally, users can settle their accounts directly through the app using digital payments.\n\nThe goal is to simplify daily operations for small vendors while improving trust and convenience for both shopkeepers and customers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:20:10.921Z",
   "updatedAt": "2026-03-26T09:18:29.225Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mitesh Solanki",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

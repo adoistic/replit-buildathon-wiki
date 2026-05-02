@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "18a9ccab-983e-4f0d-85ed-241f460d3b72",
   "name": "Lumen - Your Job Search Copilot",
   "description": "The job market for early career job seekers is the hardest it's been \u2014 in fact, 68% of Gen Z say that AI has made their search even more competitive, with a 35% drop in entry level listings since 2023. This project explores how job search intelligence can empower people who are just starting out the guidance and insights that the current system was never designed to provide.\n\nhttps://forms.gle/MP6HwW53VgK4RuCZA [We would appreciate it you could fill out this survey - we're looking to learn more about job search experiences - all job levels welcome - thank you so much!]",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:16:53.301Z",
   "updatedAt": "2026-04-02T14:17:19.347Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Florence C",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "20338145",
@@ -240,6 +246,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIS1elOub18cOid0pDQ7SIbDNiTMOhme1HheI5LOv_68nq1apJcOw=s96-c",
       "inviteId": "4769aec1-8e0d-47a9-9631-897e1661f93b"
     }
-  ],
-  "awards": []
+  ]
 }

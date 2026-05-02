@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8ed0baf8-02aa-4ee4-995b-f7407d3f4465",
   "name": "Sphinx_OS",
   "description": "Sphinx_OS on SKYNT blockchain with EXCAL token ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T08:28:33.596Z",
   "updatedAt": "2026-04-02T19:51:46.322Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Travis Jones",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKxvo3Vi7IUepUv_Q8k02eTEuelcjhK6FcMn36-wfVJ-qmnCQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

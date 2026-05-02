@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b703d341-5646-4e1b-a19b-e469f6bb228d",
   "name": "ARAKSHANI: The Compassion Network for Animals",
   "description": "ARAKSHANI: The Compassion Network for Animals\n\nARAKSHANI is an AI-enabled digital ecosystem designed to create a safe identity, care network, and recovery pathway for every animal\u2014owned or community. In a world where millions of animals go missing, remain untracked, or lack structured care, ARAKSHANI bridges the gap between compassion and coordination.\n\nAt its core, ARAKSHANI provides a secure digital identity for animals through QR-based profiles. Each profile stores critical information including photos, medical history, vaccination records, sterilization status, feeding patterns, and caretaker details. If an animal is lost or found, a simple scan instantly connects the finder to the right person\u2014turning moments of panic into pathways of reunion.\n\nBut ARAKSHANI goes beyond identification. It builds a collaborative care network connecting pet parents, feeders, NGOs, and veterinarians on a single platform. Users can log treatments, track health updates, receive automated reminders for vaccinations, and maintain lifelong medical records. NGOs can issue digital sterilization certificates, while vets can securely access case histories for better, faster decisions.\n\nThe platform is designed with privacy and ethics at its core\u2014it does not sell data, spam users, or rely on invasive tracking. Optional future integrations like AI facial recognition, geo-tagging, and smart collars aim to further strengthen recovery and monitoring capabilities without compromising trust.\n\nARAKSHANI also supports community animals, ensuring they are not invisible. By digitizing their existence, the platform empowers local caregivers with tools to organize feeding, monitor health, and respond to emergencies efficiently.\n\nBuilt in India and currently in beta, ARAKSHANI represents a shift from fragmented animal welfare efforts to a structured, tech-enabled compassion infrastructure. It is not just an app\u2014it is a movement to ensure that no animal is ever lost, unseen, or uncared for again.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:24:47.146Z",
   "createdAt": "2026-05-02T12:24:46.445Z",
   "updatedAt": "2026-05-02T12:39:43.562Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Anil Narain Matai",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:24:47.146Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

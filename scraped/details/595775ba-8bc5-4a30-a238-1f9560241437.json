@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "595775ba-8bc5-4a30-a238-1f9560241437",
   "name": "Nomad \u2014 Find the destination that fits your vibe",
   "description": "Nomad helps users discover the destination that truly fits their vibe, then turns that match into a personalized mini-trip.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:20:04.154Z",
   "updatedAt": "2026-03-25T19:21:45.308Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ivanitch",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

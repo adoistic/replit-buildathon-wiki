@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0e3b2f1f-6b9b-43b8-9238-b79fa2b5ad98",
   "name": "The Reef by Mermaid at Any Age",
   "description": "Built by a mermaid, for mermaids worldwide. The Reef is a community platform where adult mermaids post moments, organize by region, track conservation impact, and connect as a global movement \u2014 not just a hobby.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:00:37.130Z",
   "updatedAt": "2026-04-14T05:49:29.244Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mermaid Tiva",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI1MeMMgvTixRbnUQfaTelKH4U41wvGJBSPERkPw9fvjpfsHxA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 4100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

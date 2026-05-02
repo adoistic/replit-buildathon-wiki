@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "599c2dd3-a6c4-4744-a663-066058395ec6",
   "name": "AGORA: The AI debate forum",
   "description": "Enter the AGORA; \nA virtual space for debaters, activists and anyone who fears public speaking to practice their debating skills through gamified debates against an AI adversary!\n\nFeatures:\n- AI Adversary; Always adopts a counter view point to the user\n- Rhetorical flagging: critiques and comments on your debate performance live\n- Rhetorical Armoury: Review your debate skills and learn tools to help you get your ideas across\n- Gamefied system: Debates are treated like a game, letting users capture their growth with levels, badges and awards\n\nHelping people better understand and argue their view points\nA tool for an age where critical thinking is a dying skill",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:12:04.359Z",
   "updatedAt": "2026-04-08T15:37:18.139Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mccoffeeee",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 3150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

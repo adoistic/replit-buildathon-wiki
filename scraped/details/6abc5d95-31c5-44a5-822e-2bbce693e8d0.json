@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6abc5d95-31c5-44a5-822e-2bbce693e8d0",
   "name": "Rafeeq",
   "description": "500 million micro-entrepreneurs run their entire business on WhatsApp. The home baker. The car detailer. The candle maker. The cleaner. The caterer. The tailor.\nThey're brilliant at what they do. But they're drowning in unanswered DMs, inconsistent pricing, supplier chaos, and zero systems.\n\nThey'll never open a dashboard. Never sign up for SaaS. But they'll send a voice note.\nRafeeq is an Multilingual-first AI business companion that lives where they already are \u2014 WhatsApp and Telegram. Talk about your problem naturally. \n\nRafeeq listens, understands, and acts. It drafts customer replies, organizes orders, builds pricing tools, and creates checklists \u2014 all from a single voice note.\nNo new app. No onboarding. No learning curve. Just talk.\n\nThe idea came from watching brilliant business owners stay overwhelmed not because they lack skill \u2014 but because every tool ever built for them assumed they think like a software user. They don't. And that's the gap Rafeeq fills.\n\nBuilt for underserved entrepreneurs in Multilingual-speaking and emerging markets, where voice, chat, and simplicity matter more than any SaaS workflow ever will.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:38:15.044Z",
   "updatedAt": "2026-04-02T23:11:46.341Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ahmad Hassan Al-Dafar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLS_dKrxCoiQKcNo_9630TDm7YPum9gQk1yNQbY7CHhFZ-7UA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

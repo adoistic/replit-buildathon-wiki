@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ada576ac-0157-48f1-936e-400e0b9af78b",
   "name": "Codeit AI",
   "description": "Codeit AI, Just try\n\nCodeit is a fully browser-based development platform inspired by tools like Replit, designed to let anyone start coding instantly with zero setup. It\u2019s a cloud IDE where users can write code, collaborate in real time, and deploy apps directly from their browser.\n\nAt the heart of Codeit is a powerful in-browser editor powered by the same technology behind Visual Studio Code. Developers get syntax highlighting, intelligent autocomplete, multi-file projects, and a built-in terminal\u2014all inside a clean, modern interface.\n\nBut coding shouldn\u2019t be a solo activity. Codeit enables real-time collaboration where multiple developers can work in the same project simultaneously with live cursors, shared editing, and instant updates. Whether you're building with friends, teaching a class, or working with a team, Codeit turns coding into something collaborative and interactive.\n\nDeployment is just as simple. With one click, projects can be launched to the web with a live URL, turning code into real apps in seconds.\n\nCodeit is built to make programming accessible to everyone\u2014from beginners writing their first lines of code to experienced developers building full applications entirely in the cloud.\n\nOpen a browser. Start a project. Build anything.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T14:54:48.596Z",
   "updatedAt": "2026-04-04T08:46:27.579Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jonny",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

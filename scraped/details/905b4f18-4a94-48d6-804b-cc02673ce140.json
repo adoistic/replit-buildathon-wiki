@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "905b4f18-4a94-48d6-804b-cc02673ce140",
   "name": "Wew",
   "description": "Vddvv",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:41:35.736Z",
   "createdAt": "2026-05-02T17:41:34.879Z",
   "updatedAt": "2026-05-02T17:47:06.150Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-46407034",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIt956MBBRNaaWLLjCBSsvRximSZF680oHjI_b4SqZ4F0MHrQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:41:35.736Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

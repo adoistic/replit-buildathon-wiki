@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c9df1891-6c86-43cd-9398-5730eba894c4",
   "name": "Project ROAM",
   "description": "ROAM is a premium laundry service that picks up, washes, and returns clean laundry for customers \u2014 with a focus on quality and care.\n\nThe brand stands for G.T.H.N. \u2014 Gentle Treatment, High Neatness, meaning every item is handled with care and returned spotless and neatly folded. This is for a potential startup business.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:05.086Z",
   "createdAt": "2026-05-02T12:15:03.354Z",
   "updatedAt": "2026-05-02T16:43:00.675Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Spicey",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:05.086Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

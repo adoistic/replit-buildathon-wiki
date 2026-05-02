@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d320018e-0165-45ab-b456-c71156170ac7",
   "name": "BaitShield > Call Agent > Scambaiting Defense > anti-Vishing > anti-Voice-Cloning > Call-Filtering",
   "description": "BaitShield is an AI-powered call agent designed to block and actively answer scam calls.\n\nBaitShield offers a comprehensive suite of defensive features, including:\n- scambaiting defense and anti-scam protection\n- anti-vishing and anti-voice-cloning technology\n- advanced call-filtering\n- community engagement and gamification\n\nInstead of ringing your phone, suspicious calls are intercepted by an AI voice agent that poses as a believable decoy, keeps scammers talking, wastes their time, and gathers useful intelligence, giving you the extra satisfaction of hearing their growing frustration.\n\nWhen a call looks legitimate, BaitShield quickly hands it back to you so you never miss your doctor, courier, or kids\u2019 school. \n\nWhen it\u2019s a scam, the AI switches into scambaiting mode: it follows the script just enough to waste time, loops the conversation into safe dead ends, and extracts details like callback numbers or payment instructions for reporting.\n\nThe goal is simple: protect your attention, protect vulnerable relatives, and quietly make scam operations less profitable, one wasted call at a time.\n\nEverything has been built end-to-end on Replit: website, video, slide deck, and the iOS/Android app.\n\n=====\n04.17 UPDATE \u2192 Partnered with Telnyx for full tech stack voice architecture.\n04.12 UPDATE \u2192 Refined business strategy and marketing plan. New use case for Enterprise security.\n04.08 UPDATE \u2192 New video presentation: how the app works, the tech stack behind it, and the personal story that inspired BaitShield.\nURL \u2192 https://share.descript.com/view/b8OOxRfxYkw\n03.30 UPDATE \u2192 app v.0.95 improved tech stack to reduce costs without compromising call quality.\n03.29 UPDATE \u2192 app v.0.9 now available to test on Expo Go.\n03.28 UPDATE \u2192 new technical architecture section published on the website.\n03.26 UPDATE \u2192 added app demo to showcase the iOS UI/UX. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 25,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:47:39.775Z",
   "updatedAt": "2026-04-17T18:58:32.914Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Matteo G",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774372385628_bd4ffb235f4ef5daa6b55712b145b7e2.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 25,
+  "bucksTotal": 6220,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

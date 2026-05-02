@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bef59c32-bfea-4fec-bdb8-8cbdf0da28ee",
   "name": "BabiRide: ride\u2011sharing app with advance booking",
   "description": "\n\ud83d\ude97 Daily mobility struggle  \nAt Abidjan, getting around without a personal vehicle is a daily challenge for thousands of workers. The problem is not only the lack of transport options, but more importantly the uncertainty and unpredictable waiting times. Every morning and evening, commuters have no guarantee of quickly finding an available vehicle.\n\n\ud83d\ude8c Gbaka and Woro-Woro limitations\nMinibuses, commonly known as gbaka in local jargon, remain the most widely used. However, they wait until full before departing, are hard to find during peak hours, and make frequent stops that extend travel time. Boarding is often chaotic and crowded.\n\nThe communal taxi, called woro-woro, is also difficult to find. It makes stops along the route to drop off passengers and runs multiple successive trips, which adds extra travel time for each passenger and extends the overall journey.\n\n\ud83d\ude96 Taxis & ride-hailing\nMetered taxis must be spotted in traffic and usually require fare negotiation, leading to additional time loss. Ride-hailing services, although digital, still involve booking delays and waiting time before the driver arrives.\n\n\ud83c\udf19 Evening pressure\nAt the end of the day, the situation becomes even more difficult, with long queues, increased pressure, and accumulated fatigue. Workers must make an extra effort just to get home, often late and exhausted.\n\n\u2705 BabiRide solution\nBabiRide offers an innovative solution by organizing shared rides based on zones. Users book the day before (N-1) for morning or evening commutes. This allows demand to be anticipated and routes optimized.\n\n\ud83d\ude80 How it works\nOn the day of travel, a vehicle is already positioned at a defined pickup point, ready to depart immediately\u2014without waiting or unnecessary stops. The idea is simple: group people from the same neighborhood traveling to the same work areas, making transportation: direct \u2705, faster \u26a1, more reliable \ud83d\udd01, and smooth \ud83c\udf0a.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:02:52.182Z",
   "updatedAt": "2026-04-15T21:24:01.407Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jibhar Kroman",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1769780973254_d789c0e1827a1cb3cdcfcff837f27422.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 545,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

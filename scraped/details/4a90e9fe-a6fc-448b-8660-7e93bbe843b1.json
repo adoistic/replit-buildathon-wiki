@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4a90e9fe-a6fc-448b-8660-7e93bbe843b1",
   "name": "Ki SMART CLEANER",
   "description": "I create a full-stack project for a modern AI-powered PC Cleaner & App Uninstaller tool.\nI Build a system that detects potentially harmful or unnecessary applications running on a user's PC and allows one-click uninstall. \nA normal website cannot scan or uninstall PC apps due to browser security restrictions. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:18:06.349Z",
   "createdAt": "2026-05-02T17:18:05.510Z",
   "updatedAt": "2026-05-02T18:37:13.796Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Kundan Patel",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:18:06.349Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

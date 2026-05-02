@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "363f02c3-c789-4f40-adbc-ec0010f419b7",
   "name": "Test Quest",
   "description": "You have an app. It needs polish. Find help from other builders. Create a test quest and have test users scavenge your app for bug. Gain karma and make new friends!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:36:17.504Z",
   "updatedAt": "2026-04-09T16:30:03.688Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Robert McCreary",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1681698807612_644488b9e25ff79ff7212dc6d038d32a.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

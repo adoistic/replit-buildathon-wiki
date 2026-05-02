@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "389e22c9-9613-4953-a162-d8d726fea076",
   "name": "Programare colete",
   "description": "Ne ocup\u0103m cu transportul de colete \u0219i persoane pe ruta Rom\u00e2nia \u2013 Austria \u2013 Germania \u2013 Paris, oferind servicii sigure \u0219i rapide",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:04:16.282Z",
   "createdAt": "2026-05-02T13:04:15.599Z",
   "updatedAt": "2026-05-02T13:13:40.301Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-58488557",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIjyByWW6BuzPcfndlbTGzICuDSdU_5nKIb1Z01CN7JUl9mWKwjJA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:04:16.282Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "24182c5a-79b5-4cd2-a215-40c97510b783",
   "name": "Itinerarium - Speak to Kai our AI Travel Specialist.",
   "description": "On Itinerarium you share your dreams, And Our AI Agent Kai we will craft the perfect experience, built on a single, radical premise: no traveler - solo adventurer, family, or enterprise road warrior - should ever have to stitch together ten apps, three browsers, and a folder of PDFs just to take a trip. Everything lives in one place, and an AI runs quietly underneath it all, making things work before you even notice a problem.",
@@ -20,8 +21,7 @@
   ],
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 8,
-  "communityTagSyncedAt": null,
+  "peakFavorites": 9,
   "createdAt": "2026-03-24T16:00:06.126Z",
   "updatedAt": "2026-04-16T13:02:49.459Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Goldquest Advisory",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 6350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

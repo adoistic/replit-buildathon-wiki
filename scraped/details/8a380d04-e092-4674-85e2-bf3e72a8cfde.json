@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8a380d04-e092-4674-85e2-bf3e72a8cfde",
   "name": "Undesirable Futures",
   "description": "A corporate RPG, a serious-play, where the company will be guided by a Socratic AI facilitator to identify a catastrophic future and then walk through the process of building a strategic plan, seeking the best solutions to move away from the problem and find the path to success.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:44.575Z",
   "createdAt": "2026-05-02T12:25:43.762Z",
   "updatedAt": "2026-05-02T14:26:59.575Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Paula Marques",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKAnqG7IFSMhwVQMWahy5767PCeYXztBMH_anueM21snB7jag=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:44.575Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

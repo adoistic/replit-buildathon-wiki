@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "164bbe47-7a8e-4699-badc-5d315c215fe2",
   "name": "Acadivus Suite",
   "description": "Acadivus Suite is an all\u2011in\u2011one management platform for youth soccer academies. It helps coaches, administrators, and parents run every aspect of an academy from a single dashboard.\n\nWhat it does:\n\n\u00b7 Player & family management \u2013 Register players, manage multiple children under one family account, track attendance, and communicate with parents.\n\u00b7 Financial operations \u2013 Handle subscriptions, one\u2011time fees, family discounts, age\u2011group overrides, and freeze logic. Process payments through Stripe and PayPal. Reconcile POS cash drawers, issue credit notes, and export audit logs.\n\u00b7 Team & training tools \u2013 Schedule sessions, take QR\u2011based attendance, manage rosters, and track player progress.\n\u00b7 Smart assistant \u2013 An AI Help Assistant answers questions by searching the academy\u2019s documentation (powered by GPT\u20114o\u2011mini), reducing support tickets.\n\u00b7 Multi\u2011academy support \u2013 One instance serves many academies, each with its own branding, users, and data \u2013 all securely isolated.\n\u00b7 Mobile ready \u2013 Works as a native app via Capacitor, with full Greek and English support.\n\nFrom signing up a new player to reconciling tournament fees to generating end\u2011of\u2011season financial reports \u2013 Acadivus Suite puts every workflow in one place, saving academy staff hours of manual work each week.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-05-02T12:00:50.271Z",
   "updatedAt": "2026-05-02T13:09:52.069Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Yiannos Lymbouris",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKCXhRH0ukDd2g-ugiAz9A-xY8ByCb6InBkrawOBP90XcigPA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8e642d6c-871a-4af4-9135-a1dcccc7da7f",
   "name": "crittic",
   "description": "Create video reviews of places you have been and explore authentic reviews of places you want to go. Be a travel crittic.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:09:26.804Z",
   "updatedAt": "2026-04-02T20:58:51.741Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Thomas Kenyon",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocILm7V_XLuyYVJcqxR9L4j7POnPZipvfq-1b-cd83LYNc4VprE=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -249,7 +256,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

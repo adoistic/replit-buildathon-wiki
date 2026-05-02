@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "af499993-0ceb-483e-b4df-bddcb38b3289",
   "name": "Koala vs Roo",
   "description": "A web-based shared-display classroom game that turns any subject into a fast-paced tug-of-war between Team Koala and Team Kangaroo.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:41.856Z",
   "createdAt": "2026-05-02T12:02:40.971Z",
   "updatedAt": "2026-05-02T12:18:15.615Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Simona",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:41.856Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

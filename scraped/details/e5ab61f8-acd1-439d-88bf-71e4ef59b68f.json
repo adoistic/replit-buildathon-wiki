@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e5ab61f8-acd1-439d-88bf-71e4ef59b68f",
   "name": "Cool Project",
   "description": "test, test",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:26:56.119Z",
   "createdAt": "2026-05-02T12:26:55.285Z",
   "updatedAt": "2026-05-02T12:28:16.047Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Manny Bernabe",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1755785123034_e82249e1491a5cd90b7a41832db252e6.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:26:56.119Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

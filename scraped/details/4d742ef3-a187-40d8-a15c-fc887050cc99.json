@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4d742ef3-a187-40d8-a15c-fc887050cc99",
   "name": "Wall Of Warmth",
   "description": "Wall of Warmth (WOW) \nA multi-platform social proof SaaS. The problem: Customer praise lives scattered across X, LinkedIn, TikTok, Reddit, G2, Trustpilot, and buried emails. Teams screenshot tweets like it's 2014 and let their \"Testimonials\" page rot.\nThe fix: Paste any URL, forward an email, or upload a screenshot. WOW detects the source, fetches the praise, and renders it as a living, embeddable wall, masonry layouts, real engagement stats, auto-sync where APIs allow, drag-and-drop curation, tag filtering, and one-line embed codes.\nStack: Next.js 14, TypeScript, Tailwind + shadcn/ui, Prisma/PostgreSQL, NextAuth, Stripe subscription tiers (Warm/Glow/Hearth/Blaze), and a source-agnostic praise pipeline.\nThe bet: Social proof isn't an asset you collect once. It's a living thing. We're building the infrastructure to keep it breathing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:29.650Z",
   "createdAt": "2026-05-02T12:15:28.989Z",
   "updatedAt": "2026-05-02T17:57:19.907Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Fatah Kahlouche",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKZcH-Us4qglH5S59UZuOQRzDou9kTF2-JEKU_iS1zPwOqkx6hQag=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:29.650Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

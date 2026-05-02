@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3dd3d821-bf74-4392-a4f5-484747d42cd7",
   "name": "Office Syncer",
   "description": "Office Syncer unifies desk booking, room scheduling, employee whereabouts, and workplace analytics into one powerful platform. Run your spaces efficiently, delight your teams, and make data-driven decisions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:46:21.221Z",
   "updatedAt": "2026-04-10T12:10:29.287Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Bijoy Chandy",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 5450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

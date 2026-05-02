@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "414a4bac-f3cd-44c0-a37e-79c3ca46e272",
   "name": "EmotAins",
   "description": "A idea that leads to a brainstorm of views that seem never ending based on the importance of trust. Knowing who you are. With views that use methods for precise outcomes depending on situations of life.   ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T15:14:37.656Z",
   "updatedAt": "2026-03-31T19:44:19.085Z",
   "tags": [
@@ -59,6 +59,13 @@
     "displayName": "Erick Lopez",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -223,7 +230,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

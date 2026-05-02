@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ac0d6aa8-9ee4-4e9f-998d-e2af4d60f4cb",
   "name": "ProFolio AI",
   "description": "ProFolio AI is a premium AI-powered SaaS platform that helps job seekers, freelancers, and students build standout resumes and portfolio websites in under 5 minutes \u2014 no design skills required.\n\nWhat it does:\n\nAI Resume Generator \u2014 Answer a few questions and let the AI craft a polished, ATS-optimized resume tailored to your experience and target role. No more staring at a blank page.\n\nAI Portfolio Builder \u2014 Turn your resume into a stunning personal portfolio website instantly. Showcase your work, skills, and story with a professional site that makes a lasting impression.\n\nSmart AI Assistant \u2014 A suite of career writing tools including a Bio Generator, Cover Letter Writer, and Text Improver \u2014 all powered by AI to help you communicate your value clearly and confidently.\n\nWho it's for:\nFresh graduates landing their first job, professionals looking to level up their career presence, freelancers building their client-facing brand, and anyone who wants to look polished and prepared without spending hours on formatting.\n\nWhy ProFolio AI:\nMost people know they need a great resume and portfolio \u2014 they just don't know where to start, or they don't have time. ProFolio AI removes every barrier: no templates to wrestle with, no designers to hire, no writer's block. Just you, the AI, and a career-ready result in minutes.\n\nYour career, brilliantly presented.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:22:06.156Z",
   "createdAt": "2026-05-02T12:22:05.317Z",
   "updatedAt": "2026-05-02T13:37:53.570Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58528035",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLhauD7LM9nw3uyGGpsd1fTDhyjWawGQlqOI8o5rrhn3-IqNw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:22:06.156Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

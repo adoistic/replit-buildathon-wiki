@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c87d39ad-b477-4d79-8f36-233dade4dcf2",
   "name": "Asthraa",
   "description": "Build a safety web app called ASTRAA \u2014 Your Invisible Weapon. The app monitors for danger signals automatically \u2014 sudden stillness, device impact, distress sounds \u2014 and silently sends the user's GPS location and an SOS alert to emergency contacts. No button to press. No phone to grab. Just automatic protection. Include a dashboard to add emergency contacts, arm/disarm the detector, and view alert history.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:06:27.066Z",
   "updatedAt": "2026-04-10T12:12:36.028Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Akshara Tarikere",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

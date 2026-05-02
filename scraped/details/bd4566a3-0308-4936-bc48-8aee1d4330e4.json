@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bd4566a3-0308-4936-bc48-8aee1d4330e4",
   "name": "Giftmoi",
   "description": "In India, cash gifting is deeply cultural. At weddings, birthdays, Diwali celebrations and housewarmings, guests give cash as a sign of blessing. But the experience is broken  envelopes get lost, hosts have no record of who gave what, and there is no way to attach a personal wish to a digital payment. Existing UPI apps solve the payment but miss the emotion entirely.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:53:56.186Z",
   "updatedAt": "2026-03-28T05:43:05.216Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jai Jaganath",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

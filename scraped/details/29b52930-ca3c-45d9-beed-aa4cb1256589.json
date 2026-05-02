@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "29b52930-ca3c-45d9-beed-aa4cb1256589",
   "name": "Resonance",
   "description": "We say lenses have character. I'm here to prove it through song.\n\nResonance is a web app that turns the visual character of a camera lens into music. Upload a photo, tell the app what lens you used, and Resonance analyzes the pixel data, including bokeh quality, vignetting, color rendering, sharpness falloff, and aberrations, all the things that make each individual lens special, and generates a unique piece of music that sonically expresses that lens' personality.\n\nLens-based artists have always described great glass in subjective language: \"delicious,\" \"bokehlicious,\"\"dreamy,\" \"it sings.\" Resonance turns that subjectivity into something you can actually hear and compare. It's science through art and art through science.\n\nThe vision: a growing personal soundtrack of your own work and a larger lens character database where the spec sheet is a song. Search by lens, compare \"character studies\" side by side, and finally have the sonic evidence for what photographers have always known: lenses have special character that is unique and indescribable...at least until now.\n\nHear your lens with Resonance.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:14:17.115Z",
   "updatedAt": "2026-04-10T16:00:37.804Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michelle DeLateur",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 2850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

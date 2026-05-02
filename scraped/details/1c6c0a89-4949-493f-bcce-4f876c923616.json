@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1c6c0a89-4949-493f-bcce-4f876c923616",
   "name": "The Learning Garden + H.BLUE Light",
   "description": " ---\n\nThe Learning Garden\n\nA circular economy learning ecosystem for children 4\u201312. 17 worlds. 22 playable characters. Voice-first. SEN-ready. Schools collect bottle tops \u2192 get benches \u2192 fund 40 meals per tonne. School Ledger: SHA-256 sealed. Immutable. Their name forever.\n\nPioneer pipeline: age 4 to sovereign job. Teacher dashboard. H.BLUE intelligence. One thread: B66 Smethwick. The 450 bus. Built for children. Now for every child.\n\n91 pages. No login. All live. See it. \ud83c\uddef\ud83c\uddf2\ud83c\uddf5\ud83c\uddf0\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 28,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:00:42.023Z",
   "updatedAt": "2026-04-14T05:36:02.492Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Jermaine Murphy",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL8xQN-hlZKCQrLfmLpFcFjV3vH1fWDkLyXCzzCMXHXtKMDqg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 27,
+  "bucksTotal": 9170,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

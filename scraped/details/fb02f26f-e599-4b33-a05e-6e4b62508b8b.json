@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fb02f26f-e599-4b33-a05e-6e4b62508b8b",
   "name": "Steller's Jay Field Research Companion",
   "description": "A mobile-first progressive web app for documenting, analyzing, and reporting Steller's Jay (Cyanocitta stelleri) observations in the Pacific Northwest. The app transforms casual birdwatching into structured, submission-ready field research \u2014 with photo documentation, audio recording with waveform comparison, AI-powered behavioral analysis, and auto-generated PDF reports formatted for direct submission to Cornell Lab, eBird, Project FeederWatch, iNaturalist, and regional Audubon chapters.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:05:57.144Z",
   "updatedAt": "2026-03-25T05:11:28.469Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dan Davis",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1746250536126_9ec5efc59558bde81669e11a6a87b6bf.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

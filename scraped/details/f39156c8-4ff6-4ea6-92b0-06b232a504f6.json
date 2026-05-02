@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f39156c8-4ff6-4ea6-92b0-06b232a504f6",
   "name": "Performance Scout",
   "description": "Platform Overview\nI am building a data-driven athlete discovery platform that ensures performance and not popularity to determine recruiting visibility.\n\nToday\u2019s recruiting ecosystem is biased toward exposure, social media presence, and established pipelines. As a result, thousands of highly skilled athletes, especially those outside elite programs are overlooked.\n\nThis platform introduces a standardized, merit-based ranking system powered by verified performance data, enabling coaches to identify the best-fit athletes based on objective metrics and real game production.\n\nVision\nTo become the objective truth layer for athlete evaluation and a national standard for identifying, ranking, and recruiting talent across all sports.\n\nProblem\n- Recruiting platforms prioritize visibility over performance\n- Coaches spend excessive time reviewing subjective highlights\n- Underrated athletes lack access to scouting networks and exposure\n- No centralized system exists for comparing players across regions using consistent metrics\n\nSolution\n- A performance-first scouting platform that:\n- Ranks athletes using verified statistical performance\n- Eliminates bias from popularity, hype, and politics\n- Enables coaches to search, filter, and identify players instantly\n- Provides athletes with a professional, data-backed profile\n\nCore Value Proposition For Athletes:\n- Equal opportunity for discovery\n- Exposure based on true performance metrics\n- Visibility without reliance on social media or connections\n\nCore Value Proposition For Coaches:\n- Faster, data-driven recruiting decisions\n- Access to hidden and undervalued talent pools\n- Precision search based on position, stats, and fit\n\nKey Differentiator\nThis is not a highlight platform, it is a performance intelligence system.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:26:26.871Z",
   "updatedAt": "2026-03-27T01:28:13.602Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ramou I",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

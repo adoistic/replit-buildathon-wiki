@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "16d9f130-95e3-4842-a036-4d939b7dce5c",
   "name": "ClaimDefend MAS",
   "description": "ClaimDefend MAS is a Vertical Multi-Agent System that levels the playing field between everyday policyholders and billion-dollar insurance carriers. Three specialized AI agents handle the full claims lifecycle \u2014 Agent 1 ingests your policy, photos, and incident details, Agent 2 audits for hidden coverage and underpayments, and Agent 3 generates professional, statute-backed demand packages to maximize your settlement. Users start with a free Claims Gap Report showing exactly what they're owed, then access flat-fee document packages to fight back \u2014 no lawyers, no 30% public adjuster fees, no confusion. Built by an insurance industry insider who saw firsthand how adjusters use information asymmetry to underpay claimants every day.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:49:38.532Z",
   "updatedAt": "2026-03-27T06:25:55.770Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Zeid Hashem",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

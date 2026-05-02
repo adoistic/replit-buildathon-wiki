@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8f1144c3-bbcf-4dd8-84eb-81e5d7e5c624",
   "name": "Bush Doctor",
   "description": "Bush Doctor: Revolutionizing Remote Health Diagnosis\nProject Overview: Bush Doctor is an innovative remote healthcare app designed to bridge the gap between patients and medical professionals using AI-powered diagnostics and telemedicine. Our goal is to empower users, especially in underserved or remote areas, with access to real-time medical advice, diagnosis, and health monitoring\u2014all from the comfort of their home.\nBy leveraging cutting-edge AI algorithms, cloud-based health data storage, and real-time consultations, Bush Doctor aims to provide affordable, accessible, and accurate healthcare solutions to a global audience, regardless of location.\nKey Features:\nAI-Powered Symptom Checker: Users input their symptoms, and our AI analyzes the data, offering possible diagnoses and suggested treatments, giving patients immediate feedback on their health concerns.\nVirtual Consultations: Bush Doctor connects patients to a network of certified doctors via video calls, allowing for detailed discussions and real-time medical consultations.\nHealth Monitoring Integration: With integration to wearable devices, the app can track vital signs (heart rate, blood pressure, temperature) and offer feedback to users, monitoring chronic conditions such as hypertension and diabetes.\nImaging and Lab Test Uploads: Bush Doctor allows users to upload medical test results (e.g., blood tests, MRIs), making it easy for doctors to analyze results remotely and provide timely recommendations.\nPersonalized Health Record: Each user has access to a digital health record that stores medical history, prescriptions, lab results, and vital signs, creating a complete picture of their health.\nSecure Data Encryption: All sensitive health data is encrypted to comply with privacy laws like HIPAA and GDPR, ensuring user confidentiality.\nTarget Audience:\nIndividuals in remote or underserved regions who have limited access to healthcare facilities.\nChronic disease patients who require ongoing monitoring.\nPeople",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:15:45.746Z",
   "updatedAt": "2026-04-04T06:37:33.537Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Godwin Abaniwo",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

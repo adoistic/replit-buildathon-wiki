@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2f9ad770-9c8c-4ae1-8ceb-dcbcd7d25d5e",
   "name": "SafeTap",
   "description": "SafeTap \u2014 Personal Safety at Your Fingertips\n\nSafeTap is a mobile emergency alert app designed to keep you and your loved ones connected when it matters most. With a single tap, you can send an instant SOS alert to your trusted emergency contacts \u2014 complete with your live location \u2014 giving them everything they need to reach you fast.\n\nKey Features:\n\nOne-Tap SOS \u2014 A large, unmissable SOS button with a 3-second countdown lets you trigger an emergency alert instantly, with haptic feedback confirming every action.\nEmergency Contacts \u2014 Save and manage a list of trusted people who receive your alert. Mark priority contacts for quick access right from the home screen.\nLive Location Sharing \u2014 Your current address is automatically included with every alert so help always knows where to find you.\nNearby Emergency Services \u2014 Instantly view emergency numbers and a map of services near you, including police, medical, and crisis hotlines.\nFake Call Screen \u2014 Escape an uncomfortable or unsafe situation discreetly by triggering a realistic fake incoming call.\nAlert History \u2014 A full log of every SOS event you've sent, with timestamps and location details.\nWorks Offline \u2014 All data is stored locally on your device. No account or internet connection required to access your contacts or send an alert.\nSafeTap is built for everyday carry \u2014 fast, quiet, and always ready.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:05:28.461Z",
   "createdAt": "2026-05-02T13:05:27.725Z",
   "updatedAt": "2026-05-02T13:51:46.571Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mmuawizali6",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLnycEIbEhGS-VFFPn-UeQ-3ugCdza-tDqEKWbdcizXQxu3yQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:05:28.461Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6ed3f17b-e32c-4059-86bb-0b72f1676867",
   "name": "Tap2Win",
   "description": "Tap2Win is a skill-based competitive gaming platform on Solana where players compete in culturally themed mini-games for real USDC prizes. Think DraftKings, but for casual skill games built for the 600M+ young people across Africa and emerging markets who are completely locked out of existing prize competition platforms.\nThe problem is simple. Millions of young, mobile-first, competitive people have zero legitimate infrastructure to compete for real money based on skill. What exists is either outright gambling, shady betting apps, or platforms geo-blocked to Western audiences. Tap2Win changes that.\nPlayers enter competitions starting at $0.25, pick from 20+ mini-games like Lagos Traffic Tap, Pidgin Type Race, Naira Counter, and Generator Chronicles, and go head-to-head where the outcome is 100% determined by performance. No randomness, no luck \u2014 pure skill. All entry fees, escrow, and payouts are handled on-chain through Solana smart contracts, giving players full transparency over every dollar.\nThe platform is live today. The devnet version at tap2win.app is accessible to everyone worldwide. The mainnet version at tap2win.win is in production \u2014 due to geo-blocking, some locations may be restricted from mainnet, but devnet is fully open to explore the complete experience.\nTap2Win is launching with a concentrated campus ambassador program at the University of Lagos, then expanding across Nigeria and into five international markets: the Philippines, India, Indonesia, Vietnam, and Kenya. The goal is to become the default skill-based competition platform for emerging markets.\n\nProgram account : https://explorer.solana.com/address/54GUA4ntayKc5L8n8U88ZDnR41ngDbB8X8qcp1cdq8VN",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:55:29.784Z",
   "updatedAt": "2026-04-10T15:11:08.424Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Oluwamayowa Okeyoyin",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIlSPtbMUo56cYIWZPNIMh4hZ2a4VqXC8wXho0uWHSP7St7Mg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 641,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

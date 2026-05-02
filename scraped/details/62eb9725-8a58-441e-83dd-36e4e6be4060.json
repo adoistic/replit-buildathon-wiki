@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "62eb9725-8a58-441e-83dd-36e4e6be4060",
   "name": "VRxED",
   "description": "This project will provide all the virtual reality assets that can be viewed on VR glasses. It's a full library of virtual reality content. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:32.682Z",
   "createdAt": "2026-05-02T12:13:31.875Z",
   "updatedAt": "2026-05-02T12:19:44.867Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Tegbir135",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKcr1MOCUGsQ4z1fs2RPtfKoDI1mSI3Ct-8mHmeRAB43WumEdW-=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:32.682Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

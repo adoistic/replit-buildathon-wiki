@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ea13041d-7b0b-4200-abab-1aae629d290a",
   "name": "Cycling Training App",
   "description": "A smarter way to train on the bike.\nMost cycling training tools are built for coaches and data nerds - overwhelming, complex, and hard to act on. We strip all of that away.\n\nTell our AI coach how you're feeling, what your goals are, and what you've got time for - and it builds your workout for you, in plain English. As you train, it learns from your performance and automatically adjusts your plan so you're always training at the right intensity, not just following a generic schedule.\nConnect your Garmin, Zwift, or Rouvy and your real ride data feeds straight in - no manual logging, no spreadsheets.\nThe result: A training plan that actually fits your life, adapts as you improve, and tells you why - not just what to do.\n\nWhat makes it different:\n- Chat with your AI coach to tweak any workout instantly (\"I only have 30 minutes today\" or \"my legs are really sore\")\n- Plans that update automatically based on how you actually performed, not how you were supposed to\n- Works with the devices and apps you already use\n- Built for competitive cyclists - but simple enough that you don't need a sports science degree to use it",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:27:25.476Z",
   "updatedAt": "2026-03-25T00:59:10.670Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Jacob9030",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

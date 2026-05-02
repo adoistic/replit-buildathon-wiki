@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "727daadd-25b6-4a72-9c18-1f239a78177e",
   "name": "ClubForge",
   "description": "ClubForge is a growth platform that helps clubs and teams capture feedback from their core activities, track member improvement over time, and transform evaluations into actionable coaching and insights. While initially focused on speech and communication clubs, the platform is designed to support any environment where structured feedback drives continuous improvement.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T02:56:13.719Z",
   "updatedAt": "2026-04-10T15:44:57.523Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Joshua Robb",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775127500352_effb250ff65e440715411279af1c1a4a.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

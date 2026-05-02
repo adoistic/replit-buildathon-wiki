@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8d0ea5b1-90d0-4c8f-ab15-1db5dbaeab87",
   "name": "o-meister",
   "description": "O-Meister is your AI-powered Executive Assistant that transforms the complexities of Odoo into simple, natural conversations. Ask about sales, inventory, or future forecasts via WhatsApp, Slack, or Web, and receive instant, accurate data and intelligent insights in seconds.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:39.108Z",
   "createdAt": "2026-05-02T12:13:38.451Z",
   "updatedAt": "2026-05-02T12:27:04.540Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mohamed FADILI",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIoelmkOA32nX7J0QtYU_EADAvApu6bjJ-0nL53-IwQprMOc50=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:39.108Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

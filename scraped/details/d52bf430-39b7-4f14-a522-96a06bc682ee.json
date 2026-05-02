@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d52bf430-39b7-4f14-a522-96a06bc682ee",
   "name": "Porchlight",
   "description": "Porchlight was inspired by the real experience of a missing family pet and the difficulty of organizing meaningful local help through posters and broad social media groups. In many rural and suburban neighbourhoods, residents already share frequent updates about loose pets, coyotes, bears, bobcats, and other wildlife threats. However, these important signals are often buried in the noise of daily social media feeds. Porchlight transforms this existing awareness into a focused neighbourhood alert network where like-minded pet owners can share real-time sightings, respond to missing pet alerts, and help coordinate safe returns. By starting at the single-neighbourhood level, Porchlight aims to turn lost pets into found pets while also improving everyday safety through timely wildlife and loose-animal alerts. Over time, the platform has the potential to connect with veterinary clinics and animal welfare organizations, helping them match found animals with active local missing-pet reports on the app. Porchlight turns neighbourhood awareness into real-world action, helping communities protect their pets and bring more lost animals home.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:49:43.512Z",
   "updatedAt": "2026-03-27T07:52:46.047Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Chris Noel",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLEQ95rQ-4O3F_l_VMR4iRofCZFbrY2NRhW0vCCziqENytOlw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9b1375bc-ed19-4179-ab55-f4855370a129",
   "name": "Crave 4 Food",
   "description": "Cooking home or eating out? You know that food you been craving to have? What if you could search how to make that delicious dish or find a place that serve it for you? With Crave 4 Food, you will have both! Type your desired food and let Crave 4 Food tell you what are the ingredients you will need, where you can find a shop to buy them and give you the full recipe! OR, find the place that sells that dish and have a nice outing without having to worry about cleaning the kitchen later. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T11:00:12.140Z",
   "updatedAt": "2026-03-27T01:59:53.258Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Diogo Lucena",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

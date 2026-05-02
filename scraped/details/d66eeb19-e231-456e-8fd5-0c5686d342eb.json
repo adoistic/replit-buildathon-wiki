@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d66eeb19-e231-456e-8fd5-0c5686d342eb",
   "name": "Style Assist",
   "description": "Style Assist analyzes clothing using visual recognition, organizes your wardrobe, and suggests outfits. It learns preferences, improves coordination, and simplifies decisions, delivering a streamlined, personalized dressing experience with efficiency, confidence, and consistency",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:43.476Z",
   "createdAt": "2026-05-02T12:13:42.814Z",
   "updatedAt": "2026-05-02T12:25:26.449Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Marsfocuseffect",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLRnxyBH4zrNkXx0Y8f-TbdE-HgCAsVt-rRusuH5FE-vijHWmaK=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:43.476Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

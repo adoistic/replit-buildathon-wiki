@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7f2c35b1-7efe-484b-b38a-f906e2664c27",
   "name": "Pact",
   "description": "Pact turns personal goals into shared commitments \u2014 with real stakes.\nSet a goal, invite your people, and check in daily or lose your stake. Miss your check-ins and forfeit your money. Complete the challenge and keep it, plus a share of anyone who dropped out.\nAn AI coach powered by Claude builds your habit plan in seconds. Peer nudges and SMS reminders keep everyone accountable. A 1-campaign limit enforces focus by design.\nWorks for friend groups and enterprise wellness programs alike \u2014 same platform, same simplicity.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:15:36.319Z",
   "updatedAt": "2026-04-10T16:52:14.605Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Trang Van Nguyen",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1e3ebd7f-67b9-4eca-b015-fed3ac636ab9",
   "name": "\u0628\u0631\u0646\u0627\u0645\u062c \u062e\u064a\u0627\u0637\u0629",
   "description": "\u0628\u0631\u0646\u0627\u0645\u062c \u0644\u0645\u062a\u062c\u0631 \u064a\u0639\u0645\u0644 \u0641\u064a \u062a\u0641\u0635\u064a\u0644 \u0627\u0644\u0627\u062b\u0648\u0627\u0628\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:54:00.433Z",
   "createdAt": "2026-05-02T14:53:59.610Z",
   "updatedAt": "2026-05-02T14:58:44.537Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Yasser Bawzier",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJoOut6IWJK_ZVs0gIJhIuNC7c-IYzI2YcML_fuVFBY5tKI5Cg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:54:00.433Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

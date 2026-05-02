@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c30e1128-7f75-4f7a-8424-735b6b70a772",
   "name": "TopicCue",
   "description": "1. Project Overview\nTopicCue is a mobile-first practice tool designed to help people improve their impromptu speaking skills through a structured, repeatable, Toastmasters-inspired practice experience.\nThis is not just a random prompt generator and not just a speech timer.\nIt is meant to be a personal Table Topics practice environment.\nThe project currently includes the brand and product identity:\n\t\u2022 Name: TopicCue \n\t\u2022 Domain: topiccue.com \n\n2. Main Purpose of the Project\nMany people can prepare a speech if they have time.\nMany fewer people feel comfortable when they are asked to speak immediately, with little or no preparation.\nThe app gives users a way to repeatedly practice the most difficult public speaking situation:\n\t\u2022 you are asked a question, \n\t\u2022 you need to think quickly, \n\t\u2022 you need to organize your thoughts fast, \n\t\u2022 you need to respond clearly, \n\t\u2022 and you need to do it within a time limit. \nThis is especially relevant for Toastmasters-style Table Topics, but it is useful much more broadly for anyone who wants to become better at speaking on the spot.\n\n3. The Core Pain Points TopicCue Solves\nPain Point 1: \u201cI do not know how to practice Table Topics by myself.\u201d\nTopicCue gives users a structured solo practice environment.\nPain Point 2: \u201cI freeze when I need to answer quickly.\u201d\nTopicCue turns spontaneous speaking into a trainable skill.\nPain Point 3: \u201cI can practice, but I do not know whether I did well.\u201d\nTopicCue provides feedback after each session.\nPain Point 4: \u201cI am not sure whether I actually answered the question.\u201d\nTopicCue can evaluate relevance and focus.\nPain Point 5: \u201cI want realistic timing, not endless talking.\u201d\nTopicCue includes the proper speaking time signals.\nPain Point 6: \u201cI want to improve over time, not just do one random exercise.\u201d\nTopicCue can eventually track progress and history.\nPain Point 7: \u201cI want a supportive space to practice privately before I do it live.\u201d\nTopicCue reduces performance pressure.\n\n\n ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T02:10:29.389Z",
   "updatedAt": "2026-04-09T17:51:00.462Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Alexander Kabanov",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

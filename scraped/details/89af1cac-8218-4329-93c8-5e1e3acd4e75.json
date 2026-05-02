@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "89af1cac-8218-4329-93c8-5e1e3acd4e75",
   "name": "Kid Money Forge",
   "description": " create + build. Youth forge their own money skills and future wealth.\ncome hammer, save & grow your wealth kingdom \nNext Generation Style !\n\n\u201cHammer it. Forge it. Build it.\nGrow YOUR Wealth Kingdom \u2014 starting young.\u201d\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:10:45.284Z",
   "updatedAt": "2026-03-31T01:11:50.446Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Greta H",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7VtUJcZpBh_qhs-ysZlWNkj5ie4fjcBAx2yj1LBKcltJ0Jg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

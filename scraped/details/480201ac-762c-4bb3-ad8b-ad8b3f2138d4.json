@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "480201ac-762c-4bb3-ad8b-ad8b3f2138d4",
   "name": "My Host Family",
   "description": "Every year, tens of thousands of students arrive in new cities with nowhere to live. Schools scramble to place them with host families using outdated spreadsheets and email chains. Host families have no easy way to manage availability or get found. We fix all three problems in one platform \u2014 a trusted marketplace where students book verified homestays, host families fill their rooms, and schools finally have visibility and control over the whole process.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:23:34.717Z",
   "updatedAt": "2026-04-09T18:44:34.471Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-10017637",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 3150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

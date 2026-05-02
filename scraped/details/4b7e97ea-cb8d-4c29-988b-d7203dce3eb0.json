@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4b7e97ea-cb8d-4c29-988b-d7203dce3eb0",
   "name": "Senior Golf Tour Europe",
   "description": "A full-stack tournament management platform built for Senior Golf Tour Europe, a real professional golf tour running 14 events across 8 countries. This isn't a demo \u2014 it's a production app solving a real client's problem, replacing their outdated Wix site with a premium tournament platform that handles everything from discovery to registration.\nThe platform includes a public-facing website with tournament calendar, individual event pages with live countdown timers, status indicators, and inline registration \u2014 plus a password-protected admin panel where the non-technical tour operator manages all 14 tournaments through an intuitive tabbed editor (fees, schedules, accommodation, results, images). Every admin change goes live instantly across all pages.\nBuilt entirely with Replit Agent, starting from a design spec and iterating through prompts. The visual design targets the premium sports segment \u2014 think Rolex and Four Seasons, not generic templates. Custom colour palette, optimised typography with text-rendering: optimizeLegibility, brand-coloured scrollbars, gold text selection, and images served at retina quality.\nThe client saw the prototype and responded: \"This looks absolutely fantastic!\" \u2014 before we'd even discussed pricing. Built from zero to working MVP with admin panel in under a week.\nWhat makes it special:\n\nReal client, real revenue, real problem solved\nNon-technical client can manage everything himself\nPremium visual quality that matches the prestige of the tour\nFull CRUD admin panel with database-backed dynamic pages\nBuilt to scale \u2014 adding a new tournament takes 10 minutes in the admin panel",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:39:15.994Z",
   "updatedAt": "2026-03-31T23:39:28.621Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hans Dalen",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJOTGct1DI5tDcs4ZL6yjgfJ07KOCFPwvEj6D1W9NZ1DvNhZQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 2050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

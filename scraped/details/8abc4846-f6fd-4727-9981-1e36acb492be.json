@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8abc4846-f6fd-4727-9981-1e36acb492be",
   "name": "INSYNC MESSENGER",
   "description": "The next generation of communication, money, and connection \u2014 all in one place.\n\nInSync isn\u2019t just a messaging app \u2014 it\u2019s a fully integrated social + financial ecosystem designed for how people actually live today. Chat, send money, discover moments, and stay connected \u2014 seamlessly, securely, and instantly.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:44:13.733Z",
   "createdAt": "2026-05-02T15:44:13.076Z",
   "updatedAt": "2026-05-02T15:52:45.990Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "NEVAN Verhoog",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLQhwb3cBW9V5LXPdpA0YKdx_5zaYZedMUGhf776gz-TTNhXf7F=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:44:13.733Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

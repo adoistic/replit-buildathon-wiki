@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4d1035d4-8d72-46f8-a0af-309599105edf",
   "name": "VoisDesk",
   "description": "A multilingual, voice-first collaboration platform for India with real-time translation - VoisDesk\n\nThis product is a team collaboration platform inspired by Slack, redesigned for India\u2019s linguistic diversity.\nIt enables:\n\u2022\tMessaging in any Indian language\n\u2022\tAutomatic translation into the recipient\u2019s preferred language\n\u2022\tVoice-first interaction (speech-to-text + text-to-speech)\n\u2022\tFull Slack-equivalent workplace collaboration stack\n  \n\n\u201cEnable seamless workplace communication across languages and literacy barriers in India.\u201d\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T04:40:00.192Z",
   "updatedAt": "2026-03-27T06:31:25.651Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Anand k",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

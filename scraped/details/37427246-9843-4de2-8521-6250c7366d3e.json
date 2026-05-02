@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "37427246-9843-4de2-8521-6250c7366d3e",
   "name": "Lumina NGO Intelligence",
   "description": "Gemini said\nLumina NGO Intelligence: AI-Powered Strategy for Global Impact\n\nThe Challenge\nSmall and medium NGOs drive vital global change but are critically understaffed. Teams lack the specialized bandwidth for consistent Marketing & Communications (MARCOM), long-term strategic planning, and exhaustive grant writing. Consequently, vital stories go untold, and millions in potential funding are left on the table simply because organizations lack the capacity to pursue them.\n\nThe Solution\nLumina is an AI-powered SaaS platform that acts as a digital fractional CMO and Chief Development Officer. By absorbing the heavy administrative and strategic burden of fundraising and marketing, Lumina allows NGO staff to focus entirely on their mission and field operations.\n\nCore Pillars\n\nMARCOM Strategy Hub: Automates high-level content creation. Lumina transforms raw field data into compelling storytelling, generating omnichannel campaigns, social media calendars, and tailored donor emails while strictly maintaining the NGO's authentic brand voice.\n\nSmart Funding Matchmaker: Replaces exhausting manual grant searches with predictive opportunity parsing. Lumina actively monitors global databases, surfacing high-probability matches based on an NGO\u2019s exact profile, sector, and size. Its AI assistant then helps draft data-backed proposals tailored to the strict formatting of specific funders.\n\nStrategic Development Engine: Helps leadership transition from day-to-day survival to sustainable growth. Lumina generates actionable 1-to-3-year roadmaps and provides predictive insights on resource allocation, guiding understaffed teams toward the highest-ROI activities for their limited time.\n\nThe Impact\nLumina is a capacity multiplier. By democratizing access to enterprise-level intelligence and strategic execution, Lumina eliminates the friction between doing good work and securing the resources to sustain it. It empowers grassroots organizations to scale their impact and sustainably change",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T06:26:33.855Z",
   "updatedAt": "2026-03-27T06:39:11.900Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Yazan Al-Zubaidy",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

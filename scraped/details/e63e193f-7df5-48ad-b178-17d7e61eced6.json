@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e63e193f-7df5-48ad-b178-17d7e61eced6",
   "name": "Omniscient AI",
   "description": "AI-Powered Fact-Checking Tool for Journalists and Newsrooms with 96% Accuracy (Tested with 1 Million+ Claims)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": "2026-05-02T12:16:52.370Z",
   "createdAt": "2026-05-02T12:16:51.700Z",
   "updatedAt": "2026-05-02T12:21:03.103Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tanmaya (Tan) Sharma",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLEptC8GiSKbVLdQz8du50tMeD9uon612_pvpaQaxtCRd8Qlg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:52.370Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

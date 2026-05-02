@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e8025c64-1599-428e-97b5-01f4afa93156",
   "name": "Hwork",
   "description": "Hwork: The AI Cognitive OS for High-Stakes Leadership\nHwork is an adaptive, AI-driven ecosystem designed for leaders who manage high-complexity environments. It bridges the gap between massive data inflow and decisive action, acting as a \"Cognitive Leverage\" layer that evolves with the user to eliminate administrative friction.\n\nCore Capabilities\nStrategic Intelligence (The Morning Brief): Hwork scans news, RSS, and X links tailored to your professional interests. During your commute, it delivers an AI-synthesized audio briefing of critical insights, ensuring you arrive at the office fully briefed on global and local trends.\n\nAutonomous Executive Triage: Reclaim your \"Critical Morning Hour.\" Hwork connects to business emails, calendars, and social feeds to prioritize messages, summarize complex threads, draft responses, and manage schedules\u2014triaging friction before you even open your laptop.\n\nThe Dynamic Command Center: A centralized KPI dashboard that updates automatically by reading daily/monthly reports from specific emails or Excel uploads. It offers real-time business health monitoring and live data integration without manual entry.\n\nOperational Oversight: Track team performance and task completion in real-time, allowing for data-driven interventions and seamless project management.\n\nRecursive Evolution: Built on a self-refining engine, Hwork updates its own logic and codebase based on user feedback. It develops a \"long-term memory\" of your business logic, making its assistance increasingly precise and predictive.\n\nThe Visionary Advantage\nHwork is led by a seasoned industrial executive with a track record of managing large-scale manufacturing and delivering high-volume outputs (1M+ units). It is a solution forged from the necessity of managing complex KPIs and human capital at scale\u2014not just a tool for productivity, but a digital manifestation of industrial-grade leadership.\n\nAudience: Founders and Industrial Leaders.\nVoice: Visionary, and Efficient",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:06:10.145Z",
   "updatedAt": "2026-03-27T10:39:00.909Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Muhammad Hamayun",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

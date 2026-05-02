@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ce6c0ab9-7ecb-45ab-86e0-87ef7062ba09",
   "name": "EndPoint Vision: Action Planner",
   "description": "\u201cA thinking layer for your calendar!\u201d \n\nThe EndPoint Vision (EPV) Action Planner app is for people who want to turn meaningful goals into consistent action\u2014whether they are self-directed or struggle with focus, follow-through, or overwhelm.\n\nRather than replacing your calendar or task list, EPV works alongside them. It helps you define a clear, motivating vision of success, identify the critical steps that lead to it, and convert those steps into scheduled actions using your device\u2019s built-in tools.\n\nYou get a practical system to:\n\t\u2022\tClarify what matters most across key areas of life\n\t\u2022\tTurn long-term goals into immediate, doable actions\n\t\u2022\tStay focused with guided prompts, reflection, and feedback\n\t\u2022\tMaintain momentum through simple routines, reminders, and progress tracking\n\nFor self-motivated users, EPV provides strategic clarity and alignment. For those who are easily distracted or managing ADHD, it reduces friction by directing attention to the next small step and offloading memory into reminders and schedules.\n\nThe result is a clear bridge between vision and daily behaviour\u2014so you consistently act on what matters, instead of losing time to drift or delay.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:28:30.066Z",
   "updatedAt": "2026-04-07T20:10:48.080Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Daniel Doherty",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

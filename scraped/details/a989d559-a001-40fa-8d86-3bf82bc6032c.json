@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a989d559-a001-40fa-8d86-3bf82bc6032c",
   "name": "Boardroom Briefs",
   "description": "Boardroom Briefs is a premium executive reporting platform that turns scattered business updates into polished, decision-ready board packs in minutes.\n\nMost founders, operators, and managers have the same problem: the numbers live in one place, team updates live in Slack or email, actions are written in notes, and by the time they prepare a weekly or monthly leadership update, it becomes a stressful admin task. Boardroom Briefs fixes that. It gives leaders one elegant place to pull in company updates, KPIs, risks, wins, and priorities, then instantly transforms them into a clean, professional summary for investors, directors, or senior management.\n\nIt is not just a dashboard. It is the bridge between raw business activity and high-level executive communication.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:21:25.111Z",
   "updatedAt": "2026-04-10T12:11:44.386Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Luke Thompson",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

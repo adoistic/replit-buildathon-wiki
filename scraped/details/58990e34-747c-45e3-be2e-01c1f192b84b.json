@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "58990e34-747c-45e3-be2e-01c1f192b84b",
   "name": "Mevora",
   "description": "**Mevora** is an AI identity platform that lets professionals create verified AI versions of themselves. These AI selves can answer questions, qualify leads, recommend services, book calls, sell digital products, and support audiences 24/7.\n\nThe idea is built on one insight: people can scale their content, but they cannot scale their presence. Mevora turns expertise, tone, and trust into an interactive AI representative that works while the human is unavailable.\n\nIn the future, every professional will have more than a website or social profile. They will have an AI self. Mevora is building that future.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:05:11.868Z",
   "createdAt": "2026-05-02T16:05:10.960Z",
   "updatedAt": "2026-05-02T19:08:03.159Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "J Faiz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLSgWTDYsLwi85WBAy-o9y7Rx1YkOo8jM_Or8u14M6mE7iZvA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:05:11.868Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dbd90cf5-edfb-4ced-850e-3b5a816fb8ae",
   "name": "RepoGuard War Room: Agent-Built Safety Layer for AI Apps",
   "description": "RepoGuard War Room is a safety command center for builders using AI agents.\n\nReplit Agent can build incredibly fast \u2014 but fast builds can still hide dangerous problems: exposed secrets, broken workflow files, missing environment variables, unsafe execution paths, and deployment blockers. RepoGuard turns those risks into a clear, visual War Room.\n\nDuring this 24-hour buildathon, I transformed RepoGuard from a basic repo-risk scanner into an Agent-built safety layer for AI apps. The new War Room flow helps a builder scan a project, understand what is breaking, see why it matters, generate a fix plan, and get a Safe-to-Ship integrity score before deployment.\n\nThe core demo flow is:\n\nScan repo \u2192 detect risks \u2192 explain failure \u2192 recommend fix \u2192 verify improvement \u2192 generate integrity report.\n\nRepoGuard is built for the reality of AI-assisted development: agents move fast, but operators still need trust, visibility, and control. My goal was to create a tool that makes AI-built projects safer to ship, especially for Replit builders working quickly under pressure.\n\nBuilt with Replit Agent through an iterative human/operator workflow: prompt, test, correct, harden, and polish.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:52:49.733Z",
   "createdAt": "2026-05-02T14:52:48.986Z",
   "updatedAt": "2026-05-02T16:37:46.996Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "David Reed",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1759694142915_9b75223c71be6a30c49a1006a8344377.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:52:49.733Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "58664baa-461e-4d25-8c47-1a39ab617f16",
   "name": "Hirithm",
   "description": "Hirithm is an AI-powered job application assistant designed to help users create stronger, more targeted applications with less manual effort. It helps job seekers analyze job descriptions, tailor resumes and cover letters, track applications, and manage their job search in one place. \n\nThe app is built for multi-user use, starting as a personal tool and expanding into a broader platform. User profiles are saved and editable over time, which means people do not have to re-upload their information every session, and outputs are designed in a clean, ATS-friendly single-column format.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:35:43.833Z",
   "createdAt": "2026-05-02T14:35:42.983Z",
   "updatedAt": "2026-05-02T15:17:47.009Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Rose_T",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLrY4IrqOUOOh4ykcUK_Kkrp6LF_B_Uz1AZUQpB0FeZyEFn25c=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:35:43.833Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

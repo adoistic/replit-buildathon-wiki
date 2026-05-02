@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "18d15db9-7e5a-4391-bdcb-ebcfa325cb24",
   "name": "FinVault \u2013 India's Unified Financial Dashboard",
   "description": "FinVault is a centralized financial cockpit designed to help individuals and families track all their investments, insurance policies, and financial documents in one place.\n\nToday, Indian users manage assets across multiple platforms for LIC policies, mutual funds, stocks, and insurance leading to fragmented visibility and missed actions like renewals, maturity tracking, or forgotten investments. FinVault solves this by aggregating financial data into a single, intuitive dashboard that provides a complete view of one\u2019s financial life.\n\nBeyond tracking active assets, FinVault introduces a unique capability to monitor matured insurance policies and redeemed mutual fund investments, giving users visibility into past payouts, withdrawal status, and financial history. This helps users understand what they have earned over time and ensures no financial value is overlooked.\n\nThe platform enables users to monitor net worth, track policy premiums and renewal dates, and organize assets across family members, including parents and dependents. It combines structured data (investments, policies) with unstructured records (documents, statements) to create a unified financial profile.\n\nBuilt with a family-first approach, FinVault ensures transparency, reduces financial risk, and simplifies financial management. It also lays the foundation for future capabilities like smart alerts, portfolio insights, and assisted financial decisions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:58:05.830Z",
   "updatedAt": "2026-04-10T12:09:09.833Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Prasenjeet Jena",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

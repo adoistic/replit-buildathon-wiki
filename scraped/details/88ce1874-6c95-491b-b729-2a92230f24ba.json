@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "88ce1874-6c95-491b-b729-2a92230f24ba",
   "name": "Growth AI",
   "description": "GrowthAI \u2014 The AI Growth Engine Weaponized for Your Business\nGrowthAI is a full-stack, multi-tenant AI business scaling platform that replaces an entire stack of marketing, sales, and operations tools with one unified system powered by GPT-4o.\n\nWhat It Does\nInstead of juggling HubSpot, SEMrush, Hootsuite, Twilio, and six other subscriptions, GrowthAI gives every SMB and agency a single command center with 28 autonomous AI modules that run 24/7:\n\nAI Outreach Engine \u2014 Discovers 10,000+ high-intent prospects/day, writes hyper-personalized cold emails, runs multi-step drip sequences, scores replies, and auto-books meetings \u2014 all without human input\nSEO & GEO Visibility \u2014 Audits your site weekly, tracks 100+ keywords, monitors backlinks, and optimizes your presence for AI search engines (ChatGPT, Perplexity, Google SGE) \u2014 not just Google\nSocial Media Autopilot \u2014 Generates and schedules 76+ posts/month across LinkedIn, Twitter/X, Instagram, and TikTok, complete with a content calendar and live brand mention monitoring\nFull-Stack CRM & Pipeline \u2014 AI deal scoring, contact manager, Kanban pipeline, one-click proposal generation (GPT-4o), and meeting scheduling with public booking links\nBilling & Invoicing \u2014 Stripe-powered subscription plans, recurring invoices, revenue attribution, and MRR/ARR dashboards\nVisual AI Workflow Editor \u2014 Drag-and-drop canvas with 16 node types to build custom automation chains; AI co-pilot generates entire workflows from a plain-English prompt\nCustom AI Agents \u2014 Build persistent AI agents with tool access (web search, lead lookup, email send, deal creation), connect them to any MCP server, and stream real-time responses\nEmbeddable Chat Widget \u2014 One-line JS embed captures leads, qualifies them with custom questions, auto-enrolls them into outreach sequences, and creates CRM contacts\nWhite-Label Agency Mode \u2014 Each client gets a fully isolated workspace with custom domain, branding, and client portal; agencies bill clients under their own name",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 22,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:34:32.160Z",
   "updatedAt": "2026-04-10T16:29:11.421Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nicholas O'Shea",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLOrppeOG8dVG-1IjO40RHf5ANWy2wPa3y10G4jg4kofRJ02A=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 22,
+  "bucksTotal": 2650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

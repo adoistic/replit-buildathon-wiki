@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dd6f631d-45be-43d5-bf9e-e983c5c0129e",
   "name": "Musanid: Self-Improvement Platform",
   "description": "Musanid is an AI-powered platform dedicated to personal development. We offer online courses and training programs in various fields",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:06:48.590Z",
   "createdAt": "2026-05-02T16:06:47.249Z",
   "updatedAt": "2026-05-02T16:31:12.051Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58539555",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKfBH9EAP1YuPjp3Kpf7VV8rnQ9qh9AGdutrJDo3NOX4ihO0g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:06:48.590Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

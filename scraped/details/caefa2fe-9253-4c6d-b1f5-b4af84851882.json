@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "caefa2fe-9253-4c6d-b1f5-b4af84851882",
   "name": "HealthPulse AI",
   "description": "HealthPulse AI is an AI-assisted health assistant designed to help users identify potential health risks early by analyzing self-reported symptoms and basic health data.\n\nUsers can input symptoms, duration, and simple health metrics. The system then provides:\n\nA structured risk assessment (low, medium, high)\nAI-assisted guidance on next steps\nContinuous health tracking with visual insights over time\n\nTo ensure safety and reliability, all AI-assisted insights are designed to operate under the guidance of licensed medical professionals. The system does not replace doctors, but instead supports early awareness and helps guide users toward appropriate care.\n\nFor enhanced care coordination:\n\nUser health records can be securely shared with a designated doctor via email\nUrgent or high-risk cases are automatically prioritized for review\nDoctors can monitor patient data and respond more quickly to critical situations\nUsers can initiate direct consultations with a doctor when needed\n\nThe goal of HealthPulse AI is to empower users to take proactive steps toward their health, reduce unnecessary hospital visits, and promote early detection of potential health issues\u2014while maintaining alignment with real-world medical oversight.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:23:39.292Z",
   "updatedAt": "2026-03-26T21:20:47.874Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-56670538",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "498d4c78-2bea-46e2-b02d-5b33b80d0c24",
   "name": "Hearth",
   "description": "How well do you actually know your home?\n\nProbably less than you think. Your house has been speaking to you for years. In manuals stored in a drawer, water and electricity bills, photos from the last renovation, that floor plan stuck in an old email, the WhatsApp thread with your plumber. The thing is, it speaks its language and you speak yours, and no one is built to connect all those dots alone.\n\nI watched Project Hail Mary yesterday and the parallel hit me. In the movie, if you haven't seen it sorry for the spoiler, but... an astronaut and an alien from different solar systems each need to save their planet. They share intent but not senses, so they build a translator that bridges both sides.\n\nYour house is the same. It exists but doesn't talk. Things break, bills creep up, there are metrics running that could be saving you money but no one reads them. Your house remembers everything that happens inside, but it has no way to tell you. Hearth gives it a voice and a brain.\n\nYou upload everything your house has, plans, photos, manuals, bills, repair history. Hearth listens to all of it. Then it speaks back.\n\nThree things Hearth does that no homeowner AI does today:\n\n1. It reads your architectural plans. Ask \"will this kitchen island fit?\" and Hearth checks the dimensions, tells you what's behind the wall, and warns you about the gas line that got moved in 2018.\n\n2. It translates everything else. Years of bills, manuals, photos and repair history turn into things you can act on, written in your own language.\n\n3. It speaks first. Open the app and three observations are waiting. Snap a photo of the bulbs you just installed, and months later when one burns out Hearth tells you the exact model to buy again so you don't end up with mismatched colors.\n\nHearth shares its name with OpenHabitats's AI, my main startup. Same mission: helping architecture and AI work together to reveal the invisible behind every project, so buildings can be more alive and sustainable over time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:21:00.839Z",
   "createdAt": "2026-05-02T13:20:59.957Z",
   "updatedAt": "2026-05-02T15:54:07.288Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Juan Pablo Meniconi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ0Tr99-aM-y6B-Kvxe5_qyNdwLpIeB3thTpyM0nC0II2SaqS69=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:21:00.839Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

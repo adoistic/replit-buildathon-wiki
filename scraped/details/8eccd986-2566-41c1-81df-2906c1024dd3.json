@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8eccd986-2566-41c1-81df-2906c1024dd3",
   "name": "DTI Clarity",
   "description": "DTI Clarity is a mobile-first web application designed to help individuals understand, simulate, and actively improve their debt-to-income (DTI) ratio\u2014one of the most critical factors in loan and mortgage approval.\n\nInstead of functioning as a basic calculator, DTI Clarity acts as an intelligent financial decision engine, combining real-time simulations, AI-driven insights, and progress tracking to guide users toward becoming loan-ready.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:00:31.915Z",
   "updatedAt": "2026-04-10T16:43:35.394Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Baginda Sukma",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

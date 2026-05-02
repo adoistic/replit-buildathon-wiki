@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9de5b396-cbab-4b69-bedd-ec7b37c60eeb",
   "name": "Play CHS",
   "description": "PlayCHS is a Charleston-specific playground navigation app built for the parents, nannies, caregivers, and kids who know that not all playgrounds are created equal.\nCharleston has 67+ public playgrounds \u2014 and zero good ways to find the right one. Does it have shade? Is it fenced? Is there a bathroom nearby? What's the age range? Is it stroller-accessible? Right now, the only way to answer those questions is word of mouth, a random Facebook post, or showing up and hoping for the best.\nPlayCHS fixes that.\nThe app features a curated, searchable directory of Charleston-area playgrounds with detailed amenity filters, photos, maps, community ratings, and a local events layer \u2014 so you can find the perfect spot in under a minute, not after three wrong turns and a meltdown.\nBut PlayCHS isn't just a utility. It's a community platform for one of Charleston's most active and underserved groups: families with young children navigating a fast-growing city that doesn't always build infrastructure as fast as it builds condos. The events layer lets local organizations, nonprofits, and small businesses connect with families exactly where they already are \u2014 outside, together, in the neighborhoods they love.\nThe monetization model is hyperlocal and values-aligned: featured listings, sponsored amenity tags, and ticketed community events \u2014 no invasive ads, no selling user data.\nPlayCHS is built to be investable, scalable to other cities, and genuinely useful from day one. It starts in Charleston because Charleston is home. But every city has playgrounds. Every city has parents. And none of them have this.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:00:45.450Z",
   "updatedAt": "2026-04-02T20:59:24.231Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Kait Fariello",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

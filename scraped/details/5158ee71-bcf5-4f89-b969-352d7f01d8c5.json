@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5158ee71-bcf5-4f89-b969-352d7f01d8c5",
   "name": "StartInvest",
   "description": "\u2022This is a platform for finding a Startup or a Investor (If your startup is eligible)\n\u2022This platform has a coring system build in to filter-out spams. The AI inside here filters out best choices for you to invest or approach so this makes the time span for being approached very considerable.\n\u2022This all within a security first environment with easy to use UI.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:52.474Z",
   "createdAt": "2026-05-02T12:00:51.572Z",
   "updatedAt": "2026-05-02T12:45:23.674Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ruchir Kale",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1767710725176_6ebcf20c3e44eafa92934ee84358bfc3.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:52.474Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

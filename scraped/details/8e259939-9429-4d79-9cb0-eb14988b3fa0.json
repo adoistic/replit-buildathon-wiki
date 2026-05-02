@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8e259939-9429-4d79-9cb0-eb14988b3fa0",
   "name": "SportPulse",
   "description": "SportPulse is a personalized mobile sports hub designed to eliminate \"sports noise\" through intelligent filtering. The app transforms chaotic global data into a hyper-focused experience that prioritizes the specific teams and players you follow. The core interface features a dual-pane navigation: a Personalized Feed that delivers one-sentence news updates with visual snapshots of original reports from verified insiders, and a Live Match Center that dynamically pins your favorite teams' scores to the top of the list for instant, real-time access.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:57:47.899Z",
   "updatedAt": "2026-03-26T14:47:43.294Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Akhil Nair",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

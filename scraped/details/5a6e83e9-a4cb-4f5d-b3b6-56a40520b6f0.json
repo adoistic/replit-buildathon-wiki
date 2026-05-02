@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5a6e83e9-a4cb-4f5d-b3b6-56a40520b6f0",
   "name": "Komunika \u2014 The All-in-One Platform for Creator Monetization & Social Commerce",
   "description": "Komunika is an all-in-one platform that empowers creators to turn their audience into a scalable business. Instead of juggling multiple tools, creators can build a fully customizable link-in-bio page, sell digital and physical products, launch courses, manage affiliates, and track performance \u2014 all from a single dashboard.\n\nThe platform integrates social commerce at its core, enabling sales directly through WhatsApp and social media channels like Instagram and Facebook. With native PIX payments, real-time analytics, and built-in marketing tools such as upsells, coupons, and abandoned cart recovery, Komunika is designed to maximize conversion and simplify operations.\n\nBuilt with a modern full-stack architecture, Komunika combines performance, scalability, and a seamless user experience \u2014 providing creators with everything they need to grow, engage, and monetize their audience in one place.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T07:10:01.412Z",
   "updatedAt": "2026-03-27T07:33:15.630Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Beto",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bece7d69-650e-41dc-b388-d01370dc3446",
   "name": "VibePM",
   "description": "Vibe-PM is an AI-powered product manager designed for the era of \"Vibe Coding.\" While Replit Agent 4 allows anyone to build apps with natural language, many creators struggle to bridge the gap between a \"cool idea\" and a \"structured project.\"\n\nVibe-PM acts as the intelligent middleman. You provide a \"vibe\" (a raw, high-level product description), and Vibe-PM instantly transforms it into a professional engineering roadmap. It drafts the PRD, architecturally breaks down the features into prioritized tasks, and generates a structured project scaffold, giving the Replit agent a perfect blueprint to start building.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:46:38.767Z",
   "updatedAt": "2026-04-10T15:50:53.729Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "anikin  kings",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56621195",
@@ -232,6 +238,5 @@
       "profileImageUrl": null,
       "inviteId": "26f25fa0-cadf-4d75-8c1d-9c7bacaa17f3"
     }
-  ],
-  "awards": []
+  ]
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "993fec6d-dca3-4fb7-8d8d-4ddf4577f11a",
   "name": "GetClarity - Stop spiraling. Start knowing.",
   "description": "You know the feeling. It's 1 am, you have seventeen tabs open, and you've been thinking about the same decision for three weeks. You're not confused because you're weak: you're stuck because nothing has helped you actually think it through.\n\nGetClarity is a private, local-first app that meets you in that moment. Tell it what's weighing on you. It listens, then instead of giving you advice, it hands you a framework and asks the questions that cut through the noise.\n\nNo chat. No cloud. No one is telling you what to do. Just your thoughts, structured and a clear answer that was yours all along.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:24:35.866Z",
   "updatedAt": "2026-03-27T11:26:46.228Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Saurabh Jambure",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLy228ll3uNpmm1h3uTYYiGpBsx7nN8Y305ZYgEFBIj4LmV6mVpYQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

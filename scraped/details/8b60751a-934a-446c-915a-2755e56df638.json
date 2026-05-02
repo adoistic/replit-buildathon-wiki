@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8b60751a-934a-446c-915a-2755e56df638",
   "name": "VibeMapper",
   "description": "Project Vision: VibeMapper \u2013 The National Pavement Atlas\nThe Problem: For the electric skateboard (ESK8) and micro-mobility community, GPS apps are broken. Cars ignore cracks; boards are destroyed by them. Existing maps prioritize the shortest route, ignoring the \"vibe\"\u2014the pavement smoothness, scenic quality, and safety that 1,000+ mile ridehttps://buildathons.replit.app/objects/uploads/545037d5-26ae-4fd8-ad4e-44bbcf183daers actually care about.\nThe Solution: VibeMapper is a community-driven, national-scale atlas that categorizes the world\u2019s surfaces for small-wheel transit. Built using Replit Agent 4, it leverages a native mobile interface to allow riders to \"Drop a Vibe\" in real-time. Using a custom PostGIS database, VibeMapper scales from the streets of Madison to a national network without the overhead of expensive proprietary map APIs.\nThe \"Agent 4\" Edge: This project utilizes Parallel Agents to handle complex spatial indexing while the Infinite Canvas serves as a visual control center for community-led data validation. By integrating AI-driven photo analysis, VibeMapper can even suggest a \"Smoothness Score\" from a single smartphone photo of the asphalt.\nThe Goal: To move beyond a local utility into a national infrastructure project. VibeMapper isn't just a map; it\u2019s a safety standard for the future of urban mobility\u2014built efficiently, scaled globally, and designed for the ride.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:00:19.446Z",
   "updatedAt": "2026-03-26T23:49:45.389Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Scott Perkins",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

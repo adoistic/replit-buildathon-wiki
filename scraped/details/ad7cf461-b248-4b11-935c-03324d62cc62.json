@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ad7cf461-b248-4b11-935c-03324d62cc62",
   "name": "Proud Not Proud",
   "description": "Are you proud of what you\u2019re working on? Some days the honest answer is \u201cnot really\u201d. Potentially because of clients, politics, process, or just being stuck. That feeling adds up, and most teams never actually talk about it.\n\nProud Not Proud is a free, anonymous sentiment widget that gives any team a real-time pulse on how people feel about the work they\u2019re doing. In under 60 seconds, anyone can log their pride level. No logins, no names, no performance review baggage. Just honest signal.\n\nMost teams ship work constantly but rarely ask, \u201cAre we proud of this?\u201d Morale erodes quietly, great people disengage, and leaders only notice when someone burns out or leaves. Drop the widget into Slack, Notion, or your internal dashboard and start seeing the truth in the background. Track it over time, spot patterns, and finally put a number to that gut feeling about team health.\n\nFree to use. No data harvesting. No usernames. Built for teams that make things: agencies, studios, product squads, internal comms, anyone who cares about the work they put into the world. If you or your team ship work, this is for you.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:06:14.650Z",
   "updatedAt": "2026-04-10T15:21:57.486Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Phil Pastore",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 1740,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c6b3a930-ed84-4314-b639-4477fcea576c",
   "name": "arduWebConf",
   "description": "A single html/css/js file that provides for ease of use whether online or off to configure an ardupilot flight controller. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:12:25.133Z",
   "createdAt": "2026-05-02T15:12:24.449Z",
   "updatedAt": "2026-05-02T15:18:23.201Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Steinne",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK83dCVoY2ToshotSO9Grauz9kZ9uH_c1sgUJyy2lRBwS6P45u_=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:12:25.133Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

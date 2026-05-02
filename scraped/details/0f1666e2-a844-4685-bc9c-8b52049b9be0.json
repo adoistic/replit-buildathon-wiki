@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0f1666e2-a844-4685-bc9c-8b52049b9be0",
   "name": "White Hat IQ Landing Page & Platform",
   "description": "Hi Replit Team, I moved my Project from Vercel to Replit in September 2025, it is meant to present the Landing Page and MVP Platform Demo for White Hat IQ, a collaboration workspace for Construction Project Management Teams. Where Contracts, Scheduling, Risk Management, and Claims (plus future modules) each have their own intelligent module, and every module stays aware of what the others are doing. Supercharged with Agentic AI. \n\nThe journey started 18 months ago as an evolution of my Master's Thesis. Where I Built a \"Full Automated AEC Scheduling Framework using Machine Learning\". It was downloaded over 800 times in the past 18 months you can see it here: https://www.theseus.fi/handle/10024/866777\n\nThe platform aims to be the \"Notion / vibe-coding for construction\". My real moat isn't that you have scheduling + contracts + delay prediction (every category has specialists who will match or beat you on raw capability). It is that none of them built for the person actually running the project, they built for schedulers, for lawyers, for data scientists. Lead with that on the pitch deck and in sales calls, and the module-by-module competitive questions become much less threatening, because White Hat IQ no longer competing on the same axis.\n\nfor Construction specialists, they can draw a parallel with us in thinking about the platform as the BIM/REVIT equivalent platform for Construction Management.\n\nWhat BIM enables is not just a 3D view of the building instead of the usual 2D CAD platform it enables collaboration, early warning notices, each discipline has vision into what other disciplines are doing. \n\nWe already have it for design why don't we have it for construction management the difference is it's now supercharged with agent AI",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T13:10:15.420Z",
   "createdAt": "2026-05-02T13:10:14.721Z",
   "updatedAt": "2026-05-02T13:54:02.124Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ashraf Mahdy",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:10:15.420Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

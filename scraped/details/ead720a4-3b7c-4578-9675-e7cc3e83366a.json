@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ead720a4-3b7c-4578-9675-e7cc3e83366a",
   "name": "Rostershift",
   "description": "A team and roster management platform built for youth soccer \nclub directors and coaches. Directors manage teams, assign coaches, \nand track rosters. Coaches manage players, add notes, and view \nleague-wide intelligence.\n\nBuilt with Replit Agent as the data layer for Upshift Player \nPlatform \u2014 a recruiting platform where athletes get discovered \nby college coaches. RosterShift feeds verified roster data into \nUpshift's shadow player graph covering ECNL, MLS NEXT, and Girls \nAcademy nationwide.\n\nThe founder coaches youth soccer and built this because no affordable \ntool exists for club-level roster ops that connects to the recruiting \npipeline.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-17T13:36:50.606Z",
   "updatedAt": "2026-04-17T14:18:15.889Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Henry Beaty",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKNmq2qDXiUVk5-ZXTu-0tcIPsrJVt-CofwqCuYA5i0UZsS1PSy=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

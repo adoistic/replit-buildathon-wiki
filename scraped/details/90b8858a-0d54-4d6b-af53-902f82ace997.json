@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "90b8858a-0d54-4d6b-af53-902f82ace997",
   "name": "ReactionBank Mobile",
   "description": "Capture anyones reaction in one click!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:55.194Z",
   "createdAt": "2026-05-02T12:23:54.503Z",
   "updatedAt": "2026-05-02T12:29:39.225Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Idin Goli",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJrLQrsZasM_tKhIY_f2eCjq0IWFH5CYf-lWNcdzAvNcT30g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:55.194Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

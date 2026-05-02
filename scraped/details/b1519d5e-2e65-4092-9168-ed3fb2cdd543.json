@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b1519d5e-2e65-4092-9168-ed3fb2cdd543",
   "name": "HeyCam",
   "description": "Control your mobile camera settings and actions with your voice.\n\"Set the camera to take picture of fireworks in the night sky\" or \"Make a video of that speeding car quick",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:53:07.632Z",
   "updatedAt": "2026-04-10T12:09:17.995Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mugdha V",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774535041699_958801b9863b5b93e449dabd1338923d.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

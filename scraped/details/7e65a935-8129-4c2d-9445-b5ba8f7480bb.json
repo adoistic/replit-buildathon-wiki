@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7e65a935-8129-4c2d-9445-b5ba8f7480bb",
   "name": "BetaBloom",
   "description": "Finding your first users is hard! BetaBloom connects indie creators with early adopters who give structured, actionable feedback \u2014 not just upvotes. Earn credits for contributing, spend them to boost your own launch.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 80,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T23:47:48.415Z",
   "updatedAt": "2026-04-17T17:12:47.539Z",
   "tags": [
@@ -47,6 +47,72 @@
     "displayName": "Tommy McGlynn",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "c92ef333-17b7-4d58-afca-908787f84498",
+      "projectId": "7e65a935-8129-4c2d-9445-b5ba8f7480bb",
+      "prizeId": "a36b7468-cfce-4523-8f5e-ab5cbc54d608",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:12:58.598Z",
+      "prize": {
+        "id": "a36b7468-cfce-4523-8f5e-ab5cbc54d608",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Crowd Favorite",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Crowd Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 1,
+        "createdAt": "2026-03-26T18:56:51.469Z"
+      }
+    },
+    {
+      "id": "a9c171ce-53ea-4c12-8504-1a0e0781697d",
+      "projectId": "7e65a935-8129-4c2d-9445-b5ba8f7480bb",
+      "prizeId": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
+      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-03T15:51:45.347Z",
+      "prize": {
+        "id": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Crowd Favorite)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Crowd Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 12,
+        "createdAt": "2026-03-26T18:56:52.580Z"
+      }
+    }
+  ],
+  "favoriteCount": 80,
+  "bucksTotal": 40890,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,66 +332,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "c92ef333-17b7-4d58-afca-908787f84498",
-      "projectId": "7e65a935-8129-4c2d-9445-b5ba8f7480bb",
-      "prizeId": "a36b7468-cfce-4523-8f5e-ab5cbc54d608",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T17:12:58.598Z",
-      "prize": {
-        "id": "a36b7468-cfce-4523-8f5e-ab5cbc54d608",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Crowd Favorite",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Crowd Favorite",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 1,
-        "createdAt": "2026-03-26T18:56:51.469Z"
-      }
-    },
-    {
-      "id": "a9c171ce-53ea-4c12-8504-1a0e0781697d",
-      "projectId": "7e65a935-8129-4c2d-9445-b5ba8f7480bb",
-      "prizeId": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
-      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-03T15:51:45.347Z",
-      "prize": {
-        "id": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (Crowd Favorite)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "Crowd Favorite",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 12,
-        "createdAt": "2026-03-26T18:56:52.580Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

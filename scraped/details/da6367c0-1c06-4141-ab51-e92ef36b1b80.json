@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "da6367c0-1c06-4141-ab51-e92ef36b1b80",
   "name": "Inbetween",
   "description": "An AI-powered animation toolkit that helps artists go from rough ideas to polished frames faster. Core features include inbetween generation (upload two keyframes, get the intermediate frame), expression sheet parsing (upload a character sheet and AI splits it into individually labeled expressions), sketch cleanup (draw a rough pose and AI renders it in your character's style), and a character asset library for organizing turnarounds, expressions, and style references. The AI pipeline uses a novel two-step approach \u2014 a text model reasons about exact pose midpoints and identity constraints, then an image model renders under those constraints \u2014 solving the problem that image models copy rather than interpolate. Built for animators, cartoonists, and motion comic creators who want AI as a studio assistant, not a replacement.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:06.233Z",
   "updatedAt": "2026-04-10T17:02:42.140Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Justin Perea",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 510,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

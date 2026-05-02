@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5ef4e57f-3b6a-471e-bc4a-591cf2927ab1",
   "name": "Yappler",
   "description": "Yappler makes it super easy for anyone to create their own personal or company chatbot. 95% is already done for you - just add your data and preferences.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:33:49.717Z",
   "createdAt": "2026-05-02T17:33:48.294Z",
   "updatedAt": "2026-05-02T18:20:35.918Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Julius Domingo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJT3wRS9psZxfiyW0ewpgk58Pbm-4NjoZX2nKwELf0Ox8waRxBP=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:33:49.717Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

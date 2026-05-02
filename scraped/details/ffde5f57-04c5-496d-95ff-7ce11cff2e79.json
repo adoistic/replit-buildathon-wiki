@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ffde5f57-04c5-496d-95ff-7ce11cff2e79",
   "name": "Dudilig",
   "description": "Compliance for RWAs",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:54:54.672Z",
   "createdAt": "2026-05-02T16:54:53.816Z",
   "updatedAt": "2026-05-02T17:05:38.550Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Hersh Malik",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL1nvrJ05h8XDyNhmlI_ipY7ejaPdTZ2SqhSiXDcr5dzyRvQJ-O=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:54:54.672Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

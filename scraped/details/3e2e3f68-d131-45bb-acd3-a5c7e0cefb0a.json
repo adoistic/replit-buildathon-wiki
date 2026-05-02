@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3e2e3f68-d131-45bb-acd3-a5c7e0cefb0a",
   "name": "Rhodawk AI DevSecOps",
   "description": "Autonomous vulnerability hunter and zero\u2011day disclosure engine. Open\u2011source, AI\u2011powered, air\u2011gap ready. From target to verified exploit \u2014 no human needed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:34:41.880Z",
   "createdAt": "2026-05-02T12:34:40.973Z",
   "updatedAt": "2026-05-02T12:42:09.137Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Hem_28",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:34:41.880Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

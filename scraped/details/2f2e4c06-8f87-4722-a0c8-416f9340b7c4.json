@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2f2e4c06-8f87-4722-a0c8-416f9340b7c4",
   "name": "StayHere.ai \u2014 Travel  Super App - AI Trip Planner - All in one Platform",
   "description": "StayHere.ai is the all-in-one AI super app for travel \u2014 replacing 10+ apps with one intelligent platform that plans, books, and guides your entire trip in any of 11 languages.\n\n\ud83c\udfaf ONE APP. EVERY TRIP NEED.\nStop juggling 12 browser tabs. StayHere.ai unifies the travel stack:\n\n\u2708\ufe0f FLIGHTS \u2014 Compare across 8 aggregators (Google Flights, Skyscanner, Kayak, Kiwi, Momondo, Expedia, Booking, Trip.com)\n\ud83c\udfe8 STAYS \u2014 Airbnb-style listings, instant booking, multi-payment (Card, Bank, Crypto)\n\ud83c\udf7d\ufe0f RESTAURANTS \u2014 Curated by Halal, Vegan, Family, Luxury filters\n\ud83c\udfad ACTIVITIES \u2014 Real-time inventory ranked by your style\n\ud83e\udd16 AI ITINERARY \u2014 Day-by-day plans in 60 seconds (multi-LLM: OpenAI/Anthropic/Gemini)\n\ud83d\udcc4 PDF EXPORT \u2014 Weather, budget, emergency numbers, booking links\n\ud83c\udf24\ufe0f WEATHER, SAFETY MAP, BUDGET \u2014 All in one view\n\ud83c\udfab BLOG & DESTINATION GUIDES \u2014 Auto-translated to 11 languages\n\n\ud83c\udf0d BUILT FOR THE WORLD\n11 languages with full RTL support, hreflang-perfect SEO, programmatic destination guides, AI-translated content, currency-aware pricing.\n\n\u26a1 THE SUPER APP DIFFERENCE\nEvery other travel tool does ONE thing. StayHere.ai does EVERYTHING \u2014 and the AI keeps your context the whole time. Plan in the morning, book at lunch, navigate at night. Same app. Same intelligence. No re-typing, no lost data.\n\n\ud83d\ude80 THE MISSION\nReplace the entire travel stack \u2014 Booking + Skyscanner + TripAdvisor + Lonely Planet + Google Maps + your spreadsheet \u2014 with one AI-native super app travelers love.\n\nBuilt solo with Replit.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": "2026-05-02T12:14:41.511Z",
   "createdAt": "2026-05-02T12:14:40.751Z",
   "updatedAt": "2026-05-02T14:11:16.611Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "BILLIO",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1769041955185_1b735064afd00285d95399f36440545e.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:41.511Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

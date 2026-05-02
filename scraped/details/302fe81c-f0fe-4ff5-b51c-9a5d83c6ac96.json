@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "302fe81c-f0fe-4ff5-b51c-9a5d83c6ac96",
   "name": "Call Pano",
   "description": "The world's first 360 Video Conferencing platform that allows participants to view real-time 360 video feed. Schedule meetings, share to calendars and utilize the most immersive way to video chat. Join the call on a VR headset and enter \"full 360\" mode. Allowing the user to feel as if they are in the other participants space, speaking to them. Call Pano is the \"real\" future of immersive VR communication. No downloads needed on any device. Call Pano works on Desktop, Table, Smart Phone, VR and AR head sets.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:17:30.261Z",
   "createdAt": "2026-05-02T13:17:29.282Z",
   "updatedAt": "2026-05-02T15:32:10.767Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Adam Small",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJfIieZtS3upFtIvwU4mtMtl449JOuJPuzB65vxilp5efUvkg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:17:30.261Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

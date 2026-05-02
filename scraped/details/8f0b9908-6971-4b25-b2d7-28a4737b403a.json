@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8f0b9908-6971-4b25-b2d7-28a4737b403a",
   "name": "Edupilot",
   "description": "EduPilot is an AI-powered school management SaaS for Nigerian primary and secondary schools. It helps schools manage students, teachers, parents, fees, attendance, lesson notes, CBT exams, continuous assessment, report cards, and parent communication from one platform. The system reduces teacher workload, cuts paper and printing costs, supports safe textbook referencing, improves academic supervision, and gives school owners clear visibility into performance, revenue, and cost savings.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:09:25.479Z",
   "createdAt": "2026-05-02T12:09:24.540Z",
   "updatedAt": "2026-05-02T12:43:03.745Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Samuel olasoji",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIyiP9a-BbPA-fiXH8_uxQNtiJRYzS6Vyj26x7Tk3rCPx2FqA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:25.479Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

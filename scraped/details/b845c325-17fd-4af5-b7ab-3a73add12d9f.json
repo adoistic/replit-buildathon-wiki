@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b845c325-17fd-4af5-b7ab-3a73add12d9f",
   "name": "LaunchView",
   "description": "In a world where anyone can build anything and more apps are flooding the market than ever before, it's become mission critical to understand if your idea is truly viable. With LaunchView, now you can quickly, accurately, and comprehensively validate your startup idea with institutional-grade venture intelligence. LaunchView offers persistent intelligence workspaces for every startup idea. Analyze market opportunity, competition, pricing optimization, GTM strategy, long-term viability and more through a living institutional-grade command center. This isn't just another phony start up idea validator - it's sophisticated, dynamic, and interactive market leading intelligence synthesis that will be used by VC firms, accelerators, organizations, and founders alike to help discover, evaluate, and forge the path forward in building the next big thing. \n\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:08:37.389Z",
   "createdAt": "2026-05-02T15:08:36.630Z",
   "updatedAt": "2026-05-02T15:50:18.270Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Cameron Kirdzik",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKHdhWkpK5TESzsRGfm_WJxBk_KWn7QtJAU2h2V8VZ7h2uGZw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:08:37.389Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

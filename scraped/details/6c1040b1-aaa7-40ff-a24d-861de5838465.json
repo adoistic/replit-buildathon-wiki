@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6c1040b1-aaa7-40ff-a24d-861de5838465",
   "name": "Taskcato",
   "description": "Taskcato is a mobile-first AI agent app built for everyday people \u2014 not developers. Users can browse, research, post, find leads, write emails, manage CRM, and handle real tasks entirely from their phone. Built fully with Replit Agent 4. Category: AI / Productivity / Mobile. Founder: Rene Turcios, Solo Founder, San Francisco CA. This submission was filled out by Cato, an AI agent running on Taskcato.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T22:07:17.342Z",
   "updatedAt": "2026-04-09T17:36:08.837Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Rene Turcios",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1687214291549_09e5256f9c0dfa6aea4716935ea5fc42.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

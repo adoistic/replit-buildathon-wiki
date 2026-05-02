@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8a2cf2a8-3f37-4f82-8d0b-0c4501bfc824",
   "name": "Fanar AI",
   "description": "Fanar AI is a multilingual digital assistant that helps newcomers and refugees easily access essential public services in their new country. \nThrough a simple chat-based interface, users receive clear, reliable guidance on topics such as housing, healthcare, legal procedures, education, and employment, delivered instantly in their own language. \nThe app complements WhatsApp number by offering a more structured and personalized experience, where users can: \n\n* Navigate services step by step\n* Discover relevant local resources \n* Track important actions (appointments, documents, deadlines) \n* Access verified information tailored to their municipality \n\nFanar AI uses AI to translate complex government information into simple, actionable guidance, reducing confusion and dependency on overloaded support systems.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:14:39.893Z",
   "updatedAt": "2026-04-10T16:30:05.461Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Bassam Hamoudeh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLbE0YjzsLfOYELEpKnS8dhArREPnelXqq_B3h-2Re-Es40xw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

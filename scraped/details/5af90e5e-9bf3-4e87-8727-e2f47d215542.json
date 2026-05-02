@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5af90e5e-9bf3-4e87-8727-e2f47d215542",
   "name": "Test",
   "description": "Test",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:20:12.039Z",
   "updatedAt": "2026-03-24T18:56:12.827Z",
   "tags": [
@@ -38,6 +38,13 @@
     "displayName": "igrek",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJzoNOdV_2JrtUukghWY39CZg6kt1DhuTlGO5smvqGSUmis5w=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -202,7 +209,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

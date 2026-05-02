@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4fbc0ab0-8457-417e-8b35-597a65582ed1",
   "name": "Sin Studio",
   "description": "Sin studio Is BYOK AI tools suite. Bring your own key. No subscription, no markup. You pay AI providers directly then keep full control apps include Sin, Markit, Enfamous, Magneto, SleepShift, AutoSing,CodeCoach, and MemKaale. Own your tools. Own your data. Available on Google Play soon. In process of being tested.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T05:58:22.325Z",
   "updatedAt": "2026-04-09T17:25:47.841Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tia simmons",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwY0iHX6sN0rOJCZ43SundNwIrkfh435XUcytPSfPgbYTArg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

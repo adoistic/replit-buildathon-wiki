@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b4b72d54-25d5-490c-b40c-9726d0ce14e7",
   "name": "Mindkart",
   "description": "MindKart is a real-time multiplayer racing game where players compete using both driving skill and strategic AI-powered abilities. Built with Three.js, it blends fast-paced racing with intelligent gameplay, creating a unique competitive experience where timing and decision-making matter as much as speed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:06:27.052Z",
   "updatedAt": "2026-03-26T19:21:23.747Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-56328054",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

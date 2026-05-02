@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "21fbb8a0-7b36-4ea2-a80a-521c23eea522",
   "name": "WhereMyMoney",
   "description": "WhereMyMoney is a smart money assistant that helps you finally understand where your money is going \u2014 without the stress of manual tracking.\n\nInstead of forcing you to log every expense, WhereMyMoney works in the background to organize your spending, highlight your habits, and expose the small leaks draining your income.\n\nFrom daily transport to food, bills, and impulse spending, the app breaks everything down in a simple, human way \u2014 so you\u2019re not just seeing numbers, you\u2019re seeing the truth.\n\nGet real-time insights like:\n\n* \u201cYou\u2019ve spent \u20a612,500 today\u201d\n* \u201cFood is your biggest expense this week\u201d\n* \u201cYou\u2019re leaking \u20a628,000 monthly on small things\u201d\n\nWhether you\u2019re trying to save more, spend smarter, or just stop wondering where your salary disappears to, WhereMyMoney gives you clarity, control, and confidence over your finances.\n\nNo spreadsheets. No stress. Just clarity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:27:29.931Z",
   "createdAt": "2026-05-02T15:27:29.255Z",
   "updatedAt": "2026-05-02T15:34:31.492Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Daddy Dreams",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLbUABlQ1iHKopcky9ACRWfZJvM8p53JXMKksG2n4_MwEZf8wET=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:27:29.931Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

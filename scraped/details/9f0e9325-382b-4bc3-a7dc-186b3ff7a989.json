@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9f0e9325-382b-4bc3-a7dc-186b3ff7a989",
   "name": "Medlyt",
   "description": "Medlyt is a mobile-first learning and productivity app built specifically for medical students and healthcare professionals.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:04:26.463Z",
   "createdAt": "2026-05-02T15:04:25.758Z",
   "updatedAt": "2026-05-02T15:15:59.674Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Peterodelola",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI4ZGrRGZqRJhch7fiMIfEgunZWeloVq-iV0ZZ1WhyRuGovsg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:04:26.463Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

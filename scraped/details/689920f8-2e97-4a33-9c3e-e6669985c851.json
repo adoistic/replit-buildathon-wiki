@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "689920f8-2e97-4a33-9c3e-e6669985c851",
   "name": "Rettle",
   "description": "Instead of searching for answers or switching between apps, you can paste or upload any situation (email, screenshot, document, or text), and Rettle will understand it, organise it into a trackable item, and help you take the next step.\n\nTrack subscriptions, manage issues with companies, understand bills, and follow through on things that would normally get ignored or forgotten.\n\nRettle is built to reduce friction \u2014 giving you clarity on what\u2019s happening, what matters, and what to do next. AI doesn\u2019t just interpret your inputs; it helps you act, with drafts, suggestions, and guided next steps.\n\nFrom \u201cwhat is this?\u201d to \u201cit\u2019s handled.\u201d",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 25,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:02:42.236Z",
   "updatedAt": "2026-03-28T22:02:39.002Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Farhaan Daniels",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLBsN6uVWEIOjpjCKR4zo4z6fdglgPFfy1ZF2-QiKyeJLvA0w=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 25,
+  "bucksTotal": 375,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

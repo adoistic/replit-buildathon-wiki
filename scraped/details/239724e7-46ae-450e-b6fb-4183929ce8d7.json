@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "239724e7-46ae-450e-b6fb-4183929ce8d7",
   "name": "Evoria - Your Event Space",
   "description": "Evoria is an AI-powered event platform where you can create, manage, and discover events as smart webpages. Build your events, grow your audience, and explore what\u2019s happening\u2014all in one place.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:03:47.568Z",
   "updatedAt": "2026-03-27T09:59:10.701Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nurdin Kaparov",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1767316747374_4f484c2153be37b29f68c4056e8eecf2.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

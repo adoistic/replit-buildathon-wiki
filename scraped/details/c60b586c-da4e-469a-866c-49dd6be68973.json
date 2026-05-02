@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c60b586c-da4e-469a-866c-49dd6be68973",
   "name": "Opal",
   "description": "Opal \u2014 your AI second brain for everything you read, watch, and listen to.\n\nYou save articles, YouTube videos, podcasts, threads, newsletters\u2026 and 90% of them die unread in open tabs, Pocket, or Notion. Opal fixes that.\n\nSave any link in one click \u2014 from the Chrome extension, the web app, or your phone \u2014 and Opal goes to work. In seconds you get a clean TL;DR, the key points, the quotes that matter, and a chat that actually knows the source: ask anything about that specific article or video and get a grounded answer, not a generic LLM hallucination.\n\nThe more you save, the smarter Opal gets. A Reader Profile is auto-built from your last 30 sources \u2014 your real interests, favorite publications, and reading persona, inferred without a single form to fill out. No \"pick your topics\" onboarding. No tone or length settings. Just save, and Opal learns.\n\nEvery morning you wake up to Portada: a personalized front page that mixes what you've saved with discovery agents crawling your favorite domains for fresh, relevant content. Delivered as an email digest or in the web app \u2014 in your language, automatically.\n\nBuilt for the way you actually consume content:\n\u2022 One-click save from any tab via the published Chrome extension\n\u2022 Per-source AI chat, grounded in the article itself\n\u2022 Auto-derived Reader Profile \u2014 zero manual setup\n\u2022 Daily personalized Portada digest\n\u2022 Bilingual EN/ES with automatic language detection\n\u2022 GDPR-compliant, privacy-first\n\u2022 Web, mobile, and email \u2014 wherever you read\n\nOpal turns the chaos of \"I'll read it later\" into a calm, curated stream of things you actually understand and remember.\n\nStop hoarding. Start understanding.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:06:13.502Z",
   "createdAt": "2026-05-02T13:06:12.784Z",
   "updatedAt": "2026-05-02T14:16:18.295Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ivan Mu\u00f1iz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ-vZdmvpXOqq0Euk_2gdoa-AN7-6Q56CIax5D8gGkFD4MBmu0=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:06:13.502Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

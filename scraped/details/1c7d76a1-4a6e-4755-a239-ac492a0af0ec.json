@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1c7d76a1-4a6e-4755-a239-ac492a0af0ec",
   "name": "MeetingMind",
   "description": "MeetingMind is an AI agent that makes meetings actually useful.\n\nConnect your Google Calendar, and MeetingMind automatically processes your meeting transcripts, extracts action items, assigns them to the right people, and sends smart follow-up emails \u2014 without any manual effort.\n\nThe problem: Teams lose hours every week to unproductive meetings where nothing gets tracked. Action items vanish, accountability disappears, and follow-ups never happen.\n\nThe solution: MeetingMind acts as your meeting intelligence layer. It listens, understands, and acts \u2014 so your team can focus on doing the work, not managing it.\n\nBuilt for: Startup founders, team leads, consultants, and anyone running recurring meetings who wants to stop losing decisions in the noise.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:03:51.937Z",
   "updatedAt": "2026-04-15T21:53:49.210Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Leonardo Alunno",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 3350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

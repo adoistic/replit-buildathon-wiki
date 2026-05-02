@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c6849076-04d6-44ec-a7aa-e81cc47b2485",
   "name": "FinalPlay",
   "description": "FinalPlay is a real-time remote coaching platform that connects athletes with experienced coaches and former players through video feedback.\n\nAthletes upload or record clips of their performance, and coaches provide precise, actionable feedback directly on the video. The platform removes geographic barriers and makes high-quality coaching accessible to anyone, anywhere.\n\nWe built FinalPlay to solve two problems:\n\nAthletes struggle to get consistent, high-level feedback\nFormer athletes and coaches lack scalable ways to monetize their expertise\n\nFinalPlay bridges that gap by creating a simple, scalable system where performance can be analyzed, improved, and repeated.\n\nCore features:\n\nVideo upload and playback with timestamped feedback\nMobile-first experience for real-time coaching\nCoach marketplace (future state)\nPerformance tracking over time\n\nFinalPlay isn\u2019t just about improving athletes \u2014 it\u2019s about creating a new ecosystem where knowledge, experience, and performance connect.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:42:21.887Z",
   "createdAt": "2026-05-02T18:42:21.205Z",
   "updatedAt": "2026-05-02T18:57:49.951Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "William Clements",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIZC3v6lKkV-pYLZ1WDbQZxlGbParjOqYm_A6Co25qlD9ifInsQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:42:21.887Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

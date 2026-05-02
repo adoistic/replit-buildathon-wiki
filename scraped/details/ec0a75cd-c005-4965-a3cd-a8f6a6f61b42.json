@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ec0a75cd-c005-4965-a3cd-a8f6a6f61b42",
   "name": "Ai Memory Bridge",
   "description": "AI migration tool. a website, or app, that uses API from ANY AI tool, ChatGPT, Claude, Perplixity, AIx, Gemini or Copilot. the tool would transfer memory to other tools, if users wanted to change tools without having to re-create all of their history.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 32,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:07.409Z",
   "updatedAt": "2026-04-15T21:27:45.700Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Jeffrey Halfon",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLM2PBMhv7W-jHwhik1Y4Ki2y36kYSHtbMMkgApnHikZ40vxGVaAA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 32,
+  "bucksTotal": 15350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

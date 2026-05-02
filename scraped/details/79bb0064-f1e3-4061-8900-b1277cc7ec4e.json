@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "79bb0064-f1e3-4061-8900-b1277cc7ec4e",
   "name": "SyCore Flutter UI & Feature Ecosystem",
   "description": "\u0645\u0631\u062d\u0628\u0627\u064b. \u0623\u0646\u0627 \u0623\u0642\u0648\u0645 \u0628\u0628\u0646\u0627\u0621 \u0625\u0637\u0627\u0631 \u0639\u0645\u0644 BaaS \u0622\u0645\u0646 \u062c\u062f\u0627\u064b \u064a\u064f\u0633\u0645\u0649 SyCore (\u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0647\u0646\u062f\u0633\u0629 Zero-Trust Server). \u0633\u0623\u062a\u0643\u0641\u0644 \u0623\u0646\u0627 \u0634\u062e\u0635\u064a\u0627\u064b \u0628\u0628\u0646\u0627\u0621 \u0627\u0644\u0646\u0648\u0627\u0629 \u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0629 sycore_dart_sdk \u0627\u0644\u062a\u064a \u0633\u062a\u062f\u064a\u0631 \u0627\u0644\u0627\u062a\u0635\u0627\u0644 \u0628\u0627\u0644\u062e\u0627\u062f\u0645 (GraphQL)\u060c \u0627\u0644\u062a\u0634\u0641\u064a\u0631 \u0627\u0644\u0645\u0639\u0642\u062f (E2EE/X25519)\u060c \u0648\u0628\u0631\u0648\u062a\u0648\u0643\u0648\u0644 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a (SY-2139).\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:07:29.950Z",
   "createdAt": "2026-05-02T12:07:29.111Z",
   "updatedAt": "2026-05-02T12:54:05.652Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nasreddine Loukriz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJX7KVaCgFsSZv6wHU_P0WexPCA2npOSoAbEow_oBSjr18yJ64z=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:29.950Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

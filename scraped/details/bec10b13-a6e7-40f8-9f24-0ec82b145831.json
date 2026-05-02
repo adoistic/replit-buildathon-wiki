@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bec10b13-a6e7-40f8-9f24-0ec82b145831",
   "name": "SeeMeIQ",
   "description": "SeeMeIQ is the intelligence layer for healthcare decisions.\n\nWe replace fragmented directories and guesswork with structured data, real signals, and transparent matching\u2014so patients can find the right care and providers can connect with the right patients.\n\nNo more blind searching. Just better matches, faster.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T16:32:49.361Z",
   "updatedAt": "2026-04-03T23:51:55.022Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Meredythe Tecson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774053217448_1a87c83b7f14bde85a21bf08639a395a.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

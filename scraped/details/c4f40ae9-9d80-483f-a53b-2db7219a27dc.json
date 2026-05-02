@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c4f40ae9-9d80-483f-a53b-2db7219a27dc",
   "name": "Timeable",
   "description": "I designed an entire startup (product ecosystem) with Replit Agent 4! \u2014 Web app, mobile app, landing page, and pitch deck.\n\nProblem: As a freelancer, I want to maximize my hourly rate based on the invoice amount I already charged. I need to see where I stand based on hours worked and time on task. \n\nThe Solution: Minimally and quickly start a timer for a work session that I am doing and be able to track and gameify how well I can keep to my ideal rate! ",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:09:37.238Z",
   "updatedAt": "2026-04-10T16:53:21.526Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Elizabeth  Alli",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773178700058_fec6d5372bf00a6acfbbf2141d2a5886.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

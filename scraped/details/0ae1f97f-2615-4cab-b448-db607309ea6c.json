@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0ae1f97f-2615-4cab-b448-db607309ea6c",
   "name": "AlquilOn",
   "description": "AlquilOn is a digital solution to simplify the rental of properties in a safe, fast and transparent way.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:32:38.255Z",
   "createdAt": "2026-05-02T13:32:37.552Z",
   "updatedAt": "2026-05-02T13:44:06.317Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Jairo Hern\u00e1ndez G\u00f3mez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK2_df9elXyjMmQaJnnqMz4kIuJsTxoPcxiSkj2HMqRtr46Qxiq=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:32:38.255Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

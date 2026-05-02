@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "db7ff88c-8d05-497d-954b-5090e00094f9",
   "name": "Intern Ai",
   "description": "An Ai powered imersive environment for career development",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:57:37.379Z",
   "createdAt": "2026-05-02T14:57:36.653Z",
   "updatedAt": "2026-05-02T15:00:13.750Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58537278",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIBHwUdPrWJfKX5eGEc_orXxMqxbpKuU9pYDHCck0vrVkAu=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:57:37.379Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

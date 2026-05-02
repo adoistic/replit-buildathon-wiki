@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a7287cc4-fd33-4165-b685-719270d4d8bb",
   "name": "OncoAssist",
   "description": "Oncology Hospital Management System - Ehealth\n\nA comprehensive Oncology Hospital Management System designed to support multidisciplinary patient care across all stages of treatment.\n\nThe platform enables healthcare teams to document and manage patient progress collaboratively, including physicians, nurses, and specialists. It features a fully integrated surgical center module, allowing efficient scheduling, tracking, and management of surgical procedures.\n\nThe system includes advanced medication and medical supply prescription management, ensuring accuracy, safety, and traceability. A fully integrated Clinical Laboratory module connects directly with diagnostic equipment, enabling precise and automated lab results reporting.\n\nBuilt specifically for oncology workflows, the platform supports customizable oncology treatment protocols, improving adherence to clinical guidelines and enhancing patient outcomes.\n\nCore features also include:\n\nComprehensive patient registration and electronic health records (EHR)\nIntegrated pharmacy management for medication dispensing and inventory control\nReal-time data synchronization across departments\nAn AI-powered Clinical Assistant to support decision-making, provide insights, and answer clinical queries\n\nThis solution is designed to improve operational efficiency, ensure data accuracy, and enhance the quality of patient care in oncology-focused healthcare institutions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:22:49.244Z",
   "updatedAt": "2026-04-10T15:50:40.106Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ricardo Fernandes",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

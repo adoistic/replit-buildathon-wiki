@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "67f54c02-2d0e-4790-a33e-c4c10365b0f6",
   "name": "IACHA",
   "description": "Losing everyday items \u2014 like keys, phone, or wallet \u2014 goes beyond a simple lapse in memory.\nIt leads to wasted time, frustration, and a constant feeling of disorganization, especially for those with busy minds or moments of forgetfulness.\n\nA memory assistant powered by ambient intelligence that uses audio, contextual signals, and behavioral patterns to track and predict where your belongings are.\nIt learns from your routines, recognizes patterns, and anticipates answers \u2014 remembering for you, your way, at your pace, bringing ease when remembering isn\u2019t so simple.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:52:06.867Z",
   "updatedAt": "2026-04-10T17:11:02.095Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "D\u00e9bora Manso",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774360548588_91b821094ed2ab572ee48a7396bb9fcc.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "87933356-ad78-49af-8bd4-39af5a90beae",
   "name": "Qualidigit",
   "description": "Build a SaaS web application called QualiDigit in React + Node.js. It's a digital quality management platform for SMEs in Morocco. It includes these modules: Auto-Diagnostic (guided quality assessment with scoring), Internal Audit (planning, checklists, non-conformities, corrective actions), Document Management (upload/version control), KPI Dashboard (charts and indicators), and Action Plans (CAPA tracking). Use JWT authentication with roles: Admin, Quality Manager, Auditor, and Employee. Design it in French with a professional navy blue and emerald green color scheme. Start with the authentication system and the Auto-Diagnostic module first.\nTarget Users\nQuality managers and coordinators in Moroccan SMEs\nCompany directors wanting a quality overview\nExternal consultants supporting SME quality projects\n\ud83d\udee0\ufe0f Technical Stack (suggest to Replit agent)\nFrontend: React.js with Tailwind CSS\nBackend: Node.js with Express (or Python/FastAPI)\nDatabase: PostgreSQL or MongoDB\nAuth: JWT-based authentication with role management (Admin, Quality Manager, Employee, Auditor)\nLanguage: French (primary), Arabic support optional\nDeployment: Replit hosting\n\ud83c\udfa8 Design Direction\nColors: Deep navy blue + emerald green + white \u2014 professional, trust-inspiring\nStyle: Clean, modern dashboard aesthetic, inspired by enterprise SaaS tools\nLogo concept: A stylized \"Q\" with a checkmark or upward arrow symbolizing quality improvement\nTone: Professional yet approachable for non-expert SME managers\n\ud83d\ude80 MVP Features to Build First\nUser authentication (login/register + roles)\nAuto-Diagnostic module with scoring\nInternal Audit module (planning + checklists)\nDashboard with KPI widgets\nDocument library with upload/download\nCore Services / Modules\nModule\nDescription\nAuto-Diagnostic\nA guided questionnaire that evaluates the current quality maturity level of the company and generates an instant report with a score and improvement recommendations\nInternal Audit\nDigital management of audit planning, checklists.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:16:11.510Z",
   "createdAt": "2026-05-02T13:16:10.837Z",
   "updatedAt": "2026-05-02T13:52:07.357Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58531360",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocItyQD5bEdi3JLwR_SfMF5JllmJwxLc9gznFFh_c6iAAQ_meA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:16:11.510Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

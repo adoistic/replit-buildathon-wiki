@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bbb7bf15-7b2c-436e-9fd4-76dca34a20d5",
   "name": "WebinarOps Agent",
   "description": "Turn any webinar into a fully actionable pipeline report. Upload your attendee list, and WebinarOps Agent segments your audience, measures ARR influence, and drafts follow-up emails for every contact, before your next meeting starts.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T12:37:19.543Z",
   "updatedAt": "2026-03-27T03:03:12.347Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Appu Murugan",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

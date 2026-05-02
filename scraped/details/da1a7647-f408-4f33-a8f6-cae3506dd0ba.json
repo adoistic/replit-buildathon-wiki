@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "da1a7647-f408-4f33-a8f6-cae3506dd0ba",
   "name": "ExamMate AI",
   "description": "ExamMate AI is a smart study assistant designed to help students prepare for exams more effectively. It provides interactive quizzes, instant scoring, and AI-powered explanations to help users understand their mistakes. The platform tracks progress and helps students focus on weak areas, making studying faster and more efficient. Built for mobile users, ExamMate AI makes quality exam preparation accessible to everyone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T10:58:29.941Z",
   "updatedAt": "2026-03-30T11:35:45.120Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-49042000",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI_2gu7SUCYKK9sD_4_Qi0BvslNrRbtIsWJUoF9OWh9y30IaA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

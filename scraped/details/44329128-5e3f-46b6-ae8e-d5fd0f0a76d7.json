@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "44329128-5e3f-46b6-ae8e-d5fd0f0a76d7",
   "name": "IncidentGlobe",
   "description": "Builder of IncidentGlobe.com \u2014 a real-time 3D globe visualizing global conflicts, live air traffic, maritime movements, and satellite positions using open-source intelligence (OSINT) data. Combining CesiumJS, ACLED, OpenSky, and CelesTrak APIs to make global situational awareness accessible to everyone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T06:15:10.260Z",
   "updatedAt": "2026-03-27T05:43:38.726Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-56519199",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

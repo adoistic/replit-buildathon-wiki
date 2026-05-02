@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4f7bd21d-3d0d-4f23-9de7-f997a2e8e149",
   "name": "One Step Windows",
   "description": "The window industry is built on one thing: making sure you never see the real price. A salesperson shows up, sits in your living room for four hours, and turns a simple home upgrade into a high-pressure negotiation. That's not how buying should work. One Step Windows lets you do the whole thing from your couch. Design your windows in 3D, measure them with a quick phone video, and see your actual price in minutes.  No rep, no haggling, no crazy markups. Just honest pricing and windows done right.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 31,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:04:47.706Z",
   "updatedAt": "2026-04-17T16:38:16.749Z",
   "tags": [
@@ -47,6 +47,43 @@
     "displayName": "anthony moorman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLTd5SNvBlQARSrrB2S6shpneNJo43M7UeOm0Gqgt3_aRmy8Bo8=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "9caa3d17-0ae3-4410-a921-4350f383d741",
+      "projectId": "4f7bd21d-3d0d-4f23-9de7-f997a2e8e149",
+      "prizeId": "0ae23484-2be6-4b18-9664-c512bfdb7697",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:38:26.544Z",
+      "prize": {
+        "id": "0ae23484-2be6-4b18-9664-c512bfdb7697",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Most Sellable",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Most Sellable",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 10,
+        "createdAt": "2026-03-26T18:56:52.219Z"
+      }
+    }
+  ],
+  "favoriteCount": 31,
+  "bucksTotal": 2890,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,37 +303,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "9caa3d17-0ae3-4410-a921-4350f383d741",
-      "projectId": "4f7bd21d-3d0d-4f23-9de7-f997a2e8e149",
-      "prizeId": "0ae23484-2be6-4b18-9664-c512bfdb7697",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T16:38:26.544Z",
-      "prize": {
-        "id": "0ae23484-2be6-4b18-9664-c512bfdb7697",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Most Sellable",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Most Sellable",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 10,
-        "createdAt": "2026-03-26T18:56:52.219Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

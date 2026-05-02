@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "73c9d8b8-203f-41e1-b895-f038f66d4f8d",
   "name": "GodotBot",
   "description": "This project is a Godot development assistant bot that aims to simplify game creation. It can help with automating repetitive tasks, managing project structure, and improving workflow efficiency. Work in progress \ud83d\udea7",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T19:01:13.000Z",
   "createdAt": "2026-05-02T19:01:12.255Z",
   "updatedAt": "2026-05-02T19:06:23.012Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Hridoyahmed0863",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIlidw2HiGw432iaVp22XBP2wu27PZQwbCzw6EMLUr6a1jHxA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T19:01:13.000Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

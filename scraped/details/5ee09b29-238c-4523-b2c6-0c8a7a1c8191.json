@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5ee09b29-238c-4523-b2c6-0c8a7a1c8191",
   "name": "COSMIC Sync",
   "description": "COSMIC Sync is a fast, artist-first music licensing platform that lets independent creators monetize their tracks through instant sync deals. Artists can upload music, set their own terms, and get paid, while buyers can discover, license, and download high-quality tracks in seconds. Built by COSMIC Music & Tech, it brings speed, transparency, and control to modern music licensing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:42:01.501Z",
   "createdAt": "2026-05-02T15:42:00.822Z",
   "updatedAt": "2026-05-02T15:54:52.200Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Sarah Dajanti",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJSDAyI_9_Jf58KJE8_5BtG-iMpZ15RjE_5e3MIoZGygjVnFSAk=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:42:01.501Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

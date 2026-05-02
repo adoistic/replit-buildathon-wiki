@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "50f35f4a-496a-4f6b-ae1a-e5be3c16a951",
   "name": "republica",
   "description": "el flujo perfecto para pronosticar el mercado del futbol analiza diariamente ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:32:33.329Z",
   "createdAt": "2026-05-02T13:32:32.611Z",
   "updatedAt": "2026-05-02T19:09:43.241Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Noel medina",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJPEkrxA1ZWLfvJC5OmC4HpkKqHcgCmyCoptb_Qd9syDydM1tA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:32:33.329Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

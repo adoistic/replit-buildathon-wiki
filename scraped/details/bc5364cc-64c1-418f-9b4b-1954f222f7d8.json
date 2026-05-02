@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bc5364cc-64c1-418f-9b4b-1954f222f7d8",
   "name": "Speqify",
   "description": "Speqify turns the painful, time-consuming process of gathering software requirements into a guided 15-minute conversation and outputs a professional Software Requirements Specification (SRS) document instantly.\n\nSales engineers waste hours in unstructured client discovery. Non-technical founders spend thousands on developers before they can clearly describe what they want to build. Speqify fixes both.\n\nPowered by Claude Haiku for the intake session (real-time contradiction detection, gap probing, confidence scoring) and Claude Sonnet for synthesis (standards-compliant SRS generation), Speqify produces output professional enough to hand directly to a developer without the user needing to know what an SRS is.\n\nTarget users: pre-sales consultants, solutions engineers, SMEs, and non-technical founders.\n\nBuilt on Replit using React + Vite, Node.js + Express, Neon Postgres, Inngest, Stripe, and Cloudflare R2.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T11:58:31.058Z",
   "updatedAt": "2026-04-10T15:30:55.755Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "ifeanyi Orakwue",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLgVGgkyUoO30jyUWTNTD2X2nV9cNPUe9KhXFO79y1tqqeXd4QlOg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 2213,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

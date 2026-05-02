@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e76dbd87-854d-4418-ae21-d730100568e8",
   "name": "HiveMind",
   "description": "HiveMind - Live Collaborative Brainstorming Platform\n\nHiveMind is a real-time collaborative brainstorming platform where facilitators create structured sessions and participants join via codes to contribute ideas. \nThe application supports multiple brainstorming methodologies (Classic, SCAMPER, SWOT, Brainwriting 6-3-5, How Might We), timed phases (input \u2192 grouping \u2192 voting \u2192 summary), and AI-powered assistance for idea generation, clustering, and summarization.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:39:24.818Z",
   "createdAt": "2026-05-02T16:39:23.865Z",
   "updatedAt": "2026-05-02T16:54:01.034Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Linh Le",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKmVqetczDPurRcKxoecDGfB-UHGlSanCURMdMvv5NlXPFbHBWojg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:39:24.818Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

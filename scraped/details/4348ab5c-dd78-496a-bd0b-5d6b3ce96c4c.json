@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4348ab5c-dd78-496a-bd0b-5d6b3ce96c4c",
   "name": "PageForge",
   "description": "Create high-converting landing pages in seconds using AI.\n\nThis tool lets you enter a simple business idea or product description and instantly generates a complete, ready-to-use landing page. It includes a compelling headline, structured sections, persuasive copy, call-to-actions, and a clean visual layout.\n\nPerfect for founders, marketers, and creators who want to validate ideas fast without spending hours on design or copywriting.\n\nFeatures:\nAI-generated headlines, sections, and CTAs\nClean, conversion-focused layouts\nCustomizable tone and style\nOne-click export to HTML\nInstant deployment via Replit\nWhether you're launching a startup, testing a product, or building a portfolio page, this tool helps you go from idea to live page in minutes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:39:31.655Z",
   "updatedAt": "2026-03-27T04:35:06.488Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Velotronius",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

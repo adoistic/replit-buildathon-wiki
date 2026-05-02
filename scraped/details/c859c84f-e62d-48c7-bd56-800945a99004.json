@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c859c84f-e62d-48c7-bd56-800945a99004",
   "name": "OpenFaq",
   "description": "OpenFaq is a SaaS platform that enables businesses to quickly create and integrate smart FAQs into their websites.\n\nUsers can generate a complete FAQ using AI from a simple description or website URL, then customize the content and design through an intuitive dashboard. The FAQ can be embedded instantly using a lightweight JavaScript snippet or displayed as a floating widget.\n\nOpenFaq also includes analytics to track user interactions and an AI-powered smart mode that answers questions not already covered, turning the FAQ into a lightweight support assistant.\n\nThe goal is to make FAQs dynamic, interactive, and easy to deploy\u2014helping businesses improve user experience, reduce support workload, and enhance SEO.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:26:53.761Z",
   "createdAt": "2026-05-02T13:26:52.923Z",
   "updatedAt": "2026-05-02T16:02:46.075Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Parfaittoke",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJuqKYo8PuVnuQDtUDzaCCEZ40wJb2Oiz-WTRdh2F5FV1UaC3d8Ow=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:26:53.761Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

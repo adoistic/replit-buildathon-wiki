@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e3853d9f-dd0f-4261-92ba-e36af288a8c2",
   "name": "TerraScope - Geopolitical Intelligence",
   "description": "TerraScope is a multi-agent geopolitical intelligence platform that delivers full-spectrum country risk analysis and the effect of global events on the stockmarket.\n\nUsers enter any country or region and five specialist AI agents deploy simultaneously (Economic Analyst, Political Risk Analyst, Geopolitical Strategist, Social and Security Analyst, and a Market Signal Agent) each independently searching the live web and streaming findings into a real-time dashboard.\n\nThe Market Signal Agent is the platform's signature feature. It identifies the key power figures in any country , head of state, central bank governor, finance minister, searches their recent decisions and public statements, and correlates those events with live stock market data pulled directly from the country's primary exchange index. The result is a direct link between political actions and market consequences, surfaced automatically.\n\nA Chief Intelligence Officer agent then synthesises all five reports into a structured final briefing: an overall risk score, a five-dimension risk matrix with severity ratings, an investment outlook, a travel advisory, and three specific watch points for the next 90 days.\n\nValue proposition: Professional-grade geopolitical intelligence currently requires expensive subscriptions to services like Control Risks, Oxford Analytica, or Stratfor, often costing thousands of dollars per month and requiring days of analyst time. \n\nTerraScope makes that same quality of structured, sourced, current intelligence instantly accessible, at zero marginal cost per analysis, for any country on earth.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T08:51:05.396Z",
   "updatedAt": "2026-04-02T20:27:52.521Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Adrian Summers",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK81ToPjt_txtMoFqU0UyYJCYcXlrjlwmUaePhTcfTzZFId6w=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

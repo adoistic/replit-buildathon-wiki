@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "166a5afb-aa2a-4888-81a0-ba57032711d2",
   "name": "Buy Digital Shares of Cura\u00e7ao Real World Assets.",
   "description": "This application, developed for the 2026 Replit Agent 4 Buildathon, is a full-stack \"vibe-coded\" platform designed to accelerate Cura\u00e7ao\u2019s transition from fossil fuel dependency to a decentralized, prosumer-led energy economy.\n\nThe Vision\n\nThe platform transforms passive energy consumers into active prosumers\u2014individuals who both consume and produce renewable energy\u2014by providing the data, tools, and investment pathways needed to scale rooftop solar across the island. By aggregating individual solar and storage (BESS) capacity, the app lays the foundation for a Virtual Power Plant (VPP) that can stabilize the local grid and reduce exposure to volatile global oil markets.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:11:00.018Z",
   "updatedAt": "2026-04-10T16:36:19.472Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "SteveB Cano",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCEIq9P2JF-6o8u2p-IRSN0f0JXY-YHNTN-GhrEYw_0suuvg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

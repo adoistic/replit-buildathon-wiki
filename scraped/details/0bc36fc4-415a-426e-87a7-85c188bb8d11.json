@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0bc36fc4-415a-426e-87a7-85c188bb8d11",
   "name": "Cendre",
   "description": "Cendre - Write in fire. Keep the ashes -\n\nMost journaling apps ask you to archive, organize, remember. Cendre asks you to let go.\n\nAs you type, your words disappear \u2014 consumed by the act of writing itself. \nNo rereading. No self-editing. No judgment, not even your own.\nJust the raw flow of thought, finally free to surface.\n\nBut nothing is truly lost. While the text burns, an AI silently distills its essence \u2014 themes, emotions, recurring patterns \u2014 into a growing semantic memory called the Cendre. \n\nYou never read back what you wrote. You ask questions instead: \n - What has been weighing on me these past weeks? \n - What do I keep coming back to? \n - What does my mind do when no one is watching?\n\nCendre is built for minds that don't stop \u2014 entrepreneurs, deep thinkers, the neurodivergent, anyone who has ever felt their most important thoughts slipping away unheard.\n\nIt requires no ritual, no discipline, no perfect prose. \nOnly the willingness to write without a net.\n\nYour words vanish. What remains is you.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:19:41.928Z",
   "updatedAt": "2026-03-28T17:33:04.413Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Olivier B",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

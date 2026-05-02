@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4ffb24dd-1f17-47bb-a8e2-58dd129376c3",
   "name": "Tattua",
   "description": "Tattua is a Brazilian SaaS that gives tattoo artists a 24/7 AI receptionist. The bot chats with clients in Portuguese through a single public link, showing the studio's portfolio, quoting prices from custom rules, offering real availability slots from the artist's calendar and collecting a 50% PIX deposit. Multi-artist studios get per-artist booking pages, real-time analytics, automated email + SMS reminders, customer history, lead capture and a built-in support channel with the Tattua team. One link replaces the DM chaos.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:45:48.278Z",
   "createdAt": "2026-05-02T15:45:47.409Z",
   "updatedAt": "2026-05-02T18:10:59.011Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Nina Silva",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:45:48.278Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

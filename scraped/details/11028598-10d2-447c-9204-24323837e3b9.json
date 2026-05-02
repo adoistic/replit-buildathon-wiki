@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "11028598-10d2-447c-9204-24323837e3b9",
   "name": "WholeAgain",
   "description": "Each of us are born perfect and the spirit is strong and mind an empty vessel with no preconceived notion. Our vision and motivation can drive us to achieve what ever we want. And while will power and motivation can help you achieve wonders, there is one determining factor I have learned as I felt the limitations of my physical body especially with age. So let us take this gift of the body which embodies our spirit and preserve its  strength and energy , making it a little stronger each day, so it can serve us longer as we work on our life goals and mission ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:41:59.271Z",
   "createdAt": "2026-05-02T12:41:58.264Z",
   "updatedAt": "2026-05-02T13:52:21.324Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tripathyanupamam",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ57Z5jp0t8we78YRdZxu8ONJBEPMuh0L5D3kDHGQtgyKq-eg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:41:59.271Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

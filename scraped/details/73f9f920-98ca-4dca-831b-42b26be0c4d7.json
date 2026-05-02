@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "73f9f920-98ca-4dca-831b-42b26be0c4d7",
   "name": "Showing Up",
   "description": "Showing Up is a simple app designed to help people intentionally track the small ways they care for themselves each day. When life gets busy, it\u2019s easy to neglect self-care or deprioritize meaningful actions\u2014especially for parents, partners, or anyone focused on others\u2019 needs. The app provides a lightweight, flexible way to log small actions and build consistency over time, helping users feel more present, balanced, and in control.  It\u2019s not about doing everything\u2014it\u2019s about doing the small things that matter.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:45:17.716Z",
   "updatedAt": "2026-04-02T21:53:13.134Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Kristy Hicks",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -249,7 +256,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

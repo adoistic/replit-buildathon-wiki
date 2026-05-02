@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "666b3135-02c3-4f8b-b21a-e17818371c9a",
   "name": "Dearly",
   "description": "In a world of texts and DMs, we forgot how to send something that feels personal.\nWe built a way to bring back letters - digitally.",
@@ -14,8 +15,7 @@
   "legacyTags": null,
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 24,
-  "communityTagSyncedAt": null,
+  "peakFavorites": 25,
   "createdAt": "2026-03-25T04:24:30.029Z",
   "updatedAt": "2026-04-14T04:00:16.586Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Deekshita Kaki",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKlULsyRkvBhb2MZsFK19Fhxh2WYhNBPt8snJCDsFf_ecph4zit=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 24,
+  "bucksTotal": 9150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

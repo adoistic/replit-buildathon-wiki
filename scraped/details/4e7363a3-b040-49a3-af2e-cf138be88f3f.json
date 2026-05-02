@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4e7363a3-b040-49a3-af2e-cf138be88f3f",
   "name": "Woodshop",
   "description": "A woodworking software to reverse engineering furniture",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:18:00.720Z",
   "createdAt": "2026-05-02T12:18:00.025Z",
   "updatedAt": "2026-05-02T15:15:17.825Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nikhil Khambhampati",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKN6GyXl9QRuL4WEjRgFkt9W_TnSU5LNV3yUpbgcyoxpyXDtoU=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:00.720Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

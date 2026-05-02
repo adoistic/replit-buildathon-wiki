@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "389fc255-28df-4cc2-a819-e49d7faa5e52",
   "name": "MacroKMV-XX: Next-Generation Financial Risk Intelligence Platform",
   "description": "MacroKMV-XX is an advanced financial platform that redefines how option pricing and credit risk are modeled by integrating real-time macroeconomic conditions into traditional frameworks. Classical models developed by Fischer Black, Myron Scholes, and Robert C. Merton assume stable markets and constant parameters, making them inadequate during periods of economic stress.\n\nMacroKMV-XX overcomes this limitation through the MacroKMV-X Model, which incorporates key macroeconomic variables\u2014such as GDP growth, inflation, credit spreads, and exchange rate pressures\u2014directly into asset pricing and risk evaluation. It also introduces dynamic volatility adjustment and fat-tailed risk modeling, enabling more realistic representation of extreme market events.\n\nThe platform combines multiple analytical capabilities, including real-time pricing comparisons, enhanced Greeks with macro-sensitivity measures, structural credit risk estimation, crisis validation using historical data, and forward-looking stress testing. Its integrated AI layer translates complex quantitative outputs into clear, actionable insights for decision-makers.\n\nPowered by live data from global institutions like the International Monetary Fund, World Bank, and Bank for International Settlements, MacroKMV-XX ensures all analyses reflect current economic realities.\n\nOverall, it represents a transformative shift toward macro-aware, intelligent financial modeling\u2014enabling more accurate pricing, stronger risk management, and improved global financial stability.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:15:57.992Z",
   "updatedAt": "2026-04-02T23:16:16.167Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jamilu Adamu",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 725,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

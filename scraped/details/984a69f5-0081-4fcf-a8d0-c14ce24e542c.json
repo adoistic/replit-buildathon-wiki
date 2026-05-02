@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "984a69f5-0081-4fcf-a8d0-c14ce24e542c",
   "name": "I\u2019m building my son a project here for all his homework and resume building",
   "description": "He\u2019s yet unborn but I\u2019m very excited ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T17:01:06.967Z",
   "updatedAt": "2026-04-06T17:02:26.569Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Dollar Mendez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL8oOvtPh7bJ2NLU7icYYhxc4KpcCjRsUA9XZ8KSc6k71Qfnw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3d2e1437-f789-4edf-a45f-9b37197446c5",
   "name": "Gurucool - Zero Hallucination Ed-tech",
   "description": "NAMED AFTER THE ANCIENT INDIAN CONCEPT OF THE RESIDENTIAL SCHOOL, GURUCOOL APPLIES RAVENTEK'S DEEP-TECH SAFETY LAYER TO FOSTER HOLISTIC, MATERNAL-LIKE EDUCATION. WE REPLACE CALCULATION ANXIETY WITH STRICT, SAFE COGNITIVE SCAFFOLDING.\n\nFeatures:\n\n1.SYLLABUS-LOCKED TUTORS\nOUR SYSTEM IS RESTRICTED SOLELY TO VERIFIED COLLECTIVE MEMORY UNITS (CMUS). WE NATIVELY SUPPORT CAMBRIDGE A-LEVELS, IB CURRICULUMS, AND ADVANCED UNIVERSITY PHYSICS.\n\n2. THE SOCRATIC METHOD\nTHE AI REFUSES TO SIMPLY HAND OUT ANSWERS. IT APPLIES DYNAMIC \"PEDAGOGICAL FRICTION,\" GUIDING THE STUDENT TO LOGICALLY ARRIVE AT THE SOLUTION THEMSELVES SAFELY.\n\n3. HOLISTIC INTEGRATION\nINTEGRATING NARAYANA GURU'S VISION ON CONSCIOUSNESS AND LIFE, THE PLATFORM DYNAMICALLY MAPS TO THE STUDENT'S UNIQUE LEARNING PATHWAYS, TREATING EDUCATION AS THE BLOSSOMING OF A WHOLESOME INDIVIDUAL.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:03:11.587Z",
   "updatedAt": "2026-03-27T10:33:36.559Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Hari R",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKAfdyV5Y09v1Q8D42J4kFPaDmY5N3qA1-BclKhzVTafjZbjw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 675,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

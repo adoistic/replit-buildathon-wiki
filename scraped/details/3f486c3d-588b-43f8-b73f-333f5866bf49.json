@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3f486c3d-588b-43f8-b73f-333f5866bf49",
   "name": "Pawrent",
   "description": "Pet vaccination tracker",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T17:30:28.412Z",
   "updatedAt": "2026-04-15T21:42:44.269Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Stephen Mogaka",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

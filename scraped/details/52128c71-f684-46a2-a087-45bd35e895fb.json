@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "52128c71-f684-46a2-a087-45bd35e895fb",
   "name": "blunno.app",
   "description": "Blunno is an offline\u2011first PWA that combines three essential tools:\nSOS: instant relief for panic attacks (breathing, grounding, tapping)\nPlanner: a shame\u2011free daily planner for ADHD brains (drag & drop tasks, visual chunking, \u201cFresh Start\u201d)\nPlay: simple games (Snake, Balloon Pop) to reset your mind",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:26:28.633Z",
   "updatedAt": "2026-03-24T20:29:12.132Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Natalia",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

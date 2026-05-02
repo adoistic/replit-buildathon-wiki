@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2ce58f36-0226-40bb-bb1c-f7b3223819e2",
   "name": "ImpactConnect",
   "description": "Plateforme de volontariat Tech \u00d7 Impact \u2014 Opportunit\u00e9s mondiales\n\" Mettez vos comp\u00e9tences au service du monde \"\nImpactConnect relie les professionnels de la tech aux ONG internationales. Des opportunit\u00e9s dans 27+ pays, actualis\u00e9es chaque jour.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:03:26.669Z",
   "createdAt": "2026-05-02T12:03:25.833Z",
   "updatedAt": "2026-05-02T18:04:25.587Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ahmed_bq01",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKkYDDVgxsg60Uob-wttEKvl9nAXj-MJonCo9v7YoDFaJ1hVg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:03:26.669Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

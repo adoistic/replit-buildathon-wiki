@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "61ef99c4-68f7-4700-8678-c7a51558add6",
   "name": "FairPlay-Sports Anti - Malpractice App",
   "description": "FairPlay is a web application designed to improve transparency in local sports tournaments.\n\nIt allows users to:\n- Record match results\n- Track match history\n- Report malpractice or suspicious activities\n\nThe app also includes basic AI-based validation to detect unusual scores and flag suspicious complaints.\n\nThis project is inspired by real challenges faced in local sports like Kabaddi, where fair play and accountability are often difficult to maintain.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:36:37.177Z",
   "createdAt": "2026-05-02T16:36:36.497Z",
   "updatedAt": "2026-05-02T16:53:30.937Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Dakshata",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKoRmtln5n0AydPesCAgYyVR17bUpAMtqsUodIwf5ADspXpOA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:36:37.177Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

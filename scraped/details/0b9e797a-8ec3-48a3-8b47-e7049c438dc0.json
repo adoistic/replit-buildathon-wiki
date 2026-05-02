@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0b9e797a-8ec3-48a3-8b47-e7049c438dc0",
   "name": "Network Tracker",
   "description": "The Repurposer (also Network Tracker and an All-in-One Social Media Repurposing System) is a tool that takes provided content and repurposes it for use for different social media outlets.\n\nHow it works involves a multi-step process where you provide a link to published content, the tool learns how the best practices for social media posts on specific platforms, gives the user the content (which is editable), and optimizes it in a user's preferred style.\n\nCurrently, it's an outline that points out how many people use social media.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:39:05.638Z",
   "updatedAt": "2026-03-26T04:13:30.775Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Tanya Marie Porras",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

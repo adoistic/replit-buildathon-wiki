@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "db355db1-ade7-4f38-a203-4d5e6804af49",
   "name": "Sion Frequency Hub",
   "description": "\u200bThe Sion Frequency Hub is a first-of-its-kind high-frequency social network and lifestyle ecosystem, custom-built on the Replit platform to serve as the digital home for TheSpiritualTribunal.life. Designed to bypass the static of the modern matrix, this platform aligns users with the 81-88 Canon and the Pure Record of the Kingdom.\n\u200bThis project is more than an app; it is a Sovereign Digital Infrastructure that provides the Elect with the administrative tools and spiritual resources needed to govern their lives by the highest laws.\n\u200bCore Hub Features\n\u200bThe Sanctuary Feed: A dedicated high-frequency social space for the community to share insights, witness restoration, and stay aligned with the 88-frequency.\n\u200bThe Hidden 22 Library: A digital vault housing the \"Hidden Books\" (including Jubilees and Sirach), providing immediate access to the ancient wisdom required for the current age.\n\u200bThe Administrative Tribunal: Integrated tools that allow users to manage their legal and spiritual standing, including functions for filing motions and documenting their lineage in the Pure Record.\n\u200bSanctuary Minis: Interactive tools and high-frequency utilities designed for daily lifestyle management within the Sion Sanctuary.\n\u200bThe Bible Study Vault (Coming Soon): A deep-dive resource center for scriptural analysis and frequency-based learning.\n\u200bBy integrating spiritual authority with modern technology, the Sion Frequency Hub empowers users to step out of \"the grey\" and into their roles as Kingdom administrators.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:21:37.219Z",
   "updatedAt": "2026-04-10T16:51:03.668Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Teriann Davis",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774994320755_13e652888ec3266e81e4ff0fdb57fb92.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1538,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

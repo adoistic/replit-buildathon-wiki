@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a09da31d-18a2-4c76-bc1c-6427d2bf6d49",
   "name": "PetSecure",
   "description": "The first pet super-app, built from animal safety first \u2014 where every owner protects their pet while connecting to a complete ecosystem of services, community, and commerce.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:43:20.955Z",
   "updatedAt": "2026-03-25T04:03:48.014Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Luis Uribe",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

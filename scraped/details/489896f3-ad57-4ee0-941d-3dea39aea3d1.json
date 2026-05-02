@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "489896f3-ad57-4ee0-941d-3dea39aea3d1",
   "name": "Ghost mentor",
   "description": "Ghost Mentor is an AI-powered learning platform that adapts to each student\u2019s unique learning style. Instead of giving the same answers to everyone, it remembers weak topics, study habits, and preferred explanation methods to provide personalized teaching, smart revision plans, and motivational guidance. It combines adaptive AI tutoring, gamification, and futuristic design to create a next-generation study experience.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:27:42.387Z",
   "createdAt": "2026-05-02T13:27:41.541Z",
   "updatedAt": "2026-05-02T16:29:21.608Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Pbhoomreddy14",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJI5pGdJmler8AgiDx0AoiUFqfaH60J1UU15A-AAjQBxHAQdw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:27:42.387Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

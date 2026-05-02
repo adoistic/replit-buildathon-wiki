@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ffb30f22-4200-4339-80c5-0b8ab846b8c4",
   "name": "X L.E.R.T.ai",
   "description": "L.E.R.T. \u2014 Leveraged Empowerment & Reward Technology \u2014 a platform being built by EARTHX Corporation Ltd. to address one of the defining challenges of our time: AI-driven economic displacement. \nWhere most every platform profits from monetizing your attention and gives you nothing back, XLERT flips the model. Members collect rewards for daily engagement, build a referral Network that generates passive income across 8 XP2P levels, and access AI-powered tools designed to help them stay ahead of a rapidly shifting economic landscape. \nTiered membership (CORE / RISE / CROWN / SOVEREIGN) unlocks deeper Network earning potential, gamification features, real-time financial alerts, and the growing EARTHX EcoSystem \u2014 including UBII.ai, the Universal Basic Incentivized Income Platform coming to the EcoSystem tab. \"What IF...\" you were on the right side of the AI revolution. That's the question XLERT answers - and provides its Members $$$ for engaging.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:28:27.933Z",
   "updatedAt": "2026-03-30T16:14:17.882Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "A.Christopher Saint Michael",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

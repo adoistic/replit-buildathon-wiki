@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "aaf17ab4-3b2f-4648-8c9d-a52f20dcef52",
   "name": "NovaStep",
   "description": "NovaStep is a private, gamified Progressive Web App (PWA) and clinical tracking tool designed exclusively for parents of autistic children who use Husky dogs as therapy companions.\n\u200bPublic social media often exposes these families to isolation and judgment. Our app solves this by providing a safe, prompt-driven community feed. More importantly, it turns daily play and therapeutic routines into trackable clinical data.\nKey Features:\n\u200bNeuro-inclusive UI/UX (calming colors, frictionless interactions).\n\u200bDaily Reflection: A 5-star rating system that encourages journaling and auto-generates community posts.\n\u200bGamification: Badges and points to reward consistency and peer support.\n\u200bThe Dual-Tab Profile: A timeline for parents, and a \"Clinical Report\" view that summarizes activity and mood data for therapists.\n\u200bBuilt entirely using Replit Agent for the 10-Year Buildathon.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:27:18.233Z",
   "createdAt": "2026-05-02T14:27:17.362Z",
   "updatedAt": "2026-05-02T15:59:02.867Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mehdimerroun56",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKnZ3kmYPg3pJVTC5SgZwV5NEZD6zYhPC-T3CgvwiP7YRNbaJz-=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:27:18.233Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

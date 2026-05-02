@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6baf009a-86a0-4912-8467-031814c280ff",
   "name": "Mera Sitaara \u2014 Every Child is a Star",
   "description": "Parents of children with developmental needs spend hours researching activities, adapting therapist advice, and trying to stay consistent \u2014 with little support and no personalisation. Mera Sitaara changes that.\n\nIt is an AI-powered daily activity companion that generates a personalised 1-hour therapy plan every day \u2014 tailored to your child's age, conditions, and the materials you already have at home. No special equipment. No expensive sessions. Just a thoughtful, doable plan, ready each morning.\n\nBuilt for the 70+ million families in India raising children with autism, ADHD, Down syndrome, cerebral palsy, and speech delays \u2014 and designed to work for any family, anywhere in the world.\n\nEvery day, across 6 therapy domains \u2014 Speech & Language, Motor Skills, Cognitive, Sensory, Creative Expression, and Daily Living \u2014 Mera Sitaara helps parents show up for their child in small, meaningful ways. Because every child is a star. They just need the right light.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:52:30.106Z",
   "updatedAt": "2026-04-10T16:26:57.645Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rajat Gupta",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJgXkv-nxjUsmktTyLiP91SmcET36JIbkaIEJldWY0WawpJE65p=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 5150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

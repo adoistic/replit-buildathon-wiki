@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0f45a7c7-349b-4d2e-b985-bc8937f36f86",
   "name": "Neighbor Up",
   "description": "Neighbor Up is a community mutual aid platform where neighborhoods, faith communities, and local groups watch out for each other.\nAnyone can sign up in seconds \u2014 no password, no friction. Post a need or offer to give. A neighbor shows up.\nPeople post real needs \u2014 a ride, groceries, someone to sit with, help up a flight of stairs. Helpers browse their community feed and claim what they can offer. Local businesses can list themselves to support food and meal needs in their zip code.\nBuilt in 24 hours from Ho Chi Minh City, Vietnam. By a developer with a walker who has relied on the kindness of strangers to get through her days. This app isn't a concept. It's my life.\nThe problem is simple. People want to help. They just don't know who needs them.\nNeighbor Up fixes that.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:48:06.892Z",
   "createdAt": "2026-05-02T12:48:06.053Z",
   "updatedAt": "2026-05-02T13:20:12.762Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58448395",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:48:06.892Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

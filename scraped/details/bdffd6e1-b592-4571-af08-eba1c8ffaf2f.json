@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bdffd6e1-b592-4571-af08-eba1c8ffaf2f",
   "name": "Disastermanage",
   "description": "DisasterOps Command Center is a real-time disaster management dashboard designed to help emergency teams monitor, coordinate, and respond to crises efficiently. Built for emergency management coordinators, it provides a centralized view of ongoing incidents, resource allocation, and responder deployment.\nThe platform tracks active, contained, and resolved incidents, highlighting critical situations that require immediate attention. It supports multiple disaster types such as floods, earthquakes, hurricanes, wildfires, and industrial accidents, allowing teams to prioritize response based on severity.\nWith live updates and activity logs, DisasterOps ensures seamless communication among responders and decision-makers. The system also monitors available vs deployed responders and resources, helping optimize emergency response efforts and reduce delays.\nOverall, DisasterOps Command Center acts as a smart control hub for disaster response, enabling faster decisions, better coordination, and improved outcomes during high-pressure emergency situations.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:49:00.125Z",
   "createdAt": "2026-05-02T12:48:59.354Z",
   "updatedAt": "2026-05-02T16:46:26.078Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Abhishekmsm51w",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJFIzkDXWaxagbH8-rgpIatNc1qUhorSskCog6kzu9fdjhYdbI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:49:00.125Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

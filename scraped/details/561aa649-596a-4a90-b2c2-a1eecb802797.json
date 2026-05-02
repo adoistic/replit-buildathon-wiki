@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "561aa649-596a-4a90-b2c2-a1eecb802797",
   "name": "Drifter-Travel Like a Local",
   "description": "Drifter is a social web app that lets travelers connect directly with locals at their destination. Instead of relying on stale tourist reviews, travelers can browse people by location and chat in real time to get honest recommendations, insider tips, and hidden gems that never make it into guidebooks. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T00:46:13.968Z",
   "updatedAt": "2026-04-09T23:23:00.351Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michael Curry",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIG4r1Xg_rpwJBdtQ51g_hJvvScbHpVL885jcp7YN0EKS3cnGgxCg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 5340,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

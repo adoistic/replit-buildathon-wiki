@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "212d1247-2503-46da-a251-ec47e014c916",
   "name": "Flow Context | AI multi-agent platform for marketing",
   "description": "Flow Context \u2014 The marketing AI platform where your brand context is never lost\n\nFlow Context is the first marketing AI platform where your brand, audience, and product context lives inside a visual canvas connected to 40+ specialized AI agents. Instead of jumping between ChatGPT, Claude, Midjourney, and dozens of other tools \u2014 pasting the same brief over and over \u2014 you build the context once, connect the nodes on the canvas, and every agent answers already knowing your strategy. From market research to a published Meta Ads campaign, all in one flow.\n\nThe story behind it (why Flow Context exists)\n\nI'm an entrepreneur and the owner of a marketing agency. For years, I lived the same exhausting routine: open ChatGPT to write a copy, jump to Claude for a strategic analysis, switch to Midjourney to generate an image, go back to ChatGPT for an email, open another tool to build the landing page, another one to edit a video, and yet another one to launch the campaign\u2026\n\nAnd in every new window, in every new tool, I had to paste the same brief from scratch: \"my brand is X, serves audience Y, sells product Z, with this tone of voice, this color palette, this positioning\u2026\". Hundreds of times. Every single day. For every client of the agency.\n\nThe result was inevitable: context got lost, outputs felt generic, and the team burned hours redoing deliverables that had no identity. I was paying for 8 AI subscriptions and still shipping inconsistent work.\n\nThat's how Flow Context was born \u2014 the platform I wished I had to run my agency without losing my mind. Today, the context of your operation stops being a throwaway copy-paste and becomes a living, connectable, versioned asset inside a visual canvas.\n\nWhat Flow Context actually is\n\nA canvas where you place \"context nodes\" (Brand, Audience, Product, Market, Visual Identity) and connect them to \"AI agent nodes\" specialized in different tasks. Context literally flows through the connections. Each agent automatically receives what it ne",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:40:16.373Z",
   "createdAt": "2026-05-02T12:40:15.534Z",
   "updatedAt": "2026-05-02T15:16:04.936Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Flow Context",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKf8MCMQ5Q8F4IgoiyWOsslrXiFzC5Yhnov4ZAul9W3sCF-Qg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:40:16.373Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

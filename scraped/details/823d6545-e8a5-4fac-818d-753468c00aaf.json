@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "823d6545-e8a5-4fac-818d-753468c00aaf",
   "name": "VectraFlow",
   "description": "VectraFlow is an AI-powered vibe coding platform designed to transform how users build websites, mini applications, and interactive digital experiences. It enables users to turn ideas into functional applications using natural language, eliminating the need for deep programming knowledge while still maintaining flexibility and control over the generated code. By combining conversational AI with a structured development environment, VectraFlow bridges the gap between concept and execution, making software creation faster, more intuitive, and accessible to a wider audience.\n\nAt its core, VectraFlow provides an integrated workspace built around three main components: a chat-based AI interface, a code editor, and a live preview system. These components work together to create a seamless development workflow. Users begin by entering a prompt describing the type of application they want to build, such as a landing page, dashboard, or small game. The AI processes this input, optionally asks clarification questions to better understand the user\u2019s intent, and then generates clean, structured code. This ensures that the output is not only functional but also aligned with the user\u2019s expectations.\n\nA key differentiator of VectraFlow is its iterative development approach. Instead of regenerating entire applications for every new request, the AI intelligently edits and updates the existing codebase. Users can continue interacting with the AI to refine their projects, request design changes, add features, or fix bugs. The system focuses on modifying only the necessary parts of the code while preserving the overall structure and logic. This creates a more natural and efficient experience, similar to collaborating with a real developer, and allows for better control and consistency during the development process.\n\nVectraFlow emphasizes clean and maintainable code generation. The AI produces structured outputs by separating code into different parts such as HTML, CSS, and JavaScript.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:01:27.228Z",
   "updatedAt": "2026-03-27T18:28:22.116Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Digital.workeer",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1951,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

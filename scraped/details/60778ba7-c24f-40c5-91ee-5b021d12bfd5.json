@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "60778ba7-c24f-40c5-91ee-5b021d12bfd5",
   "name": "ViralForge AI",
   "description": "ViralForge AI is a next-generation YouTube content production studio built exclusively for serious creators who refuse to waste time on repetitive pre-production work. In a world where consistency is the difference between a growing channel and a stagnant one, ViralForge eliminates the single biggest bottleneck in a creator's workflow: the hours spent before the camera even turns on.\n\nThe average YouTube creator spends between 4 to 8 hours preparing a single video. That time goes into researching the topic, writing the script, planning the visual scenes, crafting SEO-optimized titles and descriptions, designing thumbnail concepts, adapting the content for YouTube Shorts, and writing social media posts to promote the video across platforms. ViralForge AI compresses all of that into under 60 seconds.\n\nHere is exactly how it works. The creator opens the app, types their topic into a single clean input field, selects their preferred content type, language, and tone, then hits Generate. The system calls Claude AI with live web search enabled, meaning it does not rely on outdated training data \u2014 it actively searches the web in real time to find what is currently trending around that topic, what angles are performing well, what questions audiences are asking, and what competitors are missing. The result is a content package that feels timely, relevant, and built to perform.\n\nThe generated package is organized into six dedicated modules, each designed to serve a specific stage of the production process.\n\nThe Script module delivers a full video script structured with a proven three-part framework: a high-retention hook in the first 30 seconds designed to stop the viewer from clicking away, a well-paced body that builds value and maintains watch time, and a strong call to action at the end that drives subscribers and engagement. The script is written to match the creator's selected tone \u2014 whether that is educational, entertaining, cinematic, or conversational \u2014 and can be gen",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:29:18.680Z",
   "createdAt": "2026-05-02T16:29:18.013Z",
   "updatedAt": "2026-05-02T17:54:39.680Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58487224",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:29:18.680Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

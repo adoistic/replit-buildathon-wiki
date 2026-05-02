@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7a1a2375-e605-47bf-846c-6f106e840812",
   "name": "Microgreens-Farm-Hub",
   "description": "Microgreens Farm Hub \u2014 solo-built on Replit by a Microgreens grower who needed it himself. A real shipped product, not a demo. Live on the App Store\n\nWHAT IT DOES\nOne pocket app to run a microgreens setup end-to-end: planning, growing, learning, selling, sharing. From a kitchen-counter beginner with three trays to a commercial farm juggling hundreds a week. Runs offline; sync is opt-in.\n\nWHY IT'S DIFFERENT\n\u2022\tOffline-first: every action saves the instant you tap, signal or no signal\n\u2022\t100+ varieties with full nutrition data, 80+ kitchen-tested recipes, an instant Nutrient Explorer (\"which variety is richest in iron?\")\n\u2022\tNative iOS depth: Live Activity and Dynamic Island show your closest-to-harvest tray live on the Lock Screen; Lock Screen widgets and customisable morning countdowns\n\u2022\tIndia-localised commerce: GST invoicing, Razorpay payments with bank reference capture, customer CRM, shareable storefront link, WhatsApp re-order broadcasts\n\u2022\tAI-powered (Gemini) social caption suggestions for share posts\n\u2022\tAccessibility-first: VoiceOver, TalkBack, Reduce Motion respected; larger touch targets across every screen\n\nTHE STACK (all bench-tested on Replit)\n\u2022\tExpo React Native \u2014 iOS, iPad, Android\n\u2022\tNode + Express + Drizzle + Postgres (cloud sync, AI proxy)\n\u2022\tSwift native modules \u2014 Live Activity, Dynamic Island, Lock Screen widgets\n\u2022\tGemini for in-app AI\n\u2022\tEAS for native builds; planning, code review, and deployment all on Replit\n\nTHE BUILDER\nSuresh Babu Raghuraman \u2014 solo developer who grows microgreens, then writes the software he wishes existed. Discipline over hype: privacy manifests, accessibility, and offline-first are defaults, not afterthoughts.\n\nBuilt daily, by a grower, for growers. Glad to be part of the 10-year buildathon.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:48:32.430Z",
   "createdAt": "2026-05-02T13:48:31.762Z",
   "updatedAt": "2026-05-02T19:25:13.839Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-55201753",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJASDq6UKEIJpvzjnjScK3zcQSTLOCdW9vgFWplm5VDBopwBumxAQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:48:32.430Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

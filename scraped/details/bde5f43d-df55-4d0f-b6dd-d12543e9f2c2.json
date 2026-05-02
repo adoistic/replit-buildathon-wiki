@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bde5f43d-df55-4d0f-b6dd-d12543e9f2c2",
   "name": "Quantum Finance",
   "description": "Web3 investment platform with Open World RPG experience",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:03:50.466Z",
   "createdAt": "2026-05-02T12:03:49.630Z",
   "updatedAt": "2026-05-02T13:46:51.467Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Andikurniawan828",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKmYH4rlQPuXMtR-sJT_fko71UrmQIeJDIJe1tXHb4CYSZCgeFM=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:03:50.466Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

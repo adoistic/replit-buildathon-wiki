@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8f118c12-bb61-42f2-85cc-765f5906d48b",
   "name": "OpenLab SandBox",
   "description": "Create, visualize, learn, and share insightful 3D digital assets/experiences of lab/industrial processes, run simulations and earn from economy",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T00:44:43.504Z",
   "updatedAt": "2026-04-17T03:10:57.478Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-6826854",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "15591077",
@@ -221,6 +227,5 @@
       "profileImageUrl": null,
       "inviteId": "7d434fa8-8185-4dc7-803a-ed7a6e41d13e"
     }
-  ],
-  "awards": []
+  ]
 }

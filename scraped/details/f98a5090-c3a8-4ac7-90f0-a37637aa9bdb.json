@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f98a5090-c3a8-4ac7-90f0-a37637aa9bdb",
   "name": "Stake Your Challenge",
   "description": "Stake Your Challenge is a peer-to-peer accountability platform where individuals commit to personal goals by putting real value on the line. Users create or join challenges across fitness, learning, productivity, or gaming, stake money or rewards, and compete to complete clearly defined objectives within a set timeframe. Those who succeed earn the shared pot those who don\u2019t lose their stake.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:59:14.029Z",
   "updatedAt": "2026-03-27T22:08:37.593Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Samuel Antwi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKbCRl4UxbmMUE8-sY9MkocySqxNTWto01pQ-hxvd_TAYk8pVU=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -213,7 +220,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

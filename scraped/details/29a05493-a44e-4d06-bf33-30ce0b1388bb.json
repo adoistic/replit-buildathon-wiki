@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "29a05493-a44e-4d06-bf33-30ce0b1388bb",
   "name": "The Butterfly Effect",
   "description": "The Butterfly Effect is a next-generation strategic simulation tool that moves beyond \"AI Chat\" and into Systemic Reasoning. Built with Replit Agent 4, it helps founders and leaders visualize the second and third order consequences of high-stakes decisions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T14:30:05.802Z",
   "updatedAt": "2026-04-04T10:09:44.748Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Dheeraj Kumar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIiDtvm7d2kUCrej47mOi4XxWpDdMBsNyPm0imEVyBKCvDcxQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

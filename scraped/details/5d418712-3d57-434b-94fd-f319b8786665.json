@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5d418712-3d57-434b-94fd-f319b8786665",
   "name": "DiasporaObituary",
   "description": "The African Diaspora Obituary Platform is a headless, white-label SaaS system that enables newspapers and media organizations across Africa and the diaspora to offer a full-service obituary, funeral announcement, memorial broadcasting, and remembrance product under their own brand.\n\nThe platform will launch with the Liberian market as its initial focus \u2014 a well-defined, underserved community with an established diaspora press and a specific incumbent product that is manually maintained and functionally limited. \n\nThe architecture is designed from the start to scale to the broader African diaspora, estimated at 140-170 million people across the\nUnited States, United Kingdom, Europe, and the Caribbean.\n\nMARKET OPPORTUNITY: Every major African national community faces the same core problem: a diaspora spread across multiple continents, funeral announcements shared via WhatsApp, groups and Facebook, no searchable permanent record, and families missing services. The platform addresses this across all communities simultaneously.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:48.493Z",
   "createdAt": "2026-05-02T12:14:47.811Z",
   "updatedAt": "2026-05-02T18:24:21.274Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "George Fahnbulleh",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:48.493Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

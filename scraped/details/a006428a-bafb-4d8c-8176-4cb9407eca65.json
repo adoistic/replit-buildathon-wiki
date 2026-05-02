@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a006428a-bafb-4d8c-8176-4cb9407eca65",
   "name": "Grammer Galaxy",
   "description": "English Grammar Galaxy is an immersive, AI-powered English grammar learning platform designed for students aged 6 and up, as well as ESL learners of all ages. Built entirely on Replit using OpenAI GPT-4.1, Replit Auth, and a PostgreSQL database \u2014 no external services or API keys required.\n\nWhat it does:\nStudents speak or type sentences, and the AI instantly analyzes their grammar, identifies specific errors (tense, subject-verb agreement, spelling, and more), provides a corrected version, and delivers encouraging feedback \u2014 all in real time. Every session is tracked, gems and XP are awarded, and progress is saved to a personal profile.\n\nKey Features:\n\nVoice input with live transcription and AI grammar analysis\nText-based grammar checker with instant error breakdowns\nGamification \u2014 gems, levels, streaks, and achievement badges\nPersonal dashboard with session history and accuracy stats\nInteractive Galaxy Map of learning modules (Nouns, Verbs, Tenses, and more)\nSpace/galaxy theme designed to keep young learners engaged\nFully protected with Replit Auth and Terms & Conditions",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:29:24.268Z",
   "createdAt": "2026-05-02T12:29:23.592Z",
   "updatedAt": "2026-05-02T13:44:37.307Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kapil Deo Panwar-45010483",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:29:24.268Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b5afd5a9-3a01-42f4-b83d-7add416d1d73",
   "name": "The Style Pull",
   "description": "You know the brand you love. You don't have time to find the right piece. The Style Pull does it in one search.\n\nThe Style Pull is an app by Coda Edition that finds the right piece from your favorite brand for any occasion. Enter a brand, describe where you're going, and get AI-curated product picks with a stylist's rationale for each one.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:22:11.538Z",
   "updatedAt": "2026-03-30T12:26:19.738Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Natalyia C.",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1813,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

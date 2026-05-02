@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9ac9a06c-8b50-4151-ad1b-79625e377b7b",
   "name": "Metabolic Stability Coach",
   "description": "Achieving metabolic stability varies for each individual who discovers they need to work on their metabolic stability.  It's a journey of investigation tied to a CGM monitor that is often monitored by a health care professional with or without medication and more routine lab work assessing the A1C level.  While much of the current advice is focused on the standard - low glycemic diets, more exercise,  fasting,  better quality sleep,  the reality is each person has unique triggers that increase or decrease metabolic stability.  The metabolic stability coach is a mobile app where the user can test out theories of what might have caused a CGM spike and what actions kept the CGM reading more stable.  Over time, the user gets a better understanding of what factors impact their metabolic stability - both positively and negatively.  The app will include the ability to have family members, health coaches, and friends be added to view the users app to support the user's journey to improve their metabolic stability. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:37:04.337Z",
   "updatedAt": "2026-04-10T03:26:35.244Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Michelle LaBrosse",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 5000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

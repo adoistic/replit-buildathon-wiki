@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0d0fb785-7428-4921-abb5-82b831f04aa1",
   "name": "Mehnat",
   "description": "Mehnat matches students and early-career professionals with deep-tech challenges, internships, and apprenticeships from companies that are hiring.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:45.729Z",
   "createdAt": "2026-05-02T12:14:45.068Z",
   "updatedAt": "2026-05-02T12:54:21.958Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hussain Bokhari",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:45.729Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

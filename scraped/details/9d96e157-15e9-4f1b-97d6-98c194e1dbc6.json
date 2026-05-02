@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9d96e157-15e9-4f1b-97d6-98c194e1dbc6",
   "name": "Nutrition Tracker Pro",
   "description": "NutriSnap is a nutrition tracking app that makes food logging effortless. Instead of manually searching through food databases, users can simply snap a photo of their meal and let the app instantly estimate the calories, protein, carbs, and fat. It also supports barcode scanning and natural language input (e.g., \"a bowl of oatmeal with blueberries\"). The app includes a personalized dashboard with daily calorie and macro goals, water and weight tracking, streak motivation, daily insights, and a weekly analytics overview.\n\nKey NutriSnap advantages:\nLowest friction logging \u2014 Photo-based analysis removes the biggest pain point of calorie tracking: the tedious manual search-and-log process.\n\nSmarter input options \u2014 Three ways to log (photo, barcode, natural language) vs. competitors' reliance on database searches.\n\nNutrition insights without a subscription coach \u2014 Daily personalized feedback without Noom's hefty price tag.\n\nFocused simplicity \u2014 Does nutrition tracking well without bloating the experience with social features, recipes, or exercise databases that most users ignore.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T18:05:01.541Z",
   "updatedAt": "2026-03-27T21:47:56.213Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Edward Acee",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

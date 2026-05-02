@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "67f3842a-f1c2-4757-941e-f78674ad0594",
   "name": "Wardian - Release Management Intelligence",
   "description": "Wardian is a release management intelligence platform built for IT and software teams. Its core purpose is to automate the painful, manual process of assessing how software vendor updates affect a company or individual. Wardian provides summaries of releases, impact assessments to your systems, and suggestions of features to add to your software",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:45:02.948Z",
   "updatedAt": "2026-04-09T20:01:07.037Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ryan Hoffman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI8v_RTbztkLTQ58uu3s-CQ8Acu7ux6TBgyuRDtRy4Y5-9oLw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 2300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

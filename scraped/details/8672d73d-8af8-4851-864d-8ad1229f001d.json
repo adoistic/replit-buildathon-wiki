@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8672d73d-8af8-4851-864d-8ad1229f001d",
   "name": "\ud83d\ude80 EraseAI \u2014 The AI Firewall for Machine Unlearning",
   "description": "\ud83d\udd25 Overview\n\nEraseAI is an AI firewall and machine unlearning engine that gives developers control over what AI systems are allowed to remember.\n\nUnlike traditional approaches that require costly retraining, EraseAI enables selective removal of sensitive, incorrect, or regulated data \u2014 both at the dataset level and during inference.\n\n\ud83e\udde0 Problem\n\nModern AI systems retain data they shouldn\u2019t:\n\nPersonally identifiable information (PII)\nProprietary or copyrighted data\nBiased or toxic content\n\nOnce learned, this data is extremely difficult to remove without retraining entire models \u2014 which is expensive, slow, and often impractical.\n\nThis creates major risks in:\n\nPrivacy (GDPR \u201cRight to be Forgotten\u201d)\nEnterprise compliance\nAI safety and trust\n\n\ud83d\udca1 Solution\n\nEraseAI introduces a programmable control layer for AI systems:\n\n\ud83d\udd25 Machine Unlearning API \u2014 remove specific knowledge\n\ud83d\udee1\ufe0f AI Firewall \u2014 block or suppress sensitive outputs in real time\n\ud83e\uddfe Audit Logs \u2014 track what was removed and why\n\u26a1 No retraining required\n\n\ud83c\udfd7\ufe0f How It Works\n\nEraseAI sits between users and AI models:\n\nIntercepts prompts and responses\nApplies governance policies (PII, IP, custom rules)\nSuppresses or removes sensitive knowledge\nLogs all actions for auditability\n\nAdditionally:\n\nDataset versioning enables pre-training control\nImpact verification ensures changes are effective\n\n\ud83c\udf0d Impact\n\nEraseAI enables:\n\nSafer enterprise AI adoption\nRegulatory compliance at scale\nUser control over AI memory\n\nIt transforms AI from a black box into a controllable system.\n\n\ud83d\udd2e Future\n\nEnterprise integrations\nAutomated compliance certification\nFine-tuned model unlearning\nGovernance dashboard",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T09:01:52.230Z",
   "updatedAt": "2026-04-10T01:32:05.459Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shaikh Firdous Mahmood",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775538780220_cff4b36a6d7f4a3a76a17e8125f36db9.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 440,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

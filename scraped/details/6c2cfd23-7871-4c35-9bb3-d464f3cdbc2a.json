@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6c2cfd23-7871-4c35-9bb3-d464f3cdbc2a",
   "name": "The Idea: ResQ AI",
   "description": "The pitch in one line: \"What if every person on Earth had an intelligent crisis companion in their pocket \u2014 for free?\"\nThis is designed to win because it hits every scoring dimension judges care about:\nMarket entrepreneur angle: 3.5 billion people have zero emergency plan. Climate disasters are growing 5\u00d7 by 2050. Mental health crises affect 1 in 4 people. There's no well-designed, AI-native app that solves all three. The market is every human alive \u2014 literally the largest possible audience.\nBeyond-the-border developer angle: It's not just a chatbot. It's a full-stack platform with AI streaming, real-time WebSockets for family check-ins, Leaflet map with Overpass API data, encrypted document vault, PWA offline mode, and a gamified readiness scoring system. It showcases Agent 4 building something genuinely complex.\nFuture-proof for coming years: Climate disasters, aging populations, mental health \u2014 every single trend makes this more relevant, not less.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:57:39.378Z",
   "updatedAt": "2026-03-25T10:51:24.396Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Muhammad Idrees khan",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4238f8d9-0b2b-4aef-a8a1-ef08b7f8312c",
   "name": "SEO",
   "description": "THIS IS A SEO PROJECT",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T16:30:09.803Z",
   "createdAt": "2026-05-02T16:30:09.130Z",
   "updatedAt": "2026-05-02T16:34:37.356Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Harsh Deep Rao",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1689504812543_0c04eda4463ad4bf59047e938aeecc0d.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:30:09.803Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

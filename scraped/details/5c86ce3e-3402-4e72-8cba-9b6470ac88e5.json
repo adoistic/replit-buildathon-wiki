@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c86ce3e-3402-4e72-8cba-9b6470ac88e5",
   "name": "SkillCircle",
   "description": "SkillCircle is a peer-to-peer skill exchange platform where anyone can trade skills for free \u2014 \"I'll teach you X if you teach me Y\".\n\nUsers create profiles listing \"Skills I Can Teach\" and \"Skills I Want to Learn\". Our smart reciprocal matching engine instantly shows perfect swaps first. Users connect via in-app real-time text chat + voice/video calls, book sessions on a shared calendar, earn skill badges & reputation, and engage in a public feed with \u201cSkill of the Day\u201d.\n\nIt's not another course site \u2014 it's a living community of mutual teaching and learning, built for college students, young designers & developers, creative professionals, and anyone who wants to grow by sharing.\n\nHeavy use of Replit Agent 4 for matching logic, chat, AI skill suggestions, and more.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 32,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:48:14.716Z",
   "updatedAt": "2026-04-10T16:19:16.543Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hemal Singh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJfceD-SCp8ZBXjT9KGDc4iOpzg93OkcOLFwQkoj4UpN4pMBFs=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 31,
+  "bucksTotal": 11513,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

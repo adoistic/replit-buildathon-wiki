@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ea8e9c38-9da5-43cb-9cec-2a953eadafac",
   "name": "SparkStack",
   "description": "SparkStack is a little tool for people who have ideas but don\u2019t have time to turn them into a dozen different posts. Instead of staring at a blank screen for X, TikTok, your newsletter, and your blog, you drop one rough idea into SparkStack and let it fan out into a whole stack of content you can actually ship.\n\nThe flow is simple: you paste a tweet draft, a rough paragraph, or even a meeting note. SparkStack turns that into a long\u2011form outline, a short video script, a thread, and a few email/newsletter drafts. You stay in control \u2013 you can tweak tone, cut sections, regenerate just the hook, and copy things out in one click. The goal isn\u2019t \u201cAI writes for you\u201d, it\u2019s \u201cyou never start from zero again.\u201d",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T00:52:51.683Z",
   "updatedAt": "2026-04-09T17:49:53.026Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Junwei Lai",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

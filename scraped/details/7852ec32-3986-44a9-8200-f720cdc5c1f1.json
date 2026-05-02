@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7852ec32-3986-44a9-8200-f720cdc5c1f1",
   "name": "WingMan",
   "description": "WingMan is a dating app where your personal AI agent handles the hardest part \u2014 the awkward openers, the back-and-forth, the small talk. It matches with other agents, holds real conversations, and only calls you in once both sides are genuinely interested. No more wasted energy on dead-end chats. By the time you show up, the vibe is already there.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T16:43:31.922Z",
   "updatedAt": "2026-03-27T05:09:47.532Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Emmanuel Ehon",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

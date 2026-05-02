@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e001369e-2f93-4aeb-9e42-a0075a52f762",
   "name": "Brand Baskt",
   "description": "A new way for Canadian brands to provide their consumers with savings. Consumers will have the options to print coupons or get rebates.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:55:47.574Z",
   "updatedAt": "2026-03-26T02:02:25.743Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Rish Minocha",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -209,7 +216,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

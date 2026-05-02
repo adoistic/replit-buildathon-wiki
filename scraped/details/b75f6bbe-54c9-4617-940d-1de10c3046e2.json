@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b75f6bbe-54c9-4617-940d-1de10c3046e2",
   "name": "AgentScrumMaster",
   "description": "AgentScrumMaster is an advanced AI agent designed to bridge the gap between human intuition and automated project management. Unlike traditional project management tools that act as passive databases, AgentScrumMaster is an active participant in the Agile lifecycle. It leverages Agentic AI and Retrieval-Augmented Generation (RAG) to facilitate ceremonies, manage backlogs, and proactively resolve team blockers.\nCore Functionalities\n\u2022 Autonomous Backlog Refinement: The agent analyzes high-level project goals and technical documentation to suggest granular user stories, complete with acceptance criteria and estimated complexity.\n\u2022 Proactive Blocker Identification: By monitoring real-time communication channels and repository activity, the agent detects potential bottlenecks\u2014such as API delays or dependency conflicts\u2014before they derail a sprint.\n\u2022 Intelligent Sprint Planning: Utilizing RAG, the agent references historical team velocity and past sprint retrospectives to recommend a realistic workload, ensuring the team remains productive without burnout.\n\u2022 Automated Daily Stand-ups: The agent synthesizes progress from various integrations (GitHub, Jira, Slack) to provide a concise summary of \"What\u2019s done\" and \"What\u2019s next,\" allowing the team to focus on high-level problem solving.\nTechnical Architecture\nBuilt using a modular agentic framework, AgentScrumMaster utilizes:\n\u2022 Reasoning Engine: To break down complex project requirements into actionable tasks.\n\u2022 Tool Use (Function Calling): To interact directly with version control systems and project boards.\n\u2022 Contextual Memory: To remember team preferences, past mistakes, and architectural decisions made in previous sprints.\nThe Impact\nBy automating the administrative overhead of Scrum, AgentScrumMaster empowers developers to stay in \"the flow\" and allows Scrum Masters to focus on coaching and team dynamics rather than manual ticket updates.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T19:19:29.710Z",
   "updatedAt": "2026-04-02T20:47:57.804Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ABHISHEK KUMAR",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

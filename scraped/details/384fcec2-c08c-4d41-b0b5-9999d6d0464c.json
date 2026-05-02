@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "384fcec2-c08c-4d41-b0b5-9999d6d0464c",
   "name": "vyaparflow",
   "description": "VyaparFlow AI is an AI-powered business automation platform designed for Indian small and medium businesses. The platform combines CRM, WhatsApp automation, AI sales assistance, workflow automation, and marketing tools into one unified operating system. Its primary goal is to help businesses automate repetitive work, improve customer communication, increase sales conversions, and reduce operational inefficiencies without requiring technical expertise.\n\nThe platform is inspired by modern conversational commerce systems such as DM Champ, but it is adapted specifically for Indian business workflows, multilingual communication, and WhatsApp-first customer engagement.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:41:28.078Z",
   "createdAt": "2026-05-02T12:41:27.244Z",
   "updatedAt": "2026-05-02T13:35:58.196Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "digi sale",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI2Pj12GxOMIzAOFwzt6nwrr6qDZmCROxiU0Y29FNo8UBYCGPQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:41:28.078Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

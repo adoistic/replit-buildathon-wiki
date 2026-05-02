@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "889a002a-7994-4dca-9856-1152f11dedfa",
   "name": "HILL Society",
   "description": "\u201cThe HILL has i\u2019s.\u201d This project isn\u2019t for everyone and that\u2019s perfectly fine. HILL (Highly Intelligent Low Life) is not for those who larp, but those who have been cast out from their perceived societal norms and are susceptible to failure. Access to the community is not granted to those who see the glass as half full or empty, but are willing to pour into the glass until it overflows. This community will bring together people from all walks of life, with their own individual lore, to share, express, and collaborate in a spiderweb-like format. Teach others, spread love, and mutual understanding is imperative. Degenerates who have lost hope are encouraged to join, maybe you\u2019ll find your home in the HILLS :)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:19:58.832Z",
   "createdAt": "2026-05-02T12:19:58.156Z",
   "updatedAt": "2026-05-02T12:41:10.934Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58527869",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIgUr_186N1-k6sXWEPTQpn73_-Zk7GXOvtV63qjjcl6UezZg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:19:58.832Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

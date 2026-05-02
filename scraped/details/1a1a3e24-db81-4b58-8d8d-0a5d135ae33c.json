@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1a1a3e24-db81-4b58-8d8d-0a5d135ae33c",
   "name": "GiftPitch",
   "description": "The problem I keep seeing:\nCharity workers are brilliant at their cause. They're terrible at cold outreach \u2014 not because they lack passion, but because nobody taught them how to write a fundraising email that doesn't sound like a fundraising email.\nSo I built GiftPitch.\nAnswer 8 questions about your charity. Get a complete outreach toolkit back in seconds:\n\u2192 Short email\n\u2192 Full story email\n\u2192 3 subject line variants\n\u2192 LinkedIn DM\n\u2192 WhatsApp message\n\u2192 30-second call script\nAll written in the voice of a real person, not a comms agency.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:29:24.650Z",
   "updatedAt": "2026-03-27T06:55:08.401Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Kalid Nur",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 7600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -231,7 +238,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

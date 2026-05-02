@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "08fe9f79-c7a4-43f5-9746-f30b60f19eea",
   "name": "Quick pay",
   "description": "QuickPay \u2013 Project Overview\n\nQuickPay is a digital platform designed to simplify how people store and share payment information, especially in environments where financial processes are still manual.\n\nThe Problem (Yemen Context):\n\nIn Yemen, many shops and individuals rely on paper notes or scattered messages to store bank account numbers and payment details. Since most businesses use multiple banks or exchange services, this leads to lost information, mistakes in transfers, and slow payment processes.\n\nThe Solution:\nQuickPay replaces these unreliable methods with a simple digital system that allows users to store all their bank accounts, exchange accounts, and service subscriptions (such as electricity and water) in one organized place.\n\nUsers can:\n\n* Save and manage multiple accounts under one profile\n* Quickly copy account or subscription numbers\n* Share payment details via QR code or direct link\n* Access everything without searching through papers or messages\n\n**Goal:**\nTo provide a fast, secure, and user-friendly way to manage payment information, reducing errors and saving time for individuals and businesses.\n\nVision:\nTo evolve into a scalable financial utility platform that improves everyday payment workflows and supports digital transformation in regions with limited infrastructure.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:09:01.371Z",
   "createdAt": "2026-05-02T12:09:00.669Z",
   "updatedAt": "2026-05-02T12:28:42.808Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "ahmed munir",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLcV9Iu3xY0eXipcR8PmzWpWHNyq58mjDv7-AsltkmAhbPljXU=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:01.371Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "81e96306-786a-4e86-a49f-cef6aee5a611",
   "name": "FocusFeed",
   "description": "FocusFeed is an Android app designed to eliminate infinite scrolling and other addictive UI patterns in apps like Instagram. Instead of pulling users into endless feeds, FocusFeed redirects attention toward intentional social interactions \u2014 messaging, sharing, and connecting with real people. Our goal is to reduce mindless consumption and bring the \u201csocial\u201d back to social media through thoughtful design and behavior\u2011focused features.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:04:46.141Z",
   "updatedAt": "2026-04-10T16:59:52.160Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Darren Tse",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 3750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "23055530",
@@ -258,6 +264,5 @@
       "profileImageUrl": null,
       "inviteId": "fd38f041-1056-43c8-bd10-e8ba649dab5e"
     }
-  ],
-  "awards": []
+  ]
 }

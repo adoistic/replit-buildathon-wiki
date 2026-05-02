@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f5ba62f6-5d02-48b3-bb20-9986fd745696",
   "name": "AI Skill File Builder",
   "description": "It is becoming increasingly common for users to upload a skill file to an AI system. These skills allow the AI system to function in a predefined way or perform a task with a specific expertise. This projects primary goal is to develop an easy to use skill file builder.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:39:52.912Z",
   "updatedAt": "2026-04-08T14:57:18.506Z",
   "tags": [
@@ -52,6 +52,13 @@
     "displayName": "Ron Pondiscio",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774437474639_9b88f1c6f30b054814d5347bd6989280.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 7200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -271,7 +278,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "288dd8ea-0ce6-4851-8ea1-a8471b16f93c",
   "name": "CodeBuddy",
   "description": "Most people who struggle with code aren't struggling because they're not smart enough. They're struggling because no one explained it to them in human language. A compiler error doesn't tell you why something broke \u2014 it just shouts at you in a language that assumes you already know what went wrong. CodeBuddy changes that.CodeBuddy is a code explanation and debugging tool built around one idea: every piece of code, no matter how intimidating, can be explained to someone who genuinely wants to understand it. You paste your code \u2014 or upload a file, or drop in a GitHub link \u2014 and CodeBuddy gives you a structured, plain-English breakdown of exactly what that code does, what's wrong with it, and how to fix it. Not in the abstract. In your code, on your specific lines.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T06:29:33.493Z",
   "updatedAt": "2026-03-28T13:47:39.341Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "samarth",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

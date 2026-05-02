@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "66816380-000e-46bb-af5d-4bfa35c23711",
   "name": "Invoice Shepherd",
   "description": "Helps Freelancers Get Paid WITHOUT The Awkwardness",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:12:41.540Z",
   "createdAt": "2026-05-02T12:12:40.596Z",
   "updatedAt": "2026-05-02T12:21:21.695Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Invoice Shepherd",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:12:41.540Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

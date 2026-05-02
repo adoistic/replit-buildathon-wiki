@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f6cbff5f-7e7b-4222-94cb-6e559ebe6ee4",
   "name": "Our Changing World",
   "description": "Our Changing World turns decades of NASA satellite data into something anyone can explore.\n\nType a question about any place on Earth, and the app generates an interactive globe artifact with real satellite imagery, a time slider spanning years or decades, and an AI-written analysis of what changed and why. \n\nNo GIS software. \n\nNo technical knowledge required. \n\nJust a question and a globe that answers it. Built for journalists, researchers, educators, and anyone who wants to understand how our planet is changing in their lifetime.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:39:29.430Z",
   "updatedAt": "2026-04-10T17:13:38.034Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Conor Martin",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLtwSM9hxR9IKpDgkTmtye_OvspD1SDYM9n4TGT4IgIvKsoQu6d=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 3400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5bbddefa-e828-4e9d-939f-747dbf33e652",
   "name": "Sehat Report",
   "description": "We're building a family health intelligence app, for Indians, that reads your lab reports, tracks what's changing over time, and tells you what to tell your doctor \u2014 so the person holding the family's health together finally has all the information at their fingertips",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:28:18.930Z",
   "updatedAt": "2026-04-10T16:29:23.880Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Vijay Basrur",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

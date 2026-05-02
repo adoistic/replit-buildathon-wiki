@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b889f8b9-78f0-4ed2-b97f-dd754d0aa6b4",
   "name": "Neuro-Case Manager: Making Neurology Simple for Everyone",
   "description": "Neuro-Case Manager is an  educational platform designed to help medical students master the complexities of neurology. \n\nThe platform features an extensive database of neurological conditions, categorized by their clinical symptoms and impact on the brain. It serves as a comprehensive reference not only for students but also for neuroscience specialists.\n\nCore Features :\nReal diagnosis answers from trusted and approved sites. \n\nClinical Library:  Divided into categories based on it affect on the brain and  from common strokes to rare genetic syndromes.\n\nInteractive Progress Tracking: A dynamic \"Medical Rank\" system that evolves as the user solves complex cases.\n\nSafe Learning Environment: A sandbox for medical students to practice clinical reasoning without risks.\n\nEvidence-Based Learning: Every diagnosis and treatment plan is vetted against the latest international neurological guidelines.\n\nOur Mission: To empower medical students globally, especially in regions with limited clinical resources, by providing high-fidelity, accessible neurological training.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T07:36:00.956Z",
   "updatedAt": "2026-04-10T20:27:40.400Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Ayat Babiker",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1733068378912_af54d68026d6ee5548d4bdc6ee4fbbed.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 610,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -245,7 +252,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

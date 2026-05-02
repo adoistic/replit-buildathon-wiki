@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8331d0a8-26e6-4fd1-b231-4c29db5d6dc7",
   "name": "StartFlow \u2014 ADHD Focus App \u2728",
   "description": "Most focus apps weren\u2019t built for ADHD brains. They overwhelm you with features, punish inconsistency, and assume you already know how to start.\n\nBut that\u2019s the problem.\n\nWith ADHD, the hardest part isn\u2019t doing the work \u2014 it\u2019s starting.\nThat invisible wall between you and action? That\u2019s what stops everything.\n\nStartFlow was built to break that wall.\n\nNot with pressure.\nNot with guilt.\nBut with one simple, guided start.\n\n\nHow it works\n\nAdd a task \u2192 tap Start Focus \u2192 your flame joins you.\n\nThat\u2019s it.\nNo setup. No overwhelm. Just a calm space to begin.\n\nMeet Buddy \u2728\n\nYour AI focus companion.\n\nBuddy doesn\u2019t push you.\nDoesn\u2019t judge you.\nDoesn\u2019t overwhelm you.\n\nIt simply shows up, sits with you, and celebrates every small win.\n\nLike having someone across the table who quietly keeps you going.\n\nWhat makes StartFlow different\n\n\ud83d\udd25 A living flame that grows as you show up\n\u2728 Buddy \u2014 your AI \u201cbody double\u201d for focus sessions\n\u23f1\ufe0f Short, distraction-free sessions built for ADHD attention\n\ud83c\udf31 Gentle streaks that don\u2019t punish you for missing a day\n\ud83c\udfa7 Calm sounds (rain, lo-fi, forest, brown noise)\n\ud83e\udde0 CBT-based tools designed for how your brain actually works\n\ud83c\udfae XP, momentum, and unlockables to keep things engaging\n\n\u2e3b\n\nBuilt differently \u2014 on purpose\n\nStartFlow wasn\u2019t inspired by productivity culture.\n\nIt was built by a pharmacist who understands ADHD beyond theory \u2014\nhow it affects motivation, focus, and self-worth in real life.\n\nEvery feature has one goal:\nhelp you start.\n\nBecause you don\u2019t need more discipline.\nYou just need a way in.\n\n\u2e3b\n\nTry it now:\n\ud83d\udcf1 https://flow-start-master.replit.app/\n\ud83e\uddea TestFlight: https://testflight.apple.com/join/7xewKKCQ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 42,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:59:12.403Z",
   "updatedAt": "2026-04-16T20:33:51.595Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Imad Alhamo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsWbjs7rVQOKbCub5Ncor_hxs0_Lj5xDiM0E_Z2IuZqi3KDA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 42,
+  "bucksTotal": 5690,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

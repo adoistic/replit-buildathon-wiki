@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ebf21993-36b8-4d29-9f88-a3775ff93d26",
   "name": "APEX - cycling computer",
   "description": "\"APEX is the world\u2019s first unified AI-powered cycling computer with four software profiles on a single hardware chassis:\nRoad Racing with 5 km UHF team radio and attack coordination,\nTraveller with real-time historical narration and cultural POI discovery,\nTraining with smart intervals, voice coach and zone sync,\nCiti Guardian with 360\u00b0 solid-state LiDAR for threat detection and safe route analysis.\"\n\nIterative Vibe Coding Workflow:\nPhase 1 (Architecture): \u201cGenerate the full project structure with lib/core, lib/features (profile_switcher, lidar_preview, radio_proxy, narrator_tts), pubspec.yaml including riverpod, flutter_blue_plus, tflite_flutter, isar.\u201d\nPhase 2 (Key Components): \u201cImplement ApexBleManager with GATT characteristics for lidarDataChar and radioPacketChar. Add LidarPreviewWidget using CustomPaint + StreamBuilder for 360\u00b0 threat arcs.\u201d\nPhase 3 (AI Integration): \u201cAdd NarratorPreview using ONNX runtime for offline Phi-2-class historical narration triggered by POI geofence.\u201d\nPhase 4 (Profile Switching & Testing): \u201cImplement power-gating simulation and profile-specific UI themes. Add automated widget tests for Citi threat detection.\u201d\nRefinement Loop: Use Ghostwriter inline for fine-grained edits (\u201cRefactor this to use Riverpod notifier instead of setState\u201d) and Agent for bug fixes (\u201cDebug why BLE disconnects after 30s and add retry logic\u201d).",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:09:58.831Z",
   "updatedAt": "2026-03-31T07:00:46.992Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "CRL Cyril",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKp4wdE7tgcl_zI5sCkOmLuLSDL1eRGw21Vb-0BAzoAb5DKcg=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 2990,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

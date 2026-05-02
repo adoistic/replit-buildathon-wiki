@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "49b3676a-79fa-405b-a6d4-4715d31786c3",
   "name": "JurisAI",
   "description": "JurisAI is an AI-powered legal technology platform that uses large language models to summarize, classify, and prioritize court case documents  helping judges and clerks process backlogs faster. \n\nThe system ingests legal filings (including scanned documents), extracts key entities and facts, generates structured case briefs, and assigns priority scores based on urgency and complexity. \n\nOriginally built for Ghana's National Judicial Service, JurisAI now supports 30 jurisdictions worldwide, automatically detecting and applying the correct legal framework  statutes, court hierarchy, and document standards  for each country.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T22:38:35.808Z",
   "updatedAt": "2026-04-09T17:27:10.120Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Paa Kwesi Gyan Turkson",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIUdds61VVxY4X1BCZAiOLVRpCG4v2o_ZC9v4iweboj12sTTLU=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

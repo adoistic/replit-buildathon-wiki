@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "34a07d50-9fe0-4ffa-8c7c-931ec1fe1cee",
   "name": "I Am World Events",
   "description": "Explore international public meetings, commerce, entertaining events and more from every corner of the globe organized by date.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:56:01.570Z",
   "updatedAt": "2026-04-09T19:59:03.560Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Donald P Burns",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 8465,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

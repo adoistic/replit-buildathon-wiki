@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "818df763-a557-4a56-a665-fe8ba00cbd64",
   "name": "medmotionai",
   "description": "it s a tool that help dentists create social media video , and also they re images for he before and after , with just a few clicks.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:38:24.096Z",
   "createdAt": "2026-05-02T13:38:23.403Z",
   "updatedAt": "2026-05-02T13:44:44.514Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "mohamed belaaziz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIPbs3Hl2GeFo3ByFdK23fTTMx7Cfcre9gccK4nlU8aGhCQ3g=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:38:24.096Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

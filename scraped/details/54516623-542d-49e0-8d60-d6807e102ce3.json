@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "54516623-542d-49e0-8d60-d6807e102ce3",
   "name": "Brandmaven",
   "description": "Brandmaven is a brand performance management platform and system of record for brand, powered by AI. It gives brand leaders real-time insight into brand health, competitive position, and audience perception\u2014while capturing the decisions behind every strategic change.\n\nAt the core is the Brand Ledger\u2014a living record of what changed, who changed it, and why\u2014connecting brand decisions to outcomes over time. This creates continuity, accountability, and a shared source of truth for modern brand teams.\nWith built-in synthetic customers and AI-powered audience testing, Brandmaven lets you see how different segments respond to messaging, content, and positioning before you ship it. Instantly identify what resonates, what doesn\u2019t, and what truly differentiates your brand.\n\nTrack performance across seven key dimensions, monitor your competitive landscape, and receive clear, AI-guided recommendations on what to do next. Brand teams deserve the same level of visibility, intelligence, and operational rigor as sales and demand gen. Brandmaven delivers it\u2014bringing insight, memory, and action together in one platform.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T17:34:57.008Z",
   "updatedAt": "2026-04-09T17:45:56.027Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jason Anthony",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d4ec49c5-fc24-4c57-ac6c-2e25fe65dbc9",
   "name": "FounderForge",
   "description": "FounderForge is an AI co-founder team that transforms raw startup ideas into execution-ready plans.\n\nMost founders don\u2019t fail because of lack of ideas \u2014 they struggle with clarity, prioritization, and knowing what to do next. Existing AI tools generate suggestions, but they don\u2019t simulate how real co-founders think, challenge assumptions, and drive decisions.\n\nFounderForge solves this by creating a collaborative AI co-founder room, where multiple specialized agents act like a real founding team:\n\nVision Co-Founder defines the problem, target users, and positioning\nProduct Co-Founder scopes the MVP and user journey\nTechnical Co-Founder (CTO) designs the architecture and build approach\nGrowth Co-Founder outlines acquisition and go-to-market strategy\nInvestor Skeptic challenges assumptions, market logic, and business viability\nCustomer Voice Agent represents real user needs, objections, and confusion\nExecution Chief converts everything into a clear, actionable roadmap\n\nInstead of producing a single generic output, these agents collaborate, critique, and refine the idea from multiple perspectives, ensuring the final plan is both realistic and actionable.\n\nWithin a single workflow, FounderForge generates:\n\nA clear problem statement and ideal customer profile (ICP)\nA focused MVP scope with must-have features\nA practical technical plan and system design\nA structured go-to-market (GTM) strategy\nA breakdown of risks, blind spots, and weak assumptions\nA 7-day execution plan and 30-day roadmap\n\nThe goal is not just ideation, but decision-making and execution clarity. FounderForge forces tradeoffs, surfaces disagreements between roles, and converges on a plan that can realistically be built and tested.\n\nBuilt on Replit, the system demonstrates:\n\nMulti-agent orchestration with role-specific reasoning\nStructured artifact generation across product, technical, and business domains\nA full-stack interactive interface for real-time collaboration and output visualization\n\nFounderForge is designed for:\n\nSolo founders who need a thinking partner\nHackathon teams that need fast alignment and direction\nEarly-stage builders validating ideas before investing time and resources\n\nFrom idea to execution, with a full AI co-founder team in the loop.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:08:44.853Z",
   "updatedAt": "2026-03-25T13:37:56.642Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Dilroop U S",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

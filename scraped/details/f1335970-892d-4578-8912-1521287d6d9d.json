@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f1335970-892d-4578-8912-1521287d6d9d",
   "name": "Dunamis - Where Potential Becomes Action",
   "description": "Strategic goal-setting for aspiring CEOs. Build capability, not just to-do lists.\n\nDunamis helps aspiring CEOs develop leadership capability through strategic goal-setting and daily reflection. Built on customer-centric leadership research, it guides you through quarterly must-win battles, weekly wins tracking, and daily prompts that build executive judgment. Depth over distraction - for leaders who want to grow, not just get busy.\n\nBack Story:\nDunamis is the Greek word for power and capability - the potential energy that becomes real action. It's where we get 'dynamic' and 'dynamite.' For Aristotle, dunamis was the bridge between what could be and what is. That's what leadership is: turning potential into reality.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:17:39.476Z",
   "updatedAt": "2026-03-25T01:06:51.564Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Dr Chris L. Brown - BQS",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -212,7 +219,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

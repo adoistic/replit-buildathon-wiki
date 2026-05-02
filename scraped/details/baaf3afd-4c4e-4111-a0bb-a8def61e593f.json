@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "baaf3afd-4c4e-4111-a0bb-a8def61e593f",
   "name": "FanMeet",
   "description": "FanMeet is a location-based platform that connects football fans in real life. Users can discover nearby watch parties, filter matches by league (Premier League, La Liga, Bundesliga), and join events happening around them. The app integrates match context with real-world interaction \u2014 showing not just what\u2019s playing, but where to experience it together. Fans can also create their own events, chat with attendees, and see who\u2019s joining, transforming passive viewing into a social, live experience.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:14:06.909Z",
   "createdAt": "2026-05-02T12:14:06.233Z",
   "updatedAt": "2026-05-02T19:20:07.439Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mher Nalbandyan",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:06.909Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d9baa1b4-d1a7-483b-b294-1acef892dfb7",
   "name": "Exam Prep AI",
   "description": "\ud83d\udcf1 ExamGenius AI App \u092e\u094d\u0939\u0923\u091c\u0947 \u0915\u093e\u092f?\nExamGenius AI \u0939\u0947 \u090f\u0915 \u0938\u094d\u092e\u093e\u0930\u094d\u091f AI tool \u0906\u0939\u0947 \u091c\u0947 \u092d\u093e\u0930\u0924\u0940\u092f \u0938\u094d\u092a\u0930\u094d\u0927\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u093e\u0902\u0938\u093e\u0920\u0940 MCQ (Multiple Choice Questions) \u0924\u092f\u093e\u0930 \u0915\u0930\u0924\u0947.\n\ud83d\udd25 \u092f\u093e App \u091a\u0947 \u092e\u0941\u0916\u094d\u092f Features\n1. \ud83e\udd16 AI \u0906\u0927\u093e\u0930\u093f\u0924 \u092a\u094d\u0930\u0936\u094d\u0928 \u0924\u092f\u093e\u0930 \u0915\u0930\u0923\u0947\n\u0924\u0941\u092e\u094d\u0939\u0940 \u0915\u094b\u0923\u0924\u093e\u0939\u0940 topic \u0926\u093f\u0932\u093e \u0915\u0940 AI \u0932\u0917\u0947\u091a MCQ \u0924\u092f\u093e\u0930 \u0915\u0930\u0924\u094b\n\u0909\u0926\u093e. \u0906\u0930\u094b\u0917\u094d\u092f, \u0907\u0924\u093f\u0939\u093e\u0938, \u092d\u0942\u0917\u094b\u0932, GK, MPW syllabus\n2. \ud83d\udcda Exam Focus\nMPSC, UPSC, Police Bharti, \u0906\u0930\u094b\u0917\u094d\u092f \u0935\u093f\u092d\u093e\u0917, NMMC, ZP exam \u092f\u093e\u0938\u093e\u0920\u0940 \u0909\u092a\u092f\u094b\u0917\u0940\nsyllabus \u0928\u0941\u0938\u093e\u0930 \u092a\u094d\u0930\u0936\u094d\u0928 \u0924\u092f\u093e\u0930 \u0939\u094b\u0924\u093e\u0924\n3. \u26a1 Fast Learning\n\u0935\u0947\u0933 \u0935\u093e\u091a\u0924\u094b (\u0938\u094d\u0935\u0924\u0903 \u092a\u094d\u0930\u0936\u094d\u0928 \u092c\u0928\u0935\u093e\u092f\u091a\u0940 \u0917\u0930\u091c \u0928\u093e\u0939\u0940)\npractice \u0938\u093e\u0920\u0940 ready questions \u092e\u093f\u0933\u0924\u093e\u0924\n4. \ud83d\udcdd Custom Practice\n\u0924\u0941\u092e\u094d\u0939\u0940 difficulty level \u0938\u0947\u091f \u0915\u0930\u0942 \u0936\u0915\u0924\u093e (Easy / Medium / Hard)\ntopic-wise practice \u0915\u0930\u0924\u093e \u092f\u0947\u0924\u0947\n5. \ud83d\udcca Self Test & Revision\nMock test \u0924\u092f\u093e\u0930 \u0915\u0930\u0924\u093e \u092f\u0947\u0924\u093e\u0924\nrevision \u0938\u093e\u0920\u0940 useful",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T17:01:31.900Z",
   "updatedAt": "2026-04-06T17:12:22.208Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Rahul Waghmare",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIkGx5-i0MTyAFvWVlXsLc3NmSahG8rFkGGpLvichD21x1wX-Lf=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

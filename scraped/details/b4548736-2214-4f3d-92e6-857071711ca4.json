@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b4548736-2214-4f3d-92e6-857071711ca4",
   "name": "Zniche",
   "description": "Zniche is an AI-powered marketplace that turns anyone's skill into a sellable digital product in under 20 minutes \u2014 no website, no agency, no months of work. You answer five conversational questions (your role, your skill, your ideal buyer, your experience level, and your preferred format), prove your expertise with a quick in-feed quiz, then watch AI build your entire micro-product live: it researches market demand, writes your sales page, designs a 3D product cover, generates a launch kit for LinkedIn, WhatsApp, and email, and creates a Stripe checkout link \u2014 all streamed in real time across 8 animated steps. Your product goes live on the Zniche marketplace instantly, with location-aware pricing that automatically shows buyers in Pakistan, India, or Nigeria a PPP-adjusted price in their local currency, coupon codes you can create in one click, and a creator dashboard that tracks your buyers by country on a world map, coaches you with an AI strategist, and manages your referral earnings. For the 4 billion people with a skill and no platform, Zniche is the fastest path from knowledge to income.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-04T10:14:44.748Z",
   "updatedAt": "2026-04-04T10:21:47.655Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Saadia_Asghar000",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "92358787-6398-4b6f-a0cd-4323914f064a",
   "name": "ContractorOS",
   "description": "Most SaaS founders manage contractors in spreadsheets, email threads, and late-night Notion pages. ContractorOS is the lightweight contractor management layer built specifically for lean SaaS teams - not enterprises.\n\nSubmit timesheets, generate invoices, manage out-of-office requests, manage approvals, and run performance evaluations - all in one clean portal. Founders and admins get a dashboard that tells them exactly who's working, what's owed, and who's performing.\n\nBuilt for the bootstrapped founder managing 3\u201315 remote contractors without an HR team.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:15:29.560Z",
   "updatedAt": "2026-03-26T21:24:47.355Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Malik Kabir",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ8GDd5bzgsCNFlssdPRNkyAh88WV8nDxsHZwAkffvQvYLvwTwCTw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

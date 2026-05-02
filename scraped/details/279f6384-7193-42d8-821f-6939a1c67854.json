@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "279f6384-7193-42d8-821f-6939a1c67854",
   "name": "Africa's Digital Broadway",
   "description": "Traditional social media platforms have left African creators \"viral but broke.\" While they generate millions of views, global algorithms and slow payout cycles mean they rarely see the true value of their work\n. Furthermore, local filmmakers face a \"piracy-first\" culture that kills the commercial value of short films and debuts\n. Physical live venues are also a barrier, often costing R50k a night for limited seating\n.\nThe Solution (The \"How\"): CameraShy is a \"Digital Theatre District\" designed to turn content into a high-stakes event\n. We move away from the \"endless scroll\" and bring back \"opening night energy\" through:\nThe Theatre Run Model: Content is exclusive to CameraShy for set periods (e.g., \"Exclusive until March 2027\"), making it a destination you can\u2019t find on torrents or social media\n.\nA Hybrid Stage: We host \"Live Performances\" (Comedy Thursdays, Jazz Sundays) and a \"VOD Gallery\" for bioscope-style debuts and short films\n.\nCreator-First Economics: We operate as an employer, not just a host, offering an 85% revenue share with same-day payouts via PayShap to provide immediate liquidity\n.\nThe Credit Economy: A gamified \"bundle\" system (e.g., R100 for 120 credits) encourages spending, while \"Gift Tickets\" allow fans to buy access for friends or \"secret admirers,\" recreating the nostalgia of a movie date [User context].\nAnti-Piracy Moat: We use user-specific watermarking and screen-record warnings to protect the exclusivity that gives our creators their edge",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:53:39.630Z",
   "createdAt": "2026-05-02T13:53:38.929Z",
   "updatedAt": "2026-05-02T16:25:14.149Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Thato",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLk1HKOX_B4F0sYnx6EAJz1KMkjpzEAK2cEuS07tgkzCLxXj5U=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:53:39.630Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

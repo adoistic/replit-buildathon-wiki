@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cb9c2961-16ae-46a1-b3e9-ec0fb427a914",
   "name": "Npovia",
   "description": "Starting a nonprofit can feel overwhelming. Many founders have a powerful mission but lack clear direction, access to funding, and the right support system. Npovia was created to remove those barriers and provide a clear, step-by-step path from idea to impact.\n\nThrough Npovia, users gain access to a structured roadmap that walks them through every stage of building a nonprofit, including forming a strong foundation, developing a board, creating essential documents, establishing a presence, and preparing for funding. The platform includes ready-to-use templates, beginner-friendly tools, and curated grant opportunities specifically aligned for early-stage organizations.\n\nNpovia also addresses one of the biggest challenges new nonprofits face, which is building the right team. Through its connection features, founders can identify and connect with potential board members, volunteers, and supporters who align with their mission and bring needed skills to the organization.\n\nIn addition, Npovia offers access to coaching and expert guidance for founders who need personalized support. Whether someone is just getting started or feeling stuck along the way, they can receive real help from experienced nonprofit professionals.\n\nNpovia is more than a tool. It is a support system designed to simplify the startup process, reduce confusion, and increase the likelihood of success for new nonprofits. By combining structure, resources, and community in one place, Npovia empowers founders to focus on what matters most, creating meaningful impact in their communities.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T10:53:13.265Z",
   "updatedAt": "2026-03-26T10:59:05.060Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-56637958",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

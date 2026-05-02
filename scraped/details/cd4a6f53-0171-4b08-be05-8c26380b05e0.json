@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cd4a6f53-0171-4b08-be05-8c26380b05e0",
   "name": "Lisa",
   "description": "Lisa \u2013 Your AI Public Speaking Coach\n\nLisa is an intelligent preparation companion designed to transform the way individuals rehearse for interviews, presentations, and high\u2011stakes conversations.  \n\n\u2728 Core Features  \n- Immersive Practice Sessions: Choose your scenario\u2014whether it\u2019s a friendly interviewer, a skeptical panel, or a hostile crowd determined to throw you off balance.  \n- Dynamic Voices: Harness both text\u2011to\u2011speech and GenAI\u2011powered speech synthesis with natural, human\u2011like voices to simulate real interviewers and audiences.  \n- Adaptive Personalities: Configure your practice environment with agreeable, mixed, or challenging personalities to mirror real\u2011world unpredictability.  \n- Performance Tracking: Receive real\u2011time feedback, pause or time sessions, and get detailed reports with actionable pointers after each run.  \n- Topic Expansion: Select from curated LLM\u2011expanded topics to ensure you\u2019re prepared for both expected and curveball questions.  \n\n\ud83c\udfaf Why Lisa?  \nLisa isn\u2019t just another speaking app\u2014it\u2019s a stress\u2011test simulator for your communication skills. By blending AI\u2011driven voices, customizable crowd dynamics, and performance analytics, Lisa helps you build confidence, sharpen delivery, and master the art of staying composed under pressure.  ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:12:26.629Z",
   "updatedAt": "2026-04-09T18:42:11.467Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "JAMES MWAURA",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

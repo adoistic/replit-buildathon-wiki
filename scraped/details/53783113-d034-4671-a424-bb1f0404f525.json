@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "53783113-d034-4671-a424-bb1f0404f525",
   "name": "ApPrentice",
   "description": "App that is like social media to connect masters of trades and apprentices to learn those trades in a geographical location to promote jobs in the area and work for those that want to pick up an artisan skill.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:30:38.620Z",
   "createdAt": "2026-05-02T13:30:37.924Z",
   "updatedAt": "2026-05-02T13:34:14.519Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-3717517",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJfyx_ojDPdVjrHe9QZ87PIEWtxjR_m4fbTkF_8hxLT7-o6s3Y=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:30:38.620Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

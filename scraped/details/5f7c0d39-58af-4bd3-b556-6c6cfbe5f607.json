@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5f7c0d39-58af-4bd3-b556-6c6cfbe5f607",
   "name": "EtzanNovaflux",
   "description": "Etzan -Novaflux\nAims to organize, household, and budget completely, with privacy and utmost simplicity. \nMinimalist design with Arabic fonts.\nQuick manual expense tracking, local bank message analysis, tracking savings and associations, integrated with monthly obligations, and monitoring the payment status of outstanding bills.\nAn AI Advisor that provides data-driven advice and financial forecasts based on the expected payday.\nFull Arabic language support. The system combines local storage and synchronization.\nIntegrates various types and styles, user settings, and notification preferences. \nA \"data-first\" policy analyzes on the user's device. \nPermissions: Message, and synchronization may be required; optional access.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:52:04.892Z",
   "createdAt": "2026-05-02T13:52:04.200Z",
   "updatedAt": "2026-05-02T14:28:56.824Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Mh Salh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJxotds9QLHe7HNGZPx-X2JKOsfQj24NWB4EmKsjqabFtE3F4M7=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:52:04.892Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

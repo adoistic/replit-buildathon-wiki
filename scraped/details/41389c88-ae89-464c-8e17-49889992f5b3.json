@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "41389c88-ae89-464c-8e17-49889992f5b3",
   "name": "FreshFlow",
   "description": "FreshFlow is the next generation of personal grocery management\u2014an AI-powered platform that combines inventory management, smart recipe suggestions, and proactive supply chain management into a single, intuitive app. Unlike existing solutions such as KitchenPal, which struggle with technical issues, outdated UX, and stagnant development, FreshFlow consistently leverages state-of-the-art AI technology\u2014particularly image recognition via Google Gemini and OpenAI Vision\u2014to make tracking groceries as effortless as possible.\nThe product is aimed at health-conscious individuals and families who want to waste less food, shop smarter, and cook more creatively. FreshFlow continuously learns from user behavior and personalizes recipe suggestions, shopping lists, and consumption forecasts for each user. Monetization is achieved through an affordable SaaS model featuring a freemium entry tier, an affordable premium tier for single-person households, and a family tier for multi-person households. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:17:13.336Z",
   "updatedAt": "2026-03-27T13:09:31.637Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-56282714",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

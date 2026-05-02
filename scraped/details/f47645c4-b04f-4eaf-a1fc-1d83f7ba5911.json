@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f47645c4-b04f-4eaf-a1fc-1d83f7ba5911",
   "name": "JAM IRL - Connecting Creatives Globally",
   "description": "An social app attached to a project management system\nAllowing creatives to connect with each other on a project basis, plan their work and produce real art in the real world.\n\nToo many apps in the AI space aim to \"remove friction\" in the creative process. What they mean of course is remove most of the creative process entirely.\nThis is a platform for ambitious artists, musicians, painters, photographers etc. to create large projects with others.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:59:52.779Z",
   "createdAt": "2026-05-02T12:59:51.947Z",
   "updatedAt": "2026-05-02T14:28:15.621Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mccoffeeee",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:59:52.779Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

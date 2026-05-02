@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ab3371c1-8976-494e-8f38-cf94e1ca1e5f",
   "name": "Spell Strike Junior",
   "description": "Spell Strike Junior is a dyslexia-friendly spelling game for 3rd\u20135th graders. It helps struggling spellers practice tricky word patterns through missions, XP, ranks, unlockable themes, and parent progress tracking.\n\nI built it because spelling can feel impossible for many kids, especially dyslexic learners. Traditional spelling practice often depends on memorization and worksheets, which can lead to frustration and shame. Spell Strike Junior turns that practice into something structured, repeatable, and motivating.\n\nDuring the 24-hour Replit Buildathon, I upgraded Spell Strike Junior from an existing remix of Spell Strike Tactical into a more polished junior version, with the goal of making spelling practice easier for families and moving the app closer to launch.\n\nThis is not about making spelling easy. It is about making practice possible.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:22:36.251Z",
   "createdAt": "2026-05-02T12:22:35.600Z",
   "updatedAt": "2026-05-02T12:30:29.767Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Kelly Vanderbeek",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1749082722270_c48d5e38a19c66c79eb11c3c1a0b2d4f.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:22:36.251Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

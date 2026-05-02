@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9a1cfc48-f7f4-411e-afe3-c205065cbf56",
   "name": "SpaceLaunch",
   "description": "SpaceLaunch is a first-of-its-kind aerospace intelligence platform that cross-references global commercial flight schedules with live rocket launch trajectories. Utilizing a flight path simulator, the platform calculates precise flight intersections, telling you exactly which airline to book and which window seat to reserve to witness a SpaceX, NASA, or Rocket Lab launch live from the sky.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-04T16:40:26.951Z",
   "updatedAt": "2026-04-04T16:50:30.784Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Vladimir Vervelsky",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLZJCZBRxYV41SIqPX46WFlVzq-mdkr86KTbG9hDcPJ6fs1Gw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

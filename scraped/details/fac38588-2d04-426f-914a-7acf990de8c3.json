@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fac38588-2d04-426f-914a-7acf990de8c3",
   "name": "GTPro",
   "description": "A secure trading automation platform that executes user-defined strategies using liquidity-based intelligence and real-time AI analysis",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T03:19:54.502Z",
   "createdAt": "2026-05-02T03:19:53.551Z",
   "updatedAt": "2026-05-02T11:49:42.516Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Joshua Ametefe",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPoImYKAVDFZG8F1mYKxk-0P_TBQq3BKQJselVfH6d2T233A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T03:19:54.502Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

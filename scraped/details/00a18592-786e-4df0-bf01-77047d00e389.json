@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "00a18592-786e-4df0-bf01-77047d00e389",
   "name": "Vesuvius",
   "description": "Vesuvius is a personal action assistant that helps you stop overthinking and start making progress towards your peak.\n\nMost people don\u2019t struggle because they lack ambition. They struggle because they\u2019re overwhelmed, stuck in planning loops, or constantly juggling competing priorities. You spend time researching, optimizing, and trying to get everything \u201cright\", but never actually take consistent action.\n\nVesuvius changes that.\n\nStart with your goal. Then identify what\u2019s getting in the way. Vesuvius diagnoses the real blockers behind your inconsistency, whether it\u2019s lack of time, low energy, too many options, or decision fatigue.\n\nFrom there, it builds a realistic plan tailored to your life and helps you put it into motion by simplifying decisions and handling the small setup tasks that usually slow you down - calendar events for the gym, reminders for that class you wanted to take, suggestions for online courses that will help you to upskill, and a link to sign up!\n\nInstead of figuring out what to do next, you can focus on what matters most - showing up.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:39:43.807Z",
   "updatedAt": "2026-03-27T01:08:12.865Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-56651025",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 2450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d17e8a71-43ea-46ea-84d6-6ad54916f662",
   "name": "JusTutor",
   "description": "JusTutor is an AI-native legal talent platform designed to solve a problem created by automation itself: as generative AI takes over junior lawyers\u2019 operational tasks, firms are losing the apprenticeship layer that traditionally built future partners.* Instead of replacing legal work with generic output, JusTutor embeds a Socratic agent directly into the firm\u2019s real workflow, using the firm\u2019s proprietary knowledge base to guide junior lawyers through legal reasoning on live cases.\n\nThe result is not just faster execution, but a better-trained team, lower senior-level review burden, and a compounding institutional asset: a longitudinal dataset on how lawyers think, decide, and improve over time. That makes JusTutor both a workflow tool and a people-analytics layer for law firms.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:20.801Z",
   "createdAt": "2026-05-02T12:13:20.132Z",
   "updatedAt": "2026-05-02T15:27:59.549Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-58171246",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKqW103fud5NumbJnt1xS7pQ9vtrenrVLIp_lCUDymLgCEdwwhT=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:20.801Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1254a27e-4a51-4ffe-b705-6120cc1a3753",
   "name": "VidPro",
   "description": "Automate your social media growth with AI-powered video engineering.\n\nStop spending hours in manual editors. Remotion UGC Automator leverages the power of React and AI agents to transform raw assets into high-converting, dynamic slide-based content. Designed specifically for the fast-paced requirements of Reels, TikTok, and Shorts, this app allows you to:\n\n* Prompt-to-Video: Use natural language with AI agents to generate full video compositions instantly.\n* Dynamic Slide Transitions: Create professional-grade fades, slides, and zooms programmatically.\n* Auto-Adaptive Layouts: Switch between 9:16, 1:1, and 16:9 formats with zero manual tweaking.\n* Data-Driven UGC: Connect your product reviews or user photos to automatically generate personalized video testimonials.\n\nCode your content. Scale your reach.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T14:00:53.806Z",
   "updatedAt": "2026-03-27T14:40:33.729Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-27299153",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

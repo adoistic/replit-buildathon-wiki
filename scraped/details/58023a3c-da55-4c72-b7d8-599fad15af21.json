@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "58023a3c-da55-4c72-b7d8-599fad15af21",
   "name": "Parking app",
   "description": "App that gives parking lot land owners a way to make money by renting parking space and managing spots with all in one place app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:17:09.536Z",
   "createdAt": "2026-05-02T12:17:08.861Z",
   "updatedAt": "2026-05-02T12:21:15.451Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-58527699",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJjNxXWnQYT6EdOB7pUbWaFweJiQyHm6aGI9cKddVlGma8zuFw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:17:09.536Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

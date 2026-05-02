@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e0e97c43-0405-4880-a2b1-7f4edc15997e",
   "name": "AI Life Copilot",
   "description": "AI Life Copilot is an intelligent personal assistant that doesn\u2019t just respond, it actively manages your time, tasks, and priorities to help you live more productively.\n\nUnlike traditional productivity apps that rely on manual input, AI Life Copilot analyzes your schedule, habits, and workload to generate smart, personalized recommendations in real time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:59:44.558Z",
   "updatedAt": "2026-04-10T12:11:09.556Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Heba Abuodeh",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

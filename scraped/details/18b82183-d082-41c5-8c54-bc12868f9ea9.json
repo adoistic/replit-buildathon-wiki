@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "18b82183-d082-41c5-8c54-bc12868f9ea9",
   "name": "Reachable: Dead\u2011Zone\u2011Smart Navigation",
   "description": "Reachable is a car navigation app that doesn\u2019t just get you from A to B\u2014it keeps you online the whole way with routes optimized for mobile coverage and live dead\u2011zone alerts.\nMost navigation tools optimize for speed. Reachable optimizes for reality: spotty networks, mission-critical calls, and drivers who can\u2019t afford to go dark. Built for iOS, Android, and CarPlay, Reachable combines turn-by-turn navigation with live, crowd-sourced cellular coverage data so drivers can actively avoid dead zones instead of stumbling into them.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:12:45.929Z",
   "updatedAt": "2026-03-27T03:24:00.491Z",
   "tags": [
@@ -51,6 +51,13 @@
     "displayName": "Dot Rose",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLwevZ3T7mkopc-86vh85in_ujQvDKKKmQLKjZ163nWuwss1Rhn=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 3150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -252,7 +259,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "91670af6-2fde-4f01-a5b4-aa3ea7abf286",
   "name": "Green Route",
   "description": "GreenRoute is a B2C/B2B carbon intelligence platform that enables South African commuters, enterprises, and city authorities to measure, understand, and reduce the carbon cost of daily travel. We launch in Cape Town South Africa's most data-rich transit city and expand nationally within 24 months. GreenRoute is a mobile-first platform that calculates the real carbon cost of every trip a user takes, surfaces greener alternatives, and aggregates anonymised data into an enterprise and civic intelligence layer. With one of the most carbon-intensive electricity grids on the planet at 900g CO\u2082 per kWh, South Africa remains entirely without a dedicated consumer carbon tracking solution. \n\nGreenRoute steps into that void as the undisputed first mover, building a sustainable revenue base across individual subscriptions, corporate ESG licensing, and a proprietary transit dataset that will serve as the country's inaugural structured record of informal transport networks.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:01:35.134Z",
   "updatedAt": "2026-03-27T11:21:08.417Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mohammed Roqa",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 2400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

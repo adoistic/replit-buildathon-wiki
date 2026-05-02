@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b15d3ee6-9472-4888-bcac-75a5a7fb0892",
   "name": "EcomNation.io \u2014 The Operations OS for Serious E-com",
   "description": "Find Winning Products. Build Converting Pages. Launch Faster.\nEcomNation.io is the AI-powered research and creative platform built for e-commerce operators who move fast. Two tools. One unfair advantage.\n\nFind Your Next Winner Before Your Competition Does\nThe Product Research Hunter gives you direct access to what's actually selling on Amazon \u2014 right now. With one click, it scrapes Best Sellers, New Releases, Most Wished For, and Movers & Shakers across any category, any country, any time. No manual browsing. No guesswork. Just a clean, searchable list of validated products with images, links, and ranking data delivered in seconds.\n\nTurn a Product Into a Sales Page in Minutes\nOnce you've found your winner, the AI Page Designer handles the copy. Feed it your product name, key benefits, target audience, and preferred tone \u2014 and it generates a complete, conversion-focused landing page in your language: hero headlines, feature bullets, social proof blocks, FAQ sections, and calls to action.\n\nNo copywriter. No back-and-forth. No blank page staring back at you.\n\nEvery generation is saved to your history so you can revisit, reuse, and refine past outputs without starting over. Whether you're testing a new angle or launching to a new market, you have professional-grade page copy ready in the time it used to take just to write a brief.\n\nThe Fastest Path From Idea to Launch\nMost e-com operators waste hours on two things: finding products that might work, and writing copy that actually sells. EcomNation eliminates both bottlenecks.\n\nYou spend your time where it matters \u2014 on decisions, on ads, on scaling what works. We handle the research and the writing.\n\nEcomNation.io \u2014 Research smarter. Launch faster. Win more.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:20:26.730Z",
   "createdAt": "2026-05-02T13:20:25.955Z",
   "updatedAt": "2026-05-02T13:29:44.507Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Vibe Coder",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:20:26.730Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3473939c-0e0b-4856-a0be-4cd9e527e54e",
   "name": "AI Marketing Agent",
   "description": "Make AI Business agent",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": "2026-05-02T12:13:49.344Z",
   "createdAt": "2026-05-02T12:13:48.713Z",
   "updatedAt": "2026-05-02T12:47:16.901Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Daniel S",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsovSLQD7bZVPnML0b9mlsfB2pBcxjdl08cR4ecssjcSId0w=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:49.344Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

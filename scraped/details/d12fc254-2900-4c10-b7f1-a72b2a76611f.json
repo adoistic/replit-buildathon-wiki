@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d12fc254-2900-4c10-b7f1-a72b2a76611f",
   "name": "SignalForge",
   "description": "SignalForge helps builders turn messy customer feedback into something they can actually build.\n\nUsers paste raw feedback from app reviews, Reddit threads, support emails, or DMs. SignalForge analyzes that input, identifies recurring pain points, ranks the strongest product opportunities, recommends the best MVP to pursue, and explains why with supporting evidence pulled from the original feedback.\n\nOnce an opportunity is selected, SignalForge generates a build-ready MVP pack:\n\ntarget user\nproblem statement\nmust-have features\nuser flow\nMVP scope\nout-of-scope list\nvalidation goal\ntechnical direction\na ready-to-paste Replit Agent prompt\nThe goal is to close the gap between customer signal and execution. Instead of going straight from vague ideas to code, SignalForge helps founders and small product teams make a better product decision first, then move into building with a tighter and more actionable plan.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:01:37.162Z",
   "createdAt": "2026-05-02T12:01:36.320Z",
   "updatedAt": "2026-05-02T14:51:56.333Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Moon",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCMZRfxyq1kEdsl4_2KJyahcZDfbJ8meVKwH0RhIK0sktiUg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:01:37.162Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9072a000-b9f8-46d3-94c1-2ece95d291cd",
   "name": "CallMind AI \u2013 Never Miss a Call Again",
   "description": "Businesses lose valuable leads and opportunities when calls go unanswered or are handled inconsistently.\n\nCallMind AI solves this by acting as your intelligent virtual receptionist.\n\nIt answers calls in real time, follows your predefined instructions, and interacts naturally with callers. Every conversation is recorded, transcribed, and summarized, with key actions extracted and sent to you via notifications or email.\n\nWhether you're unavailable, busy, or offline, CallMind AI ensures your business stays responsive and professional 24/7.\n\nKey Features:\n- AI-powered call answering with natural conversations\n- Custom call handling based on your preferences\n- Call recording and transcription\n- Instant summaries with key action items\n- Notifications via email so you never miss important updates\n\nFrom small businesses to busy professionals, CallMind AI helps you stay connected, save time, and never miss an opportunity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:25:44.513Z",
   "updatedAt": "2026-03-27T06:48:33.826Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hernandez Avelino",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

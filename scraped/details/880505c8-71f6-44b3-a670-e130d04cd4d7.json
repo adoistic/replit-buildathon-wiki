@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "880505c8-71f6-44b3-a670-e130d04cd4d7",
   "name": "Offline Survival Guide",
   "description": "A fully offline survival system designed for the moments that matter most\u2014when the grid goes down, the signal disappears, or help isn\u2019t coming.\nFrom injuries and emergencies to water, food, shelter, and power, this app gives you clear, immediate instructions for what to do next\u2014anywhere, anytime.\nNo internet. No loading. No guesswork.\nJust the knowledge you need to stay alive.\n\nhttps://youtu.be/DTRkMoI8kUw",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 51,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T00:59:57.922Z",
   "updatedAt": "2026-04-14T06:06:14.376Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Molly (offline Survival Guide)",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKblckavV1DeC9NFQzyZFZFDBxUOSaKF_hpo3hHjSTqEF_NI36nIg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 51,
+  "bucksTotal": 52970,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

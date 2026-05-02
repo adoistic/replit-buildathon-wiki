@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c30c8da5-d27c-4cc0-9fdc-7137118b1165",
   "name": "Whats my CQ?",
   "description": "Nobody has ever measured this.\n\nIQ has been measured since 1905. EQ since 1990. But the awareness behind both \u2014 the consciousness that watches you think and watches you feel \u2014 has never had a number. Never had a scale. Never had an instrument precise enough to produce one.\n\nWhat's My CQ is that instrument. Same bell curve as IQ. Mean 100. Standard deviation 15. Seven domains of consciousness instead of cognitive subtests. 15 experiential tests you cannot fake \u2014 you sit still for 90 seconds and it counts every movement your body makes. Then you sit still for another 90 seconds and it counts every thought that pulls your attention. The gap between those two numbers reveals the relationship between your physical discipline and your mental discipline in a way nothing else can.\n\nThen a report. Not a template. A narrative generated in real-time from your complete data \u2014 every score, every test result, every open-text answer you gave. It quotes your own words back to you in contexts you didn't expect. It finds the contradiction between what you reported and what you demonstrated. It names the pattern you didn't know you were running. At least one line is engineered to stop you mid-read.\n\nTwo people have taken it so far. Both stopped reading. Not because it was long. Because it was too precise.\n\nOne founder. Two days. Replit Agent 4. From an idea for a simple lead magnet to the first consciousness measurement system built to scale.\n\nAt 10,000 assessments, this produces a dataset that has never existed. At 100,000, it rewrites what we know about human development.\n\nwhatsmycq.com. Free. 30 minutes. The report will stop you mid-read. \n\nWhat's your CQ?",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T15:07:59.869Z",
   "updatedAt": "2026-04-09T17:42:52.225Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tarak Uday",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJfvIvsfo7-wLR0x--jOE5GY5mpCRWaHAGeCt7IMex8eYGgUiJL=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

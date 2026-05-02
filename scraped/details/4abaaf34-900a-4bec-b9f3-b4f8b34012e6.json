@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4abaaf34-900a-4bec-b9f3-b4f8b34012e6",
   "name": "SheCareers",
   "description": "Marketplace to facilitate career re-entry for women in India who have experienced career breaks of six months or more. The platform bridges the gap between career-returners seeking opportunities and employers actively seeking diverse talent, leveraging AI to optimize candidate-role matching across the entire Indian employment landscape.\n\nIndia's female workforce participation remains below 30%, with career interruptions being a primary deterrent to re-entry. The proposed platform directly addresses this gap and aligns with India's stated diversity and inclusion objectives across sectors, particularly in IT, financial services, manufacturing, and professional services. \n\nWomen who take career breaks face significant barriers to re-entry into the workforce, including skill gaps, employment discrimination, limited visibility to relevant opportunities, and a lack of employer confidence. \n\nExisting general-purpose job platforms do not address the specific needs of this demographic, nor do they provide employers with curated access to pre-vetted candidates who meet re-entry criteria. \n\nWe built SheCareers for one reason: India's return-to-work journey for women was broken.\n\nNo platform addressed the gap. No employer truly understood it. No matching accounted for lived experience. That changes now.\n\nHere's what's live:\n\u2192 Verified return-to-work roles across India (Remote / Hybrid / WFO)\n\u2192 Employer pipeline \u2014 shortlist, interview, offer, hire (screened corporates only)\n\u2192 Micro-projects to rebuild your portfolio without a full-time leap\n\u2192 Mentor connections with women who've already made the comeback\n\u2192 Your break is verified. Your experience is matched. Your pause is never penalised.\n\u2192A 3-minute reflective questionnaire designed for women returning to work.\n\nThis is for women in India who took 6+ months away and are ready to return \u2014 on their own terms.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 25,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T11:15:30.707Z",
   "updatedAt": "2026-04-16T13:02:25.829Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Sowmya  Moni",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1744727908411_6be815a9f8321338ad702fb33c217061.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 25,
+  "bucksTotal": 888,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d0c38cee-ee8d-4780-85ca-e6de240d7952",
   "name": "TokenSMT",
   "description": "TokenSMT offers secure, compliant, and accessible real estate investments. \nBuy tokens in luxury apartments, suburban homes, and beach properties starting at just $1.\n\nTake a look to the backend with the following credentials:\n\nCreate an account for free and check the platform.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:41:01.350Z",
   "updatedAt": "2026-04-16T13:15:56.921Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Cris Sierra",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773286957718_d1f8f3eb3cd6e8ab0f936cf201459b30.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 7349,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

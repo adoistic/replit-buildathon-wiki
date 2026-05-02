@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cd4aa1d7-dc79-4cbf-926c-9ec1e75879ca",
   "name": "EchoGuard AI - Digital Pattern of Life Insights",
   "description": "Data is a weapon. We teach you self defense.\n\nEchoGuard AI is a proprietary defensive intelligence system built by an Active Duty Special Operations Veteran.\n\nI was targeted overseas using nothing more than publicly available data. I\u2019d be foolish to believe it isn\u2019t happening here today \u2014 and it could happen to any of us. That\u2019s exactly why I built EchoGuard: to give Sailors, their families, tech professionals, high-net-worth individuals, and everyday people the same professional insight a foreign adversary or sophisticated doxxer would use \u2014 but turned into a clear, actionable tool for protection.\n\nEnter a person\u2019s name and any known public identifiers (usernames, email, phone, base, etc.) \u2014 or add anything else you want the tool to consider. In seconds you receive a complete, unified Intelligence Report built exclusively from publicly available sources and licensed enrichment.\n\nYou\u2019ll get: \u2022 Executive Summary with Vulnerability Level (Low / Medium / High) and a powerful 3-sentence takeaway\n\n\u2022 Detailed OSINT Findings (usernames, emails, phones, addresses, family info \u2014 all cited)\n\u2022 Pattern-of-Life Profile with an interactive life map (home/work locations, routines, travel patterns, relationship mapping)\n\u2022 Vulnerability Assessment with specific exploitable OPSEC lapses\n\u2022 Interactive Visual Map showing the web of probable locations plus nearby everyday spots\n\u2022 Highest-Probability Weekly Schedule (clean colored morning/midday/evening table)\n\u2022 Spiderweb Sociogram of publicly visible family, coworker, and friend connections\n\u2022 Actionable Mitigation Steps prioritized for you and your immediate family\n\nThe full professional report appears immediately and remains visible for exactly 10 minutes for privacy (it then auto-deletes \u2014 nothing is ever stored). If you want a permanent copy, simply click \u201cDownload Full Report (Optional Donation)\u201d to save it as PDF or HTML and optionally support the project.\n\nEverything is processed ethically, transparently, and ephemerally. Cheers!",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:03.037Z",
   "updatedAt": "2026-04-10T16:58:05.493Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "MG - EchoGuard",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJKPtVD4MOgQEuOXzTAdQppHvN3lZ4PKtWGtwZJwBAgnkiafg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1163,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

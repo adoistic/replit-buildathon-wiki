@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ade3ed06-1d43-4d55-8bcf-5590f835bd39",
   "name": "Tuck In Stories Weaver",
   "description": "This is a bedtime story mobile app creation tool. This app lets parents create stories for their children using their imagination! Eventually, the app will offer audio narration and a community space for parents to share their children stories with family, friends... or the world!\n\nI came up with this idea because my 4-year-old son would ask me to tell him a story (during bath time) with characters he himself invented. I would weave the story and improvise with the inspiration of the moment, with my son's feedback in real time! Then it occurred to me that it would be great to create and keep these stories in an app so we can return to them later on.\n\nAfter researching the Play Store, there wasn't a bedtime story creation app that has the same exact vision as what I'm trying to achieve here... So I'll make the app that suits my needs, and hopefully it will help out other parents too in creating memorable stories with their children.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:39:01.400Z",
   "updatedAt": "2026-04-10T15:51:56.317Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jean Chan",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

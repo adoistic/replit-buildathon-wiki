@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "59ef45aa-6d96-46e1-8f41-20e1f066b9e1",
   "name": "Cipher\u221e \u2014 AI-Powered Vulnerability Scanner",
   "description": "Cipher\u221e is an enterprise-grade cybersecurity platform \npowered by AI, built for the next generation of \nsecurity professionals, developers, and MSc cybersecurity \nstudents who need real threat intelligence without \nenterprise pricing.\n\n\ud83d\udd10 WHAT IT DOES:\nCipher\u221e combines 5 powerful security tools in one \npremium dark-themed interface:\n\n1. VULNERABILITY SCANNER \u2014 Paste any URL and run a \nfull animated security scan covering all OWASP Top 10 \nattack vectors. Returns 12+ categorized findings with \nseverity ratings, CVE IDs, exploit details, and \nstep-by-step remediation guides.\n\n2. AI CODE SCANNER \u2014 Powered by Claude AI. Paste any \nPHP, Python, JavaScript, or SQL code and get real \nAI-generated vulnerability analysis with a secure \nrewritten version of your code.\n\n3. AI SECURITY ADVISOR \u2014 Ask any cybersecurity question \nand get expert answers from Claude AI. Context-aware: \nknows your scan results and answers in context.\n\n4. HTTP HEADER ANALYZER \u2014 Fetches real live HTTP \nsecurity headers from any website and grades them \nA+ to F. Shows missing headers with exact fix commands.\n\n5. THREAT MAP \u2014 Interactive D3.js force-directed graph \nvisualizing attack vectors, entry points, vulnerability \nchains, and exposed data assets.\n\n\ud83c\udfaf BUILT FOR:\nSecurity researchers, developers auditing their own \ncode, MSc cybersecurity students learning OWASP, and \nteams needing quick security reports.\n\n\u26a1 TECH: Claude AI API, Three.js 3D, D3.js, jsPDF, \nVanilla JS \u2014 Built entirely on Replit.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": "2026-05-02T12:05:05.136Z",
   "createdAt": "2026-05-02T12:05:04.077Z",
   "updatedAt": "2026-05-02T18:06:45.797Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Anant Pandey",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:05:05.136Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

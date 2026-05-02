@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a545734b-5ffc-4759-b1c8-913819a7884c",
   "name": "Neural Equity",
   "description": "An AI-powered trading dashboard that analyzes S&P 500 stocks. It trains a RandomForest machine learning model on historical price data to generate Buy / Sell / Hold signals, backed by technical indicators (SMA, RSI) and model confidence scores.\n\nHow to use it:\n\nSignals tab \u2014 the main screen. Click \"Run Analysis\" and the bot downloads market data, trains the model, and generates signals for every tracked stock. Each card shows the current price, RSI, moving averages, and the probability behind each signal.\n\nHistory tab \u2014 a log of every past analysis run. Shows how signals have shifted over time with trend charts.\n\nNews tab \u2014 a market news feed relevant to the tracked stocks.\n\nPremium ($4.99/month) \u2014 full access to detailed signals is behind a Stripe paywall. Click \"Unlock Premium\" to subscribe. After payment, access is verified automatically and you can export full CSV reports.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:21:38.353Z",
   "updatedAt": "2026-03-26T20:33:28.292Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Paulo Pacifico",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "868fd481-4f4b-4821-9fd8-7315c3c357a0",
   "name": "NextNudge",
   "description": "Ever feel completely stuck staring at your to-do list? You\u2019re not lazy - you\u2019re probably just overwhelmed. Studies show that 74% of Gen Z experience chronic task paralysis, causing anxiety and procrastination. Many also get overwhelmed with countless productivity apps to help them manage it all. That\u2019s where NextNudge (an AI-assisted mobile app) comes in.\n\nNextNudge prioritizes tasks, guides you through each task step-by-step, breaks down big tasks into simple, actionable steps, advises you if you get stuck, reminds you to take breaks, and motivates you along the way. Its thorough step-by-step approach helps you start, stay focused, and finish - one small nudge at a time. \n\nKey features include:\n- Autopilot Mode: automatically moves you through all your tasks based on priority and deadlines\n- One-Task Mode: work on one task only\n- Guided Task Mode (for both Autopilot and One-Task): focuses on one task with a timer, breaking it into small subtasks, allowing breaks, and giving advice if you get stuck; move to the next task only after finishing the current one\n- Task Breakdown: turn big scary tasks into simple step-by-step actions; e.g., \"Write an essay\": open document, gather resources, outline, write, review, submit\n- Built-in Breaks: short breaks based on time and the amount of work to prevent burnout\n- Progress Tracking & Motivation: celebrate each step with streaks and points",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:08:37.033Z",
   "updatedAt": "2026-04-10T16:56:54.989Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Ruslan",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 3700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

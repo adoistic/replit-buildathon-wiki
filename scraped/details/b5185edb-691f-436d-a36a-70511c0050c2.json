@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b5185edb-691f-436d-a36a-70511c0050c2",
   "name": "Vetted",
   "description": "The Problem\nThe 2026 Renters\u2019 Rights Act ended \"Rent Bidding,\" making reliability the new currency. Landlords are now paralyzed by \"Trust Gaps,\" leading to inefficient, intrusive manual screening and lost time for both parties.\n\nThe Solution\nA portable, Open Banking-powered \"Digital Passport\" that lets tenants pre-verify their reliability.\n\nHow it Works\n\nVerified Income: Real-time salary confirmation via API.\n\nRent History: A 12-month verified track record of on-time payments.\n\nThe Value:\nFor Renters: Stop \"application fatigue.\" Verify once, skip the queue, and win the home by being the most reliable candidate, not the highest bidder.\n\nFor Landlords: Replace 8-hour open houses with a filtered inbox of pre-qualified, \"sure bet\" tenants.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:23:20.453Z",
   "createdAt": "2026-05-02T12:23:19.823Z",
   "updatedAt": "2026-05-02T19:16:00.354Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Karlonstbernard",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKMyIiEK3MwJCKyyxW41cZKCTv3atTFhZifjEAq76F_O6bwegLN=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:20.453Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

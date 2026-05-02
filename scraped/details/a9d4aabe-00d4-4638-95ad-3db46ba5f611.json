@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a9d4aabe-00d4-4638-95ad-3db46ba5f611",
   "name": "Neighbor Tool Exchange",
   "description": "ToolHop is a hyper-local, community-driven mobile application designed to facilitate the sharing of household tools between neighbors. By creating a collaborative network of trusted users, the app allows individuals to borrow specialized tools they need for short-term projects (like a ladder, power washer, or specialized wrench), reducing consumer costs, saving storage space, and fostering neighborhood community connections.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:36:32.328Z",
   "createdAt": "2026-05-02T15:36:31.506Z",
   "updatedAt": "2026-05-02T16:29:05.031Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Crosby S",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKVJbJ17Y_Dct38G7XmJqEiDeZT1ah5icF6o9Tm-MkeklD_=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:36:32.328Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

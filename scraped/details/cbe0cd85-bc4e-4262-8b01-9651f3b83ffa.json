@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cbe0cd85-bc4e-4262-8b01-9651f3b83ffa",
   "name": "SecureCode AI",
   "description": "Developers ship insecure code because security reviews don't scale. Most teams either bottleneck on a small security team or skip review entirely.\n\nSecureCode AI is an AI-powered security reviewer that plugs into GitHub and analyzes every pull request for vulnerabilities - mapped to CWE and OWASP\n  standards - before code merges. It assigns severity, explains the risk, and suggests fixes inline, right where developers already work.\n\nIt replaces manual security review with continuous, automated validation across every PR, making secure coding the default rather than an afterthought.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T15:43:24.318Z",
   "updatedAt": "2026-03-30T15:48:48.275Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-39222843",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774021554493_4028d13e7700363684b5cfa9f31f58d9.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

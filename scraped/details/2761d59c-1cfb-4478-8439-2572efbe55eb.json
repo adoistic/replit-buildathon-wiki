@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2761d59c-1cfb-4478-8439-2572efbe55eb",
   "name": "FitTrack Gym Management",
   "description": "FitTrack Gym Management is a complete yet simple software designed for local gyms and fitness centers. It helps gym owners manage daily gym operations without confusion.\n\nThe system includes member registration, monthly fee tracking, attendance records, package management, trainer assignment, due payment reminders, and a TV display screen for gym competition rankings. Gym staff can quickly see active members, pending fees, today\u2019s attendance, and top-performing members.\n\nThe main goal of this project is to make gym management easier, faster, and more professional for small and medium gyms. Instead of using notebooks or manual records, gym owners can manage everything in one clean and modern dashboard.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:23.973Z",
   "createdAt": "2026-05-02T12:15:23.289Z",
   "updatedAt": "2026-05-02T12:20:29.011Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-57369692",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJqihUC4mSXt9dR4D39fdPIZt3USVDIFE6fPnP7IyDNcVch6Kjq=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:23.973Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

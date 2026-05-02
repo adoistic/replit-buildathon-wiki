@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bfd2be50-4b1d-45af-bcd6-325b3c037c6e",
   "name": "RepoRX",
   "description": "Instantly audit any GitHub repository to expose the hidden risks of today\u2019s \u201cvibe coding\u201d era, flagging bloated, comment-heavy functions, untested code that can break silently, and stale TODOs that signal neglect, while keeping a HITL (human in the loop) for better judgment and control, so you can quickly clean up technical debt and keep your codebase reliable, maintainable, and production-ready without any setup. Currently supports JavaScript, TypeScript, Python, and Go files.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:49:03.951Z",
   "createdAt": "2026-05-02T15:49:03.210Z",
   "updatedAt": "2026-05-02T16:13:32.831Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rishabh Panda",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1692030070709_181faf7d5bdf52833236c3e59b85628c.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:49:03.951Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

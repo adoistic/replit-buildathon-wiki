@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6d47350b-8fbe-4085-b78b-f4374ad27a15",
   "name": "GENOMIND-INDIA",
   "description": "GENOMIND-INDIA is an advanced AI-driven healthcare platform designed to tackle three major challenges in India: rare disease diagnosis delays, unsafe drug prescriptions, and lack of genetic risk awareness in families.\n\nThe system combines multilingual clinical understanding, genomics, machine learning, and real-world healthcare workflows into a single unified platform. It can process clinical notes written in multiple Indian languages, extract symptoms, and map them to standardized medical terms. Using a specialized India-focused knowledge graph and Graph Neural Networks (GNNs), it predicts the most likely diseases from thousands of possibilities and provides ranked diagnostic suggestions.\n\nIn addition, the platform includes a pharmacogenomics engine that alerts doctors about dangerous drug\u2013gene interactions, helping prevent adverse drug reactions. It also offers a reproductive risk analysis module that estimates the probability of genetic disorders in future generations, making it highly valuable for preventive healthcare.\n\nTo ensure trust, GENOMIND-INDIA integrates Explainable AI (XAI) that clearly explains every prediction in simple, human-readable language. It also uses federated learning and privacy-preserving techniques, ensuring sensitive patient data never leaves hospital systems.\n\nThe solution is accessible through web platforms for doctors, mobile apps for patients, and offline-enabled tools for rural ASHA workers, making it scalable across both urban and rural India. At a national level, it generates real-time epidemiological insights and policy dashboards, helping government bodies make data-driven healthcare decisions.\n\nOverall, GENOMIND-INDIA bridges the gap between genomic science, AI, and practical healthcare delivery, enabling faster diagnosis, safer treatments, and improved public health outcomes across India.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-05-02T12:01:29.594Z",
   "updatedAt": "2026-05-02T12:17:28.477Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Hemang Dubey",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJEZlZysK-1qyQskWz4fz_FM2dq82Gcr6305dyky1xcdp0uRg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

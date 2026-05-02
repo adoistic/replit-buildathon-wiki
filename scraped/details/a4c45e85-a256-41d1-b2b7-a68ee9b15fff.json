@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a4c45e85-a256-41d1-b2b7-a68ee9b15fff",
   "name": "Prove It On Film",
   "description": "Prove It On Film is a sports performance platform that turns game film into objective player evaluations. Athletes upload individual clips, and the system analyzes each rep to generate position-specific trait scores, identify strengths and weaknesses, and track performance over time. Instead of relying on highlight reels, players get real, data-driven feedback based on what actually shows up on film helping them improve faster, measure their development, and present a more credible profiles.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:14:40.856Z",
   "updatedAt": "2026-04-07T21:33:56.905Z",
   "tags": [
@@ -51,6 +51,13 @@
     "displayName": "Brandon F.",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 21,
+  "bucksTotal": 16660,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -270,7 +277,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

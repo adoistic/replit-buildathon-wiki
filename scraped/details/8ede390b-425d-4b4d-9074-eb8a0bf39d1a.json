@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8ede390b-425d-4b4d-9074-eb8a0bf39d1a",
   "name": "Morpheus Wiki",
   "description": "Morpheus is an AI-powered dream interpretation platform rooted in 5,000 years of Korean shamanic dream tradition (\ud574\ubabd). Named after the Greek god of dreams, Morpheus combines ancient wisdom with modern AI to help users understand what their dreams mean.\nCore features:\n\ud83d\udd2e Dream Encyclopedia \u2014 A comprehensive browsable wiki of 200+ dream symbols organized by category (animals, nature, people, objects, body, food). Each symbol page contains 15-20 situational interpretations written in authentic Korean \ud574\ubabd style. Search any symbol and find detailed meaning instantly.\n\ud83d\udcac AI Dream Interpreter \u2014 Chat with Morpheus and describe your dream in any language. Claude API interprets it through the lens of Korean tradition and classifies every dream as \uae38\ubabd (lucky), \ud749\ubabd (unlucky), or \uc911\ubabd (neutral).\n\ud83d\udcc5 Dream Diary \u2014 A personal dream journal with calendar view, color-coded by dream fortune. Track your mental wellness patterns over time. Morpheus gently alerts you when your dream patterns suggest stress or anxiety.\n\ud83c\udf0d 30 Languages \u2014 Fully internationalized across the top 30 global languages with RTL support for Arabic and Persian. Every interpretation is available in the user's native language.\nBuilt with React, Firebase, and Claude API. Designed mobile-first with a mystical aesthetic inspired by Korean traditional art.\nWhat does your dream mean tonight?",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T14:19:12.146Z",
   "updatedAt": "2026-04-10T09:24:29.877Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Charlie Rhee",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

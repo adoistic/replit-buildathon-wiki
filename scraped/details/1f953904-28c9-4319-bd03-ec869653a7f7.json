@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1f953904-28c9-4319-bd03-ec869653a7f7",
   "name": "BitcoinX",
   "description": "Bitcoin Algo trading Platform for dummies",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:45.607Z",
   "createdAt": "2026-05-02T12:02:44.904Z",
   "updatedAt": "2026-05-02T12:18:05.884Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58517208",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJR3jZ1iClwxNjJkBrILvILiswwuE_peBoiMoH7FPppaFNBMA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:45.607Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

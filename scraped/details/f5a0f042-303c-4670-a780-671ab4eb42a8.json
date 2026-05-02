@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f5a0f042-303c-4670-a780-671ab4eb42a8",
   "name": "Snowball Growth Suite",
   "description": "\ud83d\ude80 Snowball \u2014 AI Growth Suite\nReplit Buildathon Brief\nWhat We're Building\nSnowball is an AI-powered growth suite for content teams, agencies, and publishers who want to turn their website into a compounding growth machine \u2014 not just track it.\n\nMost SEO tools tell you what's wrong. Snowball tells you what to build next.\n\nThe Core Problem We Solve\nContent teams waste 80% of their planning time in spreadsheets, disconnected tools, and guesswork. They have:\n\nGoogle Analytics showing traffic\nKeywords in one tool\nContent calendar in another\nNo connection between data and decisions\nSnowball connects the dots \u2014 from keyword to published content, in one workspace.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:14.474Z",
   "createdAt": "2026-05-02T12:13:13.847Z",
   "updatedAt": "2026-05-02T12:24:01.396Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Taufiq  Nattour ",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9s3gVsNbynhgviLvj1wQW2-_E2nTzn7DJn8Bby3ub-vrmd_bf=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:14.474Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

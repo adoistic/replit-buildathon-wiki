@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b912b56a-e018-4d23-b122-bbbb2c076b01",
   "name": "Cve overwatch",
   "description": "Cve overwatch is a universal app yet wiget for all developers to always stay on top of the cve everyday evolving landscape \n\n\nhttps://replit.com/@sagedev1307/CVE-Live-Stream?s=app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T14:57:19.660Z",
   "updatedAt": "2026-04-16T17:58:56.142Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "leon sage",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ3SlaE6Lq-l4NG6lamfpPGm7gh6VciiHSFCmMiz0OKHkH9Qg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

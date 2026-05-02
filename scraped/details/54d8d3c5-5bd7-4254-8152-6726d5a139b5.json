@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "54d8d3c5-5bd7-4254-8152-6726d5a139b5",
   "name": "VIBE MATCHER",
   "description": "Vibes matcher/ Evaluator- An App / platform , where a group of people come to have fun chats, discuss, to text on any good day , then with help of ai - agent will divide them in 2 or three or 4 people , and let them play a game with further division 6 to 4 to 2 as per their vibes match .- This way they will coe to know at the end - who are 2 people whose vibes are matching and on what level.? can u do that . best to play with strangers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:08:49.789Z",
   "updatedAt": "2026-03-26T18:03:30.506Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Anamika Bajpai",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5be40f98-33db-43d6-87e3-a5350d54d309",
   "name": "Melbooking system",
   "description": "Melbooking is not just a booking system \u2014 it\u2019s an operating system for small service businesses.\n\nToday, millions of massage, spa, and service-based businesses still rely on manual processes or fragmented tools to manage bookings, staff schedules, and customer communication. This leads to double bookings, missed appointments, and lost revenue.\n\nMelbooking solves this by bringing everything into one simple, unified platform.\n\nOn the customer side, it provides a fast, mobile-friendly booking experience where users can select services, choose time slots, and pick therapists in seconds.\n\nOn the business side, Melbooking introduces a real-time, therapist-based scheduling system that replaces manual tracking with a clear, visual workflow \u2014 helping owners avoid conflicts and operate more efficiently.\n\nUnlike complex and expensive platforms, Melbooking is designed to be simple, affordable, and practical for small businesses that need a solution they can actually use.\n\nDuring this buildathon, I focused on refining the booking flow, improving usability, and making the system production-ready.\n\nMelbooking is already being tested in real business scenarios, demonstrating its ability to solve real-world problems beyond a prototype.\n\nThis project is built entirely on Replit using Replit Database, showcasing how a full-stack, real-world application can be developed and deployed quickly.\n\nLooking forward, the vision is to scale Melbooking into a platform that powers service businesses globally \u2014 helping them manage operations, grow revenue, and deliver better customer experiences.\n\nMelbooking is a working product with real impact, strong market potential, and a clear path to becoming a scalable business.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:02:29.361Z",
   "createdAt": "2026-05-02T17:02:28.522Z",
   "updatedAt": "2026-05-02T19:37:12.772Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Nathee Teerapong",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJhnmnzIClGrVYjJYtlCKT8Z8SIlxS0d9M3eZFVjffdl1DsDQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:02:29.361Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

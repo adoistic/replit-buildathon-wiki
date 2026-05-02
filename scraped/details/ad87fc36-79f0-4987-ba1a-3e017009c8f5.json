@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ad87fc36-79f0-4987-ba1a-3e017009c8f5",
   "name": "Study Accelerator",
   "description": "An application that can help people study more efficiently and effectively. An app where you can upload any document and it automatically:\nBreaks the content into organized, digestible sections\nGenerates multiple choice quizzes to test your understanding\nCreates flashcards for quick review and memorization\nTracks your progress so you can focus on areas you need to work on",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:08:54.441Z",
   "updatedAt": "2026-04-10T15:42:39.814Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ben Montgomery",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770436819049_7b8bb584aae1d0113b2130058f056f3b.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

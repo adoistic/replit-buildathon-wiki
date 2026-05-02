@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "08731185-b5f3-45ee-aea7-4897160f8462",
   "name": "MIRROR AI",
   "description": "MIRROR AI is a personal behavioural coach that listens to how you communicate and helps you become the person you\u2019re trying to be.\n\nTHE IDEA:\nEvery important outcome in life happens through conversation.\nBut no one is shown how they actually come across.\n\nMIRROR AI changes that.\n\nIt listens to your conversations and reflects back how you show up, revealing patterns you can\u2019t see yourself. Where you lose presence. Where your tone shifts. Where you hold back or overcompensate.\n\nNot to judge you, but to align you with your intent.\n\nWHY IT MATTERS\nPeople work on their health, productivity and knowledge.\nBut the thing that shapes their outcomes most is ignored: behaviour in real moments.\n\nThe gap between who you think you are and how you actually show up is where opportunities are won or lost.\n\nTHE VISION\nMIRROR AI makes self-awareness practical.\n\nA quiet companion that helps you become more present, more intentional and more aligned, one conversation at a time.\n\nIN SUMMARY\nYou can\u2019t improve what you can\u2019t see. MIRROR AI lets you see.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:18:19.818Z",
   "updatedAt": "2026-03-26T03:28:16.736Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Alex  Wadelton",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

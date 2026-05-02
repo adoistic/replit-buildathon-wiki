@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "53726496-3263-419c-8bd8-a873bccb7b59",
   "name": "VC Lens",
   "description": "VC Lens helps you understand the math behind venture capital before you make expensive mistakes. Model how a portfolio of 20 angel investments actually performs, simulate fund economics with real carry and waterfall mechanics, and score deals against key signals like ownership, dilution, and exit multiples. Free to use. No spreadsheets needed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T15:25:22.706Z",
   "updatedAt": "2026-04-02T19:51:19.977Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mehmet Gonullu",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

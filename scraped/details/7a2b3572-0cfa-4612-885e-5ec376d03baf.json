@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7a2b3572-0cfa-4612-885e-5ec376d03baf",
   "name": "SME Ai",
   "description": "i want to do this project on replit.com.\nin fact i want to vibe code it.\nProject Name: SME Ai\nPositioning: Universal solution for digitally disadvantaged small businesses anywhere \u2014 informal traders, micro-enterprises, and SMEs that rely only on WhatsApp + handwritten notes. This keeps the story clean, professional, and problem-solving focused rather than charity-oriented. It still strongly benefits Africans (including Botswana) while being relatable to similar challenges in parts of Asia, Latin America, etc.\nCore idea remains: An AI agent that lives inside WhatsApp and turns messy voice notes, photos of handwritten quotations, or casual chats into professional quotes, invoices, and basic business memory \u2014 helping these businesses \"appear digital\" and win better opportunities.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:38:47.380Z",
   "createdAt": "2026-05-02T14:38:46.486Z",
   "updatedAt": "2026-05-02T15:34:52.308Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Koketso Motswaborwa",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFfnw-UQnPyQZTLT2jJAJXm18eZDd4n82OkuySFYwZNjRC66wc=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:38:47.380Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

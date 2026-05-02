@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "900545d2-004b-4227-aac5-44dc1f9a9ae3",
   "name": "Reppit",
   "description": "\u26a0\ufe0f The Problem: The \"Expertise Gap\"\nWe are living in an era where anyone can use AI to write code for a healthcare app, a legal tool, or a fintech platform. However, AI often provides suboptimal logic, misses critical security vulnerabilities and lacks the nuanced \"real-world\" experience of a human expert.\n\n\ud83d\ude80 Our Mission\nReppit is a community-driven marketplace and knowledge hub designed specifically for the \"AI Builder\" era. We connect developers and non-technical creators with the human domain expertise they need to build secure, viable and professional-grade AI products. \n\nCurrently, builders are forced to choose between:\nConsulting AI: Fast and cheap, but often confidently wrong or dangerous in regulated domains.\n\nGeneral Freelance Sites: Saturated with generalists, making it impossible to find true \"AI-aware\" domain consultants.\n\nTraditional Consulting: Prohibitively expensive for a hackathon project or a solo founder.\n\n\ud83d\udca1 The Solution: Human Intelligence, Accelerated by AI\nReppit bridges this gap by creating a specialized ecosystem where technical builders meet domain authorities. Think LinkedIn meets StackOverflow, but built specifically for AI creators instead of general software developers.\n\nKey Features:\nVerified Expertise: Every consultant on RepIt is vetted for their specific domain (Security, Legal, UX, GTM) so you know the advice you're getting is professional-grade.\n\nAI-Powered Matching: Our platform uses an LLM-driven engine to analyze your forum questions in real-time, instantly surfacing the top three experts who have solved that exact problem before.\n\n\ud83c\udf0f Our Vision\nThe goal of Reppit isn't just to build another directory; it is to become the Global Quality Control Layer for the AI revolution. As millions of new builders enter the market, Reppit ensures that the tools they ship are grounded in human expertise, ethical standards and technical security.\n\nReppit with an expert, don't just build it with AI!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T02:18:15.655Z",
   "updatedAt": "2026-04-07T18:22:57.682Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Child of God",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKvL1lKhGpmsdBJPiMvdVQgCtadfYx-kEORBCY18-lFNDr8uw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 2200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

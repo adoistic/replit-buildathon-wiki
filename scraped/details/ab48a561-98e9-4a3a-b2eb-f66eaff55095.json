@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ab48a561-98e9-4a3a-b2eb-f66eaff55095",
   "name": "FUN  ZONE",
   "description": "aplikacja z informacjami o ulubionych klubach , pi\u0142karzach legendach pi\u0142ki no\u017cnej . mo\u017cna wyszuka\u0107 informacje o najbli\u017cszych spotkaniach , historii pi\u0142karza , osi\u0105gni\u0119ciach i wiele innych informacji na temat klubu i jego osi\u0105gni\u0119\u0107.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:42:37.313Z",
   "updatedAt": "2026-03-31T16:49:19.762Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Damian",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJkvjV_5KTg_FjzrZF5_2yQUS72A4uFi5FWBn70udFhWFaNbA=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 25,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

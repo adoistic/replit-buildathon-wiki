@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ea7ea763-5b72-4bfa-9f54-317440717a82",
   "name": "Exploit",
   "description": "A mobile simulator where players try to earn the most money using some unethical ways",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:33:58.754Z",
   "createdAt": "2026-05-02T12:33:57.924Z",
   "updatedAt": "2026-05-02T12:36:38.684Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-47154747",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJvAvWqQdPFqNv_6Wg01jca7LNzLO8Q9AUHvA435DYeImhjAA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:33:58.754Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4b9e042a-6737-4f72-a657-94945127fee3",
   "name": "Apex Feed",
   "description": "Apex Feed is an AI-powered signal tracker that scans your sources daily, cuts the noise, and surfaces only the 3\u20135 things that actually matter \u2014 with a plain-English explanation of why.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:06:10.473Z",
   "updatedAt": "2026-03-25T19:55:56.285Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Miha",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

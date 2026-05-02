@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "446f5e58-6b23-4a7e-98b4-fa8902f13959",
   "name": "Database Beacon",
   "description": "Database Beacon\n\"Stop guessing where the data lives. Just ask.\"\n\nDatabase Beacon is a natural-language workspace for your data warehouse. Type a question in plain English and get back a safe, read-only SQL query - written in the right dialect for the database you're pointed at, with a short explanation, the tables it touched, and a one-click \"Use in code\" snippet in Python, JavaScript, C#, VB.NET, Java, or Cach\u00e9 ObjectScript.\n\nA unified command bar handles three common needs:\n\n- Find a field: full-text search across every table and column, just describe the field you're looking for.\n- Look up a function: local reference plus an AI explainer that answers in your database's dialect. \"How do I concatenate strings in PostgreSQL?\"\n- Ask a question: natural language in, runnable SQL out, with a searchable history of everything you've ever asked for. \n\nBuilt for analytics teams, application engineers, and the executives who want the data right now.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:26:03.520Z",
   "createdAt": "2026-05-02T12:26:02.682Z",
   "updatedAt": "2026-05-02T19:05:23.022Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Lucas Hanna",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLpA3yLhcBjifxhbedYjJHtFbkrepYX92bGPdde9V1RULYtVQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:26:03.520Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

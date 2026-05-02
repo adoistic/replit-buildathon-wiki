@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6c694030-f48c-4851-a366-ba9dd29cce7e",
   "name": "ECU MAP Explorer",
   "description": "ECU MAP Explorer is a tuning and analysis tool for raw ECU dumps. Upload a binary file to automatically detect maps, edit values, and visualise table data as interactive 3D surfaces for faster interpretation and calibration work.\n\n----------------------------------------------------------------------------------------------------\n\nECU MAP Explorer gives users a more practical middle ground in a space that is often split between expensive professional tools and limited low-cost alternatives. It is positioned as a more affordable option than premium tuning software, while still focusing on the core things that matter: safe handling, clear visibility of data, and a workflow built for real analysis rather than blind editing.\n\nMany high-end tools are powerful, but they can be costly, harder to access, and heavier than what many users actually need. On the other end, cheaper or free options often feel rough, limited, or difficult to use, especially when working directly with raw ECU binaries. ECU Binary Explorer is designed to sit between those extremes by offering a lower-cost entry point without forcing users into a clumsy or stripped-back experience.\n\nThe value is not just that it is cheaper. It is that it remains genuinely useful. Users can upload a raw ECU dump, detect likely map regions, inspect data with more clarity, edit values in a more controlled way, and visualise tables as interactive 3D surfaces. That makes the process easier to understand and more approachable than basic freeware tools that often rely on raw views, confusing interfaces, or a lot of manual guesswork.\n\nFor users comparing options, the appeal is simple: it aims to deliver more of the usability and confidence people expect from premium software, but at a price point that is easier to justify. At the same time, it goes well beyond the typical cheap or free tools by being more visual, more intuitive, and more focused on helping users actually interpret what they are seeing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:25:44.838Z",
   "updatedAt": "2026-03-27T05:25:13.037Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Oliver Bruekers",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

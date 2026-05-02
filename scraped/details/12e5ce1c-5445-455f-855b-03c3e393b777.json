@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "12e5ce1c-5445-455f-855b-03c3e393b777",
   "name": "RouTik - Turn TikTok travel videos into real navigable routes",
   "description": "Routik uses AI to extract every location mentioned in TikTok travel videos and places them as pins on an interactive map. Paste a link, get a route, open it in Google Maps. That simple.\n\nThe problem: You're scrolling TikTok and find an amazing travel video showing 5 incredible spots in Portugal. You screenshot it, try to remember the names, google each place one by one... and eventually give up.\n\nThe solution: Routik turns any TikTok travel video into a ready-to-navigate route in seconds.\n\nHow it works:\n\nFind a travel video on TikTok and copy the link\nPaste it into Routik\nOur AI (powered by Google Gemini) analyzes the video description and extracts every location mentioned \u2014 with GPS coordinates\nAll locations appear as numbered pins on an interactive map, connected by a route line\nOne click opens the entire route in Google Maps for real navigation",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:08:01.789Z",
   "updatedAt": "2026-04-15T21:40:27.872Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Angel",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK-K1qI961LLxYyWh4l33AYM-xN8Ek58U2b3UPB6hgpVhFZ4_vw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 4940,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

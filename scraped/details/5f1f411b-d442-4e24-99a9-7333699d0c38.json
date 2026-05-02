@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5f1f411b-d442-4e24-99a9-7333699d0c38",
   "name": "Obsidian SlideSync",
   "description": "Obsidian SlideSync is a tool that automatically converts lecture slides, PDFs, and notes into structured, Obsidian-optimized Markdown files. Designed for students who use Obsidian as their knowledge hub, SlideSync preserves the rich formatting, metadata, and linking capabilities that make Obsidian powerful for studying.\nKey Features\n\nSeamless Conversion: Transforms slides (PDF/PPT) and notes into clean, readable Markdown with preserved structure (tables, images, lists, equations).\nObsidian Integration: Adds metadata, tags, and wikilinks automatically for effortless organization and cross-referencing.\nStudy-Ready Output: Files are saved directly to your Obsidian vault, compatible with plugins like Dataview, Templater, and Excalidraw.\nBatch Processing: Convert multiple files at once, with optional sync to university platforms (e.g., Toledo, Canvas).\nCustomizable Templates: Use predefined templates for consistent note structure across subjects.\nPurpose\nSlideSync eliminates the manual work of reformatting study materials, allowing students to focus on learning instead of file management. By leveraging Obsidian\u2019s strengths\u2014backlinks, graph view, and local-first storage\u2014it turns disjointed slides into a connected knowledge base.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:25:01.933Z",
   "updatedAt": "2026-04-02T20:47:49.024Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-3312947",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

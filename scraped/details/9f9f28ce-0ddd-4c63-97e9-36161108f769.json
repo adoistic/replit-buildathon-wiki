@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9f9f28ce-0ddd-4c63-97e9-36161108f769",
   "name": "DOXA - Smart Vault",
   "description": "DOXA is a smart AI document vault that helps you store, organize, and act on important documents \u2014 receipts, warranties, licenses, passports, invoices, and more \u2014 in one secure, beautifully designed place.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:28:02.548Z",
   "updatedAt": "2026-03-30T20:06:46.567Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ariel Guttermann",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

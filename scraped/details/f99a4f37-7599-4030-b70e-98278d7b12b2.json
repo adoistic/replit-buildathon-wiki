@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f99a4f37-7599-4030-b70e-98278d7b12b2",
   "name": "Infection Guard suite",
   "description": "Infection Guard Suite is a cloud-based SaaS platform designed to streamline infection control and prevention across healthcare and high-risk environments. It enables organisations to monitor hygiene practices, track infection incidents, and ensure compliance with safety protocols in real time. The system replaces manual logs with automated workflows, reducing errors and improving response speed. Advanced analytics help identify patterns and potential outbreaks before they escalate. Customizable dashboards provide actionable insights for administrators and compliance teams. Integrated alerts and reporting tools simplify audits and regulatory requirements. Overall, it empowers organisations to maintain safer, more controlled environments efficiently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:06:14.994Z",
   "createdAt": "2026-05-02T13:06:14.316Z",
   "updatedAt": "2026-05-02T13:42:09.894Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Soumya Ranjan Parida",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ-HyaZtyRfjcXnorXE-5HIK5p1B5rn7L-_Y3yzjFiTvGjsulg5=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:06:14.994Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

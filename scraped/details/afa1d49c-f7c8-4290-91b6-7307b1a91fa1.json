@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "afa1d49c-f7c8-4290-91b6-7307b1a91fa1",
   "name": "StratIQ Paid Search with Google Ads Intelligence",
   "description": "StratIQ is a Google Analytics GA4-connected intelligence platform that turns analytics data into plain-English strategy briefs ranked by revenue impact. Real customers use it daily like agencies, ecommerce brands, and service businesses across multiple continents. Live GA4 demo: https://stratiqapp.com/demo\nFor the buildathon, I will attempt to build the Paid Search Campaign Performance module from scratch in 24 hours. Real Google Ads CSV upload, real Claude-powered analysis, real briefs that surface dramatic insights that account-level metrics hide.\nThe dramatic story the module surfaces: an account-level ROAS of 2.73x looks healthy. Drilling into campaigns reveals one campaign destroying $3,800 monthly at 0.10x ROAS while another sits capped at 42% impression share lost to budget despite a 5.92x ROAS. The brief identifies the budget reallocation that lifts account ROAS to 4.5x+ at the same total spend. \nArchitectural commitment: the demo path mirrors production exactly. There is no separate demo code path. What judges experience clicking Try Demo is what real customers experience after uploading their Google Ads export. One pipeline, one brief-display component, one analysis flow.\nTech stack: React, TypeScript, Drizzle ORM, PostgreSQL, Express, Claude API (claude-sonnet-4-20250514). Built on Replit. Real customers can use it Monday.\nBuilt by rAiGen Dev. raigendev.com",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:16:41.406Z",
   "createdAt": "2026-05-02T12:16:40.249Z",
   "updatedAt": "2026-05-02T14:46:26.167Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alek  Nikolic",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:41.406Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

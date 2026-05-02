@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d8f34423-7934-40b2-b279-557c2a32ec26",
   "name": "Time Capsule",
   "description": "Replit just turned ten \u2014 and so did a lot of us, in our own way. Time Capsule turns that anniversary into something personal. It's a three-act time machine: you fill out who you were in 2016, who you are right now in 2026, and then Claude writes you forward into 2036.\n\nThe output isn't a horoscope. It's a fully formatted Future R\u00e9sum\u00e9 (downloadable as a PNG, tiled with a https://timecapsule.watch watermark wash), a 10-year roadmap broken into milestones, a list of DOs and DON'Ts personalized to the persona Claude inferred from your inputs, and a daily habit checklist that lives on a persona-themed dashboard. The dashboard's \"% closeness to your future self\" meter ticks up in real time as you check items off \u2014 turning the prediction into a system you can actually run against.\n\nThe whole thing is calendar-driven: every January, the eras silently roll forward by a year, so the app is forever asking \"what did you want a decade ago, and where will you be a decade from now?\" without anyone touching the code.\n\nIt's anonymous by default \u2014 no signup, just a session id in localStorage. If you want the watermark off your shareable Future R\u00e9sum\u00e9, you can claim a one-time $99 \"10-Year Package\" through Airwallex, and that flips your account to Pro for a literal decade.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:07:50.314Z",
   "createdAt": "2026-05-02T12:07:49.582Z",
   "updatedAt": "2026-05-02T16:06:02.453Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shaikh Firdous Mahmood",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775538780220_cff4b36a6d7f4a3a76a17e8125f36db9.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:50.314Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

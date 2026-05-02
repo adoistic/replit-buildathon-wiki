@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2b875ae8-52e8-4f39-9e25-fb995f4fd54c",
   "name": "crazy racing",
   "description": "\u201cCrazy Racing ek high-speed, action-packed racing game hai jahan players thrilling tracks par race karte hain, obstacles se bachkar finish line tak pahuchte hain. Is game me smooth controls, exciting gameplay aur realistic racing experience diya gaya hai. Compete with others, improve your skills, and become the ultimate racing champion. Perfect for all racing game lovers who enjoy speed, challenge, and fun!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T05:56:30.371Z",
   "updatedAt": "2026-03-29T06:08:54.226Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Pathansaifuu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLEyYCtW5KoKsd15sCjYKdSienDSV3WUd1f1lfsl-4Mmi8ZEw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

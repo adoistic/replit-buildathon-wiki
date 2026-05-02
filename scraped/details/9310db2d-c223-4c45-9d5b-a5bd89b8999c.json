@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9310db2d-c223-4c45-9d5b-a5bd89b8999c",
   "name": "Sellipop",
   "description": "Sellipop is an app that lets you film a room and, with a single tap, put any item in it up for sale. It automatically detects each product, generates the listing, and publishes it on its own marketplace or across popular resale platforms.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T02:34:07.690Z",
   "updatedAt": "2026-04-02T22:58:42.468Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ramon Buzon",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

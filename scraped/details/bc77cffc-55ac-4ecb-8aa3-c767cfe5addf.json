@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bc77cffc-55ac-4ecb-8aa3-c767cfe5addf",
   "name": "LitReady",
   "description": "Submittable, but the accepted pieces come out production-ready.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:25:50.847Z",
   "updatedAt": "2026-03-26T18:22:55.588Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Brian Kolstad",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1766428403484_b9736e028bb6d8aea37f89118bf6e22a.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

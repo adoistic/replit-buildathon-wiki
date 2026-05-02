@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "21c77335-6dde-44ed-9449-560b6f11e7ee",
   "name": "On the Clock: Best Ball Mock Draft Tool",
   "description": "On The Clock is a free best ball mock draft tool. You draft against 11 AI opponents (each with their own playstyle), get a 0-100 scorecard graded across five dimensions, and compete for prizes on the global leaderboard. Underdog Best Ball Mania format, half-PPR, 18 rounds. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:05.993Z",
   "createdAt": "2026-05-02T12:15:05.355Z",
   "updatedAt": "2026-05-02T13:12:38.116Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Justinherzig",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJbhJpIgXQ6w_w4X0u2VCYIcuZJSn26e5vDnDsjHEE2hy3pa-Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:05.993Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

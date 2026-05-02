@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cf5cf10f-6db3-4310-8917-b2659ea0a677",
   "name": "Me, Myself & I in Agent Mode",
   "description": "Me, Myself & I in Agent Mode, for the first time ever.  \n\n50+ female with a long tenured RevOps career who just learned a new trick - Build by Replit!  But to build what, or what first?  \n\nWell, a fairly common story in Tech right now - I was RIF impacted from a giant tech company.  Some of the narrative is \"replaced by AI\" but that's not really true.  It's just a result of clearing the $$ associated with me to invest in AI or being relevant in AI.  \n\nAnyway, what does it have to do with this project?  I wanted to build something that served me first but also very relevant for this insane moment in the job market - and if I need to clarify - not insanely good.  I wanted to tell my story in a way that differentiated me, offered a self-service experience beyond a flat page, demonstrated my learning / AI learning capacity and also offer a model that perhaps others in my shoes could leverage.  \n\nNot all of us are great at articulating all that we've done in 30min windows of interviews or conversations.  And not all interviewers are great at asking questions that truly represent what they want to know, so this is a platform to help with all of that... \n\nIntroducing - Me, Myself & I in Agent Mode... and her name is Yi (\u6021)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T17:37:52.745Z",
   "updatedAt": "2026-04-03T18:24:22.624Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Elaine Zhu",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774926886411_039bb96f1b40ebf5cd05de76cfcfb96a.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

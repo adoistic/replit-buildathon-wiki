@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c43c47d-b87e-425a-9901-68bd83d86734",
   "name": "CoreSignal",
   "description": "As a team lead or owner of a company how do you actually manage day-2-day operations without getting distracted by daily hick-ups?\nWith Coresignal you finally have the decision layer you didn't know you need. Your COO helping you to grow.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:27:49.565Z",
   "updatedAt": "2026-04-08T10:00:12.031Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Julia Kounlavong",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 3500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

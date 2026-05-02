@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5ce3f84c-f255-4580-905d-d14196741d70",
   "name": "DevContext - Resume Your Code Brain",
   "description": "Developers often lose context when switching tasks or returning after a break. DevContext solves this by analyzing your recent GitHub activity and automatically generating a clear summary of what you were working on.\n\nIt highlights key changes, tracks your progress, and suggests what to do next - helping you instantly resume work without mental overhead.\n\nBuilt for developers who want to stay in flow.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:23:07.827Z",
   "updatedAt": "2026-04-16T13:29:22.045Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Abhimanyu R",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 8354,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

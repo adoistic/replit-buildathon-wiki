@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f46da25e-6793-4887-b098-1c03ba0d68ff",
   "name": "AI Daily Plan for Parents",
   "description": "Most parents don\u2019t know how to use AI, but their kids are already growing up with it.\n\nAI Daily Plan for Parents is a simple tool that creates practical daily activities for your child in under 30 seconds.\n\nInstead of complex tools, it gives clear structure, real-life ideas, and even a small moment of support for the parent.\n\nSimple. Practical. Human.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:18.020Z",
   "createdAt": "2026-05-02T12:00:17.322Z",
   "updatedAt": "2026-05-02T18:42:46.800Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "berat",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKGjdCUGYbCyDXOklBbZjLDvsdjVCRlAMJKcva2pwPDi64YDkcU=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:18.020Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

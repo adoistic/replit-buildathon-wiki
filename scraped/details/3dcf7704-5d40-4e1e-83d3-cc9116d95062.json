@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3dcf7704-5d40-4e1e-83d3-cc9116d95062",
   "name": "FieldLog",
   "description": "Create a modern mobile app hero image for a product called \"FieldLog\".\n\nScene:\nA professional construction site inspection mobile app displayed on a smartphone held in hand or floating device mockup.\n\nApp type:\nReact Native Expo field inspection tool for construction safety reporting.\n\nMobile UI screens shown:\n- Home screen with list of construction projects\n- Project cards showing:\n  \"North Tower Project\"\n  \"Downtown Site\"\n  Each card includes number of reports and last inspection date\n\n- Inspection report screen showing:\n  - Photo thumbnail of construction site\n  - Severity badge (green/yellow/red)\n  - Findings list with icons\n\n- Report detail screen:\n  - AI-generated safety findings\n  - \"Safe to proceed: YES\" green banner\n  - Risk categories listed\n\nDesign style:\n- Professional field operations app\n- Dark top header with clean white cards\n- Strong typography for readability outdoors\n- High contrast UI elements for real-world use\n- Clean, minimal, functional design (not flashy)\n\nImportant UI elements:\n- Floating \"+\" button for new inspection\n- Camera icon button visible\n- Severity color system (green = safe, red = critical issue)\n- Share/export report button visible\n\nLighting & composition:\n- Realistic smartphone mockup\n- Slight perspective angle\n- Natural lighting (outdoor feel)\n- Subtle depth of field blur in background (construction site vibe)\n\nOverall feel:\nA serious, enterprise-grade construction safety tool used in the field \u2014 practical, fast, and reliable.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:06:57.133Z",
   "createdAt": "2026-05-02T12:06:56.230Z",
   "updatedAt": "2026-05-02T12:27:14.368Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "FieldLog",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsK-CNey-20NV63YYnfuIvIHD7U5w41IFum-3SjmrgJJ80yp4Z=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:06:57.133Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

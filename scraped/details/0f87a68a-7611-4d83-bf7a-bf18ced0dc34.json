@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0f87a68a-7611-4d83-bf7a-bf18ced0dc34",
   "name": "Soft Sensory",
   "description": "Tagline: Heavyweight Comfort. High-Voltage Art. Inspired by Damon.\n\nThe Vision\nSoft Sensory is a premium streetwear ecosystem built for the neurodivergent community and those who find peace in a \"wearable hug.\" Inspired by my 6-year-old nephew, Damon, who is largely non-verbal, our brand replaces clinical aesthetics with high-energy Neon Punk design and elite tactile quality.\n\nFounded by myself and my sister (Damon\u2019s mother), Soft Sensory is a family-led mission to prove that comfort should be bold, and identity should be celebrated.\n\nThe Seven Pillars of Soft Sensory\nThe Heavyweight Standard: Our signature line features 500\u2013600 GSM unisex hoodies for kids and adults. These ultra-thick garments provide grounding sensory input and are available as matching sets. One exclusive collection features sculpted bear ears on the hood for a playful, tactile silhouette.\n\nCustom Personalization: Every piece can be personalized with initials, ensuring that every \"Soft Sensory\" garment is a one-of-a-kind possession.\n\nDual-Aesthetic Artistry: we celebrate the spectrum of the mind with custom Neon Punk artwork\u2014ranging from soft, soothing abstractions to intense, vibrant \"neuro-spark\" visuals.\n\nThe Damon Collection: A flagship line featuring original abstract prints designed by Damon himself, turning the non-verbal experience into a vivid, visual language.\n\nThe \"Anonymous Hug\" Initiative: A built-in gifting platform where users can purchase sets to be sent anonymously to nominated individuals in the community or gifted directly to friends and coworkers.\n\nKindness-First Community & Blog: A moderated \"digital cozy corner\" and Knowledge Hub featuring valuable insights into the autistic world. This space is personally moderated by my sister, ensuring a supportive, lived-experience perspective in every conversation.\n\nCo-Creation Lab: A feature allowing parents to upload their own child\u2019s work to be custom-printed onto our heavyweight hoodies, turning personal creativity into wearable art",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:06:47.456Z",
   "updatedAt": "2026-04-14T04:04:36.884Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shant\u00e9 Renee",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1771377572690_90398bd425b77d2a672c97870c1f7761.png"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 3110,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

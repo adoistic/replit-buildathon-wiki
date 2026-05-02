@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "56fc0670-1874-4179-9f64-64950b71781b",
   "name": "dead.letters",
   "description": "Dead Letters is a daily mystery game set in the 1923 United States postal service. Every day, one undeliverable letter  arrives on your desk \u2014 the same letter for every player in \nthe world.\n\nYou open it. You read it. Something is wrong with it, but  you have to find what.\n\nSix pieces of evidence appear on a cork board. You connect  them with string, building the case. Hidden words in the  letter reveal themselves as your connections align. When the  string turns green, the truth is visible.\n\nThen you decide: deliver the letter, return it to the sender, or burn it. Your decision is permanent. There is no undo.\n\nAfter you commit, you see how every other player in the world  decided \u2014 the percentages shift in real time as more investigators open the same case.\n\nOne letter. One day. No second chances.\n\nBuilt entirely on Replit using Agent 4 \u2014 the daily puzzles  are generated fresh each morning by Claude, who writes the  letter, plants the contradiction, designs the evidence, and  authors the moral weight of the decision. The game could not  exist without the AI at its center. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 36,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T09:29:19.996Z",
   "updatedAt": "2026-03-30T19:26:56.369Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Leo Umilio",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKvr93e9pGNe5cZBlfxGk32Muu6rVNsbQ58FXH0AU6HeM5S7ag=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 36,
+  "bucksTotal": 6700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

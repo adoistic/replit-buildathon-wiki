@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1ab0be7f-7e03-4e44-b4fa-62d45ba8f756",
   "name": "MarketMind AI: Rapid SaaS Validator",
   "description": "MarketMind AI is an autonomous SaaS validation agent built for the Replit Agent 4 Buildathon. It transforms a simple startup idea into a comprehensive market intelligence report and a functional MVP.\n\nKey features developed with Replit Agent:\n\nAutonomous Research: Uses AI to perform real-time market size analysis (TAM/SAM/SOM) and competitor landscaping.\n\nViability Scoring: Employs a reasoning engine to score ideas based on market data.\n\nExecutive Insights: Generates professional summaries and strategic GTM recommendations tailored to the niche.\n\nInstant MVP: Automatically builds a high-fidelity dashboard and lead capture system.\n\nMarketMind demonstrates the power of Replit Agent 4 in automating the most complex parts of product management and market research.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 32,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:59:31.214Z",
   "updatedAt": "2026-04-14T05:31:43.585Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Efe K\u0131rba\u015f",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775002446818_372732ab27f8df97eb4f871a377ed371.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 32,
+  "bucksTotal": 6590,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

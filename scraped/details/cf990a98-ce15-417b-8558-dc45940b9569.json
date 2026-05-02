@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "cf990a98-ce15-417b-8558-dc45940b9569",
   "name": "Sim - AI Rehearsal",
   "description": "The most important conversations of your life happen once, with no practice. Sim lets you run them first.\n\nType anyone's name. Sim reads everything they've ever written publicly, builds their behavioral model, and lets you have a live voice conversation with an AI version of them \u2014 with their real objections, their real pressure, their real style. After the call, you get scored on exactly what to fix. Then you run it again.\n\nBy the time you walk into the real room, you've already been there twenty times.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:19:56.223Z",
   "createdAt": "2026-05-02T12:19:55.563Z",
   "updatedAt": "2026-05-02T17:11:39.931Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Henrique Martins",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJKn0K0yyrVh0rHVqHpEi972jwSdRsdfU_av0bt-Xb3tvUV_xA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:19:56.223Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

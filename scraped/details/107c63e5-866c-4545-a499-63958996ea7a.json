@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "107c63e5-866c-4545-a499-63958996ea7a",
   "name": "El Bombo Academia - App",
   "description": "# El Bombo Academia - App\n\n**Research-backed Spanish learning app for children combining embodied learning with multi-family collaboration.**\n\n## The Problem\nLanguage apps for kids are games without pedagogical foundation. They're single-user, leaving parents blind to progress and families unable to coordinate across devices. They ignore research showing children learn best through physical movement and social interaction.\n\n## Our Solution\nEl Bombo Academia brings Total Physical Response (TPR) methodology\u2014proven in classrooms worldwide\u2014to mobile. Children learn by doing: cooking virtual tacos while chopping, stirring, and speaking in Spanish, not just tapping buttons.\n\n**Multi-family innovation:** Mom starts a lesson on iPad, child continues on Dad's phone\u2014progress syncs real-time. Both parents see analytics: vocabulary mastered, pronunciation accuracy, streaks.\n\n## Technical Implementation\n**Stack:** React Native (Expo) + Node.js + PostgreSQL on Replit\n\n**Features:**\n- Camera motion detection for TPR activities\n- Voice recognition with pronunciation scoring\n- Family groups with shareable codes\n- Adaptive level assignment\n- Spaced repetition vocabulary tracking\n- Real-time cross-device sync\n\n**Built in 24 hours using:**\n- Replit PostgreSQL database\n- Parallel agent execution (3 agents simultaneously)\n- Expo integration for instant mobile testing\n- One-click deployment\n\n## Validation\nTested with real students from El Bombo, a 10+ year language school in Krak\u00f3w, Poland. The app encodes Tamara's proven classroom methodology.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:31:28.862Z",
   "createdAt": "2026-05-02T13:31:28.096Z",
   "updatedAt": "2026-05-02T16:30:40.661Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Igor Torrealba Lamas",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773044895184_e464af829240c1cf324216fb10e21c2d.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:31:28.862Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

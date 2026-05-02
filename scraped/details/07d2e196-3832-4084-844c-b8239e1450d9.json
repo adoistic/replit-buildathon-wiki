@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "07d2e196-3832-4084-844c-b8239e1450d9",
   "name": "Paw Revival",
   "description": "Paw Revival is a AI-powered virtual memorial social platform that transforms grief of losing a beloved pet into a living, intelligent and lasting tribute.\nUsing advanced multi-agent AI, we create rich digital memorials where every detail is intelligently generated and personalized. Our AI Plant Matcher analyzes your pet\u2019s personality traits and climate zone to recommend the perfect living plant. The Multi-agent AI system can generate emotional epitaphs, full life stories, and memories from photos, videos, voice recordings of the owner, and key phrases. Users can regenerate content in different styles, edit everything, add unlimited photos and videos, and build a complete Digital Sanctuary page.\nThe community can \u201cSend Love\u201d to public memorials, creating a warm social layer around each tribute.\nIn addition, users can choose physical kits so the memory literally blooms into a real plant grown from their pet\u2019s ashes.\nBuilt live with Replit Agent 4 during the Agent 4 Buildathon \u2014 from idea to a full multi-agent AI memorial experience in just days.\nTurning individual grief into collective, intelligent remembrance and growth \u2014 one living memorial at a time.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:02.021Z",
   "updatedAt": "2026-04-15T21:29:49.764Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Mikhail Fedorenko",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 7183,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

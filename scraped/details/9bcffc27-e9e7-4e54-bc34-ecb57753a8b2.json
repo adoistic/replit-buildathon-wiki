@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9bcffc27-e9e7-4e54-bc34-ecb57753a8b2",
   "name": "IAPP",
   "description": "Smart planner agenda to help you achieve your goals clearly. Let's plan your work and nutrition routine so you can achieve high performance at work and maintain a healthy body through diet and exercise.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T17:21:41.304Z",
   "updatedAt": "2026-04-04T12:39:51.512Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tomaz Gon\u00e7alves",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLQc03V2R0UnSEtLAaWY6-q3HTU1-_b4zYs_Qy26FXub4fpJw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 575,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

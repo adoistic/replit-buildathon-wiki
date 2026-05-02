@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b162a767-2d73-4e9a-b29b-8544e68c0be9",
   "name": "SayMei",
   "description": "Traditional language apps teach you how to pass a multiple-choice vocab test by tapping buttons. SayMei teaches you how to actually hold a conversation by speaking.\n\nFor over two years, I was spending hundreds of dollars a month on private Chinese tutoring. The lessons were great, but the homework was static, boring, and isolating. I hit the frustrating \"intermediate gap\"\u2014too advanced for traditional gamified apps, but not ready to watch foreign dramas without a headache. At the same time, I was preparing to become a father. I was sitting at my Chinese in-laws' dinner table wearing headphones, terrified my daughter Astrid would grow up with half her family lost in translation. I didn't want to just tap matching words on a screen anymore; I needed to learn how to speak.\n\nI realized I didn't just need a better app; I needed a live interactive teacher available 24/7. But I didn't have a team to build it.\n\nThis week, using Replit Agent 4, I am \"vibecoding\" SayMei from scratch. We are moving beyond rote memorization to true conversational fluency by leveraging a complex, monolithic stack right inside Replit: a real-time LiveKit Voice AI tutor, deep Mem0 student memory, spaced repetition flashcards, and dynamic roleplays.\n\nWhy web? After prototyping a mobile concept previously, I realized the web allows for aggressive speed-to-market, faster iterative cycles, and robust analytics (PostHog/GA) to prove real market validation. My goal for this Buildathon is to launch a premium platform that helps learners everywhere finally join the conversation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:19:51.607Z",
   "updatedAt": "2026-04-10T16:01:09.398Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Leland Char",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

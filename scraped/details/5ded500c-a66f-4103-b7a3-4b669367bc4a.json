@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5ded500c-a66f-4103-b7a3-4b669367bc4a",
   "name": "Premium Steaks Online Shop",
   "description": "MARMO STEAK \u2014 Premium Steak E-Commerce Platform\n\nMARMO STEAK is a full-stack business platform built for a premium steak delivery brand launching across Russia. The project covers everything from customer-facing commerce to internal operations, investor tools, and marketing \u2014 all built and running on Replit.\n\nWhat we built:\n\nE-Commerce Store \u2014 A polished online storefront for premium steak orders with product catalog, cart, and checkout flow integrated with T-Bank payment processing. The shop supports a loyalty system and is designed for conversion.\n\nTelegram Bot \u2014 A fully functional Telegram bot (@marmo_steak_bot) for customer orders, notifications, and internal admin commands. The bot auto-publishes branded content to a Telegram channel using Claude AI to generate posts, with a configurable daily schedule managed from an admin panel.\n\nSteak Label Editor \u2014 A browser-based label designer for 70\u00d7215mm product labels. Staff can customize cuts, weight, price, grade (Australian Wagyu, etc.), and preview the label in real time before printing. Built to exact print specifications.\n\nFinancial Dashboard \u2014 A dark-gold themed analytics dashboard with 8+ chart types (Recharts) showing 5-year financial projections: revenue, EBITDA, net profit, cash flow, unit economics, and a 13-city expansion roadmap across Russia. The dashboard is fully dynamic \u2014 data loads live from Google Sheets on every open.\n\nExcel Financial Model \u2192 Google Sheets Integration \u2014 A professional-grade Excel financial model with 1,231 working formulas across 7 sheets (P&L, Cash Flow, Balance Sheet, Unit Economics, KPI & ROI, Sales Plan, and City Expansion). We uploaded this directly to Google Sheets via the Drive API with automatic conversion, preserving all formulas. The financial dashboard reads live calculated values from the model \u2014 change an assumption in the spreadsheet, click refresh in the dashboard, and all charts update instantly.\n\nAPI Server \u2014 A Node.js/Express backend handling orders, user sessions",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-10T03:49:50.537Z",
   "updatedAt": "2026-04-10T04:03:29.812Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Denis",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

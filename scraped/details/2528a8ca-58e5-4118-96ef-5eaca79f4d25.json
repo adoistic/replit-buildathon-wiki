@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2528a8ca-58e5-4118-96ef-5eaca79f4d25",
   "name": "Bingos",
   "description": "Social app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:15:51.052Z",
   "createdAt": "2026-05-02T12:15:50.387Z",
   "updatedAt": "2026-05-02T18:15:56.102Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-58518327",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKkmBtnfP656CUankzknSX4InX_iGYJv7MaggyCD5OimHHfyA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:51.052Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

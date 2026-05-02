@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4231043e-ae89-4d0d-a954-2f44f887585c",
   "name": "Takeaway Roulette",
   "description": "Takeaway Roulette\nBecause \"I don't mind\" is not an answer.\n\nEvery friend group, every couple, every office has the same argument: what should we order tonight? Takeaway Roulette solves it in one spin. Built for UK and USA users, it's a slot machine for fast food \u2014 pick your vibe, hit spin, and let fate decide.\n\nWhat it does:\nA mobile-first React web app covering 58+ restaurants across 16 categories. Users filter by cuisine, choose who they're ordering for, and unlock four core features:\n\nSlot Machine Spin \u2014 animated reel with food emoji confetti on every result\nAI Chaos Dares \u2014 OpenAI generates a dare specific to your restaurant and meal in real-time (e.g. \"Eat your entire Nando's in complete silence. Not one word.\")\nGroup Mode \u2014 up to 20 people spin together live, vote, and share a dare\nNear Me \u2014 4 radius scans of the Google Places API surface ~80 real local restaurants within 2 miles\nFreemium model: 3 free spins/day. One-time lifetime Premium unlock for \u00a30.99 / $0.99. No subscription, ever. Stripe payments fully integrated.\n\nHow it was built \u2014 entirely with Replit Agent 4:\n\n4 artifacts: marketing landing page, the roulette app, a REST API (Express + PostgreSQL), and a component preview sandbox\nIntegrations: OpenAI (Chaos Dares), Google Places (Near Me), Stripe (payments), Resend (email), PostgreSQL (spin tracking + live SSE stats stream)\nFull legal coverage: Terms & Conditions, Privacy Policy, allergy disclaimer, AI content disclaimer \u2014 all GDPR-aligned\nTwo pitch decks and an animated progress video \u2014 built as React components, no video editor\nSocial sharing with OG image, Twitter card, sitemap, robots.txt, canonical URLs\nCustom domain: takeawayroulette.app \u2014 live, indexed, and deployed\nWeek 1: Idea, slot machine, basic spin logic, landing page \u2014 shipped in under 24 hours.\nWeek 2: Group Mode, Near Me, AI Chaos Dares, Stripe payments, progress video.\nWeek 3: Legal pages, premium model, social sharing, pitch deck, brand polish, confetti.\n\nThree weeks. One developer.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 30,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:36:13.381Z",
   "updatedAt": "2026-04-16T20:35:29.381Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jay Goodman",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1771933999360_2fa6a5582fe36a0b610f950ba11075a4.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 31,
+  "bucksTotal": 20060,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

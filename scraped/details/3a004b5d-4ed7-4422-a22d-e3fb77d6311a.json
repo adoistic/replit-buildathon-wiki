@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3a004b5d-4ed7-4422-a22d-e3fb77d6311a",
   "name": "Fajr",
   "description": "Fajr is a Muslim community app focused on halal lifestyle.\n\nWhen you open the app, the first thing you see is a map showing all nearby halal food options. Users can easily discover restaurants, view promotions, and find trusted halal places around them.\n\nBeyond food, Fajr also includes an events section, where users can explore local Muslim events like lectures, community gatherings, sports events, and Eid or Ramadan activities.\n\nThe app also features a bazaar marketplace, where approved sellers can list products and services. This includes things like clothing, perfumes, food vendors, and other Muslim-owned businesses.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:17:19.137Z",
   "createdAt": "2026-05-02T12:17:18.504Z",
   "updatedAt": "2026-05-02T12:23:43.726Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Goudarziali272",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIsJFwWrnckvmiGW-bjIS6mraIyZxsDuwIojWdku5NvSwDCnEai=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:17:19.137Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

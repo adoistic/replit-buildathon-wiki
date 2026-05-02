@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "83e2b574-0be2-43f1-bd87-559485e9cf57",
   "name": "Seha",
   "description": "End to end encryption mobile application for managing medical records locally. \nFeatures: \nOffline. \nFamily records management. \nEmergency SOS card contains quick and non sensitive information like blood type and allergies... Etc (in case of accidents for example).\nSecure sharing with doctors using Bluetooth. \n3 languages (main: Arabic, English and French). \nAnd more ....",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:38:42.373Z",
   "createdAt": "2026-05-02T16:38:41.677Z",
   "updatedAt": "2026-05-02T17:12:04.425Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ghasso",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLHbg7haobF9ggtXZXr65nltQIwHSlDi3wPPxbbij9JuV_deSrx=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:38:42.373Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "81946d06-51bf-473f-be59-98109c80417d",
   "name": "ID4.ART | The Global AI Identity & Likeness Registry",
   "description": "About this project\nIn the age of generative AI, the human face and voice are the new global currency. ID4.ART is the first decentralized \"Digital Shield\" that allows creators, actors, and everyday individuals to reclaim ownership of their biometric identity.\nLeveraging my background as a Hollywood producer and Legal-Tech founder (Egree, 100k+ users), I am building a two-pronged protocol:\nThe Registry: A $1 \"Proof of Personhood\" verification gate that establishes a secure, biometric vault of your true likeness.\n\nThe Monetization/Protection Engine: A dynamic licensing layer where users can either \"Opt-Out\" to receive automated legal protection against unauthorized AI training, or \"Opt-In\" to a $9.99/mo marketplace to license their digital twins for movies, ads, and gaming.\nID4.ART bridges the gap between AI innovation and human rights, providing the legal architecture and detection tools necessary to police and monetize identity in a synthetic world.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:20.550Z",
   "updatedAt": "2026-04-15T21:44:44.615Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Araz Mamet",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwalRCBS_9HkZ73lRjFaAroXgNeeP2NNIlndrJGfSy9lkUHBM=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 8550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6d647005-c525-47d5-a265-ee985a46514a",
   "name": "The High Maintenance Traveler",
   "description": "All your travel finds. One command center.\n\nYou save restaurants from Instagram. You screenshot hotel recommendations from TikTok. Booking confirmations pile up in your inbox. Your friend texts you a bar name. By the time the trip comes, everything is scattered across ten different apps and you can't find any of it.\nThe High Maintenance Traveler pulls it all together.\nSend us anything. Forward a confirmation email, text a restaurant name, paste a link, or just type \"that rooftop place near the Duomo.\" We figure out what it is, fill in the details, and add it to your trip. No forms. No manual entry. Just send it the way you already share things with your friends.\n\nWhat you get:\n\nA day-by-day itinerary built from everything you send us. \nAll your dining in one place, from reservations to that reel you saved at 2 AM. \nFlights, trains, and transfers with terminals, gates, and booking references. \nA real cost tracker showing what you've paid, what's pending, and how much is left. \nAn interactive map so you can see where everything is. \nA wishlist for the \"maybe\" places. \nA packing list and task checklist so nothing falls through the cracks. \nAll your bookings parsed straight from confirmation emails so you never dig through your inbox again.\n\nPlanning with other people:\n\nGroup planning so everyone can add finds. \nDecision polls when you can't agree on the hotel.\nReviews and ratings so the group knows what's worth it. \nA shareable link your travel companions can open without downloading anything.\n\nWorks everywhere:\n\nOffline access so your itinerary works without Wi-Fi. Push notifications for flight reminders, reservations, and group updates.\n\nWho it's for:\n\nThe over-planner. The spreadsheet person. The one who screenshots 200 restaurant reels before a trip. The friend everyone relies on to \"send the itinerary.\" You do the research. We make sure none of it gets lost.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:07:02.575Z",
   "updatedAt": "2026-04-10T18:23:07.698Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shawna Kovach",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775694801837_0eefcd2712130334cda32495e3aea471.png"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 1350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

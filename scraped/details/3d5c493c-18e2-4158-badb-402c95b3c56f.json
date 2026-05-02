@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3d5c493c-18e2-4158-badb-402c95b3c56f",
   "name": "SparKZ",
   "description": "Sparkz is a couples app designed to help partners stay connected through mood check-ins, private messaging, interactive games, and personalized recommendations in one shared space.  It focuses on making communication easier, daily connection more consistent, and relationship-building more engaging and fun.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:47:02.433Z",
   "updatedAt": "2026-03-26T08:30:50.404Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Zach webb",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

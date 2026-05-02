@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "14175c2d-9b3e-45cf-ac83-8ac9ad8ab447",
   "name": "AvocatTime \u2013 Automatisation des t\u00e2ches r\u00e9p\u00e9titives pour cabinets d\u2019avocats",
   "description": "AvocatTime est le Co-Pilote Juridique IA d\u00e9velopp\u00e9 par Nicolas Kloska pour les cabinets d\u2019avocats en droit social et droit du travail en Normandie (5 \u00e0 20 personnes).\n\nObjectif principal : r\u00e9duire de 40 \u00e0 60 % le temps pass\u00e9 sur les t\u00e2ches administratives r\u00e9p\u00e9titives afin d\u2019augmenter significativement le temps facturable des avocats.\n\nFonctionnalit\u00e9s du MVP :\n\u2022 G\u00e9n\u00e9ration automatique de courriers, conclusions et actes proc\u00e9duraux\n\u2022 Extraction intelligente et structuration des pi\u00e8ces jointes (PDF, jugements, courriels)\n\u2022 Cr\u00e9ation rapide de chronologies factuelles et tableaux de pi\u00e8ces\n\u2022 Suivi automatique des d\u00e9lais et relances\n\u2022 Suggestions contextuelles de saisie de temps facturable\n\nConfidentialit\u00e9 renforc\u00e9e : mode on-premise / air-gapped, chiffrement AES-256, z\u00e9ro data retention et conformit\u00e9 RGPD + AI Act 2026. \n\nSolution con\u00e7ue sp\u00e9cifiquement pour les petites structures normandes, simple d\u2019utilisation et respectueuse du secret professionnel.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:03:09.443Z",
   "updatedAt": "2026-04-10T16:26:02.307Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "nicolas klOSka",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1768176925702_ff85cba0d122ef8a84325e7d1980fb83.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

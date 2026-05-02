@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8eb1a6ed-5cd8-4866-93d7-c6a363d222ce",
   "name": "Clavro|CFO Copilot",
   "description": "Most small business owners don't actually know their real cash position. They're working from a mix of bank app screenshots, spreadsheets, and gut feel, making important decisions without a clear picture of what's coming next.\n\nI work as an Executive Assistant to a fractional CFO. I watch this problem play out across multiple clients every week. Balances tracked in spreadsheets. Upcoming payments buried in emails. Multiple accounts across different entities. Decisions made before the books are even close to finalized.\n\nExisting tools don't solve this. Accounting software requires clean books before it's useful. Forecasting tools are built for accountants, not operators. Bank dashboards show one account at a time. None of them answer the question owners are actually asking: what is my cash position right now, and what's coming next?\n\nCFO Copilot by Clavro is a decision-focused cash command center. You enter your account balances and upcoming transactions, manually, by spreadsheet upload, or CSV, and the app builds a running cash position and 30-day forecast automatically. An AI layer summarizes your situation in plain English, flags risk windows before they become problems, and tells you whether you can afford what you're about to do.\nNo full accounting integration required. No bookkeeper needed first. Just a clear, honest view of your cash, the way a good CFO would give it to you.\n\nBuilt for small business owners, real estate operators, and fractional CFO clients who need to make decisions today, not after the books close.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:45:00.809Z",
   "updatedAt": "2026-03-27T04:39:37.958Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "India Felder",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJWrEJGVPM6mAPULjhQ1D8f29yXRkVxvWCxyI_QdPc-2QXbU58=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1963,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

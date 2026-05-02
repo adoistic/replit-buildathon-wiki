@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a8b0a9fb-ae20-41e8-a66b-c24ee5cb2771",
   "name": "Convex",
   "description": "Invest in AI startups with capital, distribution, expertise, and work.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T00:07:05.310Z",
   "updatedAt": "2026-04-10T15:51:46.195Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Burak Kebapci",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1769458038036_a320bb67bd70bae6c31c70a94f7481e1.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

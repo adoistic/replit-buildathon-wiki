@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e6778a00-a661-4270-b830-9a0c39777509",
   "name": "OpenScholar",
   "description": "OpenScholar is an open-access academic publishing platform that democratizes scientific knowledge, think GitHub for researchers. Researchers worldwide can publish papers for free, collaborate on studies, and participate in transparent community-driven peer review. No paywalls, no monopoly publishers, no gatekeeping.\n\nBuilt to solve a real crisis: 5 major publishers control 75% of academic publishing with 40% profit margins, while researchers around the world can't afford $2,600+ publication fees. OpenScholar flips this model entirely.\n\nKey features: open peer review by verified researchers, AI-assisted quality check (plagiarism, methodology flags), version control for papers (git-style), citation graph visualization, dataset & code attachment, and multilingual support for researchers globally.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:56:28.452Z",
   "createdAt": "2026-05-02T12:56:27.614Z",
   "updatedAt": "2026-05-02T14:34:54.079Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Fathanah As'ad",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:56:28.452Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

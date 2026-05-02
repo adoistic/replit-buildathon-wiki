@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8a2bd119-1aea-44a1-b2e2-8bdabb42e720",
   "name": "Coverly = The Order Protector for MENA E-Commerce",
   "description": "Every day, millions of shoppers across the Middle East browse online stores, fill their carts \u2014 and leave. MENA has the world's highest cart abandonment rate at 93%. Not because people don't want to buy. Because they don't feel safe enough to complete the purchase.\n\nAnd for the ones who do check out? Nearly 1 in 5 cash-on-delivery orders never successfully reaches the customer. The merchant absorbs the loss. No insurance. No recourse. Just a failed delivery and a double logistics bill.\n\nThis is the problem Coverly was built to solve.\n\nCoverly is an embedded order protection platform for MENA merchants. With a single Shopify OAuth connection \u2014 set up in under 5 minutes \u2014 a protection toggle appears automatically at checkout. Shoppers can insure their order for a small premium. That one visible badge of trust is proven to lift checkout conversion by up to 30%.\n\nWhen an order is placed, a policy is issued instantly. If anything goes wrong \u2014 lost shipment, damaged delivery, failed drop-off \u2014 the customer files a claim through Coverly's portal. We handle everything. The merchant never gets involved.\n\nThe business model is built so merchants never pay a thing. Every premium collected splits 70% to our licensed insurance partner, 20% to Coverly, and 10% straight back to the merchant as commission. More trust at checkout means more completed orders, and every protected order earns the merchant passive income.\n\nWe're not just an insurance widget. We're turning one of MENA's biggest e-commerce pain points , shopper anxiety and delivery failure , into a revenue stream for the merchants who need it most.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:45:12.759Z",
   "updatedAt": "2026-04-16T13:22:59.710Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Ahmed Elsaady",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 1301,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

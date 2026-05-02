@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bf347b89-4b15-4ebb-af34-f5072fef4c82",
   "name": "VantageCV",
   "description": "VantageCV is an AI-powered Career Intelligence Platform built on Replit that addresses three structural failures of the modern job market: \n- ATS gatekeeping (98.4% of Fortune 500 use ATS), \n- ghost job proliferation (21-33% of postings are fake), and \n- AI-generated content arms races. \n\nFeatures include:\n- ATS Resume Checker (4-factor scoring), \n- Ghost Job Detector (15 red flags), \n- Resume Humanization (4 writing vibes), \n- Cover Letter Generator, \n- LinkedIn Profile Generator, \n- Recruiter View Simulation, \n- Salary Negotiation Coach, \n- Skills Gap Analysis, \n- Job Application Tracker, \n- Browser Extension (LinkedIn/Indeed/Glassdoor/ZipRecruiter), and \n- more. \n\n13 languages, GDPR/CCPA compliant. \n\nBuilt on Replit with Google Gemini 3.1 Pro + OpenAI & Perplexity fallbacks. \n\nFree tier, Pro tier (US$ 29.00 /month), and Partner tier (US$ 49.00 /month).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:04:38.941Z",
   "createdAt": "2026-05-02T12:04:38.010Z",
   "updatedAt": "2026-05-02T13:37:36.448Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Vincent Lupe",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKUxX5r7nNL2EEYDs3gjWb9aXmaPmsTpXQAVyoP2QxwWMtejpc6UQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:04:38.941Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

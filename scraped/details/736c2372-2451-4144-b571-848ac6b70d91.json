@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "736c2372-2451-4144-b571-848ac6b70d91",
   "name": "Studio GhostForge",
   "description": "Upload your song, beat, vocal, podcast, or demo. Studio GhostForge analyzes, repairs, enhances, masters, quality-checks, and exports your audio using AI-powered mastering agents and custom plugin chains.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:44:24.828Z",
   "createdAt": "2026-05-02T12:44:24.090Z",
   "updatedAt": "2026-05-02T17:21:55.445Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "AstroCerberus",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:44:24.828Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

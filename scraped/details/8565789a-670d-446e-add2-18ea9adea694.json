@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8565789a-670d-446e-add2-18ea9adea694",
   "name": "MoodSync AI",
   "description": "MoodSync AI is a free app offering a simple, intuitive interface designed for all ages and low-tech comfort levels, making mental health support accessible to everyone in the family. Powered by empathetic AI, it delivers personalized insights tailored not only to individuals but also to families supporting their loved ones, helping them understand mood changes and mental health patterns together.\n\nThe platform provides immediate access to crisis resources and support, guided by compassionate AI responses that prioritize safety and reassurance. Instead of replacing therapy, we emphasize proactive nudges and gentle encouragement to build consistent self-care habits and strengthen emotional well-being.\n",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:05:32.983Z",
   "updatedAt": "2026-03-27T05:57:04.918Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "sonia tafilipepe",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

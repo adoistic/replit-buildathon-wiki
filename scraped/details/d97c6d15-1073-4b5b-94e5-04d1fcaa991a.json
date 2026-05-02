@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d97c6d15-1073-4b5b-94e5-04d1fcaa991a",
   "name": "OneWorld Lab",
   "description": "OneWorld Lab \u2013 Universal Science Lab Simulation Platform\n\nOneWorld Lab is an immersive, browser-based science laboratory platform that breaks down the barriers between curiosity and discovery. Whether you're a student in a classroom with no lab equipment or a researcher exploring cutting-edge theory, OneWorld Lab gives you instant access to a fully equipped virtual lab \u2014 from anywhere on Earth.\n\nWhat it does:\nUsers can step into five distinct virtual lab environments \u2014 Chemistry, Physics, Biology, Astronomy, and Quantum Computing \u2014 and run scientifically grounded experiment simulations with step-by-step interactive guidance, real animated reactions, and instant results with data readouts. No expensive equipment, no safety risks, no limits.\n\nKey features:\n\n5 virtual labs spanning chemistry, physics, biology, astronomy, and quantum computing\nInteractive experiment simulations with animated procedures, materials panels, and scored outcomes\nGlobal leaderboard tracking top scientists by score, country, and specialization\nReal-time collaborative sessions \u2014 join or host experiments with scientists worldwide\nAchievement system with rarity tiers (common, rare, epic, legendary) to reward mastery\nPlatform-wide live stats showing active users, experiments run, and countries represented\n\nThe vision:\nScience education is unequal. A student in a remote village and a student at MIT should both be able to run the same double-slit experiment, extract DNA, or simulate a supernova. OneWorld Lab makes that possible.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:02:39.129Z",
   "updatedAt": "2026-03-27T09:10:16.669Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "chere",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLR7zY0VJiu5Gc75jaLpZ0zhVx_Juqyaz8c0TX2KkP_dOTQUQ=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 2350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0478ebf0-dc27-48dc-b7a0-f08693e5b294",
   "name": "Impact Networks \u2014 The Operating System for Regional Communities",
   "description": "Most communities don't have a problem with people who care \u2014 they have a problem finding each other. Nonprofits run lean, volunteers want to help but don't know where, board seats sit empty, and the grant writer down the street can't find the consultant who would've answered her question for free.\n\nImpact Networks is a multi-tenant platform that fixes that. One regional network. Every nonprofit, every event, every job, every board seat, every helping hand \u2014 connected.\n\nWhat's in the box (7 modular apps, one shared graph):\n\n\ud83c\udfdb\ufe0f Town Square \u2014 community feed with channels, posts, comments, mentions\n\ud83d\udcc5 Events Calendar \u2014 every nonprofit event in the region, AI-searchable\n\ud83d\udcbc Job Board \u2014 open roles with application workflows + Stripe-powered \"Featured Boosts\"\n\ud83e\udd1d Volunteer Hub \u2014 structured opportunities with clickout tracking\n\ud83e\ude91 Board Link \u2014 matchmaking between nonprofits and prospective board members\n\u23f0 Office Hours \u2014 pros offer free 1:1 consulting to nonprofit leaders\n\ud83c\udf81 Resources & Needs \u2014 regional marketplace for free items and services\nSix autonomous AI agents do the heavy lifting:\nCrawl org websites with Puppeteer + OpenAI to discover events, jobs, board openings, volunteer opportunities, and contacts. Sync financial data from the ProPublica Nonprofit Explorer. Batched cursor processing means agents chew through 1,000+ orgs without timing out, scheduled and resumable.\n\nBuilt on Replit, using everything Replit gives you:\nPostgreSQL (Drizzle ORM), Object Storage, OpenAI, Stripe, SendGrid, Google OAuth, scheduled deployments \u2014 all wired together in one codebase. React + Vite + Tailwind + shadcn/ui on the front, Express on the back, slug-based multi-tenancy throughout.\n\nGranular RBAC (Member \u2192 Org Admin \u2192 Network Admin \u2192 Super Admin), Stripe checkout for premium placements, a CRM built from agent-discovered contacts, and 12-event email notification engine with user preferences.\n\nThis isn't a prototype. It's powering the California Capitol Region's nonprofit ecosystem today",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:30:45.059Z",
   "createdAt": "2026-05-02T13:30:43.992Z",
   "updatedAt": "2026-05-02T13:34:25.781Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Brad Squires",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1772511588547_c4d272d47e93dafab85f791de7bdfdbc.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:30:45.059Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

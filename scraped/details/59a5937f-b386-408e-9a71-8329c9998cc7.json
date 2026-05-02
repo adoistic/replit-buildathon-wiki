@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "59a5937f-b386-408e-9a71-8329c9998cc7",
   "name": "VitaFlow \u2013 Active Aging Made Easy",
   "description": "VitaFlow helps seniors stay active by mapping free outdoor gym equipment across Warsaw. Enter your age and gender to get personalized exercise recommendations, step-by-step equipment instructions, and nearby public restroom locations \u2014 all in an easy-to-use, accessible interface designed for older adults. We are not limited only to this city. But they have this topic somehow analisd so we decide to start there.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:37:39.791Z",
   "updatedAt": "2026-04-10T15:49:58.865Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Joseph",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKSxrJwVxua2pZqJQ_C5A5T7MLeuBmK4lzg2xCg9z1Lt4nbhA=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 1200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

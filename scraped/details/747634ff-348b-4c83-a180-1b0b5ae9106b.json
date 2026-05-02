@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "747634ff-348b-4c83-a180-1b0b5ae9106b",
   "name": "Cinepass",
   "description": "Cinepass is the ultimate cinema \"Super-App\" designed to simplify how movie lovers in the UAE discover and enjoy film. It acts as a single, centralized hub that aggregates real-time showtimes, seat maps, and pricing from every major theater in the country.\n\nInstead of jumping between multiple websites, users can instantly compare \"Experience\" types (like IMAX or 4DX) and use a Smart Discount Engine to find the best bank-card offers and 2-for-1 deals available. For those who can\u2019t make it to the hall, Cinepass offers a \"Home Cinema\" mode with a Spotify-style subscription, allowing users to stream new releases or download them for offline viewing. Whether you are booking a front-row seat at the mall or watching from your own couch, Cinepass is the only \"all-access\" pass you need to navigate the world of movies.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:01:52.592Z",
   "createdAt": "2026-05-02T12:01:51.603Z",
   "updatedAt": "2026-05-02T18:01:29.927Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Deshan Bernard",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLwSAOh4GV-lrTF-xOOXjknzUrHBonx074lNrotPOz76UjN=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:01:52.592Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

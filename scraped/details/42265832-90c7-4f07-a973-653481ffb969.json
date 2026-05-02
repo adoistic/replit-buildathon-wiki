@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "42265832-90c7-4f07-a973-653481ffb969",
   "name": "Echoes of Tomorrow",
   "description": "A community dream multiverse where your dreams become poetic echoes, manga illustrations and ambient music experiences. Built with Claude AI + DALL-E 3.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:49:06.305Z",
   "updatedAt": "2026-04-09T18:48:30.618Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "The One Technologies",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJM9sYBDu1EWz8grwHoVesy4V1P0edjnbN1Xm-Z8qFialZEMQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

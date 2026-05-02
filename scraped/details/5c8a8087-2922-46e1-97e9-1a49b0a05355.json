@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c8a8087-2922-46e1-97e9-1a49b0a05355",
   "name": "ChartStop",
   "description": "Digitizes the paper chart for medical practices.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:43:35.079Z",
   "updatedAt": "2026-04-15T21:55:32.598Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Zaid Siddiqui",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLjFvsZSH_U0nfmz0h-hCjlZiCF5ceiM2tOzUUm30Yqzq-bAzs=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 5520,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

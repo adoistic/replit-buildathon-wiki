@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b994456b-f4d1-466d-969c-bfc75afbb7c8",
   "name": "Decision Momentum Engine",
   "description": "Have you every completed a home renovation project on time? Maybe these projects was never supposed to be managed as a task list, but rather by your decisions. What if decision momentum helped to complete your project without feeling overwhelmed. What if the right decisions and the right time as the key to a successful home renovation project.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:16:46.649Z",
   "createdAt": "2026-05-02T13:16:45.829Z",
   "updatedAt": "2026-05-02T13:27:02.982Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Elbrie dK",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKLOWXpsfOmVjykX44Kzr7zgyPq1PAqpS3b3trV9K5SgoOtp_iwrw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:16:46.649Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

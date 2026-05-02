@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "53b1c94c-63a6-43c1-9aa6-a65d4fdcdd69",
   "name": "Ownio",
   "description": "Ownio helps you turn ideas into high-performing LinkedIn posts in seconds.\n\nBuilt for founders and sales teams who don\u2019t have time to write, Ownio removes the friction of content creation and helps you stay consistent.\n\nYou can:\n\nGenerate posts from text or URLs\nMatch your own writing style\nUse proven templates that drive engagement\nWrite like top creators with built-in tones\nTurn content into real conversations and leads\n\nYou also have full control.\n\nOwnio lets you use your own OpenAI API key, so you control usage and keep costs low.\n\nNo complex setup. No wasted time.\n\nJust faster content that works.\n\nWe\u2019re currently in early access.\n\nFirst 100 users get 1 year free access.\n\nJoin now and start growing on LinkedIn without spending hours writing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T18:23:09.861Z",
   "updatedAt": "2026-04-10T15:54:18.037Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gyanendra Singh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJooxcS3TWD64dHwY504Q4Zoq8lVED8P76AmPNqYLxD3kYhOLzdng=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 1650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "251c97a7-f44c-415f-86af-cad1b284f512",
   "name": "SipStir",
   "description": "Daily-ish VLOG: \nhttps://vimeo.com/manage/showcases/12175197/info\n\nSipStir connects close friends to real-time social activity with games and menu discovery, driving traffic to bars and restaurants through brand-sponsored promotions.\n\nSipStir technology is a geolocation-aware interactive marketing platform designed to help restaurateurs increase revenue while rewarding customer loyalty. For the Replit Buildathon, we are building two SIPs (software modules) to enable a simple POC with local bar owners who have agreed to serve as beta testers (approached on 3/25/26).\n\nModule 1\nSipStir MenuPop: This mobile phone-based module will automatically display what the restaurant is best known for and any SipStir Deals currently running at the location.\n\nModule 2\nSipStir WAMI (Where am I?): This mobile phone-based module enables a user to post a mysterious or funny photograph to their inner circle of friends, who are notified and must guess their location through a rules-based engine. A leaderboard system captures correct guesses, maintains points, and even converts those to rewards with participating vendors.\n\nRevenue Model:\nSipStir uses a freemium model: paid users do not see advertisements, while free users see limited advertising from Sponsors in the Entertainment, Alcohol, and Food Industries. The longer-term goal for SipStir is to tie retail transactions to the SipStir Loyalty Card, enabling SipStir Users to get a better overall deal from SipStir Payments (vs. credit cards, etc.). U.S. Food & Beverage Sales reached approximately ~$1.5T in 2025.\n\nBuildathon Goal:\nReplit Buildathon goal is to create a POC persuasive enough to secure long-term financial partners in the alcohol industry, funding the larger SipStir Platform. While SipStir is beyond the buildathon's scope and will need a $30-40M token budget, that's minor compared to the industry's $830B loss (46% since 2021). Traditional advertising hasn't reversed this decline.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:39:48.886Z",
   "updatedAt": "2026-04-07T00:40:19.079Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Justin Higgins",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1760136693447_47a3ef319d336085ae6221fbdf7055ac.png"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d0b17131-587a-4f01-aec4-29dd75a45b59",
   "name": "Pho.ooo",
   "description": "Made by Vietnamese, born from Hanoi, I ate pho since 1 year old!\n\nWe help you choose the right pho restaurant in your city, fast!\n\nPho.ooo constantly analyzes ranks the authenticity of Vietnamese pho dishes against the traditional gold standard of Hanoi-style ph\u1edf, using AI and my own secrets based on my 30+ years eating real pho. I know what good pho look like and taste like.\n\nthe experience feels less like a review app and more like consulting a centuries-old culinary archive. Starting with New York City, the platform includes a paid city expansion pricing model, allowing communities anywhere to unlock ongoing pho analysis for their region.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:39.198Z",
   "updatedAt": "2026-04-10T17:04:03.941Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Viet Nguyen",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773951209299_b8f6382e68b7a28dfeb09a457b60504a.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1160,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

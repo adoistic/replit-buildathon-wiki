@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f63ac023-1ad4-42ec-b72d-1700b0df64d9",
   "name": "LTASports.com - 1 partner and sponsor acquired.. more to come",
   "description": "An app that gives individuals the ability to talk about their favorite sports teams with other sport enthusiast. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:32:36.034Z",
   "updatedAt": "2026-04-17T13:08:32.478Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Delbra Brown",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPlKj1oZPFP4NOm0LeKQ-gNHF33QTSWvpb8crESBlNkad9cqZL=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 5310,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

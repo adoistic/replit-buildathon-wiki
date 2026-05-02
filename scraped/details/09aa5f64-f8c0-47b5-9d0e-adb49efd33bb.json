@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "09aa5f64-f8c0-47b5-9d0e-adb49efd33bb",
   "name": "Cohort Zero",
   "description": "A live monument to this buildathon. Every builder claims a node. Every \nnode pulses on a dark constellation. A real-time ticker reports every \nclaim, every milestone. An AI commentator narrates the field every hour \nlike an esports caster watching 5,000 builders ship at once.\n\nWhen the 24 hours end, Cohort Zero freezes \u2014 a permanent record of who \nwas here, what they made, what we did together. You're not building for \nit. You're building inside it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:16:33.662Z",
   "createdAt": "2026-05-02T13:16:32.984Z",
   "updatedAt": "2026-05-02T13:21:15.997Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Lrees1998",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLWmn0w1S145WksZa1I9iqU76r0cVcRKRc3dh8nnzKH0tZ0-Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:16:33.662Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

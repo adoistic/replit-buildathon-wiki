@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "66a57c1a-f3ff-4ba6-bf92-71551c2d474b",
   "name": "Resources without Limits",
   "description": "This app would turn fragmented resources into a global shared ecosystem\nEvery year, schools invest thousands of dollars in robotics kits and STEM materials\u2014yet much of this inventory remains underutilized, fragmented across classrooms, districts, and regions.\nThis community based inventory system (CBIS) transforms this inefficiency into opportunity.\nBuilt for the next generation of makers, CBIS is a cloud-based, AI-powered platform that enables schools to share, track, and optimize STEM resources across a connected community\u2014locally and globally.\nIn a world where innovation should be accessible, CBIS ensures that no student is limited by missing parts, and no investment goes to waste.\nThe community basis of this effort begins with managing an inventory  becoming a platform for discovering other opportunities voiced by request from the community  intended to benefit all, answering the question \"How can we help one another\" \n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:50:16.239Z",
   "updatedAt": "2026-04-15T21:49:56.438Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ann Voll",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 3950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

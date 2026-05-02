@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ea509514-fce1-4c93-80a8-afb3ed4924a8",
   "name": "AutonomyCoach",
   "description": "AutonomyCoach helps Indiana urban elementary teachers implement small, standards-aligned changes that boost student autonomy without risking compliance or principal pushback. It offers 300+ curated \"plays\" across management, math, and ELA\u2014each tagged by risk level (very low to high), time cost, IN standards hit, and IPS policy fit. Teachers filter by constraints, and log results\u2014all from their phone during planning periods.\n\n \u2605 A GlitterPharm production. \u2605",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:37:05.406Z",
   "updatedAt": "2026-03-29T01:16:30.101Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Pam Black",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774438511020_9a94324c0aa2eb528417576b3013bdf5.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

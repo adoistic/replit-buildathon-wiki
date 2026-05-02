@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fae9852d-1be5-4a6f-9cd3-5c9fec07341a",
   "name": "PtP -  Consultant Matching for the Part Time Professional",
   "description": "Part Time Professional (parttimeprofessional.org) is a vetted directory connecting senior independent consultants with organizations seeking part-time expertise. For the Build-a-thon, I'm adding an AI-powered \"Match Me\" feature \u2014 a simple intake experience where an organization describes their need in plain language and receives a curated shortlist of best-fit PtP consultants, with a brief explanation of why each one is a strong match.\nBuilt with Replit Agent, the app will take a natural language prompt from the user, parse their needs, and surface the most relevant profiles from the directory. The goal is to move PtP from a static listing site to an intelligent matching platform \u2014 making it faster and smarter for organizations to find the right expert.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:18:14.318Z",
   "updatedAt": "2026-04-14T03:59:01.223Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Tasha Penwell",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 10100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

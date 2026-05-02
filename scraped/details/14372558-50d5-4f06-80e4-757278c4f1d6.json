@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "14372558-50d5-4f06-80e4-757278c4f1d6",
   "name": "watchtracker-app",
   "description": "Project Overview: WatchTracker\nWatchTracker is a sleek, all-in-one media management dashboard designed for cinema lovers and series enthusiasts who want to take full control of their viewing habits. By integrating with comprehensive databases like IMDb, the app automates the logging process, providing users with a high-fidelity overview of their entertainment journey.\n\nKey Features:\nDynamic Dashboard (Overview): Get an instant snapshot of your progress, including total entries, hours watched, and a breakdown of movies versus series.\n\nDetailed Statistics: Dive deep into your habits with insights into your most-watched platforms, top-rated titles, and even your favorite actors based on your history.\n\nFlexible Library Management: Organize your content with \"Planning,\" \"Watching,\" and \"Completed\" statuses, toggleable between a visual Grid view and a data-rich Table view.\n\nPlatform Tracking: Stay informed about where you consume your content most, whether it's Prime Video, Netflix, or other streaming services.\n\nUpcoming Innovative Feature: Subscription Cost Analysis\nTo further elevate the user experience, WatchTracker will soon introduce a Cost Tracking feature. This tool will allow users to input their subscription fees for various platforms, calculating the \"cost-per-hour\" of their entertainment. By correlating time watched with subscription prices, the app will provide unique financial insights, helping users decide which streaming services offer the best value for their money.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:09:16.082Z",
   "createdAt": "2026-05-02T15:09:15.391Z",
   "updatedAt": "2026-05-02T15:20:03.733Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Contact Lidprex",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:09:16.082Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

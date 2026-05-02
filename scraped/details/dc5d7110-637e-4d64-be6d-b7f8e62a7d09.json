@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dc5d7110-637e-4d64-be6d-b7f8e62a7d09",
   "name": "StlyeFlow",
   "description": "Styleflow is an AI-powered virtual try-on platform that lets users upload any outfit screenshot from Pinterest, Instagram, or Twitter and see exactly how it looks on their own body \u2014 in under 10 seconds.\nThe core viral mechanic: users discover outfits on social media, try them on instantly, and share the result back to the same platforms. Every share is organic distribution. Every \"wow, how'd you do that?\" is a new user.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T02:08:41.392Z",
   "updatedAt": "2026-03-27T02:27:24.911Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-19147915",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

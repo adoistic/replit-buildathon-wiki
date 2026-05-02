@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7a163084-23e4-42a0-9206-eb22921d932e",
   "name": "PeriFeedback - A Solution For music Teachers",
   "description": "\nStrategizing PeriFeedback description synthesis\nSure \u2014 here's what PeriFeedback is, in plain terms:\nPeriFeedback is a web app built for schools that bring in peripatetic music and drama teachers \u2014 the visiting specialists who teach individual or small-group instrumental, vocal, and drama lessons. It pulls all the moving pieces of running that programme into one place so the lead music coordinator and their visiting \"peri\" teachers aren't juggling spreadsheets, paper diaries, WhatsApp messages, and emailed invoices.\nWhat it does for each user:\n\u2022\tFor the music coordinator / school admin: Set up your school once with your branding, invite your peri teachers, add your pupils (one at a time or by uploading a CSV), assign each pupil to the right teacher and parent, and lay out the weekly timetable with rooms, rotation patterns, and term dates. You can see at a glance who's teaching whom, when, and where, and step in to reschedule with drag-and-drop. The new admin-only Pupil Records area keeps GDPR-restricted personal details (date of birth, address, phone, email) safely behind your role and encrypted at rest.\n\u2022\tFor the peri teachers: A clean diary of their lessons, a place to record feedback after each lesson on how the pupil is progressing, and the ability to message parents or the school admin directly \u2014 individually or in bulk \u2014 without having to hand out their personal phone number or email.\n\u2022\tFor parents: They get the lesson feedback, the messages, and updates from the teacher in one consistent channel, instead of bits and pieces from different sources.\n\u2022\tFor finance: Lessons feed straight into invoicing \u2014 generate branded invoices, track payments, manage discounts and PayPal details, and keep an audit trail of email notifications that have gone out.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:19:26.468Z",
   "createdAt": "2026-05-02T12:19:25.820Z",
   "updatedAt": "2026-05-02T12:27:21.629Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "R Reich-Storer",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLSpSyEFJfl8vysiIwMcWuuiWZcGdZObziFJv4WzHtXewDZBBX1_A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:19:26.468Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

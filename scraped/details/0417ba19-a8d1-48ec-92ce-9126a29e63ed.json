@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0417ba19-a8d1-48ec-92ce-9126a29e63ed",
   "name": "Micro SaaS app for Anchormedia",
   "description": "fully working Client Dashboard Portal for Anchor Media.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": "2026-05-02T13:06:18.432Z",
   "createdAt": "2026-05-02T13:06:17.744Z",
   "updatedAt": "2026-05-02T15:34:18.924Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mbpants03",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWOvgEp2y-s8t8ZeS7AxU_mmlMWEwD3T3IjAfOO8p2W4X-IC-R=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:06:18.432Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "70e75ea8-0155-4541-bcc7-ecb193e99b36",
   "name": "Echoes",
   "description": "Echoes is a two-sided geospatial storytelling platform that brings physical places to life with GPS-anchored audio, images, and 3D content, unlocked only when you're actually there.\n\nEchoes Studio is a web creator tool built around a live 3D globe. Tour creators place \"Echoes\" at real-world coordinates, record or AI-generate narrated audio via ElevenLabs, attach images and 3D models, and publish tours to the field. AI agents power the entire content pipeline: voice selection, script-to-speech synthesis, and character-voiced narration.\n\nEchoes App is the consumer mobile experience. Visitors travel to tour locations like museums, battlefields, and historic districts, and as they enter a 5 to 10 meter proximity zone, Echoes unlock automatically. A quest and session system tracks progress, awards collectibles, and logs your journey history.\n\nThe pilot focuses on Hampton Roads, Virginia, home to Yorktown Battlefield, Colonial Williamsburg, and the Hampton Roads Maritime Museum, where history literally surrounds you.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:25:09.460Z",
   "updatedAt": "2026-04-15T22:00:31.794Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Andrew Tietz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKszaXdtdhrhH6TL7bvZ2MMJuqLLHqVX6an4uojFJR-wWiLkQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 4200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

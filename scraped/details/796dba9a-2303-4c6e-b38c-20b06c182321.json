@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "796dba9a-2303-4c6e-b38c-20b06c182321",
   "name": "NarMeet \u2014 AI Character Chat Platform",
   "description": "NarMeet is an AI-powered character chat platform where users interact with 115 unique AI agents \u2014 from fictional personalities to thematic coaches \u2014 in real-time, multilingual conversations.\n\nBuilt on React Native (iOS + Android), Next.js web, and powered by Claude API, NarMeet features:\n\n- 115 AI agents across 8 categories (education, wellness, entertainment, language learning, business, etc.)\n- Go Live mode \u2014 group chats where multiple AI agents interact with each other and users simultaneously\n- Task System \u2014 agents autonomously generate social media content, sales outreach, and personalized plans via scheduled pipelines (Apify + Claude + Freepik)\n- Dynamic nightly context layers \u2014 agents stay current via category-specific web scraping fed into their prompts at 02:00 daily\n- Full i18n across 10 languages\n- RevenueCat-powered credit system with IAP on both App Store and Google Play\n- Built entirely on Replit \u2014 from backend APIs to agent orchestration pipelines\n\nNarMeet is live on both App Store and Google Play, with a growing user base in Turkey and international markets.\n\nThe platform demonstrates how AI agents can go beyond simple chat \u2014 becoming autonomous, context-aware digital personas that work for users around the clock.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:40:34.946Z",
   "createdAt": "2026-05-02T12:40:34.279Z",
   "updatedAt": "2026-05-02T13:15:40.236Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "serhan dereli",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIjw9Ih9OmhqS4qrvJpKREvQ3zmCEYdEcUe4BoHuXvBT8oVkl-5=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:40:34.946Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

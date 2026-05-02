@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "320e0958-f298-4b7f-a84b-de90993c9747",
   "name": "JudgyAI",
   "description": "JudgyAI is an AI-powered dispute arbiter that settles personal arguments with receipts and personality. Two people submit their sides of a conflict, anything from roommate drama to relationship debates to \u201cwho actually said we\u2019d leave at 7.\u201d\n\nThe system reads both narratives, asks targeted clarifying questions, and then delivers a final ruling: who\u2019s right, who\u2019s wrong, and by how much.\n\nThe verdict is rendered as a shareable, beautifully-designed card with percentage scores (\u201c\ud83d\udd2e 72% in Alex\u2019s favor\u201d). These cards are built for virality, encouraging users to post them on TikTok, Reddit, X, and Instagram Stories.\n\nThe flywheel is simple:\n\nReal disputes --> entertaining AI rulings\nEntertaining rulings --> shareable viral cards\nViral cards --> more disputes submitted\n\nJudgyAI turns everyday pettiness into social entertainment. It is a judge, jury, and meme engine in one.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:26:42.151Z",
   "updatedAt": "2026-04-02T20:43:39.363Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Arjun Kapoor",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIDnk16Pgyp835VEh2ZlhfcD1gRWCU0ygVdGCeX4tp1dOXC-g=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

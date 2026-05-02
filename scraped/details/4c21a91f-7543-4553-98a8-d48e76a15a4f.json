@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4c21a91f-7543-4553-98a8-d48e76a15a4f",
   "name": "Viridia",
   "description": "Viridia is a digital platform for people who want to grow a kitchen-garden|Vegetable garden|Vegetable patch| in small spaces\u2014rooftops, balconies, small patios, windowsills, or terraces\u2014and who need practical, progressive, and contextualized guidance to learn:\n\n- what to grow\n- when to grow it\n- how to care for it\n- how to progress based on their experience\n- how to solve problems\n- how to connect with other people nearby with similar interests\n\nThe platform combines:\n\n- crop planning\n- operational support\n- habit formation\n- progression based on real-world experience\n- a helpful local community\n- premium assistance with artificial intelligence",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:43:57.844Z",
   "updatedAt": "2026-03-27T11:36:49.978Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "S Z",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 2150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

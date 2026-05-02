@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "04e84246-58f2-4d33-80de-1479e96985a4",
   "name": "Visa Client Portal and CRM",
   "description": "This is a CRM designed to complete intake for USCIS Visa Applicants ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T02:18:44.770Z",
   "updatedAt": "2026-04-07T02:22:25.902Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Rolla Technology",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1752621949736_9064651cbb33b721ae6dd6317071adb2.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9e9cabf8-e15a-4c65-9833-57c99f583da1",
   "name": "spinflex.ai",
   "description": "SpinFlex.ai solves the three biggest failures in AI website building: brand sameness, the editing trap, and platform lock-in. Businesses submit their existing URL and SpinFlex.ai automatically extracts their Brand DNA, rebuilding their site across industry-aware layouts that reflect their real brand signals. Our live Content Intelligence Score rates copy across five dimensions in real time, while one-click AI rewriting fixes weak sections instantly. Built globally for SMBs who deserve a world-class website, without the world-class price tag.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:57:09.902Z",
   "updatedAt": "2026-03-27T02:24:51.007Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Roches vd Walt ",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

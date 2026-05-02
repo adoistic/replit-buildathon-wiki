@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7f1c1013-bb6c-4831-a42d-1c558a95c6f6",
   "name": "Postr \u2014 Unified Social Media Management, Powered by Conversation",
   "description": "Managing social media as a small business owner is a full-time job that most founders simply cannot afford. Between crafting the right message, adapting it for each platform, publishing at the right time, and responding to engagement \u2014 what should take minutes ends up consuming hours. Hours that should be spent building your business.\nThe result is inconsistent posting, generic content that doesn't reflect your brand, and missed opportunities to connect with your audience.\nPostr was built to solve exactly that.\nIt is a conversational AI agent that centralizes your entire social media workflow in a single chat interface. No dashboards to navigate, no tools to learn, no context-switching between apps. You describe what you want to communicate, Postr helps you craft content that matches your brand voice, adapts it for each platform \u2014 LinkedIn, X, Instagram, Facebook, TikTok \u2014 and publishes it on your behalf the moment you are ready.\nWhen your audience engages, Postr surfaces comments and messages directly in the chat, allowing you to respond instantly with nothing more than a simple instruction.\nFor small businesses and startups, this means:\n\nConsistent, high-quality content without a dedicated social media manager\nA brand voice that stays coherent across every platform\nHours saved every week on a task that was never your core job to begin with\n\nPostr does not replace your judgment. It removes the friction that was stopping you from acting on it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:39:02.772Z",
   "updatedAt": "2026-03-27T07:11:43.348Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ali Rhouma",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ4xRIDgdPpJLV7Ue2K1rjh2fFfCPpB6LRES5eStN-bwriE9Q=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 4800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

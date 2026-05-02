@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6a040e9b-2d1e-42fa-995a-ce6e05f74bfc",
   "name": "Lebenslauf Generator",
   "description": "Turn your Romanian CV into a German Lebenslauf that actually gets interviews.Most \"CV translation\" tools fail Romanian applicants because they translate words but ignore structure. A Romanian CV and a German Lebenslauf are different documents \u2014 different format, different conventions, different recruiter expectations.German recruiters screen hundreds of applications per role. If yours looks foreign in the first 3 seconds, you're out, regardless of skill.Lebenslauf-AI runs a 4-pass pipeline:\nExtract \u2014 structures your Romanian CV data\nTranslate \u2014 into precise, professional German\nAdapt \u2014 DIN 5008 format, action verbs (leitete, entwickelte), photo placement, \"Auf Anfrage\" for references, personal data section, reverse-chronological work history\nRender \u2014 clean PDF, ready to send\nBuilt by a Romanian in Bavaria with 10+ years navigating the German job market.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:32:26.455Z",
   "createdAt": "2026-05-02T12:32:25.779Z",
   "updatedAt": "2026-05-02T13:09:25.594Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Valentin Adrian Rotaru",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJCv-2HVqX2I0dWQ7ntpt9MaoFpDQhuh05Mh4eWegp88U_Rbg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:32:26.455Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

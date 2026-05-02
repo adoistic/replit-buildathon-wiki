@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "caeb844d-ac35-45fc-86bc-b6c3dbdbc551",
   "name": "Vendedores de Alto Costo (High-Ticket Sales Professionals)",
   "description": "High-Ticket Sales Professionals is a project focused on training entrepreneurs in sales. As its name suggests, its goal is to transform ordinary salespeople into high-level professionals.\n\nThis project addresses two key problems of today\u2019s world. First, information overload: we live in an era where the excess of content exceeds our brain\u2019s ability to process and retain it. In addition, valuable information often gets lost among low-quality content. Second, the rise of \u201cgurus\u201d or fake experts: on social media, there is a constant presence of individuals who claim expertise in a specific field without actually having it, with the main goal of profiting from courses, conferences, and similar products.\n\nHigh-Ticket Closers positions itself as a space where people can access reliable, high-quality knowledge. We carefully select mentors with proven track records and real-world experience, ensuring authentic learning. Best of all, this content is completely free.\n\nThe project is based on Iberophony, a movement that seeks to connect Spanish-speaking communities with Portuguese-speaking ones. For this reason, the app is available in both Spanish and Portuguese.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:28:46.981Z",
   "createdAt": "2026-05-02T12:28:46.122Z",
   "updatedAt": "2026-05-02T15:30:15.951Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Diego Navarrete",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:28:46.981Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

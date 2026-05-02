@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "11e0b513-b223-449a-a0ee-7605398052fe",
   "name": "GrantPass",
   "description": "\u89aa\u8eab\u7d93\u6b77\u904e\u7533\u8acb\u88dc\u52a9\u7684\u56f0\u96e3\u8207\u8cc7\u8a0a\u4e0d\u5c0d\u7b49\uff0c\u6df1\u523b\u7406\u89e3\u9019\u500b\u554f\u984c\u7684\u75db\u9ede\u3002\u6b63\u5728\u5efa\u7acb\u9019\u500b\u5de5\u5177\u4f86\u89e3\u6c7a\u6211\u81ea\u5df1\u9047\u5230\u7684\u554f\u984c\uff0c\u4e5f\u5e6b\u52a9\u8ddf\u6211\u4e00\u6a23\u8655\u5883\u7684\u5efa\u8a2d\u8005\u3002\u6253\u7834\u8a9e\u8a00\u548c\u8cc7\u8a0a\u969c\u7919\uff0c\u8b93\u5168\u7403\u975e\u82f1\u8a9e\u7cfb\u958b\u767c\u8005\u4e5f\u80fd\u5e73\u7b49\u7372\u5f97 Web3 \u8cc7\u6e90\uff0c\u5be6\u73fe\u771f\u6b63\u7684\u53bb\u4e2d\u5fc3\u5316\u6a5f\u6703\u3002\n\n\u4e00\u500b\u805a\u5408\u591a\u93c8\u88dc\u52a9\u91d1\u7684\u5e73\u53f0\u3002\u7528\u6236\u7528 World ID \u9a57\u8b49\u771f\u4eba\u8eab\u4efd\uff0cAI \u81ea\u52d5\u751f\u6210\u7533\u8acb\u66f8\uff0cSPWU \u4ee3\u5e63\u8a18\u9304\u8ca2\u737b\u6b77\u53f2\u3002\u8b93\u4efb\u4f55\u4eba\u90fd\u80fd\u57285\u5206\u9418\u5167\u627e\u5230\u4e26\u7533\u8acb\u9069\u5408\u81ea\u5df1\u7684\u7121\u511f\u88dc\u52a9\u91d1\u3002\u4f4699%\u7684\u500b\u4eba\u958b\u767c\u8005\u4e0d\u77e5\u9053\u600e\u9ebc\u7533\u8acb\u3002",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:42:29.805Z",
   "updatedAt": "2026-03-25T09:57:13.027Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "spwu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLKIbGm_bxV9dIp1EDQYNgyV2PO5rrzv1T-j_OYWQkQZ36e3iPp=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fddbd4c4-d73a-4e83-a645-cd381a10a2b3",
   "name": "Vamos",
   "description": "Vamos is a free US stock analyzer that gives retail investors professional-grade financial insights \u2014 valuation, ratios, and buy/sell signals \u2014 in seconds.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:51:00.569Z",
   "createdAt": "2026-05-02T12:50:59.637Z",
   "updatedAt": "2026-05-02T13:10:34.005Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58529735",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPzF85WpPWuPL6ysIZPT9TMK5yi6c2BnogqHsAjDpcLLN310aU=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:51:00.569Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

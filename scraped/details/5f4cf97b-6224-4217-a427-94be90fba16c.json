@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5f4cf97b-6224-4217-a427-94be90fba16c",
   "name": "SeekLight",
   "description": "SeekLight \u2014 Project Description\n\nSeekLight is a mobile-first mental wellness platform designed to reduce emotional isolation through community, reflection, and spiritual grounding. It is intentionally not a clinical or therapy-based service, but a safe, inclusive space where individuals can feel seen, heard, and supported without judgment. At its core, SeekLight exists to remind every user of a simple truth: you are not alone.\n\nThe platform blends peer connection, AI-assisted companionship, and spiritually adaptable content into a unified experience. Users can engage in community circles where they share thoughts, respond to others, and offer encouragement across curated topics. These spaces are designed to feel alive from the start, with seeded content ensuring no user encounters emptiness. In addition, live group support rooms provide real-time interaction in a low-pressure environment, with messages that expire after 72 hours to promote openness and emotional safety.\n\nA central feature of SeekLight is Lumina, an AI companion designed for daily check-ins and thoughtful reflection. Lumina is clearly positioned as non-clinical, offering supportive, mood-aware responses without diagnosis or medical framing. Conversations remain private and are not stored, reinforcing trust and user control. Complementing this are daily readings that adapt to both spiritual and secular preferences, along with a scripture reader that includes major religious texts and wisdom literature.\n\nSeekLight also empowers users to better understand themselves through mood tracking and personal history, helping surface emotional patterns over time. Private messaging allows deeper peer connections, while optional wellness coaching provides structured human support without entering the realm of therapy.\n\nBuilt for adults seeking connection rather than clinical intervention, SeekLight supports a global audience in multiple languages. Prioritizing calmness, inclusivity, and emotional safety. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 32,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:50:06.095Z",
   "updatedAt": "2026-04-10T15:08:21.740Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ashley Marie",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLAbi3yaEDhWWL4ZdZ6oroHb7bPu2pwoHIxBCjBw1xR4_kJ1lJR=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 32,
+  "bucksTotal": 21816,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

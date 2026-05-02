@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7d4cbf5c-3b88-4f51-ac0e-734dcb4f994a",
   "name": "THE CLAW-ROOM.OS",
   "description": "a virtual digital office ran by your openclad agentic agent who spawns \nnew agents on demand \n\nupdated: also you can hire agents from a agent marketplace to buy hire or borrow knowledge ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:49:30.662Z",
   "updatedAt": "2026-03-28T07:34:35.929Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "joel m",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

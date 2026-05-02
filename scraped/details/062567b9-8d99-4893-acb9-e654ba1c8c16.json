@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "062567b9-8d99-4893-acb9-e654ba1c8c16",
   "name": "Dementia App",
   "description": "Simple, positive, and centered on encouragement and emotional support.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:06:54.914Z",
   "createdAt": "2026-05-02T15:06:54.024Z",
   "updatedAt": "2026-05-02T15:32:44.887Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "KidWithADream",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI85mMVVJGRA0Pm9ccpsEddrjutSP-AORO1udtSni3-yFIr41g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:06:54.914Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

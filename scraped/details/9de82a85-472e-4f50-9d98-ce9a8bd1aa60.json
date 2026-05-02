@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9de82a85-472e-4f50-9d98-ce9a8bd1aa60",
   "name": "ikuu Retro Browser Messenger",
   "description": "ikuu is a modern chat app inspired by the simplicity and personal feeling of early internet messengers, but rebuilt with today\u2019s web technology.\n\nThe goal is not to create another overloaded social platform. ikuu focuses on direct, calm and personal communication: one-to-one chats, group chats, contacts, friend invitations and a recognizable user ID system.\n\nThe idea came from a simple problem: many modern communication apps feel too public, too complex or too distracting. ikuu brings back the feeling of personal online connection, while keeping the interface clean, friendly and easy to understand.\n\nThe app is built with portable standard technology such as Node.js, React/Next.js, PostgreSQL, Socket.IO, environment variables and a normal package.json setup. It avoids Replit-only dependencies, so it can later run independently on a server with Docker. This makes ikuu more than a quick prototype \u2014 it is designed as a real, maintainable web application.\n\nCurrent and planned features include user registration, personal IDs, adding contacts by ID, inviting friends by email, direct messaging, group chats, unread message handling, optional email notifications and improved display of code snippets in chat messages.\n\nReplit made it possible to build, test and improve ikuu step by step without a large development setup. For the Replit 10 Year Competition, ikuu represents what Replit enables: starting with an idea, solving real technical problems and turning a personal project into a working product.\n\nikuu is a lightweight, friendly and independent chat app focused on simple communication instead of complexity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:07:59.018Z",
   "createdAt": "2026-05-02T16:07:57.938Z",
   "updatedAt": "2026-05-02T16:23:17.407Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Mkuess",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLZdHkukxFNXzJVqi6-vBYMPnyFcDEeMmzyFgAMGvcARi1WFAh2=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:07:59.018Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

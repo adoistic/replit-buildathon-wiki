@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "940922e7-dd06-4cbc-9ab3-aa36f3416a5e",
   "name": "Hylura",
   "description": "Hylura is the first intelligent resale scanner built to identify, price, and analyze items across multiple categories in seconds. From TCG and LEGO to sneakers, electronics, collectibles, toys, and more \u2014 Hylura delivers highly accurate, real-time market insights to help users make smarter buying and selling decisions.\n\nUnlike traditional tools, Hylura goes beyond simple price checks by providing profit analysis, sell-through insights, and confidence scoring. We're building a full ecosystem for resellers \u2014 including a collection tracking system to monitor value over time, with the upcoming Hylura Marketplace to enable seamless buying, selling, and trading within one platform.\n\nOur mission is simple: make understanding value and making money in resale markets faster, smarter, and accessible to everyone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:06:47.496Z",
   "updatedAt": "2026-03-26T20:11:35.555Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Jose Lopez",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

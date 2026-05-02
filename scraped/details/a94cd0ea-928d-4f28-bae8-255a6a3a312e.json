@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a94cd0ea-928d-4f28-bae8-255a6a3a312e",
   "name": "Golden Dates Shop",
   "description": "first e-commerce website in Tunisia that offer the premium dates in markets: from the farm to the consumer without traditional shopping.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:34:37.745Z",
   "createdAt": "2026-05-02T12:34:36.898Z",
   "updatedAt": "2026-05-02T12:37:44.701Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Baher Benmessaoud",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:34:37.745Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

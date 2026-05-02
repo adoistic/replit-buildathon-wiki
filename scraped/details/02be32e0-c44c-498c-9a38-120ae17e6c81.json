@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "02be32e0-c44c-498c-9a38-120ae17e6c81",
   "name": "hoho",
   "description": "it web",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:07:20.925Z",
   "createdAt": "2026-05-02T12:07:20.100Z",
   "updatedAt": "2026-05-02T12:24:34.564Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "hibyez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzwfHtd0WhQnQWJ-lUxE_ix2PpFBBMMMKtML_P2sXuAZtQyA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:20.925Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

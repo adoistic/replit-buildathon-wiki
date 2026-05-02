@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0bf009ce-c960-458a-aa3d-a9e83476ac0e",
   "name": "Forecastr",
   "description": "Many small businesses struggle with overstocking and stockouts due to poor demand forecasting, leading to lost revenue and wasted capital.\n\nForecastr allows users to upload their sales data and instantly generate a 6-month forecast using a Prophet-based time series model. It provides insights on future demand, helping businesses plan inventory more effectively.\n\nHow it Works:\nUpload a CSV (date + sales) \u2192 the system analyzes trends and seasonality \u2192 generates forecasts and visual insights \u2192 results are saved to a personal dashboard.\n\nKey Features\nUser authentication and dashboard\nForecast visualization with interactive charts\nDownloadable reports\nHistorical forecast tracking",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T22:50:18.353Z",
   "updatedAt": "2026-04-09T23:23:05.084Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Zacchaeus Olabode",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNjcoYfC5s-cbzR6u9MWn0VgeV090SL7ANv7Ae_e7x6ABhGoA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 21,
+  "bucksTotal": 8270,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

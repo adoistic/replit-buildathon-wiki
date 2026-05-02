@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "52a37bbf-a444-4135-b3ee-dc613fe9d0a4",
   "name": "EKONZA",
   "description": "Ekonza is a B2A (Business-to-Agent) API gateway that connects Kinshasa's hotels to the global AI agent ecosystem.\n\nKinshasa \u2014 a city of 17 million people and the economic hub of a 100-million-person country \u2014 is completely invisible to AI travel agents like ChatGPT, Claude, and Gemini. Hotels have no structured APIs, no real-time availability data, and no machine-readable booking flow. They lose global customers without knowing it.\n\nEkonza solves this by providing hotels with a full API layer they can activate in minutes:\n\n    Semantic hotel search powered by pgvector and TF-IDF embeddings\n    Real-time inventory holds with 30-minute expiry and automatic release\n    Mobile Money payments (Airtel, Orange, Vodacom) via USSD webhook\n    Bridge PMS sync \u2014 a one-command agent that pushes availability deltas from any existing PMS to Ekonza\n    Hotel portal \u2014 a full dashboard for onboarding, inventory management, analytics, and revenue tracking with payout requests\n\nHotels register through a 5-step wizard (with AI-powered PDF room extraction), receive an AI-Ready score, and go live when they reach 80/100. AI agents register via API key (sandbox / starter / growth / enterprise plans) and can search, hold, confirm, and cancel bookings through a clean REST API with rate limiting, audit logging, and SSE real-time events.\n\nStack: Express 5, React + Vite, PostgreSQL + pgvector, Drizzle ORM, pnpm monorepo.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:42:34.416Z",
   "createdAt": "2026-05-02T14:42:33.752Z",
   "updatedAt": "2026-05-02T14:49:46.871Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ryan Sabowa",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI3G9yBh-SaDgkeHhyBCf7mkNVXnjGW_G8QplJWSXC6-eWGWSX6=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:42:34.416Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "48f6876d-c7a0-4928-a348-7bee6756371a",
   "name": "All-in-One PDF Tools \u2014 Fast, Secure, Browser-Based",
   "description": "Take full control of your PDF files with a fast, privacy-first toolkit that works entirely in your browser. Easily compress large documents, convert between formats, merge multiple files into one, split pages, and make quick edits\u2014all without installing any software. There\u2019s no need to upload files, create an account, or worry about usage limits. Every action happens locally on your device, ensuring your data stays secure and completely private. Simple, efficient, and built for convenience\u2014your all-in-one PDF solution.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:45:57.852Z",
   "createdAt": "2026-05-02T17:45:57.168Z",
   "updatedAt": "2026-05-02T19:37:29.248Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mehedi Hasan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJdKy6QFObkJlHlZsfnCaNSxgN25YbVRtkja2KnlRLHiM4u4Ihw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:45:57.852Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

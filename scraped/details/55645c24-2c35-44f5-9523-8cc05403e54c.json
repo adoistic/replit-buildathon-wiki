@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "55645c24-2c35-44f5-9523-8cc05403e54c",
   "name": "Akili - African Higher Education Platform",
   "description": "Akili is a multi-tenant SaaS infrastructure enabling accredited higher education institutions in Central Africa to operate entirely online. Each partner institution gets its own domain, branding, and autonomy while leveraging a shared platform (akili.com).\n\nThe platform addresses the unique challenges of African higher education: intermittent connectivity (offline-first architecture), limited bandwidth (3G optimization), mobile-first access (students use phones as primary computers), and Mobile Money payments (MTN, Orange, Airtel). It serves working adult students who study at night (21h-23h) after work.\n\nKey features include: multi-tenant architecture with PostgreSQL RLS, AI-powered course restructuring, DRM-protected offline content (Readium LCP), proctored online exams, academic management (grades, transcripts, attendance), Mobile Money integration, live video teaching, AI tutoring assistant, adaptive learning paths, digital library with eBooks, alumni networking, internship placement, and regulatory reporting for education ministries.\n\nThe platform follows a \"trust by default, discreet detection\" philosophy for academic integrity, emphasizes mobile-first and offline-first design, and uses bilingual support (French/English) throughout. Currently in specification phase with 31 comprehensive feature specs completed covering MVP through Phase 3 innovations.\n\nTech stack: Flutter (mobile), Next.js (web), NestJS/FastAPI (backend), PostgreSQL (multi-tenant), Redis (cache), AI/ML pipeline with LLM integration.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:43:44.776Z",
   "updatedAt": "2026-03-31T09:08:32.011Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Fredy Ngono",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIvAyt4m8WuZfgniWxKbxyB_CTPNaOcibvizrZ2IRW3dyZeGtiG=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 4860,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

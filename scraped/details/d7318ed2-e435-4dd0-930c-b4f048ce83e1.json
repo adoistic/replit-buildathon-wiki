@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d7318ed2-e435-4dd0-930c-b4f048ce83e1",
   "name": "Social Proximity alerting app",
   "description": "I travel a lot for work and there have been multiple times that I run into friends or colleagues that I would have otherwise not known were there.  This is a social app that will alert you when you\u2019re in close proximity to friends without giving exact locations.  From there, the two of you can choose to home in on each other where the app will guide each of you to the other\u2019s location as long as both parties agree.  It will have build in tools to provide blackout locations and times for ultimate privacy.  This differs from other offerings like Snapchat, Apple Location, and Google in that it does not specify where any one person is exactly, but rather will only provide a notification if you enter into a predetermined and customizable geofence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:34:07.024Z",
   "updatedAt": "2026-04-02T20:45:39.717Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Joshua Armstrong",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8761dc30-f090-4a54-a302-4b2d04061b82",
   "name": "memo.",
   "description": "You consume a lot. Podcasts, books, ideas. You finish one and open the next. None of it ever becomes yours. Memo is where you stop and figure out what you actually think. Talk. Reflect. Air it.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:08:45.543Z",
   "updatedAt": "2026-04-10T16:38:46.248Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Tarek Abouelenien",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

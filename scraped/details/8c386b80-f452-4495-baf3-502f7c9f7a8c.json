@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8c386b80-f452-4495-baf3-502f7c9f7a8c",
   "name": "SportScale",
   "description": "Invest in the future of sport. Fund champions. Build your sponsorship footprint. SportScale helps brands move beyond one-off deals by turning sports ecosystems into structured, scalable opportunities with real benefits and measurable impact.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:24:37.681Z",
   "updatedAt": "2026-04-10T17:02:01.410Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Dan Burr",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIaqE5nt1_9r6oJebqN4W9REI3TcDBxRhXEDfWjKhD0NubkNg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -231,7 +238,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

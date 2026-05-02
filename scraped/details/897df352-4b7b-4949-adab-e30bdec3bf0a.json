@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "897df352-4b7b-4949-adab-e30bdec3bf0a",
   "name": "Denim Notes",
   "description": "DenimNotes solves a specific problem: fashion buyers walk 50\u2013100 supplier booths over two trade show days and see 200+ fabric samples. Without a dedicated tool, article numbers are written wrong, compositions are forgotten, photos have no context, and follow-up admin takes days.\n\nDenimNotes captures every fabric detail in under 2 seconds, classifies the collection automatically using AI, and delivers a structured PDF to the supplier the same day.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:41.419Z",
   "createdAt": "2026-05-02T12:02:40.557Z",
   "updatedAt": "2026-05-02T12:16:49.807Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Umer Farooq",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIUMbwz7k45dGajWK-H0mCB4eoxB72n6QILkJ877I6nsCa7lw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:41.419Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "10f50776-f83a-4828-b84f-59f9fe8bd77d",
   "name": "AgentShield",
   "description": "AgentShield \u2014 Snyk for AI Agents.\n\nThe first open security scanner that audits AI agent configurations against the MAESTRO 7-Layer Agent Security Framework and OWASP LLM Top 10.\n\nTHE PROBLEM:\nTeams are shipping AI agents to production with zero security review. Hardcoded API keys in configs, unlimited tool permissions, no guardrails, no kill switches, no logging. The same mistakes we fixed in traditional infra 10 years ago are being repeated in the AI agent era.\n\nHOW IT WORKS:\n1. Paste your agent config (YAML, JSON, or any format)\n2. AgentShield runs a dual-engine scan \u2014 static pattern detection + AI-powered deep analysis\n3. Get an instant security scorecard with every finding mapped to MAESTRO layers (L1-L7) and OWASP LLM references\n4. Actionable remediation for each vulnerability\n\nWHAT IT CATCHES:\n- Hardcoded credentials & exposed API keys\n- Excessive tool permissions (database write access, unrestricted browser)\n- Missing guardrails (no content filter, no rate limits, no output validation)\n- Unbounded agent loops without circuit breakers\n- Disabled logging / no audit trail\n- Prompt injection attack surfaces\n- No human-in-the-loop for destructive operations\n- Unencrypted agent memory stores\n\nBUILT BY:\nA Network Security Lead who manages 800+ enterprise firewalls daily and saw the gap firsthand. This isn't theoretical \u2014 it's built from real-world security operations experience.\n\nTech: React + Node.js + Claude API on Replit",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:54.161Z",
   "createdAt": "2026-05-02T12:14:53.497Z",
   "updatedAt": "2026-05-02T12:23:27.850Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Vikas Mittal \u00b7 pylabmit",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:54.161Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

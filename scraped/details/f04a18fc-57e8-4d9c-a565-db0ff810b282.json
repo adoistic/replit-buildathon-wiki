@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f04a18fc-57e8-4d9c-a565-db0ff810b282",
   "name": "Initiative",
   "description": "Initiative is an social platform where anyone can start real-world missions and communities nearby can collaborate to execute them.\nUsers can launch initiatives such as education drives, environmental campaigns, community support programs, or local problem-solving missions. The platform uses AI to structure ideas into actionable plans, estimate budgets, match nearby volunteers, and track execution through transparent impact updates.\nGlobal supporters can contribute financially in milestone-based stages, ensuring trust and accountability while enabling real change. Contributors earn impact badges and appear on regional and global donation leaderboards.\nInitiative transforms social media from passive content consumption into active real-world collaboration, enabling people to collectively solve meaningful problems.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:28:52.515Z",
   "updatedAt": "2026-03-27T18:11:53.102Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Amrit Raj",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774382830744_d5885c153200e2a7fb30a808ae4d0326.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 465,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

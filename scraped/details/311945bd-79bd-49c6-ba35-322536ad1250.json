@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "311945bd-79bd-49c6-ba35-322536ad1250",
   "name": "Aga Bai",
   "description": "Maids in Mumbai and other metro cities in India run households. People panic when their maids say they will be absent. Many are dependent on them, and it is extremely difficult to find a replacement when needed. They are one of the most disorganized sectors that no one has solved for yet.\n\nWhatsApp groups sometimes help, but most hiring still happens through word of mouth, often via other people\u2019s maids, who then ask around within their communities if someone is available.\n\nThis app streamlines that process. Maids can mark their availability and the services they offer, and employers can search based on services, location, and availability.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T05:07:16.929Z",
   "updatedAt": "2026-04-09T18:17:36.010Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Bhargavij Work",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 3450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

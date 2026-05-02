@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6742e50f-20cd-4538-9780-84ba0f710402",
   "name": "Creatine Finder",
   "description": "\ud83e\uddec The world's first science-based creatine comparison \nplatform. No sponsored bias. Just data.\n\n\u2705 61 real products - 6 markets (USA, Canada, Mexico, \nEurope, France, Global)\n\u2705 AI-powered personalized quiz (11 questions)\n\u2705 Women's Health Hub \u2014 2025 peer-reviewed research\n\u2705 Live affiliate revenue (Amazon, Mercado Libre, \nCreate Wellness)\n\u2705 48+ real users week 1 - organic search already live\n\u2705 AI chat assistant + animated science explainer\n\nLive now \u2192 mycreatinefinder.com \ud83d\ude80\nBuilt entirely with Replit Agent 4 in 3 weeks.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:33:58.317Z",
   "updatedAt": "2026-04-09T18:44:22.169Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Yoann Corbin",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKeyW8IzpqHgZX1uXktWizgw8k6UxnRGQxFuNsLF9zuX3vnalms=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 1300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

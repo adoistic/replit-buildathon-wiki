@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "01df5702-8235-41f8-b3de-93cb8329045c",
   "name": "GiftCode \u2014 Wrap Love in Code",
   "description": "GiftCode is a full-stack digital gift platform that lets anyone create a deeply personal, interactive gift \u2014 no coding required. Built in just days on Replit for the 10-Year Buildathon, it combines emotional design with real engineering.\n\n\u2728 What makes it special:\n\u2022 6 stunning visual templates (Classic, Romantic, Birthday, Ocean, Starnight, Nature) \u2014 each with unique animations, color palettes, and ambient music\n\u2022 Voice message recording \u2014 send your actual voice along with the gift\n\u2022 Photo album with Ken Burns zoom effect and lightbox viewer\n\u2022 AI-powered message suggestions tailored to the occasion and relationship\n\u2022 Scheduled reveal \u2014 lock the gift until a specific date & time (perfect for birthdays, anniversaries)\n\u2022 Secret access code \u2014 protect your gift so only the right person can open it\n\u2022 Shake-to-open interaction on mobile for a magical unboxing moment\n\u2022 Birthday countdown timer with confetti explosion\n\u2022 Multi-emoji reaction bar so recipients can respond with emotion\n\u2022 QR code generation for easy sharing\n\u2022 Social sharing (WhatsApp, Telegram, Facebook, SMS)\n\u2022 Full internationalization \u2014 10 languages (Vietnamese, English, Chinese, Japanese, Korean, Spanish, French, Thai, Indonesian, German)\n\u2022 My Gifts dashboard with view counts, reaction stats, and gift management\n\n\ud83d\udee0 Tech stack: React + Vite + Tailwind v4, Express + Drizzle ORM + PostgreSQL, Framer Motion, Wouter, React Query, OpenAPI codegen \u2014 all running on Replit.\n\n\ud83d\udca1 Built to show that Replit is the perfect platform for shipping emotional, full-stack products fast. GiftCode proves that love can be wrapped in code.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:13:49.932Z",
   "createdAt": "2026-05-02T12:13:49.278Z",
   "updatedAt": "2026-05-02T16:32:42.469Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Anos",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:49.932Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

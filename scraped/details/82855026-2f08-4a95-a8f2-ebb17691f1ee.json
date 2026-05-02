@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "82855026-2f08-4a95-a8f2-ebb17691f1ee",
   "name": "Listing Agent Admin System",
   "description": "Built from real experience, for a real market, solving a real problem for listing agents - operations at scale.\n\nAfter 4 years running operations for a top-producing real estate listing agent - juggling 15+ transactions at once, managing every deadline, checklist, and client communication - I realized the systems I built by hand could become a product.\n\nLAAS is that product. It's an operations platform that acts as an Automated COO for listing agents who are successful but overwhelmed. These are agents earning six figures a month but buried in the admin work of managing dozens of active deals simultaneously. They don't need another CRM or document tool - they need someone (or something) running the business behind the scenes.\n\nThe platform manages the full lifecycle of every listing transaction - from pre-listing prep through closing - with smart checklists that auto-advance, deadline tracking that syncs with Google Calendar, AI-assisted email drafting through Gmail, a daily Morning Briefing that tells the team exactly what to focus on, and an AI assistant that actually understands listing agent operations.\n\nThere's also a course component that teaches the methodology behind the platform - the actual systems, workflows, and delegation frameworks that make it all work. The course brings people in, the platform keeps them.\n\nThis entire project - the platform, the course system, the admin panel, the AI assistant, the investor pitch deck - was built on Replit. Every feature works with real data. Nothing is faked.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:00:14.589Z",
   "updatedAt": "2026-04-16T13:20:58.433Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Jason Clement",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 2600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56561077",
@@ -278,6 +284,5 @@
       "profileImageUrl": null,
       "inviteId": "9e73e94d-fe12-4fd8-97f1-2cbe8524e3b2"
     }
-  ],
-  "awards": []
+  ]
 }

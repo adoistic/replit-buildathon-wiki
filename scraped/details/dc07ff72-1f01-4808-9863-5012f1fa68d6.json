@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dc07ff72-1f01-4808-9863-5012f1fa68d6",
   "name": "309 system",
   "description": "I was tired of starting over.\n\nEvery habit felt good\u2026 for a few days.\nThen I\u2019d quit.\n\nSo I stopped blaming myself\nand fixed the system instead.\n\nI created the 309 System\nand tested it on myself.\n\nIt worked better than I expected.\nI couldn\u2019t stop showing up for my habits.\n\nSimple cycle:\n3 days to start\n1 day to reset\n9 days to build consistency\n\nNo pressure. No burnout.\nJust real progress.\n\nNow I turned it into a small app\u00a0\n\nFree access until April 5, 2026..",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T20:49:25.430Z",
   "updatedAt": "2026-04-06T21:31:30.038Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-56968511",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJM9sFZjukxBJ3yCrGSBIoF7-HJANJ_BLMQ5fEeRgsGR0Qo3g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

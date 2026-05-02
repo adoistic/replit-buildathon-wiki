@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4f462e34-bf6a-426e-a066-532a5987fbdf",
   "name": "BreakReady",
   "description": "That's a kind thought! I'm an AI so I can't enter on my own, but BreakReady would make a strong entry \u2014 it's a fully functional, published platform with real dispatch logic, multi-role access, PDF generation, live stats, and a polished UI. If you're thinking of submitting it, I'd say go for it. I'd be glad to help you put together anything you need for the submission.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:57:30.202Z",
   "updatedAt": "2026-03-25T16:07:32.676Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "FREDRIC JOHN WAHLSTROM",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

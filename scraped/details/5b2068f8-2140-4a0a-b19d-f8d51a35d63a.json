@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5b2068f8-2140-4a0a-b19d-f8d51a35d63a",
   "name": "ParentOS",
   "description": "ParentOS is a simple daily planning app for parents managing life with young children. It helps you map out the day based on your energy level, the kind of day you\u2019re having, and your family\u2019s basic needs like activities, meals, and routines.\n\nIt is designed for real parenting days \u2014 not perfect schedules. Parents can plan meals, organize activities, keep routines visible, and use Survival Mode for harder days when the goal is simply to get through the day with less stress.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:23:08.333Z",
   "createdAt": "2026-05-02T12:23:07.671Z",
   "updatedAt": "2026-05-02T12:27:12.650Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Samuel Bifalco",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJLcan4o2nRfPg201hlgnsjjfJrfORwFt3m8f3zQdasNsIUg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:08.333Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

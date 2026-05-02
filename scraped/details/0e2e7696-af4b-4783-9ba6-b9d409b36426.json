@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0e2e7696-af4b-4783-9ba6-b9d409b36426",
   "name": "Traksha OS",
   "description": "Traksha is a calm, structured digital system designed to transform scattered attention into conscious awareness.\nIn a digital world dominated by distraction, endless scrolling, and algorithm-driven engagement, most platforms are engineered to capture attention and maximize screen time. Traksha takes a fundamentally different approach. It does not compete for attention\u2014it restructures the way attention is used.\nThe system creates a focused and distraction-free environment where users engage in guided, experiential learning journeys through Tattvapeetha. Each interaction is intentional. Every lesson is designed not just to inform, but to make the user observe, reflect, and gradually build inner clarity. The goal is not consumption, but transformation.\nTraksha is built as a modular and scalable ecosystem. Instead of being a single-purpose application, it acts as a digital backbone where multiple domains\u2014such as Tattvapeetha (learning), Vanatattva (wellness), Shreetattva (women-centric systems), and future safety modules like Raksha\u2014can be integrated seamlessly under one unified structure.\nThe current implementation focuses on a lesson-based journey system combined with a simple reward mechanism. Users progress step-by-step, earning rewards not for passive usage, but for consistent and meaningful engagement. This shifts the behavioral pattern from instant gratification to disciplined growth.\nThe design philosophy emphasizes clarity, minimalism, and cognitive ease. There is no overload of features, no unnecessary visual noise, and no aggressive notifications. Every element in the system is intentionally placed to support awareness rather than distraction.\nMore than just an app, Traksha is an attempt to redefine how digital systems interact with human attention. It demonstrates that technology can be aligned not only with efficiency and engagement, but also with consciousness, discipline, and long-term transformation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:29:23.521Z",
   "createdAt": "2026-05-02T12:29:22.856Z",
   "updatedAt": "2026-05-02T14:27:04.094Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Vikramaditya Mitra",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLLXjoW4oKCZZMRcTNuHyq-82POIlH023n5iU1jYsJm2_RLFg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:29:23.521Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7d4aeb32-d987-41fa-91ae-29fb76357d11",
   "name": "SaaSForge",
   "description": "Under the Replit project SaaSForge, I have built a web app that provides a comprehensive tools for recruiting agencies, consulting firms, and professional services firms to manage their operations efficiently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T20:54:58.985Z",
   "updatedAt": "2026-04-07T02:46:05.148Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "HRISHIKESH VALSANGKAR",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLcWEPgVEprQ7sOg8i0alk-0Pza3z05bYVlIDIm87PPt1bkjw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

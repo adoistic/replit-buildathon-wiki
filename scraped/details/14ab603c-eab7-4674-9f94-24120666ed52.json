@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "14ab603c-eab7-4674-9f94-24120666ed52",
   "name": "Hisaab - Finance Tracker",
   "description": "\"Hisaab\" (\u0939\u093f\u0938\u093e\u092c) is the Hindi word for accounts \u2014 and keeping hisaab of your money has never been this effortless.\nHisaab is a privacy-focused AI personal finance tracker built for Indian users who are tired of manually typing every expense. Simply tap the microphone, speak naturally in English, Hindi, or Hinglish \u2014 and Hisaab logs it instantly. Say \"Swiggy ke liye 350 diya\" or \"Spent 200 on chai\" and the AI understands, categorizes, and saves it automatically.\nWhat makes Hisaab different:\nVoice-first logging means your expenses are recorded in seconds \u2014 not minutes. The app understands the way Indians actually speak \u2014 code-switching, Hindi numbers, casual phrasing and all.\nThe debt ledger solves a problem every Indian faces \u2014 remembering who owes you money. Add informal loans by voice or manually, track person-wise balances, and send WhatsApp reminders with one tap. No more awkward \"bhai paise?\" conversations \u2014 just a clean, organized ledger.\nYour data stays yours. Audio is processed and deleted immediately. Only structured transaction data ever reaches the cloud.\nCore features:\n\nVoice expense logging in English, Hindi & Hinglish\nManual transaction entry with category selection\nPersonal debt & lending ledger with WhatsApp reminders\nSpending dashboard with category breakdown\nTransaction history with search and filters\nAI-powered spending insights and charts\nTrack smarter. Spend wiser. Rakh apna hisaab.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T05:41:29.790Z",
   "updatedAt": "2026-03-27T12:23:06.440Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "PRANAY JENA",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIJ6MDH1IQZWpau1BbDsMXb0c1BCEBPEHwIQcHt9S-jDkeMLpqO=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 1350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

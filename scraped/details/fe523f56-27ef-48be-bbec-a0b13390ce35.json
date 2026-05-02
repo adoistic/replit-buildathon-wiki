@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fe523f56-27ef-48be-bbec-a0b13390ce35",
   "name": "FridgeWiz",
   "description": "A cross-platform AI-powered food inventory app that eliminates food waste through with recipes customized to what's in your fridge, pantry or freezer, smart inventory tracking, voice input, receipt scanning and timely notifications, so no food goes to waste.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:06:24.924Z",
   "createdAt": "2026-05-02T15:06:24.078Z",
   "updatedAt": "2026-05-02T15:09:15.560Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Will Lam",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIYno_bVNPNvSyo6kbcKPkZagMWFmmOKy20rdC94zt2NyTRK_t7=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:06:24.924Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

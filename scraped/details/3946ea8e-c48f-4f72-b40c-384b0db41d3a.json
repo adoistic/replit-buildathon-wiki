@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3946ea8e-c48f-4f72-b40c-384b0db41d3a",
   "name": "Hindi Story AI Generator",
   "description": "This is an AI-powered tool designed to automate the content creation process for YouTubers. It generates engaging video scripts, catchy titles, and SEO-friendly descriptions in both Hindi and English. The goal is to help creators save time and improve their content quality using Google AI/OpenAI APIs.\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T06:05:21.543Z",
   "updatedAt": "2026-03-29T06:24:49.225Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sumit Kumar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIK0Dk5JCyNsxffOpZGaHTpVB07L0oaeDMBjiKyEG4L5SHVWRoE=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

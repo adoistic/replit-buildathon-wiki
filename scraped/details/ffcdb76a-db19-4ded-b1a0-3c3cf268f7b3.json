@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ffcdb76a-db19-4ded-b1a0-3c3cf268f7b3",
   "name": "Capabryx",
   "description": "It is an AI-powered training intelligence engine that transforms business capability gaps into fully designed training strategies and propose learning materials. It assesses transformation impact, challenges decisions through a virtual AI review board, and proposes/generates complete training ecosystems (ILT guides, QRG, microlearning, in-system guidance).\nWho is this for?:\n\u2022\tChange management consultants\n\u2022\tLearning & development (L&D) professionals\n\u2022\tDigital transformation program managers\n\u2022\tTraining teams",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:01:54.738Z",
   "updatedAt": "2026-04-16T13:20:48.766Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Cesar Ulloa",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 9250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

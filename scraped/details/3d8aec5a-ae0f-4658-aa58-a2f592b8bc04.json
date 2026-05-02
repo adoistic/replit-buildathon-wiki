@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3d8aec5a-ae0f-4658-aa58-a2f592b8bc04",
   "name": "No BS News",
   "description": "\"Cut Through The BS\" news app \u2014 a mobile app that takes news stories, strips out the fluff and virtue signalling, and delivers the actual facts in a quick, no-nonsense read.\n\nUsing AI to re-write the stories and present in a customised user feeds. Allow users to set the tone and feel, so that stories resonate. \n\nSpecificaly trying to gut through the propoganda and real world influance of news agencies, governments, countries etc etc",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:16:22.290Z",
   "updatedAt": "2026-04-09T18:53:52.667Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Robert Plant",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1663,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2febddf8-0830-4ed3-9214-79d4c60fab6d",
   "name": "ClearRisk",
   "description": "ClearRisk is a platform that makes securing your web app straightforward. You just drop in your URL, and the app automatically runs a customized set of penetration tests to find vulnerabilities before attackers do. Once the scan is done, it hands you a clear, color-coded report showing exactly what\u2019s broken and how to fix it",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:06:42.273Z",
   "createdAt": "2026-05-02T12:06:41.597Z",
   "updatedAt": "2026-05-02T12:26:56.424Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Farjad Mahmud",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKNrzBiIhozuQmQ9fAmTpDvbVB-YhyYVlNiJrFNGCx053aE-qIH=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:06:42.273Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

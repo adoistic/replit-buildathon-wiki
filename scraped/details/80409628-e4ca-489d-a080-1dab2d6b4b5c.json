@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "80409628-e4ca-489d-a080-1dab2d6b4b5c",
   "name": "r8estate",
   "description": "trusted reviews platform specialised inoff-plan real estate , target audience are : B2B and B2C buyers, investors, developers ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:21:54.552Z",
   "createdAt": "2026-05-02T12:21:53.845Z",
   "updatedAt": "2026-05-02T12:35:41.590Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "mahmoud",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJx_QddFUxRAhSF_AMNvVtsN4_N1q3XLOz6wmgsXAafR8F7vg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:21:54.552Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

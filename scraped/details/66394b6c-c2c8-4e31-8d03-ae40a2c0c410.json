@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "66394b6c-c2c8-4e31-8d03-ae40a2c0c410",
   "name": "InterviewIQ",
   "description": "InterviewIQ is the silent intelligence layer behind your next virtual interview \u2014 detecting AI-assisted responses in real time without the candidate ever knowing they're being analyzed.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:33:59.816Z",
   "createdAt": "2026-05-02T12:33:58.976Z",
   "updatedAt": "2026-05-02T12:52:23.675Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Hgiovi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1crU_F3xA6Xn3j_ViqXgL-iEhET5W1mW8TO7gC_BzOC3Azuxq=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:33:59.816Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "39a93e1c-272a-4a18-845a-03fc20721805",
   "name": "REHA",
   "description": "Reha is an AI-powered platform designed to streamline how rehabilitation plans are created and delivered. It helps turn clinical input into structured, actionable programs that clinicians can quickly review and share, reducing friction in the workflow while supporting more consistent and effective patient care.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:28:45.532Z",
   "updatedAt": "2026-04-02T23:14:19.014Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "OBINNA DINNEYA",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "35264960",
@@ -240,6 +246,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJPSl1oWCuIKyES7GD4BIU1yaVWI23MU7X2a5QXzMsDZE0xeNA1=s96-c",
       "inviteId": "8bbf255b-bf51-40c9-9f4a-00208adc6530"
     }
-  ],
-  "awards": []
+  ]
 }

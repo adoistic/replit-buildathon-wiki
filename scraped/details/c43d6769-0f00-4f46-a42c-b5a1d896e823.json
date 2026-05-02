@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c43d6769-0f00-4f46-a42c-b5a1d896e823",
   "name": "evi - AI Event Coordinator",
   "description": "Less time coordinating, more time connecting.\nYour AI event coordinator. Quietly handles the busywork so you can focus on the people in the room.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:21:21.968Z",
   "createdAt": "2026-05-02T12:21:21.323Z",
   "updatedAt": "2026-05-02T14:33:59.232Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Yousef Alawi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLmW51JKgYv9-LjNu07FthNMqLNMWpckftatCLOWLoYSfCYcw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:21:21.968Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

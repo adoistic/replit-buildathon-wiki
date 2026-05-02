@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "59e3ff05-9753-4b4a-97fe-07ffe4f112b7",
   "name": "FitNutra",
   "description": "An app, made entirely by AI and 90% is Replit, as Agent 4 wasn't launched yet. \n\nFitNutra is a multilingual nutrition and fitness tracking web app designed to help users reach their body goals. It offers:\n\n    Calorie & macro tracking \u2014 log meals daily, search a food database, scan barcodes or food labels with AI\n    Meal planning \u2014 AI-generated weekly meal plans based on your personal goals and preferences\n    Workout logging \u2014 track workouts and view statistics over time\n    Measurements \u2014 record body measurements and visualize progress\n    Shopping lists \u2014 AI-generated shopping lists from your meal plan\n    Recipes \u2014 analyze custom recipes and browse community-shared recipes\n    Smart food search \u2014 AI-powered search that understands natural language descriptions\n    User settings \u2014 personalized targets for calories, macros, weight goal, activity level, Ozempic support, and more\n\nIt supports login via Replit accounts or email/password, works in 20+ languages, and is built as a progressive web app (installable on mobile).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T08:01:19.917Z",
   "updatedAt": "2026-03-25T08:07:52.917Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Bojidar Kafelov",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

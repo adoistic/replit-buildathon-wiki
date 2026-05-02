@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5773b355-95a7-4197-833f-89a3a5c97cd5",
   "name": "The Last Fleet: Pacific",
   "description": "The Last Fleet: Pacific is a post-apocalyptic top-down naval combat game set in a shattered 1940s South Pacific where nations have fallen and rival factions have seized the warships of fallen countries. You command the last known Allied destroyer across 15 hand-crafted missions \u2014 navigating fog-covered ocean maps, rescuing survivors, scavenging supply caches from ruined islands, and fighting off enemy fleets of hijacked naval vessels. With intuitive touch controls, escalating weapons from deck guns to a rail gun, and a ship upgrade path from meek Destroyer to full Battleship, every mission is a tense fight for survival against impossible odds. Built for mobile, The Last Fleet: Pacific delivers the gritty intensity of classic arcade combat with the strategic depth of a naval war campaign \u2014 no pay to win, just you against the Pacific.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:20:24.776Z",
   "updatedAt": "2026-04-16T20:45:53.210Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Justin Soto",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIz5AYgHwsZ1psIZuGT2LsSH6oqhnKeKjyraNZLwQOdXsRi7g=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 9550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

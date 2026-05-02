@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1fca02c9-33d6-40e5-8f5a-b22a3ae70665",
   "name": "BreathGhost-AR pollution Horror",
   "description": "\"BreathGhost turns invisible air pollution into a nightmare on your face. Open camera \u2192 spooky 3D ghost mask overlays your selfie. Breathe in Hyderabad smog? It cracks, darkens, smokes\u2014based on real AQI data. Mic detects inhales, ghost 'suffers' more. Big buttons, dark theme, share your ghost face. Built with Agent 4 magic\u2014no code chaos. Let's make pollution scary-fun! \ud83d\udc7b\ud83d\ude80\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T17:24:41.892Z",
   "updatedAt": "2026-03-27T15:38:22.879Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Bhanu varsh tej",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1503,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

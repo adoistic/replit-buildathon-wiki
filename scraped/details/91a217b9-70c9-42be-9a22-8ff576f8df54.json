@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "91a217b9-70c9-42be-9a22-8ff576f8df54",
   "name": "Flash Loan Arbitrage bot",
   "description": "Create a Flash loan arbitrage bot that is capable of getting profit of $500 per hour and beyond. The crypto bot should have shared link to the users and user have to subscribe $5 to join.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T20:15:10.446Z",
   "updatedAt": "2026-04-10T20:27:31.601Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Upshorelabs",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

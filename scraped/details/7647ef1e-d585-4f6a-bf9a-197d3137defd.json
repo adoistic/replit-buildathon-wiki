@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7647ef1e-d585-4f6a-bf9a-197d3137defd",
   "name": "Privacy Website auditor",
   "description": "We audit any website for privacy compliance against 20 major privacy regulations like GDPR, CCPA in minutes, the same analysis that takes consultants 3 months and $50K\n\nAudit your project for privacy risks today and see what a regulator sees.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T17:34:10.572Z",
   "updatedAt": "2026-04-10T15:34:34.345Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-38355347",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIhSTB6qzHvIO6l-Z-bc0by5V9MBybw0a-CYGapTOX7N8qj64wyUw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 3,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

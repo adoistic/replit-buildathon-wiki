@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e8e24b07-4844-4fca-995a-dbb2fb41fb9b",
   "name": "Family Time",
   "description": "A library of biblical fun for the whole family!\n\nHow I got here:\nAI can be an amazing tool for productivity, but it has been built for single player mode. No other tool has been so effective in shaping how people think. People\u2019s habits are changing from starting their research with a google search to starting with an AI Agent. It\u2019s undeniable that agents are getting increasingly accurate in the feedback they give, however our reliance on them can cause coworkers with a domain specific issue, to interface with an AI agent rather than a fellow coworker with 20 years experience, or cause a kid to prefer asking an AI agent questions instead of their parents. Because AI is becoming a frequent touch point in people's lives, it  needs to do a better job at facilitating connection between humanity, because we were made to be in community with each other.\n\nSo how the mission began: how can I use AI to help facilitate more connection. And to start with I'm focusing on families as my starting point. I\u2019m not sure how the idea will evolve but the hope is that what comes out of it promotes more intentional interactions between one another, in a way that feels balanced, not intrusive and helpful to all people involved.\n\nHow it evolved: I narrowed down the problem and refined the first iteration of how I wanted to approach solving it. The initial question was: How might we use AI to facilitate more connection? This evolved into: How might we use AI to facilitate more connection within Christian homes? This gave me a clearer focus and a better way to assess how the experience aligns with the audience I\u2019m targeting.\n\nThe first expression of this solution: I am building a multiplayer game with the purpose of helping people learn and remember Bible verses in a fun way.\n\nWhat I'm hoping to achieve at the end of this hackathon: Lots of signups from those interested or curious about the future of biblically based play!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:24:22.842Z",
   "updatedAt": "2026-04-09T15:57:57.385Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "CDK",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 3950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

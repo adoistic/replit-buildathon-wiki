@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d1f241f7-f10e-4394-8b5c-d5b5bf4de10b",
   "name": "Raster Blaster - a dream video game design from my childhood",
   "description": "Raster Blaster is a game I designed as a kid\u2014and finally built more than 40 years later.\n\nI\u2019ve known about these hand-drawn sketches for decades. My mom saved everything from our childhood, and I held onto this one because I always wanted to build the game someday.\n\nThe drawings weren\u2019t just rough ideas\u2014they included the screen layout, scoring system, controls, and even how enemies should behave. The plan was there. I just didn\u2019t have the skills at the time.\n\nReplit changed that.\n\nRaster Blaster is intentionally simple. You control a space tank defending a city from \u201ctime bombs\u201d that grow larger over time. The longer you wait, the more dangerous they become. It\u2019s inspired by the arcade shooters I grew up playing\u2014fast, simple, and focused on gameplay.\n\nThis first version stays true to the original design. The goal isn\u2019t to build something massive\u2014it\u2019s to finally finish something I started decades ago and see how it actually plays. Once I have my original design implemented, I will experiment with enhancements, but I will always keep the option to switch back to the original design",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:52.829Z",
   "createdAt": "2026-05-02T12:25:51.978Z",
   "updatedAt": "2026-05-02T16:02:04.269Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Jons",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:52.829Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

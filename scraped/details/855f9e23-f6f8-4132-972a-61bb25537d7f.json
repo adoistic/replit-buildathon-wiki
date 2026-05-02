@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "855f9e23-f6f8-4132-972a-61bb25537d7f",
   "name": "PQP X-Ray Lite | Multinational Premium Structure Diagnostic",
   "description": "PQP X-Ray Lite is a public-safe diagnostic app that helps insurers identify structural premium variance across multinational programmes before it becomes margin leakage, reconciliation burden, or governance risk.\n\nThe app is designed for pricing, underwriting, finance, and multinational programme teams that need better visibility into premium components beyond the underlying risk cost, including taxes, levies, fronting, commissions, reinsurance, FX, and other territory-sensitive charges.\n\nInstead of relying on fragmented spreadsheets and manual review, users can enter or upload a simplified programme structure, compare territories, and receive a structured diagnostic summary showing where premium treatment may be inconsistent, where reconciliation effort may increase, and where retained margin may quietly drift.\n\nPQP X-Ray Lite is being built as a focused showcase of how complex premium structures can become clearer, more explainable, and more audit-ready through better workflow, logic, and visibility.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:47:58.269Z",
   "updatedAt": "2026-03-27T04:05:51.334Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gabriela Ojeda Triulzi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

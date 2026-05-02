@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "af950e02-4536-4e5d-be2e-952a505a1865",
   "name": "LinkedinTable",
   "description": "LinkedInTable is a professional networking platform that brings industry professionals together over curated dining experiences. Instead of crowded mixers or digital-only connections, it hosts intimate, AI-matched dinners where verified professionals build genuine business relationships in a relaxed, face-to-face setting. Companies use it to run corporate networking events at premium venues, with smart matching, event analytics, and full logistics handled end-to-end \u2014 turning shared meals into meaningful business outcomes.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:12:57.360Z",
   "createdAt": "2026-05-02T12:12:56.502Z",
   "updatedAt": "2026-05-02T13:07:46.642Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Kelvin Zhou",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL9VKqXFsCvyVgRn1bbZGjRSlzRekplP7yIeWEcVSrt4DBThg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:12:57.360Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

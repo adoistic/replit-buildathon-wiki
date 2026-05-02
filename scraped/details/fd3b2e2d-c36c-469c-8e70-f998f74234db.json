@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fd3b2e2d-c36c-469c-8e70-f998f74234db",
   "name": "sajudongja",
   "description": "Upload a photo of your palm or face and let our AI reveal your personality traits, love fortune, wealth potential, and life path.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-10T14:09:29.017Z",
   "updatedAt": "2026-04-10T14:34:35.123Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Yongnoi58",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIULSVzfk9EO_dNSDglHzLbuG7SJg3h2_I8RbyLnKzk3hDbaA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7dd1c764-b244-4156-8727-3bd13ad84dc4",
   "name": "FTPilot",
   "description": "Build FTPilot \u2014 a professional web application for Funds Transfer Pricing (FTP) analysis and NIM optimization for Latin American financial institutions (banks, cooperatives, finance companies).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:31:38.273Z",
   "createdAt": "2026-05-02T13:31:37.579Z",
   "updatedAt": "2026-05-02T16:30:00.602Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Afbejaranor",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIxH6yVIjFaWZi3t0z46SaWluH7lkgpDAkjECcSufkDCXB4iQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:31:38.273Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

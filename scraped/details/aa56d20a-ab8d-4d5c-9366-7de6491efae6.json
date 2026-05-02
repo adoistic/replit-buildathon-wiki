@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "aa56d20a-ab8d-4d5c-9366-7de6491efae6",
   "name": "Digital Bookshelf",
   "description": "Bookshelf is your personal digital library \u2014 a beautiful, warm space to track every book you own, read, or dream of reading.\n\nOrganize your collection across four shelves: Currently Reading, Read, Owned (Unread), and Wishlist. Add books in seconds by scanning the barcode on any cover, searching Open Library's catalog, or entering details manually. Rate what you've read, jot personal notes, and browse your library by genre, author, or shelf.\n\nAt a glance, your Home dashboard shows how many books you've read, what you're reading now, and your wishlist count \u2014 so you always know where your reading journey stands.\n\nFeatures:\n\nScan barcodes to instantly look up any book\nSearch millions of titles via Open Library\nOrganize across four personal shelves\nStar ratings and personal notes for every book\nDashboard with reading stats and recent additions\nFull library browser with shelf filters and sort options\nDark mode support\nFast, offline-friendly design\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:28:58.597Z",
   "createdAt": "2026-05-02T13:28:57.878Z",
   "updatedAt": "2026-05-02T17:46:09.813Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Jask 2111",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJjHPgjTRNwqiJi43u9edIEhvcqtS4m6mvyslVRr6f2qQpmcQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:28:58.597Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

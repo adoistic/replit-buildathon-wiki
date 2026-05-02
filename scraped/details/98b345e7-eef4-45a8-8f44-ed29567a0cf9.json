@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "98b345e7-eef4-45a8-8f44-ed29567a0cf9",
   "name": "Guides.sh",
   "description": "An AI-powered learning platform that transforms programming, software engineering, and AI concepts into interactive guides.\n\nGuides.sh combines structured explanations, flashcards, and a terminal-style Q&A experience to help users actively learn instead of passively read. Users can explore topics like Python, system design, and interview prep through guided paths, instant AI explanations, and spaced repetition.\n\nThe platform focuses on:\n\n-Breaking down complex concepts into simple, practical steps\n-Interactive learning through questions, prompts, and feedback\n-Terminal-based learning for a developer-first experience\n-AI-assisted explanations that expand on any concept in real time\n\nBuilt for students, developers, and self-learners who want a faster and more engaging way to master technical skills.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:48:32.163Z",
   "createdAt": "2026-05-02T12:48:31.492Z",
   "updatedAt": "2026-05-02T12:55:00.405Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Quantevo89",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKiLaArA0GY2gprM87aLYrxxuX5RUebThw3UuikOUS9tpIOPw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:48:32.163Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

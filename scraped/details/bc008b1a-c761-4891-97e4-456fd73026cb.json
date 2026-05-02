@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bc008b1a-c761-4891-97e4-456fd73026cb",
   "name": "3D Entry Door Designer",
   "description": "This project is a 3D Entry Door Designer \u2014 a web application that lets users visualize and explore entry door designs in an interactive 3D environment.\n\nBuilders, check out the project log: https://3-d-designer.replit.app/log",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:45:36.186Z",
   "updatedAt": "2026-03-27T11:48:14.062Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Vito Smolenski",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

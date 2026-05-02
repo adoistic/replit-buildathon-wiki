@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "79919a82-af7d-4ecf-8828-a2abbd24e828",
   "name": "Creativ Builder",
   "description": "Creativ Builder is an AI-first marketing platform built entirely on Replit \u2014 designed to replace the stack of disconnected tools most creators and small businesses are duct-taped together.\n\nIt combines a drag-and-drop website and funnel builder, a full CRM, AI-generated email campaigns, a social media automation hub, video creation studio, webinar builder, and an affiliate program \u2014 all under one roof, all talking to each other.\n\nEverything is AI-assisted by default: from generating a complete sales funnel from a single description, to writing video scripts optimised for on-camera delivery, to scheduling and publishing content across social platforms automatically.\n\nBuilt for creators, coaches, and digital product sellers who want to focus on their message \u2014 not their tech stack.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:10:57.261Z",
   "createdAt": "2026-05-02T15:10:56.476Z",
   "updatedAt": "2026-05-02T16:06:40.572Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Carl Medley",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocITAtBoY05iTk5xUsQg2ekeVHzt6TGxn5wu5DiIh83-nyECc5Fk=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:10:57.261Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

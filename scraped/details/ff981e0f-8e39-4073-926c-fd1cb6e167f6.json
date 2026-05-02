@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ff981e0f-8e39-4073-926c-fd1cb6e167f6",
   "name": "Spectrum Sidekick",
   "description": "Spectrum Sidekick is an AI-powered accessibility tool designed specifically for neurodivergent idividuals to navigate social communication challenges. The app features a \u2018Vibe Checker\u2019 that uses LLMs to analyze the emotional subtext and hidden meanings in messages, and a \u2018Social Script Generator\u2019 to provide step-by-step guides for stressful real-world interactions. Built with Replit Agent, my goal is to turn personal experience into a tool that fosters confidence and clearer communication for the autism community.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T12:37:13.108Z",
   "updatedAt": "2026-03-26T17:49:02.581Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Judit Morzsa",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 5900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

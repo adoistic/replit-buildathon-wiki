@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "45843e36-122c-4e0b-bb33-ba66568d135a",
   "name": "Magic Network Studio",
   "description": "Magic Network Studio is a digital infrastructure platform building tools for financial control, legal structuring, and automation.\n\nCurrent products include:\nLegalForge: structured legal document systems and workflows\nMagic Trades: trading tools and automation systems\n\nThe platform focuses on privacy, user control, and scalable financial infrastructure, with the goal of giving users direct control over legal and financial systems.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:04:37.747Z",
   "createdAt": "2026-05-02T15:04:36.889Z",
   "updatedAt": "2026-05-02T15:41:14.234Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Magicnetworkstudio",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLEkaqTI6al8PVrtt5wu1nRd7iQ3wQbB_IKGSniWNtKzAUc_Q=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:04:37.747Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

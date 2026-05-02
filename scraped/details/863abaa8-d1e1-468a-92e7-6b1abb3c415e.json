@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "863abaa8-d1e1-468a-92e7-6b1abb3c415e",
   "name": "Margin Day",
   "description": "Restaurants are closing left and right. Margin Day is a daily operating system that tells restaurant owners \u2014 in real time \u2014 whether they're making money or losing it. Not at the end of the month when the accountant calls. Today. Right now. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:00:35.612Z",
   "createdAt": "2026-05-02T16:00:34.762Z",
   "updatedAt": "2026-05-02T16:07:11.864Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Lee",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:00:35.612Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

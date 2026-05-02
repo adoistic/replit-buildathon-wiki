@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "eb70b4e6-719f-4c42-aecc-30ff47852c86",
   "name": "Scam Shield",
   "description": "ScamShield is a web application designed to help users identify, understand, and report scams across online, phone, and real-world scenarios.\n\nThe platform combines AI-based analysis with a community-driven reporting system to improve awareness and prevent fraud.\n\n\ud83d\udd0d Key Features:\n\u2022 Detects scam messages (SMS, WhatsApp, Email) using AI\n\u2022 Provides simple explanations to help users understand risks\n\u2022 Voice input support for analyzing phone scam content\n\u2022 Risk meter with clear visual indicators\n\u2022 Community reporting system to share real scam cases\n\u2022 \u201cTrending scams\u201d feed for real-time awareness\n\n\ud83c\udfaf Objective:\nTo move beyond basic detection and focus on educating users, enabling them to recognize and avoid scams independently.",
@@ -14,8 +15,7 @@
   "legacyTags": null,
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:08:01.273Z",
+  "peakFavorites": 2,
   "createdAt": "2026-05-02T12:07:59.593Z",
   "updatedAt": "2026-05-02T15:26:07.962Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Prasanthkumarbongu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJWCvmUl53h6yybLzSnXj3hP3nSO1UlT8moQpmvVTPUq0MOrgcbPw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:08:01.273Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

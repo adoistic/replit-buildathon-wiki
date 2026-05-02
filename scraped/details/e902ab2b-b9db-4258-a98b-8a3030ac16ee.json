@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e902ab2b-b9db-4258-a98b-8a3030ac16ee",
   "name": "Delphi - Intelligent Decision Platform",
   "description": "A intelligent decision platform + OS + agentic native workspace where teams compose problems, simulate futures, stress-test with inversion, run counterfactuals, adjudicate with a multi-criteria judge, and more. With a modular and composable architecture which allows for swapable reasoning engines, data adapters, and governance policies.\nThink Palantir + Bloomberg + AlphaZero + OSINT War Room",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T19:19:21.084Z",
   "updatedAt": "2026-04-09T17:51:11.225Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "LaSalle Browne",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ebc9f0d3-9da0-4617-80d3-b8b6dfbef9f3",
   "name": "Seraph",
   "description": "The Clinical Documentation Crisis\nPsychologists, therapists, and executive coaches lose up to 10 hours a week to clinical documentation. However, utilizing standard AI notetakers introduces a massive legal and ethical liability. Uploading sensitive, biometric patient audio to third-party cloud APIs (like OpenAI or Google) violates HIPAA/GDPR compliance and breaches client trust. Furthermore, relying on LLMs to \"summarize\" complex psychological sessions often leads to dangerous clinical hallucinations.\n\nEnter Seraph: A Trust Engine Disguised as a Notetaker.\nSeraph solves the clinical documentation crisis by moving the entire AI pipeline to the edge. It is a premium, privacy-first iOS/Android application that transcribes, vectorizes, and secures clinical sessions entirely on the local device. No cloud servers. No API keys. Zero data extraction.\n\nCore Features:\n\nZero-Cloud Edge AI: Seraph utilizes local quantized models (whisper.rn) to transcribe 60-minute sessions directly on the device's neural engine. Your client's voice never leaves the room.\n\nThe Anti-Hallucination Engine: Instead of relying on error-prone AI summaries, professionals manually select \"Context-Linked Highlights.\" Tapping a highlight instantly scrolls the user back to the exact timestamp in the raw transcript, guaranteeing perfect, hallucination-free recall before the next session.\n\nLocal Semantic Search (RAG): Using on-device vector embeddings and local SQLite cosine similarity, professionals can search across a client's entire history using natural language (e.g., \"When did we discuss his mother's boundary issues?\") instantly surfacing exact moments.\n\nZero-Knowledge Vault PIN: Built with a strict, app-specific Master PIN. Even if a professional\u2019s unlocked phone is handed to a family member, the encrypted clinical database remains completely impenetrable.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T22:37:55.949Z",
   "updatedAt": "2026-03-28T00:05:51.767Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gilberto Nery",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "923e9bd9-7c21-42da-ba06-201b38907653",
   "name": "TotalAssist",
   "description": "AI-powered home tech support app that helps homeowners diagnose and fix issues with Wi-Fi, smart devices, appliances, and HVAC through text chat, photo analysis, and live video \u2014 powered by Google Gemini 2.0 Flash.\n\nWhat Makes This Unique\n                        \n  1. Guided Fix Engine \u2014 Not just a chatbot. The AI presents\n  interactive choice pills, numbered step cards with tips,   \n  and confirm/deny buttons that branch the conversation. It\n  feels like a real technician walking you through a fix.    \n                  \n  2. Device Qualification \u2014 AI asks about device type, brand,\n   and model before troubleshooting, enabling brand-specific\n  instructions (e.g., Netgear router menu paths vs. TP-Link).\n                  \n  3. Four Support Modes \u2014 Text chat, photo analysis (send a  \n  pic of the blinking lights), live voice, and live video\n  with screen annotation \u2014 all in one app.                   \n                  \n  4. Smart Escalation \u2014 After 3 failed troubleshooting steps,\n   the AI offers live video with a human pro instead of just\n  saying \"call the manufacturer.\"                            \n                  \n  5. Personalized AI \u2014 Onboarding captures tech comfort      \n  level, home type, and primary issues. A beginner gets\n  \"unplug the black cable\" while an advanced user gets \"flush\n   the ARP cache.\"\n\n  6. Full Agent CRM \u2014 ServiceNow-style case queue with inline\n   editing, internal notes, activity audit trail, bulk\n  operations, and role-based access (agent/admin).           \n                  \n  7. Safety-First \u2014 Mandatory checks for gas leaks,          \n  electrical hazards, and structural issues redirect to\n  licensed professionals immediately.                        \n                  \n  ---\n  Tech Stack\n            \n  - Frontend: React 19 + Vite + Tailwind v3 (compiled, not\n  CDN)                                                       \n  - Backend: Express 5 + TypeScript\n  - AI: Google Gemini 2.0 Flash (text, vision, real-time     \n  voice/video)                                               \n  - Database: PostgreSQL + Drizzle ORM (9 tables + audit     \n  logging)                                                   \n  - Payments: Stripe subscriptions + one-time video credits\n  - Auth: OpenID Connect with PostgreSQL session store       \n  - PWA: Service Worker v2 + install prompt                  \n   \n  Scale                                                      \n                  \n  - 71 React components, 26 server files, 13 custom hooks    \n  - 3-tier subscription model (Free / Home $9.99 / Pro\n  $19.99) + video credit packs                               \n  - Guest mode (3 free messages/day, no signup)\n  - Built with a 3-agent governance workflow (Backend_Dev,   \n  Frontend_Dev, The_Skeptic review)                          \n                                                             \n  ---                                                        \n  User Journey    \n              \n  1. Guest lands on homepage \u2192 tries 3 free chat messages \u2192\n  signup wall                                                \n  2. Free user gets 5 chats/month + 1 photo analysis \u2192 guided\n   fix flow \u2192 upgrade prompt                                 \n  3. Subscriber gets unlimited chat/photo + video credits \u2192\n  full case history + PDF reports                            \n  4. Agent manages cases in CRM portal \u2192 inline edits, notes,\n   escalation tracking                                       \n  5. Specialist receives anonymous escalation link \u2192 reviews\n  case + recommends next steps  ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:26:25.425Z",
   "updatedAt": "2026-04-14T04:04:04.963Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Neal Borowiak",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK-xoXYwHnGAuEvvogWpr5sQ36V4qm-3W7M-M01KgjZRyji=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 825,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

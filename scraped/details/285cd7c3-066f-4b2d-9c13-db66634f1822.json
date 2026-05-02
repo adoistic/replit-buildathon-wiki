@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "285cd7c3-066f-4b2d-9c13-db66634f1822",
   "name": "GeoPanic - Threat Analysis & Reality Verifier.",
   "description": "I was stuck in Egypt\u2026\n& couldn\u2019t get back into Dubai\u2026 because of the war.\n\nFlights cancelled.\nAirspace closed.\nConflicting stories everywhere.\n\nI kept asking one question\u2026\n\nWhat is actually happening?\n\nNot the narrative.\nNot the propaganda.\nNot the fear.\nNot the AI-generated noise.\n\nThe truth.\n\nAN IDEA WAS BORN\n\n\ud83d\udc49 GeoPanic.com\n\nI\u2019m building GeoPanic to bring Reality, Verified to the world.\n\nA real-time global threat map & AI command center that helps people understand what\u2019s happening around them and across the planet.\n\nWHAT IT DOES \ud83d\udc47\n\nTracks conflicts, missile strikes, cyber attacks, protests, blackouts, disinformation, and major world events.\n\nShows your real-time GPS location and threats near you.\n\nScans media signals across multiple sources.\n\nHelps verify links, stories, and claims for truth.\n\nWHY I\u2019M BUILDING IT\n\nBecause most people find out too late.\n\nAfter the airport closes.\nAfter the roads are blocked.\nAfter the market reacts.\nAfter the fake story spreads.\nAfter panic takes over.\n\nIn a world filled with AI deepfakes, propaganda, manipulated media, and deception\u2026\n\nVisibility is power.\nTruth is protection.\nAwareness is leverage.\n\nTHE MISSION\n\nGeoPanic is not just another news app.\n\nIt\u2019s a live intelligence layer for the world.\n\nFor travelers.\nFor investors.\nFor journalists.\nFor researchers.\nFor everyday people trying to understand reality before it affects them.\n\nHOW I BUILT IT\n\nI used GPT-5.4 for strategy, structure, product thinking, and ideation.\n\nThen Replit with Agent 4 to build, test, fix, and launch.\n\nThe first version came together fast.\n\nThen things got wild\u2026\n\nTraffic started hitting.\nAI usage spiked.\nAnd I woke up to $200 charge after $200 charge.\n\nSo I shut it down, rebuilt the backend, optimized the AI calls, added guardrails, and brought it back stronger.\n\nNow I\u2019m building GeoPanic for one reason:\n\nTo help the world know what\u2019s real.\n\nGeoPanic.com\nReality, Verified.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:15:16.515Z",
   "createdAt": "2026-05-02T12:15:15.852Z",
   "updatedAt": "2026-05-02T13:24:51.214Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "The Digital Frontiersman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJBsBg31qjzEKbMcYvXuMZnps7wMlrfXvzKXycefd-FFYRHBnBE=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:16.515Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

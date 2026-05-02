@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2be7583a-9454-4851-9f94-7882196d0ef8",
   "name": "Mom Relaunch - Built by Moms for Moms",
   "description": "From the moment a visitor lands on momrelaunch.org, they are greeted by Reena Gupta - our founder, brought to life as an AI-powered digital avatar. Reena asks who you are, listens, and then personalizes the entire experience around your answer. Whether you are a mom returning to work, an employer looking to hire returners, or an ally who believes in the cause, the website adapts in real time - tailored navigation, content, and pathways that speak directly to you. The digital avatar is not a chatbot. It is a direct conversation with Reena herself - her digital version, trained on her decades of expertise and wisdom, available to every visitor at any time.\n\nThat website is built entirely on Replit - and so is everything behind it. The same platform that powers the personalized visitor experience also runs the complete operations of Mom Relaunch: member management, program delivery, event coordination, lead tracking, admin tools, and AI-powered coaching. Everything lives in one system, end to end, with no handoffs, no data silos, and no duct tape holding it together.\n\nAt the center of it all is our AI Readiness program, designed to take returning moms from AI-ready to AI-amplified. Not just learning what AI is, but using it as a career accelerator - tools, automation, real projects, and the confidence to walk back into any room and own it.\n\nThis is a state-of-the-art platform built by a team that understands the mission from the inside. Because when you build for moms, you build differently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T05:10:47.757Z",
   "updatedAt": "2026-04-04T00:06:49.361Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "MomRelaunch",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

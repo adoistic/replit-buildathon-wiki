@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b460d508-bc8a-498e-9eeb-6f5dedb97cd4",
   "name": "Drift",
   "description": "Most people don't lose their friendships, habits, or goals all at once. They drift from them \u2014 slowly, quietly, until the gap is too wide to ignore.\nDrift is a lightweight check-in app that catches the slip before it becomes a gap. Behavioral nudges that meet you where you are. No complexity, no friction \u2014 just a gentle, science-backed signal that something you care about needs attention. See your patterns clearly, catch the drift early, and get back to the life you actually want to be living.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 58,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T04:22:48.166Z",
   "updatedAt": "2026-04-09T23:22:54.314Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jessica L",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJrWgsJJ-nIzMQ_i2ehFOaILsL_3QpNbL9LqiSq5F_wQIz2LT0=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 58,
+  "bucksTotal": 40010,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

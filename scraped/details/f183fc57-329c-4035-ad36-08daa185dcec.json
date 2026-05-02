@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f183fc57-329c-4035-ad36-08daa185dcec",
   "name": "Meky Flow AI",
   "description": "Meky Flow AI is a unified, intelligent ERP ecosystem designed for high-performance management. It features specialized modules for Hospitals, Pharmacies, and Retail stores, all integrated with a powerful accounting engine. Powered by Agent 4, the system ensures a seamless flow of data, financial analytics, and predictive inventory management for any enterprise.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:03:50.760Z",
   "updatedAt": "2026-03-27T05:27:36.373Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hamza  Al_amery ",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 2200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

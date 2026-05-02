@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "777ff681-d3ef-4831-a2ac-a4650436a864",
   "name": "MedSynex",
   "description": "My idea is MedSynex. It comes from my time in emergency care, where I saw how dangerous it is when a patient\u2019s history is missing.\nInstead of trying to force hospitals to share data with each other, we decided to give the power directly to the patient. We are building a secure, decentralized app where you own your medical records. You carry your history with you, so no matter what hospital or country you are in, you are safe and prepared.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T06:55:43.209Z",
   "updatedAt": "2026-03-27T05:40:43.495Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Muayad",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 4500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

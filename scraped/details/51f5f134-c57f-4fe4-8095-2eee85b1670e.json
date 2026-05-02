@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "51f5f134-c57f-4fe4-8095-2eee85b1670e",
   "name": "sbirtayih",
   "description": "An interactive Egyptian platform for coffee lovers. It allows for the exchange of reviews and experiences\nabout coffee beans and their derivatives, with the possibility of marketing products from companies and shops\ndirectly to consumers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:27:32.582Z",
   "createdAt": "2026-05-02T13:27:31.714Z",
   "updatedAt": "2026-05-02T13:42:25.199Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Wes Wes4",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIvZNUdL4CJg9FEpq4Kso0zKK6Q624sBZugAqa2t8cWG55C8lgX=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:27:32.582Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b55129a4-9c63-4b41-8f41-ec99f10ea1ca",
   "name": "ScoutIQ",
   "description": "ScoutIQ is an AI-powered market intelligence platform that scans publicly available sources across the internet to help founders validate startup ideas faster.\n\nUsers enter an app idea, startup concept, industry, or keyword, and ScoutIQ searches across public platforms such as Google search results, Product Hunt, Reddit discussions, app marketplaces, startup directories, and open product ecosystems to identify existing competitors, trends, and unmet market needs.\n\nScoutIQ aggregates and analyzes this data to generate:\n\u2022 competitor analysis\n\u2022 automatic industry categorization\n\u2022 SWOT analysis\n\u2022 PESTEL analysis\n\u2022 market saturation scoring\n\u2022 whitespace opportunity discovery\n\u2022 AI-generated recommendations on whether a market is crowded, emerging, or underserved\n\nInstead of spending weeks manually researching startups, products, forums, and competitors, users can validate ideas in minutes through AI-powered research automation.\n\nThink of ScoutIQ as a blend of Crunchbase, Product Hunt, and a strategy consultant\u2014built for entrepreneurs, investors, operators, and curious builders looking to identify high-potential opportunities before everyone else.\n\nThe long-term vision is to help people stop chasing crowded trends and uncover overlooked problems worth solving.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:00:34.764Z",
   "createdAt": "2026-05-02T16:00:33.953Z",
   "updatedAt": "2026-05-02T16:22:14.052Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Felixnotphelix",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:00:34.764Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

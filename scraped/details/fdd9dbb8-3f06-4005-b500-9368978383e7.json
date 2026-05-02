@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fdd9dbb8-3f06-4005-b500-9368978383e7",
   "name": "COGNIPRONT",
   "description": "Unlike traditional AI agents that predict your next action and risk hallucinating, CogniPrompt decodes your core intent to provide deep, non-predictive analysis and precision debugging.\n\nUncover hidden bugs and architectural needs across your files using advanced, precision-driven evaluation tools.\n\nIt acts as a subconscious assistant that analyzes your needs and generates accurate, runnable code right within the sandbox.\n\nSeamlessly switch between personalized user profiles and a quick-start guest mode without losing your workflow history.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:16:16.229Z",
   "createdAt": "2026-05-02T12:16:15.541Z",
   "updatedAt": "2026-05-02T18:18:42.946Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Rithikraja",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNBLlQcRcTngHgqhvKWy7To9BMl-kzTrmdvXyzp5t0JJSYUM4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:16.229Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

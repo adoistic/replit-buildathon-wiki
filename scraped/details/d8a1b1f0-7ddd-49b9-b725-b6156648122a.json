@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d8a1b1f0-7ddd-49b9-b725-b6156648122a",
   "name": "Nobilivo",
   "description": "Nobilivo is a modern recruitment and selection platform designed to automate candidate screening and interviews through WhatsApp, helping companies hire faster while reducing operational costs. Built from over a decade of experience by Grupo Maximuns, Nobilivo combines practical HR expertise with advanced technology to simplify and scale hiring processes.\n\nThe platform enables companies to create job openings, send interviews in bulk, and manage candidates in a centralized environment. Through WhatsApp-based interactions, candidates can answer voice or structured questions, while the system automatically analyzes responses, generates scores, and ranks the best profiles. This approach significantly reduces manual work and accelerates decision-making.\n\nNobilivo offers a complete hiring workflow, from candidate acquisition to final selection. Recruiters can organize candidates using a Kanban pipeline, apply filters, track progress in real time, and access detailed reports with audio responses, transcriptions, and performance metrics. The system also includes behavioral assessments such as DISC, advanced analytics, and exportable reports for deeper evaluation.\n\nIn addition, Nobilivo centralizes communication with candidates, allowing real-time conversations via WhatsApp, ensuring a smooth and professional experience throughout the hiring journey. Its scalable infrastructure supports high-volume recruitment, making it ideal for companies that hire frequently or manage large candidate pools.\n\nWith features like batch interview sending, intelligent ranking, candidate database management, and API integrations, Nobilivo provides speed, organization, and control to HR teams. Companies can reduce time-to-hire, improve selection quality, and make more data-driven decisions.\n\nBy combining automation, artificial intelligence, and real-world HR practices, Nobilivo transforms traditional recruitment into a faster, more efficient, and more reliable process.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:04:46.586Z",
   "createdAt": "2026-05-02T13:04:45.825Z",
   "updatedAt": "2026-05-02T13:14:50.888Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Daniel Moreira",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1751148510863_728bc1cd9c33a539fdb7008b231c1b64.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:04:46.586Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

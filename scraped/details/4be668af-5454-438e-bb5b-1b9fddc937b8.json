@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4be668af-5454-438e-bb5b-1b9fddc937b8",
   "name": "BEST EATS",
   "description": "BEST EATS : Know the Best Dish Before You Order\n\nThe Problem\nEvery time you walk into a new restaurant/Cafe, you face the same frustrating ritual: stare at an overwhelming menu, scroll through dozens of reviews hoping someone mentions what's actually good, ask the waiter \"what do you recommend?\" and get a generic answer, then gamble your money on a dish you're not sure about \u2014 and sometimes walk out disappointed.\n\nAmericans eat out 5\u20136 times per week on average, spending over 4,000 USD/year on dining. Yet there's no quick way to know what a restaurant is actually famous for. Review apps show you star ratings. Menu apps show you prices. Nothing tells you the one dish you'd regret not ordering.\n\nThe Solution\nBest Eats is a smart web app that reveals what a restaurant is truly known for. Just search by restaurant name, and Best Eats does the rest.\nNo guessing. No scrolling through menu cards. No wading through 200 reviews hoping for a clue.\n\nWhy Best Eats stands out:\n\u2022\tIdentifies the most talked-about dishes across real reviews\n\u2022\tSaves time by skipping long menus and endless scrolling\n\u2022\tRanks dishes by real excitement and praise \u2014 not marketing hype\n\u2022\tHelps you order with confidence, every single time\n\nChoosing the right dish shouldn't be hard. Best Eats makes it instant.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-04T05:46:53.505Z",
   "updatedAt": "2026-04-16T19:27:14.614Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "ALEXANDER",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

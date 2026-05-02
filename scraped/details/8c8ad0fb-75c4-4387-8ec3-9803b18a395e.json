@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8c8ad0fb-75c4-4387-8ec3-9803b18a395e",
   "name": "A1.ai",
   "description": "Mental health and knowing who you are with revolutionary methods to bring in the new generation right.  Know who your and don\u2019t forget the thought u forgot ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:36:09.005Z",
   "updatedAt": "2026-04-02T23:18:22.040Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Erick Lopez",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

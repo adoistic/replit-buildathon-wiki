@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ca4510a1-06d2-4301-961e-b1ab0b3a6fb9",
   "name": "Limen - A proactive voice mentor and accountability partner that helps you build lasting behavior change",
   "description": "Limen is a proactive AI companion that helps people reconnect with what matters, take the next small step, and build lasting change over time.\n\nIt solves a common but deeply frustrating problem: people often know what they want to do, but lose awareness, momentum, and follow-through in the moments that matter most. Overthinking, distraction, and inconsistency make it hard to begin, stay on track, and turn goals into action.\n\nThrough small, timely interventions throughout the day, Limen helps users regain awareness, overcome drift in the moment, and follow through with less overwhelm. Over time, it also helps users build micro-habits, stay accountable to their goals, and make meaningful progress in a way that feels realistic and sustainable.\n\nMore than just a reminder app or productivity tool, Limen acts like an accountability mentor \u2014 guiding, nudging, and helping users stay connected to the path they want to walk.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:09:27.354Z",
   "updatedAt": "2026-04-10T16:42:38.394Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Tushar Sharma",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "af3a1316-06f2-4568-80d4-5304c37baf08",
   "name": "ProductDesk \u2013 AI-Powered Product Development Operating System",
   "description": "ProductDesk is an AI-powered product development operating system designed to manage the full lifecycle of building software\u2014from idea to deployment.\n\nAs we built multiple internal tools at 1TechSupport using Replit, we ran into a common problem: product requirements, feature tracking, sprint planning, and execution were scattered across documents, chats, and tools like Jira.\n\nProductDesk solves this by centralizing everything into a single workflow-driven platform:\n\u2022 Product requirements (PRDs) and structured feature definitions\n\u2022 Task and sprint management\n\u2022 API and database schema planning\n\u2022 Execution tracking across development cycles\n\u2022 Integration with AI tools like Replit Agent 4 for rapid build and iteration\n\nInstead of managing product development across disconnected tools, ProductDesk creates a system where ideas can be structured, executed, and shipped efficiently.\n\nWe actively use ProductDesk to build and manage real applications like InstallTrak and other internal tools powering our operations.\n\nThis project demonstrates how Agent 4 can be used not just to write code\u2014but to power an end-to-end product development system.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T23:59:29.848Z",
   "updatedAt": "2026-04-09T17:35:54.653Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mo Hussein",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLvduhQFm7MlXYTzWvOjoyjscxatHfbVOQsIOl6ME_Q9uXftYY=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 3000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

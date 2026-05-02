@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2f47572f-4736-415c-8ae2-83ddd80a10db",
   "name": "Website Homepage Visitor Monetizer > transforms visitors into employees and satisfied customers.",
   "description": "Widget Monetizer\nYou have visitors.\nBut are you making money from them?\n\nWidget Monetizer turns your website from a static page into an active revenue system. Every visitor is identified, analyzed, and guided in real time toward a clear action: apply, buy, request, or connect.\n\nNo forms.\nNo lost leads.\nNo passive pages.\n\nAn intelligent, embeddable AI widget works for you:\n\nAutomatically understands your website (jobs, products, services)\nEngages visitors proactively with personalized messaging\nQualifies users within seconds\nGuides them through a conversion-focused journey\nTransforms traffic into measurable revenue\n\nWhether recruiting, sales, or support:\nYour website becomes a digital employee working 24/7.\n\nNo manual setup.\nNo constant updates.\nThe AI learns, adapts, and optimizes continuously.\n\nOne script.\nOne integration.\nOne system that converts.\n\nThe reality:\nMost websites lose money every day because they are passive.\n\nWidget Monetizer changes that.\n\nTurn visitors into customers.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T09:45:46.713Z",
   "updatedAt": "2026-04-02T19:48:14.506Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Orhan Ayhan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIoB6o-rGMHVXClvLGee3myOX-F8J-tmqKLlfRKdO9KsTQjJUovtA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "25145b46-60a5-4ce9-862e-ebc54e7d7548",
   "name": "Tbilio",
   "description": "Tbilio is an all-in-one tourism booking platform focused on Georgia that allows travelers to discover and book multiple services in one place.\n\nUsers can find and book car rentals, guided tours, hotels, and local food experiences through a simple search system designed to make travel planning easier.\n\nThe platform already includes several working features such as secure digital tickets generated with magic links, automatic booking confirmations sent via Telegram and email, and a full admin panel that allows services and bookings to be managed in real time.\n\nTbilio also includes booking logs, IP-based protection for booking security, and supports multiple languages including Georgian, English, Russian, Chinese, and Arabic.\n\nThe goal of Tbilio is to simplify travel planning in Georgia while helping local businesses connect with international travelers through one unified platform.\nThe platform is already live and available at www.tbilio.com\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:46:52.559Z",
   "updatedAt": "2026-04-17T21:57:14.188Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Anri",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

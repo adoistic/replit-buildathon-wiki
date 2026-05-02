@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "353cfa6d-9348-4b2e-ad8a-f8f8c7523ba0",
   "name": "Content Strategist",
   "description": "LAVA Content Strategist is an AI-powered Instagram strategy engine built for agencies, strategists, and content teams.\n\nIt transforms a simple brief, a public Instagram account, and competitor inputs into a full strategic workflow: audit, audience analysis, competitor analysis, strategic direction, content pillars, a 14-day plan, and per-post scoring.\n\nInstead of relying on scattered docs, spreadsheets, and generic prompting, teams use LAVA to get one connected strategy output that shows what is broken, where growth opportunities are, what to publish, and why each post matters.\n\nBuilt on real agency logic, LAVA helps teams create faster, sharper, and more commercially useful Instagram strategy.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 31,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:02:46.379Z",
   "updatedAt": "2026-04-15T21:28:40.112Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ivan Revkov",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIQRkAhXTr1jMfYv02nlF2vanu4BSnmeK3tnqstEqBlJhcqH6Wk=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 31,
+  "bucksTotal": 3800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

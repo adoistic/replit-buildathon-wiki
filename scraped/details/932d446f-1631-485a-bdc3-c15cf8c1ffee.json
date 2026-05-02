@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "932d446f-1631-485a-bdc3-c15cf8c1ffee",
   "name": "VibeKeys",
   "description": "VibeKeys is an AI-powered setup wizard for non-technical builders. Paste the code from your vibe-coded app and Claude detects which services you're using \u2014 Supabase, Stripe, OpenAI, and more. Each one gets a step-by-step walkthrough in plain English, with real-time key validation. Output: a ready-to-paste .env file.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:59:46.697Z",
   "createdAt": "2026-05-02T12:59:45.832Z",
   "updatedAt": "2026-05-02T13:08:35.852Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Serge van der Pluijm",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:59:46.697Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

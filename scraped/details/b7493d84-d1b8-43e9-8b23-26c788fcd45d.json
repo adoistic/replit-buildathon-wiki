@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b7493d84-d1b8-43e9-8b23-26c788fcd45d",
   "name": "Finaltech Erp",
   "description": "This is a full Enterprise resource planner application that covers point of sale,inventory management, expenses management, suppliers and customer accounts management, Banking management, Human resources management, Assets management, fleet management, accounting and finance and more",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T19:32:18.312Z",
   "updatedAt": "2026-04-02T14:18:45.910Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "George Lewis",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKvAdtUh6fXDniI-ON4ZsxBtKCbbXlCa2O2lIFaEcV3rhntXWhE=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

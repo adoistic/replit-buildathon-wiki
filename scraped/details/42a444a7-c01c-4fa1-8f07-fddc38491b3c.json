@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "42a444a7-c01c-4fa1-8f07-fddc38491b3c",
   "name": "safwa dehimat",
   "description": "This project is an interactive educational platform designed to help users learn programming in a simple, modern, and engaging way \ud83c\udf38\u2728\n\nThe platform provides comprehensive lessons in programming languages such as C and Python in both Arabic and English, with exercises organized by levels: beginner, advanced, and specialized.\nIt features a cute and modern user interface with soft colors and interactive visual effects that make learning more enjoyable and motivating.\n\nProject Features:\n\n* Arabic and English language support.\n* Organized learning paths based on skill levels.\n* Modern and interactive UI design.\n* Motivational messages for learners.\n* Easy-to-follow lessons and exercises.\n* Beginner-friendly learning experience.\n\nThis project can be used as a self-learning platform, a Front-End development project, or later expanded into a complete educational system with user accounts, quizzes, progress tracking, and certificates.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:33:40.705Z",
   "createdAt": "2026-05-02T15:33:39.865Z",
   "updatedAt": "2026-05-02T15:41:04.961Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Fffsafwa",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocINSYsknbIdeZdP3XwD_ek9_zWawrEpcXbl--DUBKS8RvfmJg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:33:40.705Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

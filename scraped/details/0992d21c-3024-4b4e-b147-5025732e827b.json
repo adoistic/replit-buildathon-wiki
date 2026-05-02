@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0992d21c-3024-4b4e-b147-5025732e827b",
   "name": "Decy \u2014 Structured Decision Making",
   "description": "Make better decisions with structured analysis, premortems, and AI-powered insights.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:26:54.115Z",
   "createdAt": "2026-05-02T12:26:53.275Z",
   "updatedAt": "2026-05-02T12:40:57.180Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "L",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocInJNsfiNPYnxKdC6zkvN1l2nV-vqF7bf6DYaaG69bY5xy2vI8l=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:26:54.115Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

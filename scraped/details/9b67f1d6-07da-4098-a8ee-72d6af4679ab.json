@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9b67f1d6-07da-4098-a8ee-72d6af4679ab",
   "name": "AI Client Hunter",
   "description": "Project Name: AI Client Hunter\n\nTagline:\nTurn cold leads into paying clients using AI-powered sales intelligence.\n\nDescription:\nAI Client Hunter is an intelligent sales automation system designed for freelancers, agencies, and marketers. It analyzes potential clients, predicts their buying intent, and generates high-converting outreach messages \u2014 all in seconds.\n\nThe tool eliminates guesswork in client communication by providing:\n- Lead Qualification Score\n- Buying Intent Analysis\n- Pain Point Breakdown\n- High-Converting Outreach Messages\n- Follow-up Strategies\n- AI Tool Recommendations (with monetization potential)\n\nUnlike traditional tools, this is not just a generator \u2014 it is a complete AI Sales System that helps users close more deals with less effort.\n\nProblem:\nFreelancers struggle to convert leads into paying clients due to lack of strategy, unclear messaging, and time-consuming analysis.\n\nSolution:\nAI Client Hunter automates the entire client acquisition and conversion process using advanced AI prompts and structured analysis.\n\nTarget Users:\n- Freelancers (Fiverr, Upwork)\n- Agencies\n- Affiliate Marketers\n- Startup Founders\n\nKey Features:\n- Smart Client Analysis Engine\n- Personalized Outreach Generator\n- Conversion Strategy System\n- Affiliate Monetization Integration\n\nTech Stack:\n- Python (Flask)\n- OpenAI API\n- HTML/CSS Frontend\n\nFuture Scope:\n- Auto Lead Scraping\n- CRM Integration\n- SaaS Subscription Model\n\nImpact:\nThis tool can significantly increase client conversion rates, save time, and create new income opportunities through affiliate marketing and service automation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T03:15:06.096Z",
   "updatedAt": "2026-04-02T19:58:14.515Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mujahid Ali",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

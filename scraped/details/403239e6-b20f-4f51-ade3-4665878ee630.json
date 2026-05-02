@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "403239e6-b20f-4f51-ade3-4665878ee630",
   "name": "MyComfortManager",
   "description": "MyComfortManager is a free HVAC management platform for homeowners that lets them track their heating and cooling equipment, scan nameplates to automatically capture system details, get maintenance reminders, order filters, and find local contractors. Homeowners can also chat with \"Comfort Bear,\" an AI assistant for troubleshooting and energy tips, and receive and pay invoices online from their service providers. When selling a home, they can generate a professional report documenting their HVAC maintenance history. For contractors, the platform offers a $65/month subscription that includes a full business management suite \u2014 dispatch scheduling, customer CRM, employee management, and field technician portals where techs can update jobs, create signed invoices, and clock in/out from their phones. Contractors also get advanced accounting tools, commission tracking, branded invoicing with Stripe-powered online payments, and QuickBooks Online integration for syncing invoices. They can invite their existing customers to the platform, automatically linking them as their preferred contractor. In short, homeowners get a free hub to manage their home comfort and find help, while contractors get the tools to run their entire HVAC business from one place.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:06:16.714Z",
   "updatedAt": "2026-03-27T07:44:32.482Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "tyler fedorka",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774323027281_48e13f638ec7cc2a2cd17c65a5faa730.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1953,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

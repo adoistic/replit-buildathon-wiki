@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d7e04458-861f-4c30-82e5-768fb0eced98",
   "name": "Fate3000",
   "description": "Evaluate educational performance, traits and learning behaviors of your kids and get personalized reports and tips.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T23:47:22.238Z",
   "updatedAt": "2026-04-10T15:51:30.103Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Anna Ogiienko",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 7040,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56503181",
@@ -240,6 +246,5 @@
       "profileImageUrl": null,
       "inviteId": "e467413d-60c8-47cc-b13b-33182e423a51"
     }
-  ],
-  "awards": []
+  ]
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d679e459-78b2-48f3-9787-5a905acb35d6",
   "name": "Tokn",
   "description": "Every vibe coding project starts the same way: inconsistent colors, random spacing, no typography rules. The result looks AI-generated, because it is. Tokn fixes that.\n\nTokn is a design system generator built for the vibe coding era. Describe your brand in plain language, and Tokn generates a complete design system \u2014 color palette, typography, spacing, and component tokens \u2014 exported as CSS Custom Properties, W3C Design Tokens, or Tailwind config. It also generates a design.md file that any AI agent can read as context before building.\n\nDeploy your design system once on Replit. Reference it from any project using Agent 4's plan mode. Every new app you build starts with your brand already in place.\n\nWhat makes it interesting: it's the missing layer between AI-generated apps and professional-grade products. Not a UI kit, not a component library \u2014 a living source of truth that speaks the language of both designers and AI agents.\n\nHere the Design Lean Canvas https://www.fernandocomet.com/lab/tokn-lean-canvas.html",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:23:46.930Z",
   "updatedAt": "2026-04-10T17:01:40.573Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Fernando Comet",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 2360,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

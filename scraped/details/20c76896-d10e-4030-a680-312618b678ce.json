@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "20c76896-d10e-4030-a680-312618b678ce",
   "name": "BugBlind - AI",
   "description": "**BugBlind \u2014 AI that makes you find your own bugs**\n\nEvery AI tool today fixes your code instantly. But that creates a bigger problem: developers stop thinking.\n\nBugBlind takes the opposite approach.\n\nInstead of giving you the answer, BugBlind acts like a Socratic mentor. It understands your bug \u2014 but refuses to reveal it. Instead, it guides you step-by-step with targeted questions, helping you discover the mistake yourself.\n\nBecause the moment you find the bug on your own\u2026 is the moment you actually learn.\n\n---\n\n### \ud83d\udca1 What it does\n\n* Analyze buggy code in real time\n* Guide users using structured, step-by-step hints\n* Gradually narrow focus without revealing the solution\n* Provide stronger hints only when the user is stuck\n* Reveal the answer only when requested\n* Explain the concept behind the bug after discovery\n\n---\n\n### \ud83e\udde0 Why it matters\n\nMost AI coding tools optimize for speed. BugBlind optimizes for learning.\n\nIt transforms debugging from a passive experience into an active one \u2014 helping beginners build real problem-solving skills instead of dependency on AI.\n\n---\n\n### \u26a1 Key features\n\n* Socratic debugging (question-based guidance)\n* \u201cI\u2019m stuck\u201d progressive hint system\n* Controlled answer reveal\n* Bug classification (e.g., logic, syntax, common pitfalls)\n* Real-time chat-style interaction\n* Clean, modern UI with immersive experience\n\n---\n\n### \ud83c\udfaf Vision\n\nBugBlind rethinks how developers interact with AI.\n\nNot as a shortcut.\nBut as a thinking partner.\n\nBecause the best developers aren\u2019t the ones who get answers fast \u2014\nthey\u2019re the ones who understand *why*.\n",
@@ -14,8 +15,7 @@
   "legacyTags": null,
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T14:05:26.892Z",
+  "peakFavorites": 2,
   "createdAt": "2026-05-02T14:05:26.197Z",
   "updatedAt": "2026-05-02T17:51:12.986Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kanha",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:05:26.892Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

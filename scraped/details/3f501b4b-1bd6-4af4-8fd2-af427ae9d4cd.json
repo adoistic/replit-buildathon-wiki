@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3f501b4b-1bd6-4af4-8fd2-af427ae9d4cd",
   "name": "SOPwise",
   "description": "Most companies call their SOPs \"training materials.\" They are not. They are 40-page compliance documents that sit on shared drives while experienced staff spend days walking new hires through procedures in person. SOPwise takes a standard operating procedure and redesigns it into a genuine training package \u2014 task-centred modules, scenario-based questions, critical-mistake checklists, and supervisor sign-off checks. Not a summary. Not a reformatted PDF. A learning experience built around how frontline workers actually retain safe behaviour on the job.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:54:00.103Z",
   "updatedAt": "2026-04-15T21:31:10.874Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Vince Hruby",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 8300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "33943907",
@@ -278,6 +284,5 @@
       "profileImageUrl": null,
       "inviteId": "3be06754-835f-4296-86ac-5d21cef3a588"
     }
-  ],
-  "awards": []
+  ]
 }

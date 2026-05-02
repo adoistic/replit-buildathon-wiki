@@ -1,9 +1,10 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2b1595e2-12da-4712-8079-c1b2f339844f",
   "name": "Money Tracker",
   "description": "The idea is simple : to track all your :\nIncome ( from different sources)\nInvestments (from all demat accounts + bank accounts) \nExpenses (monthly / yearly, compared alongside budgeted vs actual figures) + credit card intelligence layer\nPlans (sees all your subscripts from netflix to your health / term plans)\nGoals ( towards buying a house / vehicle / planning a baby / travel) ",
   "thumbnailUrl": "/objects/uploads/611d389d-fc37-4280-aae7-a34e6b9774ce",
-  "demoUrl": "https://replit.com/@simranganeriwal/Finance-Hub",
+  "demoUrl": "https://finance-hub--simranganeriwal.replit.app",
   "replitProjectUrl": null,
   "videoUrl": null,
   "websiteUrl": null,
@@ -15,9 +16,8 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:08.955Z",
   "createdAt": "2026-05-02T12:13:08.039Z",
-  "updatedAt": "2026-05-02T19:10:52.329Z",
+  "updatedAt": "2026-05-02T19:59:15.628Z",
   "tags": [
     {
       "id": "57eacd05-d92c-4e12-bc7a-4b4b01ba9ae4",
@@ -31,6 +31,13 @@
     "displayName": "Simran Ganeriwal3",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIK2joR4_uMfZHV5Xi5Gbev5HhefFoNmoteQLzFCVxEKZblBwcU=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:08.955Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -71,7 +78,26 @@
     "createdBy": "49930869",
     "createdAt": "2026-04-28T20:46:54.980Z"
   },
-  "submissions": [],
+  "submissions": [
+    {
+      "id": "8189001e-0b76-4d42-a25b-80277bb3b40f",
+      "title": "Simran",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "userId": "58477633",
+      "projectId": "2b1595e2-12da-4712-8079-c1b2f339844f",
+      "formId": "3d1c68f8-0438-478e-b687-eaaaad5a903d",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-05-02T19:58:50.944Z",
+      "updatedAt": "2026-05-02T19:58:54.229Z"
+    }
+  ],
   "criteria": [
     {
       "id": "b7ffadbe-f8d0-408e-9607-be1466e676b5",
@@ -150,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b7f7a599-baf6-4072-8be6-6b31fb1427e9",
   "name": "KitReady",
   "description": "KitReady \u2014 Your family's emergency plan, in 90 seconds. Free.\n\n80% of families have no emergency kit. Not because they don't care \u2014 because making one is overwhelming. KitReady removes every excuse.\n\nEnter your family's details and five Claude agents run in parallel to produce a complete, print-ready emergency plan: real local emergency numbers for your city, a 72-hour go-bag and 7-day home stock list sized for your exact family (halal, vegan, gluten-free, diabetic, kosher, dairy-free \u2014 all handled), a medical section that names your conditions and medications, the official government guidelines for your country, and a personalised product recommendations booklet with 3 options per kit item, location-aware. Five PDFs. 90 seconds. Free, always, no account needed.\n\nBased on international emergency preparedness standards \u2014 adapted for every country.\n\nFamily Plan \u2014 \u20ac4.99/month: digital dashboard, expiry tracking, medicine tracker, family health profiles (blood group, GP, conditions, allergies), and location-aware product recommendations \u2014 powered by a fifth agent that runs once and caches to the database, so zero repeat API calls.\n\nGDPR Article 9 compliant from day one. AES-256 health data encryption. EHDS-ready (EU Regulation 2025/327). No cookies, no banner needed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 45,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T22:21:55.021Z",
   "updatedAt": "2026-04-09T23:23:09.966Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Varun Dogar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKbz_JdLRCVkDvD5W0GzaE2R-DiYknpmthzlC3ZeJ_gVw7EEA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 45,
+  "bucksTotal": 480,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

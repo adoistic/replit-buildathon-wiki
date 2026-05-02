@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ae70e017-2fb8-4d31-b8ee-361cf7c061b0",
   "name": "SPARK-IDEA",
   "description": "SPARK is an AI-powered facilitation platform that guides teams through structured brainstorming sessions from start to finish.\nA Facilitator creates a session with a goal, framework, and timeboxes, then shares a link or QR code with the team. Participants join, identify themselves, and are greeted personally by SPARK \u2014 an AI agent that supervises the entire session, keeps energy high, and moves the group forward.\nThe session flows through six phases: Goal Setting (SPARK assesses and refines the goal with the team), Ideation (participants submit attributed ideas in real time with a live countdown), Refinement (the Facilitator edits ideas, and SPARK suggests additional angles not yet covered by the group), Clustering (ideas are automatically grouped into themes), Voting (every participant scores each theme independently across Impact, Feasibility, and Importance), and Summary (a ranked priority output with suggested next steps and owners).\nSPARK maintains two separate chat channels \u2014 a private strategic channel with the Facilitator, and a shared energizing channel with the audience \u2014 keeping both sides informed and engaged throughout.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:27:12.952Z",
   "createdAt": "2026-05-02T12:27:12.089Z",
   "updatedAt": "2026-05-02T12:41:35.158Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "jose de pool",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKjtGggxeMnYLOHkjfWgl4yyWyzjQr-YTb4zO8ZqrDudijwKQ3c=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:27:12.952Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

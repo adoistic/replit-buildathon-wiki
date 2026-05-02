@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "98128ce4-4024-454a-b536-7c48b5c4f0bd",
   "name": "llllll",
   "description": "lllll",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:28:41.898Z",
   "createdAt": "2026-05-02T12:28:40.961Z",
   "updatedAt": "2026-05-02T12:30:01.178Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "jNawka",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLqRjztSaG7kvbIjp08yh6OSZCKs5dA544AXQq-NS-niOSKI-PF6Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:28:41.898Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

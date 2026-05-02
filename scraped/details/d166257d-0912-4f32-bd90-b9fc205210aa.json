@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d166257d-0912-4f32-bd90-b9fc205210aa",
   "name": "Mega Website",
   "description": "Test website",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:35.822Z",
   "createdAt": "2026-05-02T12:23:35.128Z",
   "updatedAt": "2026-05-02T12:30:31.831Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Anas Mohamed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocItONeWQidxH6mt0DvQGJTsgIKbGJcBiLOq6NxQ1rE57SRJPbM=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:35.822Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

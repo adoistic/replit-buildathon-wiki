@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e270ec1c-e2d7-4705-bcb0-16c477dc1fb9",
   "name": "DIY-Gyver",
   "description": "DIY-Gyver turns your tools and leftover materials into real project ideas. It scans what you already have and shows you what you can actually build right now, based on your time, budget, and skill level. Each project comes with simple step-by-step instructions and a clear breakdown of what you already own versus what you still need. If you\u2019re missing anything, it helps you find the most affordable way to get it and finish the job. It also works as a catalog for the tools and materials you have at your house.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:22:04.343Z",
   "updatedAt": "2026-04-10T16:50:52.432Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Merritt Kaufman",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 2900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

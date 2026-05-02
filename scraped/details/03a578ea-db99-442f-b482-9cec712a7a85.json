@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "03a578ea-db99-442f-b482-9cec712a7a85",
   "name": "RareCompanion - Disease Research and Monitoring",
   "description": "Patients suffering from rare and chronic diseases often struggle to properly understand their diagnosis and stay abreast of current developments. \n\nResearch studies are spread out throughout the world, and patients don't easily have access to clinical trials and other data, let alone experts and practitioners. \n\nQuerying general LLMs without knowledge of proper Context-Building can lead to wrong answers. Managing your disease across various aspects such as medication, diet, exercise, and other lifestyle factors can be challenging. \n\nThis project aims to create a single app to resolve these issues. Its Core Features are: \n\nAI Health Q&A \u2014 AI chat grounded in each user's personal health profile\nClinical Trials Finder \u2014 Real-time matching against ClinicalTrials.gov, filtered by    \n                                          condition and location\nResearch Papers \u2014 Find, Save, tag, and AI-summarize peer-reviewed papers with \n                                    contact linking\nKnowledge Base \u2014 Condition-specific curated resources and notes\nMedication Tracking \u2014 Full medication log with dosing schedules & ordering\nLifestyle & Wearables \u2014 Symptoms, sleep, diet diet logging via Whoop / Apple Health\nAppointments \u2014 Manage upcoming appointments with calendar export (ICS/Outlook)\nPatient Profile & Contacts \u2014 Centralized health profile and care team directory\n    ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:05:01.292Z",
   "updatedAt": "2026-04-10T15:08:34.751Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ardent  Explorer",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 9028,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

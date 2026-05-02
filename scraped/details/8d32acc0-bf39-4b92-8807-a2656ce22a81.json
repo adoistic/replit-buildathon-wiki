@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8d32acc0-bf39-4b92-8807-a2656ce22a81",
   "name": "Pounce!",
   "description": "Pounce! is a playful browser-based game built during a rapid prototyping sprint to explore one question: what makes an interaction feel good?\n\nYou control a simple feather toy with your cursor. A single, expressive cat stalks, anticipates, and eventually pounces \u2014 but success isn\u2019t about avoiding the cat. It\u2019s about learning her behavior, teasing the interaction, and letting the moment land.\n\nAs levels progress, the cat gets smarter; predicting your movement, cutting corners, and forcing you to adapt. What starts as a charming interaction becomes a subtle game of timing, intention, and trust.\n\nBuilt in-browser with a focus on game feel, responsiveness, and expressive animation, Pounce! is less about \u201cwinning\u201d and more about creating a moment of delight that feels alive.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T05:34:20.571Z",
   "updatedAt": "2026-04-09T18:56:00.680Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Kathleen Adams",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

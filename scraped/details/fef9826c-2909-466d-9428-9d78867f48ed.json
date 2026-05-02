@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fef9826c-2909-466d-9428-9d78867f48ed",
   "name": "Event_Video_Acknowledge",
   "description": "A complete AI video generator web app that users can build and launch directly. The platform should let users upload:\n1) An event poster/flyer,\n2) A selfie or personal image,\n3) A short text caption (example: \u201cI\u2019m going to Comic Con 2026!\u201d),\n\u2026and automatically generate engaging short-form social videos for Instagram Reels, TikTok, YouTube Shorts, and WhatsApp Status.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:58:22.578Z",
   "createdAt": "2026-05-02T18:58:21.724Z",
   "updatedAt": "2026-05-02T19:15:50.386Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jayant99acharya",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsoH63tbOpL-2CYiQRw487veH66HZbjtuEqNqqvARprNglVX9ezQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:58:22.578Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bc7681b8-9ad4-4ab8-b81a-56be801557a1",
   "name": "StageReel: KeynoteSpeakers.",
   "description": "Turns the audience's feedback on a talk into a video for LinkedIn in seconds. Not days... ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:00:59.131Z",
   "updatedAt": "2026-04-16T13:13:50.696Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dan Future Of Work Sodergren",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775134240640_4ef885950b63bbcb78a189a68f7b6b88.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 8701,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

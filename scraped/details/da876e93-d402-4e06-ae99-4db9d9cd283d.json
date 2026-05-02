@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "da876e93-d402-4e06-ae99-4db9d9cd283d",
   "name": "Nexus Arena",
   "description": "NexusArena is a futuristic all-in-one gaming and esports platform that connects players across every major game like BGMI, PUBG, Free Fire, Fortnite, Minecraft, Valorant, and more. The platform combines esports tournaments, AI-powered coaching, teammate matchmaking, live gaming communities, clip sharing, and advanced player analytics into one immersive ecosystem. Designed with a cyberpunk esports aesthetic, NexusArena  aims to become the ultimate hub where gamers can compete, improve, connect, and grow together.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:56:29.286Z",
   "createdAt": "2026-05-02T17:56:28.460Z",
   "updatedAt": "2026-05-02T18:02:45.104Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "W1sdomronaldo07",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPgogJBPn3aG847d5ZLEWyRl4qnpa4IAVVT9o8f_kT7EidrQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:56:29.286Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

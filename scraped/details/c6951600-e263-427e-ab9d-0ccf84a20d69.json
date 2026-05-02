@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c6951600-e263-427e-ab9d-0ccf84a20d69",
   "name": "PixelForge Creator Toolkit",
   "description": "PixelForge is a powerful all-in-one creator toolkit designed for digital product creators. It helps users easily design high-quality thumbnails, Amazon KDP book covers, and digital assets without advanced design skills.\n\nThe toolkit focuses on simplicity, speed, and high CTR (click-through rate) designs. It provides beginner-friendly tools and ready-to-use layouts for faster content creation.\n\nKey Features:\n\u2022 Thumbnail & cover design support\n\u2022 KDP publishing optimization\n\u2022 Clean and modern UI\n\u2022 Beginner-friendly workflow\n\u2022 High-quality output (300 DPI ready)\n\nPixelForge is built to help creators design, publish, and scale faster with professional results.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T04:55:03.171Z",
   "updatedAt": "2026-04-02T19:49:14.096Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "BINA DODIYA",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773390859194_81435bb22692977bbc55cbd70fefeff9.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

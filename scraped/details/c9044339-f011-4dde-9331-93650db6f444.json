@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c9044339-f011-4dde-9331-93650db6f444",
   "name": "Eva",
   "description": "ai powered exam past questions app. this is to solve the problem in nigerian schools pertaining nigerian university students and how questions repeat accross years in the internal school exams",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T06:56:33.315Z",
   "updatedAt": "2026-03-27T11:22:53.643Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Victor  Ezealor",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

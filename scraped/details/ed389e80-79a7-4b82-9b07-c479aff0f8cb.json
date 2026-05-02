@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ed389e80-79a7-4b82-9b07-c479aff0f8cb",
   "name": "ListAssist.AI",
   "description": "I built ListAssist AI, an AI-powered assistant designed to help real estate professionals generate high-quality property listings in seconds with a market price, without the emoji's.\ud83d\ude1d.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:58:48.232Z",
   "createdAt": "2026-05-02T15:58:47.398Z",
   "updatedAt": "2026-05-02T17:12:51.285Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michaellukeandrews",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL9kZk8pBwV00577UYQXP-paXLmZ31elB-pqrTYc0ZcHbxIYP4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:58:48.232Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fe9c3bf8-b3f6-4d92-8792-ae1e17f27933",
   "name": "Cluely AI",
   "description": "Cluely AI is an AI-powered learning assistant that helps students truly understand their homework instead of just getting answers.\n\nStudents can paste any question and get step-by-step explanations, simplified or advanced breakdowns, and instant practice quizzes to reinforce learning. The platform adapts to each user, identifies weak areas, and turns everyday homework into a personalized study experience.\n\nInstead of cheating tools, Cluely AI focuses on real understanding, making learning faster, clearer, and more effective.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:12:58.442Z",
   "updatedAt": "2026-04-14T04:00:53.559Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "KU",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKvT_l8LqH2TKGtrOgthfhY_61EP-vv2neUxqnLH6PuH9oosA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 1800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

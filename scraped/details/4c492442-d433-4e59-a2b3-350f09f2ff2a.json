@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4c492442-d433-4e59-a2b3-350f09f2ff2a",
   "name": "Exoshield",
   "description": "\ud83e\udd16 PromptGuard\u2122 \u2014 the only scanner covering OWASP LLM Top 10 prompt injection in AI-integrated code. Automatically activates when it finds AI API code in your project. If you're building with Claude, Gemini, or OpenAI in this buildathon \u2014 PromptGuard\u2122 finds what Semgrep and HoundDog.ai cannot.\nExoshield\u2122 deploys six specialized AI security agents in parallel to audit your code and deliver a security report card \u2014 0-100 score, A-F grade, severity-rated findings, AI-generated fix suggestions \u2014 in under 60 seconds.\n\ud83d\udd11 SecretScanner \u2014 API keys, tokens, hardcoded credentials. AI-verified, not just regex.\n\ud83d\udee1 HeaderGuard \u2014 HSTS, CSP, CORS, X-Frame-Options. Grades your HTTP security A-F.\n\ud83d\udc89 InjectionHunter \u2014 SQL injection, XSS, command injection. Data-flow aware.\n\ud83d\udce6 DependencyAuditor \u2014 Live CVE lookups via OSV.dev. Supply chain health score.\n\u2699 ConfigSentry \u2014 Debug modes, open CORS, missing rate limits, exposed admin routes.\nBuilt with Replit Agent 4 \u00b7 Claude Sonnet 4 \u00b7 Supabase \u00b7 React + Vite + TypeScript\nYour code is never stored. Findings only. Fix suggestions are read-only diffs \u2014 zero write access to your codebase. exoshield.io/trust\nTry free at exoshield.io \u2014 no account required.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T14:56:24.127Z",
   "updatedAt": "2026-04-09T18:09:16.498Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Digital Ink  Press",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1646535138876_6ce81cf9d60d30c93332de2dfb90f622.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "eff7264a-965d-4a59-971f-13725f3524c4",
   "name": "Pisafyai Image Studio",
   "description": "AI Image Generator \u2013 Text to Image, Video & Logo Maker.\nCreate AI images, videos & logos from text in seconds\u2014fast,easy & Reliable!\nTurn your ideas into stunning visuals instantly with AI Image Generator \u2013 the ultimate all-in-one creative AI app.\nWhether you're a content creator, entrepreneur, designer, or beginner, this powerful tool helps you generate high-quality images,\n videos, and logos from simple text prompts.\nCreate Anything with AI\nJust type what you imagine and let advanced AI bring it to life. From realistic photos to digital art, \nlogos, and animations\u2014your creativity has no limits.\nCore Features.\n Text-to-Image AI Generator.\nEnter any prompt and generate high-quality, unique images in seconds.\n Image-to-Video AI Converter\nTransform static images into engaging videos with smooth AI-powered motion.\n Image-to-Prompt Generator\nUpload any image and instantly extract detailed prompts for reuse or inspiration.\nText-to-Logo Maker.\nCreate professional logos for your business, brand, or social media.\n Upload & Transform\nUpload your own images and convert them into videos, prompts, or enhanced AI visuals.\n Fast & Easy to Use\nSimple interface designed for speed, creativity, and beginners friendly.\nPerfect For.\n* Social media content creators\n* Digital marketers & entrepreneurs\n* Graphic designers & artists\n* E-commerce product creators\n* NFT & AI art enthusiasts\nWhy Choose This App?\n* High-resolution AI image generation\n* Multi-functional creative toolkit in one app\n* No design skills required\n* Constant updates with new AI features\n* Optimized for speed and performance\nCreate. Transform. Inspire.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:38:30.593Z",
   "createdAt": "2026-05-02T13:38:29.910Z",
   "updatedAt": "2026-05-02T15:14:15.580Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Adefila John",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLJ0j51-Zh6G2x64zZOyfkFpm8u7sLNyb46iI7yJPfI0b_vTA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:38:30.593Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

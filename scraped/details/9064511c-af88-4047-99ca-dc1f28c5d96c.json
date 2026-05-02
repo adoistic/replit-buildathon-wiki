@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9064511c-af88-4047-99ca-dc1f28c5d96c",
   "name": "IMA \u4eca \u2014 Japanese for Now   A Guided Home Transition Service. Downsizing done right.",
   "description": "IMA \u2014 Japanese for Now \u2014 helps homeowners test smaller living before they make a permanent decision.\nFor many homeowners 50+, empty nesters, and pre-retirees, the barrier to downsizing is not lack of interest; it is overwhelm, uncertainty, and emotional attachment to a home that no longer works. IMA removes that friction.\nInstead of pushing clients to sell first and hope they made the right choice, IMA creates a lower-risk pathway:\n\u2022\tsort and simplify first,\n\u2022\tlive in a smaller home temporarily,\n\u2022\tgenerate income from the larger home,\n\u2022\ttravel or experience greater freedom,\n\u2022\tthen decide whether to return, renovate, rent, or sell.\nThis approach gives homeowners time, clarity, and options.\nWhy this is compelling\nIMA addresses a real and growing problem:\n\u2022\tOlder homeowners are often house-rich but time-poor, emotionally tied to too much space, and unsure how to begin.\n\u2022\tMany want to downsize, but do not want to make a rushed or irreversible decision.\n\u2022\tFamilies often need support with intergenerational living, aging in place, or preparing a property for rental income.\nIMA turns downsizing from a stressful event into a guided transition experience.\nWhat makes IMA different\nMost downsizing services help people move out.\nIMA helps people move forward.\nThe key difference is the trial period. Clients are not forced to decide everything at once. They can test smaller living, experience the freedom of travel, and then decide what comes next with confidence and without regret.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T22:14:30.283Z",
   "updatedAt": "2026-04-09T17:49:12.217Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Brenda Bjornson",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "87a3233b-1c33-468a-9e28-2f51061d70c4",
   "name": "Flash Card Everthing",
   "description": "Type any topic. Get a complete, high-quality study deck in 5 seconds. No more tedious manual card creation.From Idea to Deck in 3 Steps\nWe've removed all the friction from creating study materials. Focus on learning, let AI handle the formatting.\n\nType Any Topic\nSimply enter a subject, paste your notes, or provide a custom prompt. No formatting required.\n\nAI Generates Cards\nGemini 2.5 Flash analyzes your request and instantly generates a comprehensive, perfectly structured deck.\n\nStudy & Master\nUse our interactive flip-card mode to test your knowledge, track your progress, and achieve mastery.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T22:06:38.337Z",
   "updatedAt": "2026-04-07T15:44:09.334Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Star Computer",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

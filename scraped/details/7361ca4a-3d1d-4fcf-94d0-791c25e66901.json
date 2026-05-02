@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7361ca4a-3d1d-4fcf-94d0-791c25e66901",
   "name": "El Pase | The Pass",
   "description": "The Pass is an internal shift handover app built for kitchen crews at restaurants. I'm using one restaurant specifically to test the use case. \n\nThe problem it solves is simple: shift handovers in a busy kitchen are easy to skip, easy to half-do, and when they break down, the next crew walks in blind. The Pass makes the handover the habit by making it worth doing.\n\nCrew members log structured end-of-shift notes covering prep levels, 86'd items, maintenance issues, and anything the incoming team needs to know. I'm building some gamification into it to help the team build individual habits and a collective sense of accountability and responsibility, with features like team leaderboard, because a clean pass isn't just good for one person, it's good for the whole kitchen.\n\nAlongside the handover tool sits a built-in knowledge base: short, accessible deep-dives into the techniques, ingredients, and food science behind every dish on the menu. Chefs unlock content as they level up, building genuine passion and knowledge about the food they cook and serve every day.\n\nThe goal isn't just operational efficiency. It's building a kitchen culture where accountability, responsibility, and pride in the craft are rewarded, individually and as a crew.                                    ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:03:12.598Z",
   "updatedAt": "2026-03-27T14:42:15.818Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sandra Zavala",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

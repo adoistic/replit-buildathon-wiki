@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d909d409-6d65-4cf6-a256-d63fa3172b4a",
   "name": "Luxury Yacht Interiors",
   "description": "This website shows luxury art interiors and it helps interior designers present their websites.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": "2026-05-02T12:23:35.434Z",
   "createdAt": "2026-05-02T12:23:34.786Z",
   "updatedAt": "2026-05-02T12:26:04.380Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "teg",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLlZp3ZxeJHI-P6XdawAKT-k9arcv_yY3Vmo0WnYwK5H5UT4S14=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:35.434Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

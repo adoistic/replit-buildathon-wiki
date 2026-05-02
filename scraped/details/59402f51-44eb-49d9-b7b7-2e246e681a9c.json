@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "59402f51-44eb-49d9-b7b7-2e246e681a9c",
   "name": "HopDrop",
   "description": "P2P Logistic App",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:47:04.820Z",
   "createdAt": "2026-05-02T13:47:04.142Z",
   "updatedAt": "2026-05-02T13:48:16.321Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Kaushal Kathiria",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKZ6swtcnlU1x1EXMWkCnikE7DTmgmjSg2kYDxbTnUBcAayzeyR=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:47:04.820Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

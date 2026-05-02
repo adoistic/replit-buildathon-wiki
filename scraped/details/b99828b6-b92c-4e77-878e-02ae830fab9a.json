@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b99828b6-b92c-4e77-878e-02ae830fab9a",
   "name": "Events app",
   "description": "building a music and event meetup app that helps people turn events into real connections and opportunities. Discover concerts and local events, see who\u2019s going, meet like-minded fans and creators, and collaborate in real life or inside the app. With a built-in points and rewards system, users earn for meeting people, attending events, and staying active\u2014unlocking perks like merch, tickets, and exclusive experiences.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:24:13.219Z",
   "createdAt": "2026-05-02T12:24:12.569Z",
   "updatedAt": "2026-05-02T12:42:05.767Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-46703671",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzDPhyy07cD50agi7td0VoZ9ez20q1TyAsodMrxMdXkfSY6g0s=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:24:13.219Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b82e89c3-dab0-4e97-b484-9a7ec6a01096",
   "name": "CardGenius",
   "description": "The average American leaves $750/year on the table by using the wrong credit card. CardGenius is a zero-friction web app that tells you exactly which of your cards to use at any store, restaurant, or website \u2014 in under 10 seconds. No account needed. \n\nJust pick your cards and start winning.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 38,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:47:06.463Z",
   "updatedAt": "2026-04-16T20:33:58.927Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Luis Gomez",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774511222212_8fb2a983784cd23552efe82b276f4760.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 38,
+  "bucksTotal": 18399,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

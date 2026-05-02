@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bd9f2adf-943e-4167-8902-4079e9f2d6ee",
   "name": "Neuro-Tuner",
   "description": "Neuro-Tuner A brainwave entrainment web application that uses binaural beats and isochronic tones to help guide your brain into specific frequency states for deep focus, stillness training, or high alert.\n\nWhat It Does - Neuro-Tuner generates precise audio frequencies designed to influence your brainwave patterns through:\n\nBinaural Beats: Different frequencies played in each ear create a perceived third frequency Isochronic Tones: Rhythmic pulses that help entrain your brain to specific frequencies Visual Feedback: Pulsing animations synced to each frequency mode Stillness Detection: SMR mode monitors your physical movement and adjusts volume accordingly",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T17:30:08.442Z",
   "updatedAt": "2026-03-25T18:11:43.481Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alexander Bone",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1761174987256_93c1dcfa2938670de28c9587b609a4bc.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

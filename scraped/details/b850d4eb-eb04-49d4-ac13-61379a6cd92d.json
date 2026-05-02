@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b850d4eb-eb04-49d4-ac13-61379a6cd92d",
   "name": "nearme",
   "description": "NearMe is a South African location-based marketplace that helps people discover trusted services, small shops, repairs, second-hand deals, jobs, property, restaurants, events, and social plans nearby.\n\nThe MVP focuses on local services and Shops & Deals. Users can search by category and suburb, browse verified providers and sellers, contact them through WhatsApp, and create listings. Providers get a dashboard, while admins can approve listings, manage categories, and keep the platform trustworthy.\n\nNearMe is built to make affordable local providers and small businesses easier to find online.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:32:48.893Z",
   "createdAt": "2026-05-02T15:32:48.228Z",
   "updatedAt": "2026-05-02T16:24:58.301Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Bukhosi Ndebele",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:32:48.893Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

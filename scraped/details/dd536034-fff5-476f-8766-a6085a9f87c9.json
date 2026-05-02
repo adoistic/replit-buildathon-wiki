@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dd536034-fff5-476f-8766-a6085a9f87c9",
   "name": "Pelagon ERP",
   "description": "Pelagon ERP is a full-stack enterprise resource planning platform purpose-built for fish meal and fish oil processing operations. It digitizes the entire procurement-to-dispatch workflow, giving plant managers, QC officers, and finance teams a single source of truth \u2014 from the moment a supplier's vehicle arrives at the gate to the moment finished product leaves the warehouse.\n\nThe problem it solves is real: weight disputes with suppliers, untraced quality failures, manual pricing approvals over WhatsApp, and zero audit trail when a contaminated batch needs to be recalled. Pelagon eliminates all of it.\n\nCore modules:\n\nVehicle & Catch Management \u2014 token-based gate entry, parking slot assignment, species and weight declaration\nQuality Control \u2014 multi-parameter inspection scoring (freshness, eye, gill, smell, texture), photographic evidence, and approval/rejection workflow\nPricing & Approval Chains \u2014 configurable multi-step manager approval workflows with real-time in-app notifications\nUnloading & Weighbridge \u2014 actual vs. estimated weight reconciliation, species breakdown, variance flagging, and photo documentation\nProduction Tracking \u2014 batch-level yield reporting across fish meal, fish oil, and soluble paste output lines\nWarehouse & Dispatch \u2014 inventory management, blending records, and outbound dispatch tracking\nFinance & Payments \u2014 supplier payments, invoicing, credit notes, and revenue analytics\nFull Traceability \u2014 end-to-end audit trail from supplier catch to finished stock, exportable as a printable PDF report",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:28:11.070Z",
   "createdAt": "2026-05-02T15:28:10.196Z",
   "updatedAt": "2026-05-02T16:46:39.720Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Majid Seif",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:28:11.070Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

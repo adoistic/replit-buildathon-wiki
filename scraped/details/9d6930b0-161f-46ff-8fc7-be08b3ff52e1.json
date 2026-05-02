@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9d6930b0-161f-46ff-8fc7-be08b3ff52e1",
   "name": "Aevra (before Project Schesende)",
   "description": "Aevra is an AI-native, privacy-first browser that transforms the web from something you scroll through into something that works for you.\nBuilt on a Firefox/Gecko engine with a local-first AI core, Aevra moves beyond the \"chat sidebar\" pattern - you give it a goal, and it executes: researching, comparing, monitoring, summarizing, and booking across sites and sessions without leaking your data to the cloud.\nKey differentiators:\nAgent-first UX - delegate goals in plain language; the browser shows its plan before acting\nPrivacy by architecture - local AI inference, site isolation, and tracker blocking on by default\nDual-mode design - clean and simple for everyday users, deep and scriptable for power users\nOpen ecosystem - extensible with agent-tools and custom automation recipes\nNot just a smarter browser - an autonomous interface to the web.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:39:12.996Z",
   "updatedAt": "2026-04-16T13:13:14.079Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Manuel Marcus",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJuWoCaBxI7Ic-b_omK8fggLdWZCs2QGhNOi5lRA_nl6vU=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 3850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

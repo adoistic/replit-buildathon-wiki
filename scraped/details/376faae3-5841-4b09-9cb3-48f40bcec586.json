@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "376faae3-5841-4b09-9cb3-48f40bcec586",
   "name": "SLAMM \u2014 Rock Paper Scissors, Rebuilt for 2026",
   "description": "Rock Paper Scissors. Played by everyone. Known by everyone. Boring on mobile.\n\nUntil now.\n\nSLAMM watches your real hand through the camera. Make a fist for ROCK. Open your palm for PAPER. Throw a peace sign for SCISSORS. The game sees your gesture instantly and calls the round with a cinematic reveal. Particles explode. The score updates. Next round.\n\nNo buttons. No taps. Just your hand.\n\nThen it gets unhinged.\n\nMid-match, chaos power-ups drop. To activate them, you have to scream at your phone. Wink left. Wink right. Open your mouth. Shout \"SLAMM BOMB!\" Your face catches fire. Your opponent's score shatters into burning fragments and resets to zero.\n\n17 power-ups. 4 tiers of escalating mayhem. The worse you're losing, the more ridiculous the comeback. Every match is a TikTok. Every loss is a meme. Every win is a flex.\n\nRock Paper Scissors with the depth of poker, the chaos of Mario Kart, and the shareability of TikTok.\n\nWHY IT WINS:\n\nZERO INSTALL. Tap a link, grant camera, play in 10 seconds. No app store. No download. No friction.\n\nREAL SKILL. The game tracks your throw speed, your fake-outs, and your patterns. After every match, you find out exactly how predictable you really are. RPS becomes poker.\n\nDAILY TOURNAMENTS. Every night at 8 PM, 64 players enter the bracket. 45 minutes later, one Grand Master is crowned for 24 hours. Then it resets and the next champion fights for the throne.\n\nCITY VS CITY. Amman vs Cairo. Riyadh vs Dubai. Beirut vs Casablanca. Every match contributes to your city. Weekly winner gets a crown.\n\nPURE CHAOS, PURE FUN. Every match generates a share card. Friends play in 10 seconds. The game spreads itself.\n\nRock Paper Scissors has been played for 2,000 years.\nWe just made it the most exciting 90 seconds on your phone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 28,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:03:17.669Z",
   "updatedAt": "2026-04-17T16:37:32.467Z",
   "tags": [
@@ -39,6 +39,43 @@
     "displayName": "Fouad Jeryes",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "8b707ea1-0bdd-4813-a755-d8139cf64af9",
+      "projectId": "376faae3-5841-4b09-9cb3-48f40bcec586",
+      "prizeId": "6cc812a1-f484-4efb-b6db-c868c14c1d8b",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:37:42.832Z",
+      "prize": {
+        "id": "6cc812a1-f484-4efb-b6db-c868c14c1d8b",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Most Viral",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Most Viral",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 6,
+        "createdAt": "2026-03-26T18:56:51.796Z"
+      }
+    }
+  ],
+  "favoriteCount": 28,
+  "bucksTotal": 3060,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +295,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56588911",
@@ -267,37 +303,6 @@
       "displayName": "User-56588911",
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKpnP9mSpbL4UiO3dHEOdBFYlzOHOeyk082yWZEOgqYTSjyhV9FZg=s96-c",
       "inviteId": "afa1ab1f-d4c4-4691-89af-b7f9ef9e8c59"
-    }
-  ],
-  "awards": [
-    {
-      "id": "8b707ea1-0bdd-4813-a755-d8139cf64af9",
-      "projectId": "376faae3-5841-4b09-9cb3-48f40bcec586",
-      "prizeId": "6cc812a1-f484-4efb-b6db-c868c14c1d8b",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T16:37:42.832Z",
-      "prize": {
-        "id": "6cc812a1-f484-4efb-b6db-c868c14c1d8b",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Most Viral",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Most Viral",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 6,
-        "createdAt": "2026-03-26T18:56:51.796Z"
-      }
     }
   ]
 }

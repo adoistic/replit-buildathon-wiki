@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "09e60677-87e1-4ef1-8b8a-df7a8e8800f6",
   "name": "Lumtide \u2014 A Quiet Place for Two",
   "description": "A real-time co-op browser game for adults who've outgrown modern gaming. Two players share a cottage and garden \u2014 no combat, no grind, no timers. Just plant something together and watch the day go by.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:27:25.482Z",
   "updatedAt": "2026-03-30T00:25:03.530Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Virgilio Divina",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "67848e90-082c-4315-b51a-63691e23316c",
   "name": "NEON SURVIVAL: 3D BATTLE ARENA",
   "description": "NEON SURVIVAL is a high-octane, browser-based 3D Third-Person Shooter (TPS) inspired by modern Battle Royale games like Free Fire.\n\u200bKey Features:\n\u200bAdvanced 3D Graphics: Built using Three.js for a cinematic visual experience directly in the browser.\n\u200bAction-Packed Gameplay: Smooth character movement (WASD), sprinting, jumping, and crouch mechanics.\n\u200bCombat System: Integrated ADS (Aim Down Sights) and realistic raycast shooting with visual impact effects.\n\u200bSmart AI Enemies: Challenging bots that patrol the map and engage in combat.\n\u200bMobile Optimized: Fully responsive with on-screen joysticks for mobile gaming.\n\u200bMy goal was to push the boundaries of what's possible with web-based gaming and Replit Agent.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:38:34.253Z",
   "createdAt": "2026-05-02T15:38:33.430Z",
   "updatedAt": "2026-05-02T15:59:57.690Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nexusprashu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIurI3X37H_eXx8YzAmdgXdzsWQYU4ZZlcM2q1mP4vvsL7iaFY=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:38:34.253Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

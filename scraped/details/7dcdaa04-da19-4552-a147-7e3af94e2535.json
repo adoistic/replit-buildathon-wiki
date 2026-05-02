@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7dcdaa04-da19-4552-a147-7e3af94e2535",
   "name": "The second chapter",
   "description": "Second Chapter is a platform that transforms a lifetime of experience into meaningful impact. It captures the knowledge of retired and seasoned professionals, structures it into clear insights, and connects it to people who need real-world guidance \u2014 from entrepreneurs to organizations. By combining thoughtful onboarding, identity-driven profiles, and accessible interactions, Second Chapter turns wisdom into something that can be shared, valued, and preserved for future generation",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T07:17:32.767Z",
   "updatedAt": "2026-04-06T22:28:04.433Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "J Arts",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 6563,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

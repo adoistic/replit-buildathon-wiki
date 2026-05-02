@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "cf788b5e-cbed-4083-90fe-96caaa6b77c2",
   "name": "Hi Pepper \u2014 Run your entire business from WhatsApp.",
   "description": "Turns WhatsApp into a productive operations platform for people who run their business from their phone. Capture leads, log jobs, track clients, send quotes and invoices, store every document, and remember every conversation, entirely through WhatsApp using text, voice notes, or photos.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:31:14.870Z",
   "createdAt": "2026-05-02T14:31:13.195Z",
   "updatedAt": "2026-05-02T17:35:37.476Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Soufian",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI8GuTM8Dw9m57R-H41jnAXw04NaBQn0CDiHwo6olV_6A59-xg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:31:14.870Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

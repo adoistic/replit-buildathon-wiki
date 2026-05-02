@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "40cc31e7-195d-4d07-8201-b0608ae2e255",
   "name": "Commodities Master",
   "description": "Commodity Trading and Risk Management (CTRM) application that handles commodity accounting with sales, purchases, scale ticketing for delivery weights, settlements integrated to market price feeds, and a dashboard for operational visibility. AI is integrated throughout to provide intelligent market analysis, settlement review, contract risk insights, and a conversational assistant for querying the system. This replaces manual commodity accounting workflows with a unified, AI-enhanced digital system.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T16:23:32.988Z",
   "updatedAt": "2026-03-27T20:10:52.695Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Mark Nicklas",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

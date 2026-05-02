@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d08b9bb3-286a-4ea5-bd03-754e5867af39",
   "name": "Community Wayfinder",
   "description": "Community Wayfinder - a white-label platform for real estate agents building community.\n\nCommunity Wayfinder is a personal interactive community Website and mobile apps for Real Estate Agents, integrated with social media and a CRM API.\n\nWe will provide value through free AI Agents, enabling people to explore community restaurants, neighborhoods, attractions, events, and schools integrated with social media assets and public websites. Realtors will link to their own social media, creating a feedback loop.\n\nThis will incentivize people to download the App and register, creating a Lead Magnet database and a Real Estate Funnel. \n\nUsers will register with their email address to name their personal Agent, with a seamless profile and Agent history across the website and the app(s).\n\nThe MVP website is based on my community of Port Aransas, Texas. then Apple/Android Apps.\n\nCommunity Wayfinder Developer/Architect: Will Foster, eXp Realty\n@PortABeachLife on YouTube, IG, TikTok, and X\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:05.988Z",
   "updatedAt": "2026-04-15T21:29:22.413Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Will Foster",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 3850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

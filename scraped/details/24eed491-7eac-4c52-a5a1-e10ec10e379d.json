@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "24eed491-7eac-4c52-a5a1-e10ec10e379d",
   "name": "Brand Promoter Manager System",
   "description": "This system helps companies see exactly what their field sales team is doing in real-time. Managers can check sales numbers, attendance, expenses, and performance from their office, while promoters use the mobile app to record their daily activities like check-ins, sales, and expenses. It's all about tracking, reporting, and managing field sales operations efficiently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:51:56.353Z",
   "createdAt": "2026-05-02T12:51:55.509Z",
   "updatedAt": "2026-05-02T16:54:13.515Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Rahul Shinde",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLsMZX2SUCGPSbw-Dls9kmd8UUM4jEqQRyi333uPKgH3y4c5A8=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:51:56.353Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

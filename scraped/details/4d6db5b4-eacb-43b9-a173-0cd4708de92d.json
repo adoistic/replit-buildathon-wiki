@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4d6db5b4-eacb-43b9-a173-0cd4708de92d",
   "name": "Lingotalez",
   "description": "An English Learning Website powered by live Artificial Intelligence in the real life situation Section , you can roleplay with any an artificial intelligence that looks like a human , completely vintage looking app that I designed everything from scratch , grammar lessons are finished , also the vocabulary lessons , only the first 5 phrasal verbs lessons are finished , this project is my make or break , I moved to Italy in a refugee situation in 2024 and ever since I have been working for 14 hours a day to bring my father to me , it's currently a bad situation in Iran and I have to land this project so I would have enough money to bring him here , So I have been working for 7 hours until 5 AM after my night shift to get this going , hope it looks and works amazing for the buildathon. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:06:50.611Z",
   "createdAt": "2026-05-02T16:06:49.679Z",
   "updatedAt": "2026-05-02T16:17:38.349Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nima Rasekhy",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKugmQSQxuJpNa1dAtVTtKF8igcIv5G_h_-0MmuY2FYjZjdnA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:06:50.611Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

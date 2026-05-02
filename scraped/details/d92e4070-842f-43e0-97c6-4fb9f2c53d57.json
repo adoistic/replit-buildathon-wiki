@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d92e4070-842f-43e0-97c6-4fb9f2c53d57",
   "name": "CareLens",
   "description": "CareLens is a website that allows users to compare health insurance information in the United States. Users can enter in details from competing plans to understand which plan would be more affordable based on health inputs they provide. Additionally, users can upload explanation of benefits documents and health care bills to make sure there are no billing errors and that they are being charged fairly compared to regional data.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:06:42.334Z",
   "updatedAt": "2026-04-10T20:26:32.962Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Jesse Fishman",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 4093,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

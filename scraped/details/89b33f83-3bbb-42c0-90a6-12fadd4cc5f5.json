@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "89b33f83-3bbb-42c0-90a6-12fadd4cc5f5",
   "name": "Coode Vibes",
   "description": "Coode Vibes connects vibe coders with social impact projects through a bounty-style marketplace. Anyone can post an idea that helps people - an NGO, a teacher, an activist - and builders using AI tools pick it up and make it real. Every completed project becomes a documented Proof of Impact, showing the world that AI can be a force for good.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T20:14:40.346Z",
   "updatedAt": "2026-04-10T15:53:50.426Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gabriel Riva",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

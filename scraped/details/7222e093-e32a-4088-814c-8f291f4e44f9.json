@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7222e093-e32a-4088-814c-8f291f4e44f9",
   "name": "Akkam - Afaan Oromo for Little Learners",
   "description": "Afaan Oromo is one of the most widely spoken languages in Africa, yet in the diaspora, it\u2019s rapidly being lost especially among children.\n\nToday, there are no modern, engaging platforms designed to help kids learn Afaan Oromo in a way that feels natural or enjoyable. Most options are either outdated, unstructured, or not built for how kids actually learn.\n\nAt the same time, the demand is clear. Parents consistently express a strong desire for their children to retain the language and stay connected to their culture but they lack the tools to do it effectively.\n\nWe\u2019re building an interactive, kid-focused learning experience that combines storytelling, play, and real-world context to make Afaan Oromo engaging, memorable, and part of a child\u2019s daily life.\n\nThe goal isn\u2019t just language learning, it\u2019s cultural preservation through a format kids actually enjoy.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T15:24:03.777Z",
   "updatedAt": "2026-04-09T23:28:10.946Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Yasin Mohammed",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 4950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

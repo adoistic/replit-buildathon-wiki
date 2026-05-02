@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "63342f9b-06f2-4305-988e-d72e8e33a0b5",
   "name": "Artist OS",
   "description": "Artist OS is a transparent business and finance platform for artists and their teams \u2014 built to help creatives understand their money, manage their careers, and develop with more clarity, ownership, and control.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:19:16.673Z",
   "createdAt": "2026-05-02T15:19:15.521Z",
   "updatedAt": "2026-05-02T15:31:43.014Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Seth Goldsmith",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ6bwPzG1DgSRxCPEcT8daTyXgMrju_I3YgnkvG11bNOt9Kz5Ey=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:19:16.673Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

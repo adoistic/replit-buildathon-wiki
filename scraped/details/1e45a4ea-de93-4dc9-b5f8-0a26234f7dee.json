@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1e45a4ea-de93-4dc9-b5f8-0a26234f7dee",
   "name": "Future Mirror AI",
   "description": "Future Mirror AI is a life simulation engine that shows users where their current habits, effort, and decisions will realistically lead \u2014 and how to change that future.\n\nUsers input their goal, daily effort, skill level, and consistency. The system generates a structured future across 6 months, 2 years, and 5 years, revealing outcomes, risks, and optimized paths.\n\nKey System:\n- Predictor \u2192 Maps behavior to realistic outcomes\n- Critic \u2192 Identifies risks and blind spots\n- Optimizer \u2192 Creates an improved future path\n- Narrator \u2192 Converts outputs into immersive life stories\n\nCore Features:\n- Timeline projections (6 months, 2 years, 5 years)\n- Identity evolution analysis\n- Risk and failure breakdown\n- Optimized future simulation\n- Daily and weekly action system\n- Future identity card (shareable)\n\nExperience:\n- Interactive timeline-based UI\n- Cinematic and visually engaging design\n- Transforms abstract goals into clear, visual futures\n\nTech Stack:\n- Frontend: React + Vite (TypeScript), Tailwind CSS, Framer Motion\n- Backend: Express.js\n- AI: OpenAI GPT with structured prompt pipelines\n\nThis is not a chatbot \u2014 it\u2019s a personal life intelligence system.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T07:25:57.765Z",
   "updatedAt": "2026-04-02T19:33:55.181Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sri Monishan Robert Kumar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFt_DRIqEA9e_vkPogZw-usPzNRFuoIss8rDM6hjWN-jnp2WQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

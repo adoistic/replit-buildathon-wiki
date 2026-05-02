@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ec4679a1-310b-4208-8918-cea93a761ff5",
   "name": "Are you a Cake or a Crumz",
   "description": "Most relationship advice books and platforms tell you what to fix.\nIntroducing The Cake Chronicles: 80/20 Relationship Challenge \ud83c\udf70\n\nWe touch you how to define your 80/20. 80% is what you need to be happy\u2014and 20% is what you'll willing to compromise, but never settle for less again.\n\nBuilt from a framework I created back in 2016\u2014rooted in my grandmother\u2019s unforgettable rule:\n\n\u201cIf I can\u2019t be the cake, I won\u2019t be the crumz.\u201d\n\nHere\u2019s the twist: this isn\u2019t another course, workbook, or endless Zoom session.\n\nThis is an interactive experience I\u2019m building on Replit\u2014where you don\u2019t just learn boundaries\u2026 you actively define them.\n\nInside, you\u2019ll:\n\u2022 Break down your personal \u201cingredients\u201d for a healthy relationship\n\u2022 Clarify your 80% non-negotiables vs. your 20% flexibility\n\u2022 Get real-time reflection and feedback from an AI guide: Mrs. Debbie Cakes\n\nAs you move through the journey, she helps you connect the dots\u2014showing you exactly what you\u2019re learning about yourself, your patterns, and your standards.\n\nNo fluff. No guesswork. Just clarity.\n\nI\u2019m currently opening this up to a small group of early users as I build it out\u2014and if you\u2019ve ever struggled with boundaries, overgiving, or staying too long in the wrong situations\u2026\n\nThis might be the reset you didn\u2019t know you needed.\n\nDrop a \ud83c\udf70 or message me if you want early access.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:04:57.832Z",
   "createdAt": "2026-05-02T12:04:56.895Z",
   "updatedAt": "2026-05-02T15:32:05.609Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Delbra Brown",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPlKj1oZPFP4NOm0LeKQ-gNHF33QTSWvpb8crESBlNkad9cqZL=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:04:57.832Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

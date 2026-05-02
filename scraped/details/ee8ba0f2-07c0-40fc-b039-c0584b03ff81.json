@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ee8ba0f2-07c0-40fc-b039-c0584b03ff81",
   "name": "TaxScanAI",
   "description": "TaxScan AI is a personal tax auditor that allows clients to scan up to three years of prior tax returns to get instant, plain-English answers about their data. We will only scan the numbers reported to IRS, not your social security or any personal data. \n\nBy simply uploading a photo or PDF, TaxScanAI uses advanced OCR and AI to extract key details\u2014such as standard vs. itemized deductions or business profit vs. loss. It then summarizes these into simple, tappable highlights and provides an interactive chatbot to answer specific questions, such as:\n\u2022 \"Did I use the standard or itemized deduction last year?\"\n\u2022 \"Are there any potential IRS audit risks or red flags?\"\n\u2022 \"What was my total AGI reported in 2024?\"\n\u2022 \"How much did I pay in total taxes last year?\"\n\u2022 \"How much Child Tax Credit did I receive, and did I get it for all my dependents?\"\n\nWhy us and why this? \nWe have extensive experience preparing and auditing taxes while working at fortune 500 companies and our own tax firm. What we have seen often is that the tax payers (customers) sometimes have no idea what was filed last year, or if filed correctly, or if they have received all tax credits that they should have. And, some greedy tax preparers promise large refund to get business and ended up adding made-up expenses, losses from businesses that they don't even know. We will be able to scan the tax returns and highlight some of these things and then users can ask any questions about their returns.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:38:47.604Z",
   "updatedAt": "2026-04-10T16:45:01.561Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mir Hussain",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "87eb9c46-ed1e-4bfb-9c08-1bdb2f5ff0df",
   "name": "zavi",
   "description": " Zavi is an AI-powered financial decision copilot for everyday people. Before you sign a loan, negotiate a salary, buy a car, or make an major financial decision -- Zavi gives you a personalized breakdown in seconds. Real-time market data. No jargon. No agenda.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 35,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:15:50.324Z",
   "updatedAt": "2026-04-07T16:34:52.213Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hylism",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 35,
+  "bucksTotal": 9320,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4483d274-155b-49f8-ba82-23b3ebac75e7",
   "name": "Bullhorn IQ",
   "description": "BullhornIQ is an AI-powered toolkit for Bullhorn CRM ATS consultants. It brings six specialist modules into one app: an AI chat assistant that knows Bullhorn inside out, a Field Map Explorer for searching private label exports, a Field Map Comparator that diffs two environments and generates branded Excel risk reports, a DataLoader Studio with visual config builder, AI log analyser and CSV pre-flight validator, a Field Interaction Builder that generates Novo Elements JavaScript from a visual interface or plain-English description, and a Utilities suite with migration checklist generation, field map drift tracking, and bulk CSV validation. Built for Bullhorn implementation consultants who need to move faster on migrations, configurations, and data loads.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:20:08.510Z",
   "updatedAt": "2026-04-10T16:30:46.459Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alex Roberts",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1360,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

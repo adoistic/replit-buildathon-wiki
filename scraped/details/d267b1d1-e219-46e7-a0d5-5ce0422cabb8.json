@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d267b1d1-e219-46e7-a0d5-5ce0422cabb8",
   "name": "Bible Study Bot",
   "description": "Bible Study Bot is intended to be a Christian learning tool. You will be able to ask questions of the bot on any topic and it will respond with a consolidated answer and the chapters it found the answers in. It will also have other learning tools and a group chat.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:02:48.660Z",
   "createdAt": "2026-05-02T12:02:47.763Z",
   "updatedAt": "2026-05-02T13:49:43.711Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ron Pondiscio",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774437474639_9b88f1c6f30b054814d5347bd6989280.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:48.660Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

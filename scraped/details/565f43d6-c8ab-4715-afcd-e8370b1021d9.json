@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "565f43d6-c8ab-4715-afcd-e8370b1021d9",
   "name": "HR Sucks",
   "description": "HR does actually suck. We are building a platform for founders, by founders.  If you're starting a business and hiring people, I've got news for you... You need HR. \n\nWe remove the ball ache and make it super easy.  It's also free if you tell people about us.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T11:51:25.671Z",
   "updatedAt": "2026-04-10T12:12:57.523Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "David Hodder",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIexMudkPggiKk7Ytf2b1y3j1Z2JCp10yrvDHioCka0RjeXY8hH5Q=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 2300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bf16b6ab-3776-484b-b8bd-e9b6c4c4d113",
   "name": "AI Reading Companion - ARC",
   "description": "Arc turns reading into thinking.\n\nWe consume more information than ever, but retain very little; most people forget up to 70% of what they read within a day. Arc is an AI reading companion that solves this by transforming passive reading into active learning through short, structured conversations after each chapter.\n\nInstead of summaries, Arc asks thoughtful, adaptive questions that help users recall key ideas, reflect on what matters, and apply insights in real life. In just a few minutes, users walk away with a clearer understanding and a concrete next step.\n\nThe goal is not just to read more, but to remember more and use what you learn.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:21:17.575Z",
   "updatedAt": "2026-03-26T21:23:59.540Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Varun Chakravarthi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

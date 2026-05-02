@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "eafb3d54-5b30-4362-aff1-89107e1a4063",
   "name": "ClearBillAI",
   "description": "Snap your medical bill. Know if you're overpaying. Get the script to fix it. ClearBill is a app that lets anyone take a photo of a confusing medical bill and instantly understand it. The AI reads every line item, identifies procedure codes, cross-references each charge against federal fair-price databases (CMS Medicare rates), and grades the bill A through F based on what it finds.\n80% of medical bills contain errors. 100 million Americans carry $220 billion in medical debt. Most people just pay because they don't know how to fight back. ClearBill changes that in under 60 seconds.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:35:35.501Z",
   "updatedAt": "2026-03-26T17:21:25.000Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-39134773",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJBzh6hmlL9pCMmsDDvv_yqgEZ33_74zxz6lefCTueUc3Vb=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

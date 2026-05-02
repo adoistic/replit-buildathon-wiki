@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fcb2dd06-136d-48aa-86e4-c353bd49929e",
   "name": "triplenso",
   "description": "Triplenso is an AI-powered learning workspace that helps learners study, take notes, and grow skills without switching between multiple apps.\n\nThe app combines an AI study chat, smart notes, educational communities, and progress tracking in one clean experience. Users can ask questions, upload learning materials, summarize content, create quizzes, save AI responses as notes, join skill-based communities, and track their learning progress.\n\nThe first MVP focuses on four core areas:\n1. Learn: an AI chat interface with study tools like summarize, explain, quiz, and study plan.\n2. Notes: a smart note-taking space for writing, organizing, and turning notes into quizzes.\n3. Community: learning communities for soft skills, language learning, and parenting.\n4. Progress: a personal dashboard that tracks goals, skills, weak points, and learning activity.\n\nTriplenso is designed for self-learners, students, parents, and people who want to build practical skills with less distraction and more structure.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:59.624Z",
   "createdAt": "2026-05-02T12:15:58.975Z",
   "updatedAt": "2026-05-02T12:23:46.268Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "omar zebdieh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKQiXpJrVzfhC5iF2eUklkceH-CwDinZPRDq5CcOgHD7LGRr3AAWg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:59.624Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

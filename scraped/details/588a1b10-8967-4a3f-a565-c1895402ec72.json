@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "588a1b10-8967-4a3f-a565-c1895402ec72",
   "name": "screenshots-sorter",
   "description": "An on-device Android app that scans hundreds of screenshots, extracts text using OCR, and automatically clusters images into dynamically discovered categories based on meaningful content similarity. Designed for fast, one-time cleanup with fully local data handling and no cloud dependencies.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T10:30:01.330Z",
   "updatedAt": "2026-04-16T10:54:08.684Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-39952395",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

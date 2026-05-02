@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a71743a2-aabb-4c80-bb2f-e79bfcc44aae",
   "name": "Brightside \u2014 good news, well told.",
   "description": "Brightside is your daily reminder that the world is still full of good.\n\nEvery day, our phones are flooded with bad news, outrage, and stories that make the world feel heavier than it really is. Brightside was built to bring some balance back.\n\nInstead of doomscrolling, Brightside gives you a beautiful daily stack of uplifting, verified good-news stories from around the world. Swipe through breakthroughs, acts of kindness, environmental wins, inspiring people, animal rescues, community victories, and moments that remind you humanity is still worth believing in.\n\nSave the stories that make you smile. Share a little hope with a friend. Discover your Bright Type based on the kind of good news you connect with most.\n\nBrightside is not about pretending bad things do not exist. It is about making sure the good does not get buried.\n\nBecause every morning should start with a little more hope.\n\nBrightside \u2014 good news, well told.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:53.826Z",
   "createdAt": "2026-05-02T12:23:53.176Z",
   "updatedAt": "2026-05-02T12:45:32.054Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-50776477",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:53.826Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

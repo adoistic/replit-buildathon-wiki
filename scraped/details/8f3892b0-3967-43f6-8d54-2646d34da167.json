@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8f3892b0-3967-43f6-8d54-2646d34da167",
   "name": "HelpMate",
   "description": "HelpMate is an on-demand service platform built as the \u201cUber for services\u201d that connects customers with nearby, verified professionals in real time. The goal is to eliminate the friction of finding reliable artisans and make service booking as seamless as ride-hailing.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:40:01.417Z",
   "updatedAt": "2026-03-27T04:36:19.034Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-29229053",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

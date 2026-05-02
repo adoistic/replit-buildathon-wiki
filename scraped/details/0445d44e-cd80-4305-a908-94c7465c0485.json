@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0445d44e-cd80-4305-a908-94c7465c0485",
   "name": "Toolora",
   "description": "Most free online tools are a lie. They process your PDF, compress your image, format your JSON \u2014 on their servers. Your files travel across the internet, land in S3 buckets you've never seen, and may never leave.\n\nToolora is different. Every tool runs entirely in your browser. Nothing is uploaded. Nothing is logged. Your files never leave your device \u2014 not even for a millisecond.\n\n41 free tools: PDF merging, image compression, JSON formatting, hash generation, JWT decoding, QR codes, and more. No account. No paywall. Open DevTools and watch zero upload requests fire.\n\nFor AI agents and developers:\n\nAgent API \u2014 AI agents can reason about files, but they can't open a PDF or hash a string in a sandbox. The Toolora API gives agents real tool-use with per-call billing, no subscriptions required.\n\nMCP Server \u2014 25 tools available instantly in Claude Desktop and Cursor. Paste one endpoint, get Toolora's full toolkit. No API key needed.\n\nChrome Extension \u2014 live on the Web Store. One click from any tab.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 41,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T17:08:44.008Z",
   "updatedAt": "2026-04-07T17:53:05.419Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Akin Labs",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 41,
+  "bucksTotal": 16750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

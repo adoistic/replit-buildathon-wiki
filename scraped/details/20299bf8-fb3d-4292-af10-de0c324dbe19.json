@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "20299bf8-fb3d-4292-af10-de0c324dbe19",
   "name": "ButterCup AI DApp Creator",
   "description": "Want to build Web3 apps easily? ButterCup is an easy-to-use app builder that lets you create your own Web3 apps\u2014no complicated setup needed. It shows how quickly an idea can turn into a real, working product using fast and low-cost transactions powered by the BSV blockchain.\n\nInside the platform, everything runs on \u201cMelt\u201d tokens. You use these tokens to perform actions, and every use is recorded securely so you can always verify what happened. This keeps things transparent and reliable without you needing to understand the technical details.\n\nButterCup also includes a built-in wallet, so you can store, top up, and manage your tokens in one place.\n\nGet started today and receive 1,000 free Melt tokens to try it out.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T15:31:21.219Z",
   "updatedAt": "2026-04-09T16:12:23.928Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "cresbabiera",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWU3K_A8Yaa-FeakaV1IyBBcZFwcqsdk1EGBHsRrn3fO5Deg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 1150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

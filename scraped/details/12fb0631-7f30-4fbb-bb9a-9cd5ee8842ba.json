@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "12fb0631-7f30-4fbb-bb9a-9cd5ee8842ba",
   "name": "Cytos",
   "description": "Identifying drug candidates is slow, expensive and manual.\n\nLet Cytos help your R&D team simulate cellular behavior computationally at unprecedented scale and prioritize therapeutic candidates in minutes instead of months.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:41:07.862Z",
   "updatedAt": "2026-04-16T13:26:32.615Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "ImpaktBio",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 6603,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

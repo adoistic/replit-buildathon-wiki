@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0332f403-afd8-4fc3-996d-753c740fdcfe",
   "name": "Illustrating Growth",
   "description": "Most people lose motivation when they can't see the growth taking place. A lot of it is small incremental improvements and the lack of stimulation can demotivating. \n\nThat's where Illustrating Growth comes in. You log your growth in any category you choose and instantly see growth happen in your garden, green city, or landscape. \n\nYou can watch your friends grow as well and compete on who has the most vibrant ecosystem!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:17:13.423Z",
   "updatedAt": "2026-04-02T19:34:26.274Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Tucker w",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

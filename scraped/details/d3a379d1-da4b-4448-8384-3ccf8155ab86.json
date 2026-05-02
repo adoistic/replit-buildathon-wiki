@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d3a379d1-da4b-4448-8384-3ccf8155ab86",
   "name": "NFARI - National Fire AI Reporting Intelligence",
   "description": "NFARI (National Fire AI Reporting Intelligence) is an AI-powered investigation platform that transforms raw, on-scene evidence into structured, NFPA 921-compliant fire reports in minutes instead of hours.\n\nFire investigators currently spend 10\u201320 hours per case manually writing reports from scattered notes, audio recordings, photos, and video\u2014introducing inconsistencies, delays, and legal risk. NFARI solves this by acting as a real-time AI investigation assistant.\n\nBuilt on Replit, NFARI ingests audio, video, images, and documents, then uses AI to:\n\nTranscribe field recordings\nAnalyze video for fire behavior and timelines\nExtract and structure evidence into NFPA 921 categories\nGenerate complete, court-ready reports with full investigator approval controls\n\nThe platform supports 12+ report templates, including origin & cause, hazmat, vehicle fires, and more\u2014allowing instant regeneration of reports based on incident type.\n\nNFARI isn\u2019t just automation\u2014it\u2019s augmentation. Investigators stay in control while AI handles the heavy lifting of documentation, ensuring reports are:\n\nFaster (up to 75% time reduction)\nMore consistent and defensible\nFully grounded in real evidence\n\nWhy this matters:\nIn fire investigation, documentation quality can determine legal outcomes, insurance decisions, and public safety insights. NFARI gives investigators a tool that matches the complexity and importance of their work.\n\nBuilt with: AI (GPT + Whisper + Vision), secure case management, structured data pipelines, and real-time report generation\u2014deployed as a scalable web app on Replit.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:46:35.671Z",
   "updatedAt": "2026-04-09T23:25:42.296Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Jamie Evans",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 5600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

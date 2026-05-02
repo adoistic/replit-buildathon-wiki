@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e146ebca-3a05-464b-a309-235dffde5359",
   "name": "Offline Files Vault",
   "description": "Please read the warnings and notes carefully before use.\n\nWARNING:\nI've changed the website's URL, which means that if you simply opened the app from here, all your previous files will be lost. So, if you have stored some files on it, please go to https://d34d4222-599b-474a-897a-469cbb87eba7-00-1dsnk1nktnlt5.spock.replit.dev/ , download all your stored files and re-upload them on the new URL. If it requests you to re-launch the project, please give me a shoutout about that and I'll run it for you, then give you a shoutout in your project to tell you when I do so.\n\nDescription:\nThis is the first offline website that works as a vault for your files! You can access it even without internet connection if you visited it at least once with internet connection and didn't clear the website's data or your browser's cache.\nIt stores all your sensitive files in a secure place where you can upload files and view/watch/listen to them or download them later if you want. You can also download it as a web app for app-like experience.\nSo, what are you waiting for? Try the app right now!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 20,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T03:26:46.501Z",
   "updatedAt": "2026-04-18T03:22:43.427Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ahmed Saleh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocITrVmgY67KC1cxTOJ7MktJFZ4PGAnC1zU7Qf5xmDwYyvJxSg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 1835,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

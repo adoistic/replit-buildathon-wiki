@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ceb24080-05e7-462d-934a-1aebd03d1e33",
   "name": "ASCIIverse",
   "description": "\ud83c\udfa8 ASCIIverse ~ Real-time ASCII Art Generator\nTransform your camera, photos, and videos into stunning text-based art instantly, in your browser, with zero installation.\n\n\ud83d\udcf7 Point. Shoot. ASCII.\nAim your camera at anything and watch it rendered live in ASCII characters, Unicode blocks, binary patterns, or dense character matrices. Upload a photo or video and see every frame come alive as scrolling text art.\n\n\ud83c\udfa8 6 Color Modes\nFull Color \u00b7 Monochrome \u00b7 Psychedelic \u00b7 Wave \u00b7 Fire \u00b7 Ice\n\n\u2728 Creative Effects\nMatrix Rain \u00b7 Glitch Mode \u00b7 Parallax Depth \u00b7 Mirror Effects (horizontal, vertical & quad) \n\n\ud83d\udcbe Export Your Art\n\ud83d\udcf8 High-res PNG snapshot\n\ud83d\udccb Raw ASCII text to clipboard\n\ud83c\udf9e\ufe0f Looping animated GIF encoded right in the browser, no server needed\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T17:05:08.378Z",
   "createdAt": "2026-05-02T17:05:07.645Z",
   "updatedAt": "2026-05-02T17:46:06.239Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Danilo Cinoj",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:05:08.378Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

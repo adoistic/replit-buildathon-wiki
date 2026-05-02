@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9628384f-d65e-47dd-8fae-36c02d5468fc",
   "name": "W\u00f6rld",
   "description": "The whole planet, in your pocket \u2014 just a little funnier.\n\nVOTE FOR YOUR FAVOURITE PUN NAMES USING THE FOLLOWING LINK!\nhttps://joinworld.app/countries.html\n\nW\u00f6rld is a mobile social universe where every country on Earth is reimagined as a lovable, slightly ridiculous version of itself. Build a custom avatar, pick your home country, and land in a living, NPC-populated replica \u2014 complete with hotels, airports, shopping malls, landmarks, and streets, all named in W\u00f6rld's signature punny style.\n\nThree genres fused into one: avatar expression (Zepeto/IMVU), open-world exploration (RPG culture), and genuine human social connection. The difference is cultural identity \u2014 you're not in a generic lobby. You're in your world. Then you travel into someone else's.\n\nThe world is always alive thanks to NPCs populating every country from day one. The core currency is Gl\u00f6bs \u2014 W\u00f6rld's own coin. Travel costs Gl\u00f6bs. The world is always worth exploring.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:25:49.596Z",
   "updatedAt": "2026-04-14T05:50:09.004Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "MUNDHIR ALI",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 14288,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bdde2a19-9a01-458c-92c4-faf23091da53",
   "name": "Carly Jovon",
   "description": "A productivity dashboard that unifies task management, calendar scheduling, goal tracking, and habit streaks.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:38:34.783Z",
   "createdAt": "2026-05-02T16:38:33.903Z",
   "updatedAt": "2026-05-02T16:47:10.571Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-58475884",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJiLIjXmeeeVQ3HgpQ69ah1OqnnTq1O4dhWsB_dX3uuNASCTQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:38:34.783Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

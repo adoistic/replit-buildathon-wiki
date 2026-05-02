@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "35c9b3c8-09b1-4ed6-b5f5-65642cd74e74",
   "name": "WTF - Where\u2019s The Fish?",
   "description": "WTF is a data integration fishing application covering the west coast of North America. It helps you know when and where migratory fish, like salmon and halibut, and pelagic fish, like tuna and Dorado, are in, or likely to be in an ocean region. It covers the west coast of North America. It has built in models that run on real time ocean data that show when conditions are conducive to each species. This helps people know when conditions are right for the species they may be interested in. It gathers real time fish detections from a variety of sources to alert you to actual fish presence. It is e-scouting for fish. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T01:28:06.551Z",
   "updatedAt": "2026-03-31T14:31:42.736Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Wayne Clifford",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

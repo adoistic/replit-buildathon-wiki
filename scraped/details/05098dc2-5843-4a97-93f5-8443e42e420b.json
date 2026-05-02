@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "05098dc2-5843-4a97-93f5-8443e42e420b",
   "name": "Smart Crowd Management",
   "description": "In large multitiered venues such as stadiums, arenas, mosques, and banquet halls featuring flexible seating or standing areas, event managers confront the paramount challenge of orchestrating crowd flow.\nSmart Crowd Management offers an AI-driven solution to this and myriad related issues by leveraging multi-camera and sensor networks for vigilant monitoring, while projecting real-time insights on screens at entrances and lobbies. Additionally, it equips volunteers and managers with intuitive mobile apps, facilitating seamless communication and comprehensive oversight of crowd dynamics across the entire venue layout or targeted zones as needed.\nNote: This web site is a single page website developed to give demo and prototype of some selected scenarios. Actual screens and apps will be developed after the project signoff.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-04T05:36:18.834Z",
   "updatedAt": "2026-04-08T09:48:26.359Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Saeed Ahmed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKB4h39b7p2rhGShLxpiJxi8KcYRCyX3FaksTHS6mifqLuBCA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

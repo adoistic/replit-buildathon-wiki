@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ddf1d27f-0dab-4416-ba25-8232d4ef870b",
   "name": "\u0628\u0646\u0627\u0621 \u0628\u0648\u0627\u0633\u0637\u0629 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a",
   "description": " \u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u0628\u0646\u0627\u0621 \u0628\u0648\u0627\u0633\u0637\u0629 \u0645\u0648\u0627\u062f \u0645\u062a\u0648\u0641\u0631\u0629 \u0641\u0649 \u0634\u0645\u0627\u0644 \u0627\u0641\u0631\u064a\u0642\u064a\u0627 \u0644\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0631\u062e\u064a\u0635 \u0648\u0627\u0644\u0645\u062d\u0627\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u0628\u064a\u0626\u0629 \u0639\u0646 \u0637\u0631\u064a\u0642 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u0649 \u064a\u0633\u062a\u062e\u062f\u0645 \u0641\u0649 \u0627\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0627\u0628\u0639\u0627\u062f \u0648\u0627\u0644\u0645\u0648\u0627\u062f \u0648\u0637\u0631\u064a\u0642\u0629 \u062a\u062e\u0644\u064a\u0637\u0647\u0627 \u0648\u062f\u0645\u062c\u0647\u0627 \u0628\u0646\u0633\u0628 \u0645\u062d\u062f\u062f\u0629 \u0648\u064a\u0645\u0643\u0646 \u0627\u0646 \u062a\u0635\u0644\u062d \u0647\u0630\u0647 \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0641\u0649 \u0645\u0646\u0627\u0637\u0642 \u0645\u0639\u064a\u0646\u0629 \u0645\u0646 \u0627\u0644\u0639\u0627\u0644\u0645 \u0627\u0630\u0627 \u062a\u0648\u0641\u0631\u0629 \u0646\u0641\u0633 \u0627\u0644\u062e\u0627\u0645\u0627\u062a ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:56:44.863Z",
   "createdAt": "2026-05-02T14:56:43.557Z",
   "updatedAt": "2026-05-02T15:36:17.570Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Halim161163",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKvfrSslMCYGdQtKLaH94Z6Ui2jYiEVcxxGf5EBABEYaWunFkc=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:56:44.863Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

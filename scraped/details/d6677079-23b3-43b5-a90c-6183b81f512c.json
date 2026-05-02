@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d6677079-23b3-43b5-a90c-6183b81f512c",
   "name": "videoReady",
   "description": "Raw clips to YouTube ready in 5 minutes for personal brands and creators.\n\nUpload your footage. Our AI transcribes, analyzes frames, and automatically generates rich motion graphics with chapters, callouts, captions, and dynamic overlays.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:10:05.328Z",
   "updatedAt": "2026-04-10T17:00:26.586Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Samuel Oluwagbami",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1310,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

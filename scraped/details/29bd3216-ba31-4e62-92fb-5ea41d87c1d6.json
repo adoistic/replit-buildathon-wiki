@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "29bd3216-ba31-4e62-92fb-5ea41d87c1d6",
   "name": "Flatline - Know your number. Live your choice",
   "description": "Flatline shows you exactly how much money you're on track to leave behind when you die \u2014 not to guilt you into spending it, but to make sure it's a choice. Most people are sitting on more than they think, giving up experiences, generosity, and joy without realizing it. Flatline puts that number front and center so you can decide: spend it, give it, or leave it. Just don't do it by accident.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:49:14.634Z",
   "updatedAt": "2026-03-26T20:54:07.200Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Thuy Do",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

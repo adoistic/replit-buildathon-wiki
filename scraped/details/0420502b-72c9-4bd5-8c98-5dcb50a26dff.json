@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0420502b-72c9-4bd5-8c98-5dcb50a26dff",
   "name": "Universal Platinum",
   "description": "Universal Platinum Private Limited (UPPL) , a New Age Research, Development and  Manufacturing Company focused on PGM (Platinum Group of Metals). We have our H.O in Vadodara, Gujarat & our refining and manufacturing facility  in Navsari also in Gujarat.\n\nOur infrastructure is set up to produce high quality industrial and investment grade  products from precious metals mostly PGMs (Platinum Group of Metals). Using cutting-edge  technology and with a proficient team of expert mineral engineers, the  UPPL lab is one of the key manufacturers of Platinum Labware,  Alloys , Catalysts and PGM salts in India.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:49.602Z",
   "createdAt": "2026-05-02T12:14:48.937Z",
   "updatedAt": "2026-05-02T12:43:43.245Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Sandeep P",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:49.602Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

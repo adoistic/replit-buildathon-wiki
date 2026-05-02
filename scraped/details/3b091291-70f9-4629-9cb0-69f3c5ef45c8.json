@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3b091291-70f9-4629-9cb0-69f3c5ef45c8",
   "name": "FunnelFind",
   "description": "FunnelFind \u2013 Discover Winning Funnels Instantly\n\n\n\nFunnelFind is the ultimate funnel discovery tool built for marketers, growth hackers, SaaS founders, e-commerce businesses, and agencies who are tired of building funnels from scratch. Instead of guessing what works, FunnelFind lets you explore and analyze real, high-converting sales funnels used by the fastest-growing brands on the internet.\nWhether you're launching a new product, optimizing an existing campaign, or looking for inspiration to boost your conversion rates, FunnelFind gives you instant access to proven funnel structures that actually drive results. Stop wasting time and budget on untested strategies -  learn from what's already working in your niche and apply those insights directly to your own marketing.\nFor SaaS founders, FunnelFind reveals how top software companies guide users from first click to paid subscription. For e-commerce brands, it uncovers the exact steps leading shoppers from discovery to checkout. For agencies, it becomes an unfair advantage -  delivering client-ready funnel research in minutes instead of days. For growth hackers and marketers, it's the fastest way to find gaps, spot trends, and outperform the competition.\nFunnelFind is designed to be simple, fast, and actionable. No steep learning curve, no bloated dashboards -  just clear, structured funnel data you can put to work immediately. Whether you're a solo founder or part of a larger marketing team, FunnelFind scales with your ambition and helps you make smarter, data-backed decisions at every stage of the customer journey.\nStart discovering winning funnels today and transform the way you plan, build, and optimize your marketing - with FunnelFind.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:28:40.181Z",
   "updatedAt": "2026-03-29T16:32:35.902Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Illia",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJRrflV-QWmu7SG6iSL-UvjX7p6V4M-ytuKvktYIvy7FpvtERi=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

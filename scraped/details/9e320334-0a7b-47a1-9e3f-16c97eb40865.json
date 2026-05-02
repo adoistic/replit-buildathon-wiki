@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9e320334-0a7b-47a1-9e3f-16c97eb40865",
   "name": "Vision Quality Hub",
   "description": "This project is a startup material studio \u2014 a structured workspace for building all the foundational assets a early-stage startup needs to validate and communicate its idea.\nThe work spans several categories:\n1)    Strategic frameworks \u2014 Business Model Canvas and related validation tools to map out the business logic clearly.\n2)    Pitch and validation decks \u2014 Slide presentations focused on Product Market Fit, Founder Market Fit, and Business Model Fit, each telling a different part of the story to different audiences.\n3)    Animations and videos \u2014 Visual content to explain the product, process, or vision in a compelling and shareable format.\n4)    Research materials \u2014 Interview guides, scripts, and data analysis tools to support customer discovery and hypothesis validation.\n\nThe goal is to build all these materials iteratively inside this environment \u2014 using code to generate polished, professional outputs \u2014 so everything stays organized, version-controlled, and easy to update as the startup evolves.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:00:42.503Z",
   "updatedAt": "2026-04-10T15:37:58.391Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Joaquin Castellanos",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLrWB9bAszPhZUU2Om7vg31Mit3SwqyD8cvFlDfJAcBciWHEQ4=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

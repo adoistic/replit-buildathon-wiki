@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c7c1047d-46c8-402e-857b-ab945be0f037",
   "name": "Show Fundr",
   "description": "Vibe Stage\u00a0is a commitment-based crowdfunding platform for live music. Fans pledge for tickets but are only charged if the show hits its minimum goal \u2014 if not, no one pays. Artists and venues only confirm and book a show once demand is mathematically proven, eliminating the financial risk of playing to an empty room.\nThe platform features a dark neon concert-style UI, real-time pledge progress tracking, Stripe-powered card-save-and-charge-on-success flows, automated revenue splits (band / venue / co-promoter), and an anti-scalper resale market capped at 10% markup with 5% returning to the original artist.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:49:30.306Z",
   "updatedAt": "2026-04-16T13:13:43.099Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Cory Higham",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 8700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

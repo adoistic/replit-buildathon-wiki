@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "49b2d575-5f99-4667-88de-4b89f6f4a7ec",
   "name": "The Abstracts",
   "description": "Abstract artist. Acrylic on canvas. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:44:29.656Z",
   "createdAt": "2026-05-02T14:44:28.939Z",
   "updatedAt": "2026-05-02T14:56:34.067Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58536510",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKd5dbRxCQ9RkkRL2MaWdaJ8QYihSax0lUJAxb28LFTi7Jf2Q42Tg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:44:29.656Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

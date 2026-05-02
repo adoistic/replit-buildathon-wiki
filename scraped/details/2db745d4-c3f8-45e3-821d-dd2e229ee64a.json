@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2db745d4-c3f8-45e3-821d-dd2e229ee64a",
   "name": "Wantit",
   "description": "Most marketplaces are built around what sellers list. Wantit is built around what buyers actually want. By letting users post their needs and receive offers, it transforms a passive browsing experience into an active, efficient exchange.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:50:07.086Z",
   "updatedAt": "2026-03-27T02:58:50.319Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ting Teng",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "53854436",
@@ -236,6 +242,5 @@
       "profileImageUrl": null,
       "inviteId": "7c165d29-d9fb-4f87-88b6-65088f44e374"
     }
-  ],
-  "awards": []
+  ]
 }

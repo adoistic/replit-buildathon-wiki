@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "942ffc93-7d9e-4f72-bcfd-23ac5b88d70e",
   "name": "The Life Project",
   "description": "The Life Project is an awareness-based system designed to help individuals understand their habits, reduce distraction, and build discipline through small, consistent daily actions.\n\nIt combines reflection, structured tasks, and simple behavioral insights to guide users toward clarity, focus, and a more meaningful direction in life.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T07:06:07.901Z",
   "updatedAt": "2026-04-09T17:39:43.371Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "harpreet singh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJUEqhHoMy2h0QPboYvsL_1ynnfs0CdACbHj3BWgcVgjRP99KhV=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

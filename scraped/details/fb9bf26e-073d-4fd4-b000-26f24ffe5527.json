@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fb9bf26e-073d-4fd4-b000-26f24ffe5527",
   "name": "Orijo-AI signal pro",
   "description": "The AI Trading Signal & Analytics Platform is a Software-as-a-Service (SaaS) solution designed to help traders make informed decisions through automated market analysis, real-time alerts, and simplified trading signals.\nThe platform aggregates financial market data, analyzes historical patterns (up to 5 years), and delivers actionable insights such as Buy, Sell, or Hold signals, along with short-term predictions.\nThe system is built to eliminate complexity and provide clear, fast, and data-driven decisions for traders at all levels.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:44:25.509Z",
   "updatedAt": "2026-04-09T19:04:53.163Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Dauda Kayode",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

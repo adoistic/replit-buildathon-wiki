@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "70a5b3e8-0f04-4846-8ceb-36744a86673b",
   "name": "SAIVINK\u2122",
   "description": "SAIVINK\u2122, the first of its kind printer ink-conserving AI application, that smartly lets you print just what was really relevant for you. \n\nNo grayscaling needed, no superfluous ink on images, no faded text, no frequent cartridge replacements, no need for duplicate cartridges or refill links . . .\n\nOn the contrary, good quality printed text, intact document structure with images outlined, client eco-mode colour prints, text only and image only modes, a host of proprietary algorithms, and much more . . .\n\nFreemium options . . .\n\nhttps://SAIVINK.replit.app\n\nTry SAIVINK\u2122 without an account \nor create a free Saver account\n\nMORE DETAILS\nSAIVINK\u2122 is an AI-powered printing optimizer designed to save ink, paper, and costs. It features real-time document visual alteration, in order to enable \"relevant\" printing,  helping you reduce your environmental footprint with every print. It uses advanced AI to utilise various image filters based on the content relevance to the user, thus spending expensive ink only where it is needed.\nThe web application has been developed on Replit 100% and boasts of cutting-edge AI used to orchestrate and manage various features and functions, unimaginable a couple of years ago. Replit has been able to provide everything needed to launch an app from idea - to - design - to - development - to - implementation - to - testing - to - launch. And much more . . .",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:15:55.962Z",
   "createdAt": "2026-05-02T12:15:55.304Z",
   "updatedAt": "2026-05-02T14:48:49.164Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "AM Intel",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:55.962Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

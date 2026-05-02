@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "689664ed-0253-4693-9ffa-b6f814155998",
   "name": "Vibe Blocks (Demo project)",
   "description": "Adults are vibe coding \u2014 describing what they want and watching AI build it. VibeBlocks brings that same magic to kids aged 5-11.\n\nChildren type what they imagine in plain English \u2014 \"make the dog jump 3 times\" \u2014 and AI instantly generates colourful Scratch-style visual blocks they can see and understand. A sprite executes the program live on screen, and with one toggle, kids can see the equivalent real Python or JavaScript code. No drag-and-drop. No syntax to memorize. Just imagination to code in 30 seconds.\n(Demo Site Not For Inclusion In Competition)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T16:07:16.604Z",
   "updatedAt": "2026-03-25T16:17:13.834Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Eris Taylor",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1771501695464_882fcbdc6837c7bf2c5ef45ce214fc87.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 13050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

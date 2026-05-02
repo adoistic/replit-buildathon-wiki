@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bdc73aff-9d3b-4fa6-a2f3-a14abf9aa42a",
   "name": "Barcode Blaster",
   "description": "This is a AR game made for as a non expensive alternative for paintball .   ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:09:32.816Z",
   "updatedAt": "2026-03-26T13:51:43.116Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ruchir Kale",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1767710725176_6ebcf20c3e44eafa92934ee84358bfc3.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

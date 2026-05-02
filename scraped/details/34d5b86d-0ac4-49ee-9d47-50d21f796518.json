@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "34d5b86d-0ac4-49ee-9d47-50d21f796518",
   "name": "UNDRGRND",
   "description": "UNDRGRND is a localized discovery platform built to elevate the independent music scene by exclusively showcasing venues with a capacity of under 300 people. Using a bold, punk aesthetic, the app creates a dedicated channel for artists in genres like Indie, R&B, and Rock to connect with listeners who value authenticity over mainstream marketing. By centralizing schedules and social profiles for small stages\u2014such as those found in Charlotte's NoDa and Plaza Midwood neighborhoods\u2014it acts as a digital roadmap to a city's most intimate and high-energy live performances.\n\nIterations to come: Login feature, links to ticket service. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 26,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:16:51.594Z",
   "updatedAt": "2026-04-08T22:06:19.850Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Alesa Balaj",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK_NEUstDsusQua3TaZ6Fxi1-iUWGeXSlK3zhcm1ir2TVkubIOK=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 26,
+  "bucksTotal": 15380,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

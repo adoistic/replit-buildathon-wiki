@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b14b8755-6089-4ed6-834e-b850b7dc2400",
   "name": "Powa Play",
   "description": "World\u2019s first Web app marketplace installable on any device. Where creators can build, share projects, get feedback, and even get paid. It currently consist of all the buildathon users but for anyone with a Replit account projects should be accessible. The goal is make any webapp instantly deployable on any device with a simple click to download. Looking into how to enable satellite service, better background and offline sync as well as enabling agents to work securely over the web using x402 Protocol, Wasm, and x25519 Web Crypto security via bitcoin ledger like methodologies. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T22:45:49.520Z",
   "updatedAt": "2026-04-10T20:06:15.017Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Dennis Stewart",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKjYOmKUo9VJumCjYANOa5YmL3niIoyh87M9sQdH652i8UPrw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

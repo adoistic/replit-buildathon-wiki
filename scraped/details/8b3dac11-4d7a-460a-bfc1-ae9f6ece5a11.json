@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8b3dac11-4d7a-460a-bfc1-ae9f6ece5a11",
   "name": "Fog of War",
   "description": "The Concept (Explained Simply):\n\u200bImagine playing the ultimate game of hide-and-seek in a dark maze, where everyone puts a little money into a giant prize jar to join.\n\u200bHere is how it plays:\n\u200bThe Map: You run around collecting treasure, but you cannot see the other players. You can only see their glowing footprints. If the footprints are bright orange, watch out\u2014someone is right next to you! If they are faded blue, they are far away.\n\u200bThe Battles: If you accidentally bump into another player in the dark, you automatically fight them to steal their loot.\n\u200bThe Twist: Right before the game ends, a loud alarm goes off. The player holding the most treasure suddenly glows bright gold so everyone in the maze can see exactly where they are. The hunter becomes the hunted.\n\u200bHow to Win: When the clock runs out, the player who survived with the most treasure wins almost all the money in the prize jar.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T02:28:00.428Z",
   "updatedAt": "2026-04-09T17:48:24.350Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Latvia-yce",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLERf-GmfzrNTSwURRGKQnN-vWshAL3pV_XrM4yJ-F3bRwhFQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

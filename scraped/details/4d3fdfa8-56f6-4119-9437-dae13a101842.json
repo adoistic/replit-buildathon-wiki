@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4d3fdfa8-56f6-4119-9437-dae13a101842",
   "name": "SymphoTalk\u00ae",
   "description": "SymphoTalk\u00ae is a governed intent-to-execution platform that moves from business and brand intent into governed software execution, roadmap planning, learning systems, and foresight analysis. It uses Prompt Governance, Codex, Roadmap Governance, executive AI agents, lineage, and drift checks to keep vision, code, and delivery aligned. For the Buildathon, we advanced the platform with MCP OAuth authentication so AI workspace agents can enter the system lawfully and operate within scoped governance boundaries.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:52.061Z",
   "createdAt": "2026-05-02T12:25:51.221Z",
   "updatedAt": "2026-05-02T17:14:25.504Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "SymphoTalk\u00ae",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:52.061Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

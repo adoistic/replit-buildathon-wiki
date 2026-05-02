@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "07cd6fd0-4da7-40fa-a235-9722bd4c7bd0",
   "name": "HealthyLiving",
   "description": "Modern life makes choosing convenience over health far too easy. With junk food being more accessible than ever, lifestyle-related illnesses like diabetes and heart disease are on the rise. HealthyLiving was created to bridge this gap, making a healthy lifestyle both achievable and engaging.\n\nThe app is built on the idea that health is more than just a number on a scale. Since a lower weight doesn't always mean a healthy body, the focus is on a balanced intake of proteins, vitamins, and carbs. During onboarding, users provide their age, height, and weight, but also describe their daily routine, health issues, and allergies in their own words. An AI analyzes this context to generate a custom weekly diet that is easy to prepare and medically sound.\n\nThe program is structured into six active days per week, with six small meals daily to maintain steady energy. To ensure accountability, the app sends timely notifications, and users upload a photo of every meal. Each morning begins with a weight check-in to monitor progress. To complement the diet, the AI suggests two daily workouts, like walking or jogging, which adjust in intensity as the user gets stronger.\n\nTo make discipline feel less like a chore, the experience is gamified. Users earn a point for every timely meal photo, an extra point for a perfect daily streak, and two bonus points for completing a full week on track. New users can start with a one-week free trial to experience the AI-generated plan before moving to a monthly subscription. It\u2019s a straightforward, fun way to finally master the discipline of a healthy life.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:35:00.998Z",
   "updatedAt": "2026-03-27T07:23:52.835Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shrey Naygandhi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

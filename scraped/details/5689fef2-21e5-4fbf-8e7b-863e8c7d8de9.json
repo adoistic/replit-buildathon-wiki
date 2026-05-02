@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5689fef2-21e5-4fbf-8e7b-863e8c7d8de9",
   "name": "Porch Light: See who\u2019s free. Skip the texting.",
   "description": "Parents shouldn\u2019t have to coordinate play dates all day. Instantly see who\u2019s available.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:35:25.174Z",
   "createdAt": "2026-05-02T15:35:24.504Z",
   "updatedAt": "2026-05-02T16:53:02.770Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Meghan Scoresby",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJAL3D8IgAb6mpCbepL98Fa9HVJFDnnwqE9s-eLNWtL9V7XMjci2g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:35:25.174Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

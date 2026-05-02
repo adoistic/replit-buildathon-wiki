@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ad55fee3-9d88-47b3-b888-8fbb3b3b205c",
   "name": "MYCaFolio",
   "description": "**MYCaFolio \u2013 AI-Powered TCG Portfolio & Profit Analytics**\n\nMYCaFolio is a next-generation portfolio management platform designed specifically for trading card collectors and resellers. It transforms card collections into structured financial assets, enabling users to track purchase prices, sales, grading results, and overall profitability in one place.\n\nUnlike traditional collection apps, MYCaFolio focuses on **investment performance**, not just inventory. Users can visualize their total asset value, ROI, and turnover efficiency, making it easier to understand which cards actually generate profit.\n\nThe platform integrates AI to provide actionable insights, such as:\n\n* Trade performance analysis (ROI, holding period, efficiency)\n* Sell/hold recommendations based on user data\n* Portfolio-level insights to identify strengths and weaknesses\n\nOur goal is to bridge the gap between collecting and investing by turning fragmented card data into meaningful analytics.\n\nIn the long term, MYCaFolio aims to build a unique, user-driven dataset of real transaction prices and grading outcomes. This data will power advanced insights, market trends, and SEO-driven content, creating a scalable ecosystem around trading card investment intelligence.\n\nCurrently in early growth, MYCaFolio focuses on improving user retention through better onboarding, real-time asset visualization, and gamified engagement mechanisms.\n\nWe believe the trading card market is evolving into a data-driven investment space\u2014and MYCaFolio is building the infrastructure to support that shift.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T13:13:03.051Z",
   "createdAt": "2026-05-02T13:13:02.370Z",
   "updatedAt": "2026-05-02T13:24:28.607Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Takeshi Iwashita",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJXqQvcxTnG0EWIuRw29BxVP1zwd3v2i_Jr9M_yrtQdLo8Raw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:13:03.051Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

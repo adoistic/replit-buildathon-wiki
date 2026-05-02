@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "46c85c7a-e90b-47a8-b114-5247d1d9e0c8",
   "name": "Zpender",
   "description": "Zpender : Smart Expense Tracker\nTake control of your spending without the hassle. Zpender connects directly to your bank account and automatically syncs every transaction in real time  manual entry, no guesswork.\nGet a clear picture of where your money goes with beautiful category breakdowns, daily spending trends, and instant summaries. Whether it's fuel, food, or anything in between, Zpender keeps you one step ahead of your finances.\nKey Features:\n\n\ud83d\udd17 Auto bank sync , connect once, track always\n\ud83d\udcca Category breakdown with visual charts\n\ud83d\udcc8 Daily & monthly spending trends\n\ud83c\udfaf Budget goals to stay on track\n\u26a1 Real-time transaction updates\n\nSimple. Smart. Zpender.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:17:33.541Z",
   "createdAt": "2026-05-02T12:17:32.870Z",
   "updatedAt": "2026-05-02T17:04:42.421Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-58476038",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKgxEI63HQ69KrE6qZr9lk-ateF5CmYKQBUK4NH8zneNvcHE5OE=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:17:33.541Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

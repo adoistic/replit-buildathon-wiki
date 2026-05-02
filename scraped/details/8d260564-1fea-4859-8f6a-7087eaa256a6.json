@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8d260564-1fea-4859-8f6a-7087eaa256a6",
   "name": "Money machine",
   "description": "A 49-bot AI system that builds, runs, and grows digital businesses automatically.\nEach bot has a specific role \u2014 instead of one tool doing everything, the system works like a full team handling:\nproduct creation\nmarket research\nlistings and SEO\npromotion and content\nautomation and posting\ntracking and optimization\nYou put in an idea, and the system breaks it down, executes it across the bots, and turns it into a finished product that\u2019s ready to sell and promote.\nIt\u2019s built to run without subscriptions, using a BYOK setup, so users control their own keys and costs.\nThe goal is simple:\nturn ideas into consistent, repeatable output without doing everything manually.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:12:37.353Z",
   "createdAt": "2026-05-02T16:12:36.336Z",
   "updatedAt": "2026-05-02T16:25:24.494Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Tia simmons",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwY0iHX6sN0rOJCZ43SundNwIrkfh435XUcytPSfPgbYTArg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:12:37.353Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

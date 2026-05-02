@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c8537c17-aefc-403c-92c1-20d203985e2a",
   "name": "ArenaPulse AI",
   "description": "An AI-powered sustainability and innovation platform that helps organizations, sports events, and young leaders make smarter environmental, health, and community decisions through real-time insights, predictive analytics, and collaborative action.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:57:37.288Z",
   "createdAt": "2026-05-02T14:57:36.121Z",
   "updatedAt": "2026-05-02T15:23:13.026Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58537279",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI2f7NJci9A-0a52QmZGEIs1Ox7fHKNbH9lw8FSqHKR6WoAjkSY=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:57:37.288Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

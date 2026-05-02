@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "872f66bf-caf9-4821-94cb-e8a173929378",
   "name": "Isla Nublar Experience (Jurassic Park IRL)",
   "description": "A fully interactive fan-built digital experience for the world's most dangerous theme park. Explore a 3D park map, encounter dinosaurs across five sectors, get your official visitor credentials, and chat with InGen's AI Park Intelligence System. Built with a complete investor pitch deck, financial model, mobile companion app, and Stripe-powered park pass checkout. Everything you need to visit \u2014 except the helicopter.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T23:45:48.499Z",
   "updatedAt": "2026-04-15T21:37:44.499Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Anth",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 2050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

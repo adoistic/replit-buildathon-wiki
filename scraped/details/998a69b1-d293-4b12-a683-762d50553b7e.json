@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "998a69b1-d293-4b12-a683-762d50553b7e",
   "name": "EDUVERSE : Smart Learning Network",
   "description": "EduVerse is a next-generation Al-powered educational platform designed to bridge the gap between students and teachers through smart digital integration. In today's rapidly evolving educational landscape, traditional systems often fail to provide personalized learning, efficient communication, and real-time academic support. EduVerse addresses these challenges by combining artificial intelligence, cloud-based infrastructure, and\n\nintuitive user interface into a unified learning ecosystem.\n\nThe platform consists of two primary modules: the Student Portal and the Teacher Portal, both interconnected to ensure seamless communication and collaboration. EduVerse is not just a learning management system-it is a complete digital learning companion that enhances academic performance, simplifies administrative tasks, and promotes holistic development.Purpose of Development\nThe main purpose behind developing EduVerse is to solve real-world problems faced by students and teachers in schools. Students often struggle with lack of guidance, unclear concepts, and poor access to personalized help, while teachers face challenges in managing attendance, assignments, evaluations, and communication efficiently.\nEduVerse aims to:\nProvide personalized AI-based learning support to students\nSimplify classroom management for teachers\nEnable real-time communication between students and teachers\nPromote holistic development including skills, talent, and vocational learning\nReduce dependency on multiple apps by integrating everything into one platformCore Concept\nEduVerse works as a Smart Learning Network, where all academic activities are digitally connected. It uses cloud technology (like Firebase and APIs) and AI models to automate tasks, analyze data, and assist users in real time.\nThe system follows a simple flow:\nTeacher uploads content \u2192 Data stored in cloud \u2192 Students access \u2192 AI enhances learning \u2192 Feedback & tracking \u2192 Continuous improvement",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T02:39:59.220Z",
   "updatedAt": "2026-04-09T17:23:23.417Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Arindam Srivastava",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

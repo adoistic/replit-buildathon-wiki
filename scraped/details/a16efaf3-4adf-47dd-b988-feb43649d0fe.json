@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a16efaf3-4adf-47dd-b988-feb43649d0fe",
   "name": "OpenFit",
   "description": "OpenFit: The Free AI Strength Coach \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\nWhy pay $80/year for a fitness app? OpenFit is a minimalist, AI-powered workout generator built to give you premium personal training for zero cost.\nHow it works:\nPick your gear: Toggle what equipment you actually have (Dumbbells, Kettlebells, or just Bodyweight).\nSet your vibe: Tell the AI how much time you have and which muscle groups you want to hit.\nGet to work: OpenFit generates a custom, high-intensity routine instantly with a clean, dark-mode tracker.\nBuilt solo for the Replit Buildathon using Agent 4. No subscriptions, no fluff\u2014just gains. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T17:35:34.512Z",
   "updatedAt": "2026-03-30T19:21:56.601Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Cayden Rouse",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

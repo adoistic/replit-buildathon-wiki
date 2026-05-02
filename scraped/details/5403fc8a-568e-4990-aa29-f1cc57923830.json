@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5403fc8a-568e-4990-aa29-f1cc57923830",
   "name": "Clube Sou Brasil",
   "description": "A Sou Brasil \u00e9 um Clube de Benef\u00edcios que atrav\u00e9s de Parcerias de Sucesso, visa proporcionar ao Brasileiro, Descontos Reais, Pr\u00eamios e Benef\u00edcios de uma forma como nunca vista antes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:39:22.309Z",
   "createdAt": "2026-05-02T17:39:21.638Z",
   "updatedAt": "2026-05-02T17:45:48.866Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sou Brasil",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKX71_m4RI649fkgcZQfnU7epWaE60dBU7NMPp5rbwH5yf2snE=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:39:22.309Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e9c6e5d3-8e75-4809-a7c9-1cb01ddb142c",
   "name": "What would you do?",
   "description": "What would you do? How do you respond to a complex scenario? Do you score well, or is your response below par? Play against friends and family to see who can navigate each scenario on a daily basis the best! ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T19:46:25.664Z",
   "updatedAt": "2026-04-09T17:40:59.475Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-49243394",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "59f427f6-a042-4d48-b170-ffc5334304cd",
   "name": "VibeCheck / AdBrain: Predict How Brains React to Ads Before Spending a Dollar",
   "description": "Every creative team knows the struggle: you launch an ad, but you don't really know if it will work until the budget is already spent. Traditional ad testing is broken. Focus groups take 4-8 weeks, EEG neuro-research labs cost tens of thousands, and human panels are riddled with subjective bias.\n\nMeet Vibe Check, an AI-powered neuro-cognitive simulator that predicts how the human brain will respond to your advertisements before you spend a single dollar on media\n\nInstead of relying on gut feelings, you can simply upload your creative (video or text) and get lab-quality cognitive insights in under 10 minutes. Our engine analyzes your ad the way a real human brain does, generating predictive responses without recruiting a single test subject.\n\n\ud83e\udde0 What VibeCheck Measures:\n1. Visual Capture & Attention Guidance: Does it grab their eye and direct their focus?\n2. Emotional Salience: Will they feel something?\n3. Memory Encoding: Will they remember it at purchase time?\nMessage Comprehension: Do they get the core message?\n4. Decision Readiness: Will they act on it?\n5. Cognitive Friction: Is the ad easy to process?\n\n\u2728 Key Features:\na. Target Any Audience: Select specific demographic cohorts by age (18-24 up to 50+), gender, and geography. The AI adapts the simulation to perfectly match your target audience.\nb. See Inside the Brain: Interact with our 3D volumetric brain heatmaps and time-synced, frame-by-frame filmstrips to see exactly when your audience zones in or drops off. Get actionable recommendations to hand directly to your editor.\nc. Instant A/B Testing: Upload two variants of an ad and settle subjective creative disputes with data-backed cognitive scores instantly.\nd. Enterprise-Grade Privacy: Your pre-release creative never leaves your account, backed by encrypted uploads and user-scoped storage.\n\nVibeCheck is built for marketers, creative directors, agencies, and media buyers. Stop guessing. Start knowing.\n\nWe\u2019d love to hear your feedback let us know what you think",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T19:27:02.760Z",
   "updatedAt": "2026-04-17T13:29:56.239Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shubham",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 23,
+  "bucksTotal": 4460,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

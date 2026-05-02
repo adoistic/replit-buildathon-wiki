@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0ed5ab36-3c73-487c-8b2a-01904e083018",
   "name": "Stacker",
   "description": "Stacker is a purpose-built portfolio app for the precious metals community\u2014a modern solution designed specifically for \u201cstackers.\u201d\nInvestors in gold and silver regularly accumulate physical assets to hedge against inflation and preserve long-term wealth. Yet today, most are stuck using outdated spreadsheets to track purchases, values, and holdings.\nStacker replaces that friction with speed and automation.\nUsing the device camera, Stacker instantly catalogs new acquisitions\u2014detecting metal type, weight, estimated value, and mint details\u2014eliminating manual entry entirely. Users get a clean, real-time view of their portfolio with interactive charts, real-time pricing, and integrated market news.\nBeyond tracking, Stacker is evolving into a full platform, with social features that connect stackers, share insights, and build community around physical asset investing. Premium users will also gain access to a personalized AI agent that optimizes buying, selling, and overall stacking strategy.\nStacker is the tool the stacking community has needed for years\u2014and now it finally exists.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:41:39.788Z",
   "updatedAt": "2026-03-27T03:29:26.325Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Foster Hayes",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 125,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

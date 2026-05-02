@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "248df043-8937-47dc-a23b-5616ee23e5ed",
   "name": "Whole Learning Coach",
   "description": "Whole Learning Coach (WLC) is an AI-powered learning companion designed to support the full development of K\u201312 students across the African diaspora. WLC goes beyond traditional edtech by integrating academic mastery, cultural identity, and wellness into a single daily learning experience.\n\nToday\u2019s education systems often fail to reflect students\u2019 lived experiences or support their holistic growth. Most curricula lack culturally relevant content, and students are significantly more engaged when they see themselves in what they learn. WLC directly addresses this gap by delivering culturally-grounded, adaptive learning powered by AI.\n\nThe platform combines:\n\n- Adaptive AI instruction that generates personalized math, reading, and writing content in real time\n- Cultural affirmation woven into every lesson through names, histories, and global African perspectives\n- Whole-child wellness through daily check-ins, movement, mindfulness, and habit-building\n- Progress tracking with visual skill maps, writing portfolios, and teacher dashboards\n\nWLC is designed as a daily rhythm, not just a tool. Each session includes a structured flow of wellness check-ins, academic learning, cultural connection, and reflection, all within a 30-minute experience that builds consistency and confidence over time.\n\nVision: Every scholar deserves to see themselves in their education and to grow academically, culturally, and personally every single day.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:54.688Z",
   "createdAt": "2026-05-02T12:14:54.015Z",
   "updatedAt": "2026-05-02T12:24:32.192Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nikala Asante",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJOk5wYTQQCAtHLFYDVJU5b0nJh8ExMeFqJNh_lyx7QzTIxPQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:54.688Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

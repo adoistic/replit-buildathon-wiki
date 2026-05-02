@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "68a09d3e-59a6-429a-9777-ee8100319c59",
   "name": "AI Health Symptom Checker",
   "description": "User inputs symptoms \u2192 suggests possible conditions\nUses ML + dataset\n\n\ud83d\udc49 Bonus: Connect nearby hospitals",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:26:01.294Z",
   "updatedAt": "2026-03-27T01:02:13.232Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Bala Ram",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774623013332_37f449a16388945b9689957225a9d07d.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

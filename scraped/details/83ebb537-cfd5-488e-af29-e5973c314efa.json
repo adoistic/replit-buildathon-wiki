@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "83ebb537-cfd5-488e-af29-e5973c314efa",
   "name": "Spun",
   "description": "life is chaotic, expensive, confusing, and kind of hilarious \u2014 and nobody gave us a manual. SPUN is that manual, but it feels like a game your whole family could sit around and play, not a productivity tool or a therapy app.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:41.420Z",
   "createdAt": "2026-05-02T12:00:40.662Z",
   "updatedAt": "2026-05-02T13:27:04.694Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "3D Reconstructed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJbDmOGVm2N6f0MsjhB87LMb1jUscofBT_G3mWaQS3YFpNU-w=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:41.420Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

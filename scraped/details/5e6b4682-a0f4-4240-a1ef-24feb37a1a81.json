@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5e6b4682-a0f4-4240-a1ef-24feb37a1a81",
   "name": "Lyra, AI Coaching App",
   "description": "Indie hackers don't quit for lack of skill. The silence wins. \n\nThere's noone to notice when they've stopped. \nNo team to keep the momentum alive. \nGoals set Monday are gone by Wednesday. Nobody notices. Nobody cares.\n\nLyra notices. Lyra cares.\n\nLyra is the AI coach that shows up every day, holds your vision, gets you unstuck, and keeps driving you toward the founder you want to become.\n\nWith Lyra, you're not building alone anymore.\n\n**NOTE:  I do not plan to continue the buildathon due to Replit costs.\nWhy?\nI burned through $20 in credits just exploring with a few slide decks and sales pages over 2days. I mirrored the same activity in Claude (under the $20/month plan). \nReplit is effectively 10X (or more) the cost of Claude.  But I wanted to share with the community in the event that anyone else wants to spend the most likely $600+ to build out the idea for the competition. GOOD LUCK!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:14:30.851Z",
   "updatedAt": "2026-03-26T08:57:01.509Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Don Wilson",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -209,7 +216,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

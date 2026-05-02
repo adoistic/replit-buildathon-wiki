@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "407b1b0a-fab2-4a27-bfce-c819a9ef7ce9",
   "name": "Briefly",
   "description": "Briefly helps freelancers turn messy client ideas into clear, structured project briefs in minutes.\n\nInstead of endless messages, calls, and unclear requests, clients go through a simple guided conversation that captures exactly what they need.\n\nAt the end, freelancers receive a complete brief with goals, target audience, style direction, and key requirements \u2014 ready to use immediately.\n\nBriefly reduces misunderstandings, saves time, and helps freelancers start projects with clarity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:15:46.427Z",
   "updatedAt": "2026-04-01T18:11:54.137Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "kork",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsZy83KMZBDdtgLmxeodfBNwnawDc2okOfUnW1-_xAG64J7Qq4=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 513,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

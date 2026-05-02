@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c86c9fca-5cbd-4f31-9b61-b14727d16f5b",
   "name": "understand a concept, no matter how hard you think it is.",
   "description": "Never underestimate your ability to learn anything, just need a \u201chow?\u201d and let AI ASSISTANT ANSWER\nWith this platform, you\u2019re never stuck anymore, Whether you\u2019re reading a PDF, notes, or any study material, you have a 24/7 tutor right beside you. Just highlight whats confusing, \u201cexplain it like I\u2019m a 4th grader\u201d / visual, step-by-step, interactive... ANYthing!\n\nits \"how\" in english and, \"keef\" in arabic",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T04:43:50.712Z",
   "updatedAt": "2026-04-02T17:50:25.880Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "bana  Adas",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIcUjgPEXMX9iTB7ESfXnNFO72IpxitrHKNgDBWQkdOdEhsZqc=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 13813,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

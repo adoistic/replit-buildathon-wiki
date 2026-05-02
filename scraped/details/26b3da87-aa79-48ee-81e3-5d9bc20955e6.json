@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "26b3da87-aa79-48ee-81e3-5d9bc20955e6",
   "name": "Mami koka",
   "description": "Mami Koka is an all-in-one digital platform designed to connect people with real opportunities to earn, move, and engage within their community. Built with everyday users in mind, the app allows individuals to easily find jobs, complete quick tasks for instant income (known as Mai Koka), and manage their earnings in a simple and secure way.\nBeyond job connections, Mami Koka also serves as a mini digital marketplace where users can promote services, sell items, and advertise events. It includes ticket booking for events and a wallet system that supports savings and withdrawals through mobile money, making it practical and accessible for users across Sierra Leone.\nA key feature of Mami Koka is its ride system, which introduces a convenient and reliable way for users to move around the city. Users can request rides, view driver locations through map integration, and get directions to their destinations. For drivers, the platform offers an opportunity to earn by accepting ride requests, similar to popular ride-hailing services but tailored to the local environment. The system focuses on safety, affordability, and efficiency, ensuring a smooth experience for both riders and drivers.\nWith integrated location services, real-time updates, and a user-friendly interface, Mami Koka is more than just an app\u2014it\u2019s a growing ecosystem built to empower people, simplify daily life, and create new economic opportunities.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T04:23:49.064Z",
   "updatedAt": "2026-04-02T17:33:48.758Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ivan Archibald Bodkin",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

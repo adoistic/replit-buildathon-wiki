@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "512dc70a-0170-4a93-afb5-cb8b050f9559",
   "name": "Pairs",
   "description": "Pairs is a personalized learning companion for kids, making math and reading feel like play. Built by a parent who believes every child deserves a great tutor, not just the ones who can afford one.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:06.287Z",
   "updatedAt": "2026-04-08T09:17:28.661Z",
   "tags": [
@@ -52,6 +52,13 @@
     "displayName": "Chris Loggins",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774367018193_69009cf6c961d4eab21cc8e7fc349196.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 9800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -253,7 +260,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

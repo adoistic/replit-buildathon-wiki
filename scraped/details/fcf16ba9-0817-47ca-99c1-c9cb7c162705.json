@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fcf16ba9-0817-47ca-99c1-c9cb7c162705",
   "name": "AIGovOps REPLAY LIVE Cryptographically signed receipts for every AI interaction",
   "description": "AIGovOps REPLAY LIVE\nCryptographically signed receipts for every AI interaction - a black box for every prompt, every time, in real-time, locally trustworth ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:03:46.464Z",
   "createdAt": "2026-05-02T16:03:45.683Z",
   "updatedAt": "2026-05-02T16:07:21.442Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Bob rapp",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:03:46.464Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

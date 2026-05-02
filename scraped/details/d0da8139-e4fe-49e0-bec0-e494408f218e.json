@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d0da8139-e4fe-49e0-bec0-e494408f218e",
   "name": "Daily ePlanner (TongShu) aka Chinese Almanac",
   "description": "Spark Tongshu \u2014 The Daily Destiny Engine\n\nSpark Tongshu is a modern application that transforms the traditional Chinese Tongshu (\u901a\u66f8) into a real-time, actionable planning system.\n\nIt combines daily almanac guidance with Flying Star Feng Shui calculations, giving users both time-based and space-based intelligence.\n\n\ud83d\udd2e What makes it unique\n\nInstead of static calendars, Spark Tongshu generates:\n\n\ud83d\udd52 Time Intelligence\n\nBest time windows for action\nDaily do\u2019s and don\u2019ts\nActivation rituals\n\n\ud83e\udded Direction Intelligence (NEW \ud83d\udd25)\n\nWestern compass-based directions (N, NE, E, SE, etc.)\nDaily, Monthly, and Yearly Flying Star overlays\nIdentifies which sectors carry:\nWealth (8, 9)\nRisk (5 Yellow, 2 Illness)\nSupport (1, 6)\n\nUsers don\u2019t just know what to do \u2014 they know where to activate it.\n60 day  masters\nYi Jing Oracle (64 hexagrams)\n\nhttps://salenawong.site/\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:06:00.535Z",
   "updatedAt": "2026-04-16T13:55:38.303Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "salena wong (Spark ChiLena)",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK53x-JsqeyZAQ72e1K2-PBEY1gvFzo-UVphn9VRplGh4oB5w=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

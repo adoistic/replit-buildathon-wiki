@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d9b81781-57ed-4fa3-a6cb-40af8ccf31b7",
   "name": "BoatDNA",
   "description": "BoatDNA securely collects, verifies, and preserves a boat\u2019s full history in one trusted digital timeline",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T00:20:04.990Z",
   "updatedAt": "2026-03-27T04:02:50.319Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-54573868",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -209,7 +216,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

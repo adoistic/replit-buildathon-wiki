@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "323e55e7-3b8f-4e21-b2e7-5baadf2a577d",
   "name": "Freelance Client and Project Management Dashboard",
   "description": "A client portal for a freelance design business where customers can submit requests, upload files, and track the status of their projects",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:06:30.857Z",
   "createdAt": "2026-05-02T12:06:30.173Z",
   "updatedAt": "2026-05-02T14:48:36.681Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Madhan Gopal",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:06:30.857Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

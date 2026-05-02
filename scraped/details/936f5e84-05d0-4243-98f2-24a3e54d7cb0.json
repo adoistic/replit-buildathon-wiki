@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "936f5e84-05d0-4243-98f2-24a3e54d7cb0",
   "name": "SAOViVO",
   "description": "SAOViVO is an open-source tool designed to expand what newsrooms and creators can do with live video, turning streaming into a more flexible and editorially driven format. It was built from a simple idea: live broadcasting shouldn\u2019t be limited by production constraints, but shaped by storytelling needs.\n\nThe project started by enabling teams to transform existing video archives into continuous live streams. This unlocked a new layer of distribution, allowing content to reach audiences in a format favored by platforms without requiring entirely new productions. Early experiments proved that this approach could quickly activate dormant content and generate consistent audience engagement.\n\nAs SAOViVO evolved, it introduced hybrid workflows that blend pre-produced material with real-time live moments. This made it possible to design streams as programmable experiences\u2014where timing, context, and narrative flow are intentionally constructed rather than improvised.\n\nThe current phase focuses on integrating AI to make live streams more responsive and context-aware. This includes the development of dynamic content blocks\u2014such as data-driven segments, automated updates, and localized information\u2014that can be inserted into streams in real time.\n\nOver time, SAOViVO has grown from a practical solution into a broader vision: redefining live video as a modular, programmable medium where content, data, and automation work together to create richer and more scalable storytelling formats.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:09:15.186Z",
   "updatedAt": "2026-03-26T17:24:10.710Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Nico Russo",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

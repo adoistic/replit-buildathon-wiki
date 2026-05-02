@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3278249f-86bf-46af-9577-d9dce5aa4477",
   "name": "Midnight Calm Studios \u2014 Interactive Music Showcase",
   "description": "An interactive music showcase designed for game developers to experience how soundtrack influences gameplay.\n\nThis app combines real-time audio playback with a reactive character system, allowing users to see how music affects mood, pacing, and atmosphere in a game environment.\n\nEach track includes metadata such as BPM, mood, and use cases, helping developers quickly understand where and how the music can be applied in their own projects.\n\nThe goal is to demonstrate how audio and visuals work together to create immersive gameplay experiences.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:49:15.734Z",
   "updatedAt": "2026-03-26T07:24:52.406Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-54366783",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

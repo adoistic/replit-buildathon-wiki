@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9bb5fd48-0d42-4375-80f6-1a0aa905d0d2",
   "name": "Listen & Fix",
   "description": "Listen & Fix is an AI-powered diagnostic and repair platform that gives you the knowledge of a master mechanic, right in your pocket.\n\nWe\u2019ve built a system that fundamentally changes the power dynamic of ownership. When a machine breaks, you don't call a repairman.\n\nYou pull out your phone, point the camera, and let our system listen and look.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:21:44.180Z",
   "updatedAt": "2026-04-01T18:08:20.113Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Chris Koehne",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

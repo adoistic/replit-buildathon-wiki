@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fabbc2e5-6dd2-487c-b759-20da49a22287",
   "name": "SecurityOps Solana Wallet",
   "description": "Simulate, score, and block risky transactions before funds move.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T15:52:18.965Z",
   "updatedAt": "2026-04-06T23:38:28.032Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jelena Stricak",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774739099082_3e6c16b9d128dce5fc5ba9bbe4efef3b.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

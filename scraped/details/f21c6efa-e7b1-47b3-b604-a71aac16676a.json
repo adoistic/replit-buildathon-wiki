@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f21c6efa-e7b1-47b3-b604-a71aac16676a",
   "name": "AI Swarm Trading System",
   "description": "AI Swarm Trading System \u2013 An autonomous multi-agent trading intelligence.\nI built an AI-powered trading swarm that combines multiple specialized agents (Data, Momentum, Sentiment, Volatility, Timing, and Execution) working together to make high-conviction trading decisions across stocks, crypto, and futures.\nThe system analyzes dozens of factors in real-time \u2014 macro correlations, technical momentum, on-chain metrics, news sentiment, volume confirmation, and upcoming events \u2014 then allocates capital intelligently using dynamic risk rules and strict money management. Profits are partially ring-fenced, and the swarm continuously learns from every trade through a weekly self-improvement loop.\nWhat started as a simple idea has evolved into a modular, multi-broker platform (currently live on Alpaca, expanding to AMP Futures and Forex.com) designed to compound capital while protecting against large drawdowns.\nThis project represents hundreds of hours of iteration, learning, and refinement \u2014 built with the goal of creating a genuinely intelligent, adaptive trading system.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:50:43.973Z",
   "createdAt": "2026-05-02T17:50:43.216Z",
   "updatedAt": "2026-05-02T18:25:38.705Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "David Farquhar Darling",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:50:43.973Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

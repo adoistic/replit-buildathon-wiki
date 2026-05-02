@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3264069a-68cd-4a57-9f62-d4bfd95a0f04",
   "name": "Dollar to Table",
   "description": "Dollar to Table is a finance and operations platform purpose-built for restaurants. It replaces the patchwork of spreadsheets, POS dashboards, and gut instinct with one connected system \u2014 real P&L, cash flow, and balance sheet reporting, labor and food cost tracking, menu profitability analysis, revenue forecasting, and a structured weekly management rhythm, all in a single place. The core value: for the first time, restaurant operators can see exactly where every dollar goes, connect financial outcomes to operational decisions, and run their business on data instead of guesswork.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T17:01:27.774Z",
   "updatedAt": "2026-04-09T23:15:21.339Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dollar to table",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLTtiEjGBzhaQIagLJb3U9tCrS42doTDOl-xrXkVhM0fbpUPcsZ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 3880,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "38578390",
@@ -276,6 +282,5 @@
       "profileImageUrl": null,
       "inviteId": "7847ed55-4ac9-497e-bafe-646bddc00f30"
     }
-  ],
-  "awards": []
+  ]
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8027331a-1089-46e6-9a83-4397f1d6d290",
   "name": "MoveSnap AI",
   "description": "AI-powered moving estimate engine that converts messy inputs (text, voice, or images) into structured inventory, pricing, crew size, truck requirements, and time estimates in seconds. Built to replicate how real moving companies think \u2014 not just calculate.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:18.544Z",
   "createdAt": "2026-05-02T12:23:17.869Z",
   "updatedAt": "2026-05-02T12:30:54.468Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Muhammad Ali",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJF_vY5FxwnyT3eZo52rbgl9N3e-WffQAL3Vxz7x5qjOV4BJsnh=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:18.544Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

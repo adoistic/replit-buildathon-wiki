@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "605f3166-f996-4236-b368-33ad3fa07dfc",
   "name": "Spell Strike Tactical",
   "description": "Spell Strike Tactical is a mission\u2011based spelling and vocabulary app that turns word practice into a tactical game. Students complete themed \u201coperations,\u201d earn XP, unlock ranks, and get clear explanations after every word \u2014 including context sentences, spelling rules, and origins. Designed for homeschool families and independent learners, Spell Strike makes spelling structured, motivating, and genuinely fun.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 45,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:43:20.792Z",
   "updatedAt": "2026-04-17T17:11:24.889Z",
   "tags": [
@@ -47,6 +47,72 @@
     "displayName": "Kelly Vanderbeek",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1749082722270_c48d5e38a19c66c79eb11c3c1a0b2d4f.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "af019039-02f5-4d6a-941f-5f7f0a3b249c",
+      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
+      "prizeId": "f6a28115-f889-4f85-92ee-97207e749e15",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:11:35.691Z",
+      "prize": {
+        "id": "f6a28115-f889-4f85-92ee-97207e749e15",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Judges Favorite",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Judges Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 4,
+        "createdAt": "2026-03-26T18:56:51.665Z"
+      }
+    },
+    {
+      "id": "2b17331c-ea8f-4cce-bacf-242aa61e94a8",
+      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
+      "prizeId": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:45:53.631Z",
+      "prize": {
+        "id": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Underdog)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Underdog",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 15,
+        "createdAt": "2026-03-26T18:56:52.995Z"
+      }
+    }
+  ],
+  "favoriteCount": 45,
+  "bucksTotal": 13150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,66 +332,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "af019039-02f5-4d6a-941f-5f7f0a3b249c",
-      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
-      "prizeId": "f6a28115-f889-4f85-92ee-97207e749e15",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T17:11:35.691Z",
-      "prize": {
-        "id": "f6a28115-f889-4f85-92ee-97207e749e15",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Judges Favorite",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Judges Favorite",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 4,
-        "createdAt": "2026-03-26T18:56:51.665Z"
-      }
-    },
-    {
-      "id": "2b17331c-ea8f-4cce-bacf-242aa61e94a8",
-      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
-      "prizeId": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
-      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-10T15:45:53.631Z",
-      "prize": {
-        "id": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (Underdog)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "Underdog",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 15,
-        "createdAt": "2026-03-26T18:56:52.995Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

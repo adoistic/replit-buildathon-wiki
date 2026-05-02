@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4cecfeb4-00bb-4718-9366-3e23ba0fc752",
   "name": "Rewire AI",
   "description": "Turn career confusion into a clear path.\n\nRewire AI is an AI-powered career transition assistant.\n\nIt helps people who feel lost in their professional change by turning their experience, skills and interests into a clear and structured career plan.\n\nUsers describe their situation, and the app generates:\n- a visual mindmap of their profile\n- transferable skills\n- relevant career paths with match scores\n- a simple and actionable step-by-step plan\n\n\nThe goal is to simplify a long and overwhelming phase of career transition and make it visual, structured and actionable.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:24:08.638Z",
   "updatedAt": "2026-04-02T17:24:04.988Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "jean-ely Gendrau",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1213,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

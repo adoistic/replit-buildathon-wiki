@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6f0f0eba-30a0-4bdd-980e-d611d82b616b",
   "name": "Vocabulous",
   "description": "Vocabulous is a science\u2011of\u2011learning app that helps students (or anyone really) actually remember what they learn. It's method works across vocabulary, concepts, and skills using short, smartly timed retrieval bursts instead of more endless cram sessions.\n\nHere's the pitch:\nLearning shouldn\u2019t vanish after a week of studying or even long after a test is over. All that time put into learning something should mean that knowledge stays with you. Vocabulous uses spaced retrieval, one of the most powerful, research\u2011backed strategies in education, to turn a few minutes a day into long\u2011term retention across subjects.\n\nBehind the scenes, Vocabulous tracks how each user responds and personalizes review timing so they see the right items at the right moment, just as they\u2019re on the verge of forgetting, an approach adaptive\u2011learning research links to higher achievement and engagement. On the surface, users just experience quick, focused check\u2011ins: a handful of questions that resurface older vocab, key ideas, and skills from across the course, not just this week\u2019s lesson.\n\nFor teachers, Vocabulous becomes an always\u2011on spiral review partner: it keeps past content alive while you move forward, and gives you a clear picture of what students truly remember and what\u2019s slipping away. For students, it feels like a small daily habit that quietly makes school feel easier over time.\n\n\u27a1\ufe0f Follow this page to see how Vocabulous brings spacing, retrieval, and personalization into real classrooms, and to get early access, demos, and classroom\u2011tested routines you can plug in tomorrow.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 30,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T06:51:27.884Z",
   "updatedAt": "2026-04-09T04:33:29.640Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nathaniel Helland",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJq2jbzdj-Wb4FaO04vmMTp_4ZJ7qvQCqLiVTc5xdQVanetWUgZqg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 30,
+  "bucksTotal": 6550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ce3f9f66-0bd3-4401-86f0-94d3b74082af",
   "name": "ElderCare AI",
   "description": "ElderCare AI is a full-stack AI companion app built for elderly people living alone. It features:\n\n\ud83e\udd16 Sathi \u2014 an AI chat companion powered by Claude (Anthropic) that provides emotional support, detects loneliness/stress, and responds with warmth and care.\n\n\ud83d\udc8a Medicine & Daily Reminders \u2014 add reminders by typing or voice. AI parses natural language into structured reminders.\n\n\ud83c\udd98 WhatsApp Emergency Alert \u2014 one tap sends an emergency WhatsApp message to saved family contacts instantly.\n\n\ud83d\udc99 Mood Tracking \u2014 daily mood check-in with 5 moods, personalized AI responses, and automatic family alerts for distress.\n\n\ud83d\udc65 Emergency Contacts \u2014 save family contacts with direct WhatsApp and call buttons.\n\nBuilt with React + Vite frontend, Express + PostgreSQL backend, Anthropic Claude AI (claude-haiku-4-5), and a large-font, high-contrast cream/teal UI designed specifically for elderly users who live alone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T05:04:36.078Z",
   "updatedAt": "2026-04-02T19:57:50.716Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "SUMAN KUMAR SARDAR",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

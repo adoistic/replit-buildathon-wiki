@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "28e84c6e-0b56-401a-9b77-bffdfa95d468",
   "name": "Death Vault",
   "description": "When We Die is a comprehensive digital life-handover vault. It allows individuals to organize every critical piece of their life, financial, legal, personal, everyday operations , into one secure, structured platform, accessible only by designated beneficiaries at the right moment.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:02:41.758Z",
   "createdAt": "2026-05-02T18:02:41.075Z",
   "updatedAt": "2026-05-02T18:21:57.154Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Pranesh P",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLUMtQbiI21pc_rk-5AeS29hYxk8RAsUu5arhiYoK9FxwRlFQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:02:41.758Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

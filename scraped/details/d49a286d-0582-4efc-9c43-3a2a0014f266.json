@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d49a286d-0582-4efc-9c43-3a2a0014f266",
   "name": "AI Codes It",
   "description": "AI Codes It was born from a simple frustration: why does building a web app still require five accounts, twelve tabs, and a weekend of setup? Most people gave up before building anything.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:44:08.974Z",
   "createdAt": "2026-05-02T16:44:08.289Z",
   "updatedAt": "2026-05-02T16:52:35.138Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "softwarecreators",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIpBMh2qXkyDG-VY391FhNgtqKW1G_5idu7Nzd_uS70-vixAA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:44:08.974Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

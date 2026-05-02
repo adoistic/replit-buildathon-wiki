@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c18e479-ce5a-4d8a-aa77-2e989a7f888f",
   "name": "PrayerApp",
   "description": "The PrayerApp seeks to bring one million people to pray everyday for peace on earth and for their personal needs to be met.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T22:47:09.377Z",
   "updatedAt": "2026-04-09T18:40:21.683Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jacob Jacob",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocInNJN714GwH-DyrG1owvNhn04AMt7J2v3s_mLo3NtTW1mQrwYh=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

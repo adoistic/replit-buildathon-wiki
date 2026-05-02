@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3a398941-e129-4523-9d4c-199681eb64c7",
   "name": "Robotics Control Dashboard",
   "description": "RoboControl OS is an interactive web-based robotics control dashboard simulator designed to replicate the command interface of autonomous robotic systems used in industrial automation, research robotics, and intelligent control environments.\n\nThe platform provides a real-time virtual control panel where users can monitor robotic parameters, visualize path planning, simulate obstacle detection, and control robot movement through manual or autonomous operational modes.\n\nBuilt with HTML, CSS, JavaScript, and Browser Canvas Animation, the project demonstrates the integration of robotics concepts with modern web technologies to create an intelligent human-machine interaction system.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:32:27.666Z",
   "createdAt": "2026-05-02T13:32:26.997Z",
   "updatedAt": "2026-05-02T14:09:21.366Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Shashi Kumar Kanikaram",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK_QAsHuVUuKU3_Kynq-zPMuNi5HT5-NbBFWlU2i8yeYu66nTd1=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:32:27.666Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

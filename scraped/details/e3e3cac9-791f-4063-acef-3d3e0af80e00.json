@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e3e3cac9-791f-4063-acef-3d3e0af80e00",
   "name": "Gradeflow",
   "description": "Gradeflow is an AI-powered essay grading platform designed to dramatically reduce teacher grading workload while maintaining high accuracy. Gradeflow Mainframe V1 features a decoupled architecture with a Teacher-facing UI and an Admin Control Plane. The core engine uses a multi-layer grading pipeline to evaluate student essays, provide rubric-aligned scores, and generate structured, actionable feedback.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:19:33.731Z",
   "updatedAt": "2026-03-25T07:41:09.455Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "shan shan",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

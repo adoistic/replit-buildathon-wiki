@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dc75ff68-3532-4d3e-8f10-4789b45114ae",
   "name": "AI scheduler",
   "description": "Time is money, but is more previous than money because time is limited. We only have 24 hours per day, and still need to balance it between work and life. At work, how do we effectively schedule our meetings and project work such time outcomes are delivered. At life, how do we commit to physical and mental wellness, how do we continue social interactions with family and friends. Between work and life, how do we balance. These boils down to time management, and the discipline in handling our schedules. However it is a challenge to maintain our schedules. It will be  extremely helpful for AI to come in, to help manage our calendars.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:46:39.780Z",
   "createdAt": "2026-05-02T12:46:38.939Z",
   "updatedAt": "2026-05-02T13:02:58.854Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "LindaT",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLwhydh1ejLiNtxPloYgUeV2LOPRa5qwSjEIJyNK-mptgNrxvQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:46:39.780Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

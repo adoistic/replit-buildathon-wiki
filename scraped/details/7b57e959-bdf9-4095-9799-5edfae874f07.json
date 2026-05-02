@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7b57e959-bdf9-4095-9799-5edfae874f07",
   "name": "Sigil - The Trust Layer of Web3",
   "description": "Sigil helps you understand what you\u2019re actually signing on-chain.\n\nToday, most users rely on block explorers like Etherscan, which expose raw transaction data but don\u2019t explain intent. That leads to blind approvals, unsafe interactions, and avoidable losses.\n\nSigil translates transactions, contract interactions, and wallet actions into plain English. Paste a transaction hash or contract address and get a clear breakdown of what it does, what permissions it grants, and what risks might be involved.\n\nInstead of guessing, users get context:\n\u201cThis transaction approves a protocol to spend your tokens\u201d\n\u201cThis contract can mint new tokens without limits\u201d\n\u201cThis interaction carries elevated risk based on contract behavior\u201d\n\nThe goal isn\u2019t just readability - it\u2019s decision-making. Sigil adds a simple risk layer so users can quickly judge whether something is safe before signing.\n\nBuilt as a multi-surface tool (web app, extension, API), Sigil acts as a trust layer for everyday blockchain interactions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T19:40:56.424Z",
   "updatedAt": "2026-04-15T21:41:23.017Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "EragothCrypto",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLHIdWHc6ULSpAOz1sAdfC8YHkaJFNxds56152kk62QZvqj4A=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 3200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

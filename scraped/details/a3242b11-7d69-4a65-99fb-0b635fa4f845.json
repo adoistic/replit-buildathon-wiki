@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a3242b11-7d69-4a65-99fb-0b635fa4f845",
   "name": "SoccerGoals365",
   "description": "AI-powered youth soccer training app that analyzes player video with pose detection to deliver personalized biomechanics feedback and skill development plans.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:35:17.019Z",
   "updatedAt": "2026-03-24T18:41:00.543Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Kevin OBrien",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

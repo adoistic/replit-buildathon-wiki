@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4eaa0626-ef32-4e2d-bc84-72099e6634cc",
   "name": "VALORA: The bridge between your Money and Values",
   "description": "Valora is an intelligent middleware designed to bridge the gap between modern banking and spiritual integrity for the Muslim diaspora. Rather than asking users to switch banks, it functions as a smart overlay for conventional accounts, using AI to identify non-compliant interest (Riba) and \"financial leaks\" in real-time. By automating the purification process and redirecting those funds toward verified community causes, Valora transforms everyday financial friction into a lasting legacy of purpose\u2014allowing users to reclaim their integrity without sacrificing the convenience of the Western banking system.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:24.824Z",
   "updatedAt": "2026-04-16T13:28:11.185Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Malek Barkallah",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLR8BeaEnDGRrW5vAozg61-Hauzc73BcZY03GTzZedKy_IwpJ4=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 23,
+  "bucksTotal": 8858,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

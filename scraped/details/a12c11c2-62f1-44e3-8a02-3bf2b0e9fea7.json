@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a12c11c2-62f1-44e3-8a02-3bf2b0e9fea7",
   "name": "Swircle",
   "description": "Trade you stuff, but instead of only swapping with one person, you can form circles. For example if Alan wants your bicycle, Heather wants Alans aquarium and you want Heathers robo vaccum, you have a trade.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:30:52.704Z",
   "updatedAt": "2026-03-27T09:39:32.592Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Bjoern Guenzel",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1731350246399_648430a2fac7c5d5a4f9018aad262aec.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -231,7 +238,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

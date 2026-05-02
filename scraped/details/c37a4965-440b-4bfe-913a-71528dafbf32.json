@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c37a4965-440b-4bfe-913a-71528dafbf32",
   "name": "Conscious Doing",
   "description": "How well do you know yourself? And how do you know your decisions are actually yours \u2014 not just your patterns running on autopilot? Conscious Doing is Andrea Bednar's premier leadership development platform, built on her published methodology of the same name. Through the Enneagram, certified assessments, and Alejandro \u2014 an AI coach trained in Andrea's Conscious Doing framework \u2014 leaders develop the self-awareness to see their blind spots clearly and the tools to lead with genuine intention.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:30:07.843Z",
   "updatedAt": "2026-04-10T15:45:48.297Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Alex",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

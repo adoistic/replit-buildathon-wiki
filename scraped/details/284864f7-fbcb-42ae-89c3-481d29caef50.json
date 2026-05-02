@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "284864f7-fbcb-42ae-89c3-481d29caef50",
   "name": "NextChapter",
   "description": "Dating apps are built on self-promotion. NextChapter is built on profound observation. It's for the bittersweet moment of signing divorce papers and knowing something important has ended, but wanting the best for them.\n\nOr the quiet dignity of a terminal diagnosis, wanting to ensure your partner finds joy again. Here, you don't write your own profile. The person who knows you best does.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:36:21.321Z",
   "createdAt": "2026-05-02T17:36:20.376Z",
   "updatedAt": "2026-05-02T18:57:39.470Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "JHyun",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKqOiM6AIs8mE_uYAYfMKY6Ew_tmClOaRILKRwL4h1c_CU8LH7j=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:36:21.321Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

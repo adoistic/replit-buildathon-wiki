@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "20ada122-82a2-4d65-ab72-4ec2158ac396",
   "name": "LumaMind - Understand your workday emotions",
   "description": "LumaMind is a personal wellness tracking app designed to help users monitor their daily emotional well-being and work-life balance. The app allows users to log daily check-ins by selecting their mood level and adding optional notes about their workday. Features include a happiness meter that visualizes emotional trends over time, weekly mood tracking, streak counters for consistent logging, and insights into burnout risk and stress triggers. With its clean glass-morphism UI and privacy-first approach (all data stored locally on device), Work Happiness provides a simple yet powerful way to build self-awareness around workplace emotions and maintain mental wellness through consistent, mindful reflection.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T17:07:27.731Z",
   "updatedAt": "2026-04-07T20:36:16.818Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Outcraft",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

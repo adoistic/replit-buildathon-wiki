@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c1f25f2a-d76b-4925-a38a-04112aedc7c4",
   "name": "Featherling: Bird World",
   "description": "Featherling: Bird World\u2014a safe, cozy bird roleplay game for children ages 6\u201310. Players choose a bird, customize it, hatch from an egg, grow through life stages, build a nest, collect feathers, and hang out with other birds. No violence, no losing, no danger. Just peaceful bird life with friends.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:07:23.778Z",
   "updatedAt": "2026-04-03T00:09:50.769Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Colorful Caitlin",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

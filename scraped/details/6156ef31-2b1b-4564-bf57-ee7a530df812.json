@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6156ef31-2b1b-4564-bf57-ee7a530df812",
   "name": "VOYtrip",
   "description": "VOYtrip is a travel management app that helps you plan, track, and relive your trips, all in one place. Essentially a home for holidays! Log activities, manage your budget, capture journal entries, and store photos as you travel. Built for iOS, Android and web, VOYtrip turns every trip into a organised, memorable experience from the moment you start planning to long after you've returned home.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:48:49.460Z",
   "createdAt": "2026-05-02T12:48:48.773Z",
   "updatedAt": "2026-05-02T14:54:59.033Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sheldon Thellis",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1ZSaJjX86zfU62xLsWGljRT4nJUvv7lMOb9G81IoGRuNkrw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:48:49.460Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

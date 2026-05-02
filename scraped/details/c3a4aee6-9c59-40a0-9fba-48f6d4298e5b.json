@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c3a4aee6-9c59-40a0-9fba-48f6d4298e5b",
   "name": "Jatre wall",
   "description": "The Runners Jatre Hype Wall is a real-time community shout board built for the Disha Habitat Bengaluru Runners' annual Jatre event on June 14, 2026. Inspired by the energy of race day, it gives every runner \u2014 first-timer or veteran \u2014 a place to post their goals and get hyped up by the community before the gun goes off.\n\nRunners can post anonymously (auto-assigned fun animal nicknames) or by name, pick their race category (10K, 5K, Kids 1 Mile), tag their vibe (PB attempt, first race, comeback, just finish, sub-60), and share a personal message. Others can hype their posts with a single tap. A live countdown to race day, community stats panel, and a top-hyped leaderboard keep the energy going.\n\nTech stack: React + Vite frontend, Express API backend, Upstash Redis for real-time persistence \u2014 fully deployed on Replit.\n\nWhy we built it: Race day is more fun when the whole community shows up for each other. This wall brings that energy online, before the first step is even taken.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:10:52.804Z",
   "createdAt": "2026-05-02T17:10:51.892Z",
   "updatedAt": "2026-05-02T19:23:18.533Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "karthikeyan s",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:10:52.804Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

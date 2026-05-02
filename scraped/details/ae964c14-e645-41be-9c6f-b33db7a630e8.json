@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ae964c14-e645-41be-9c6f-b33db7a630e8",
   "name": "Flag That Client",
   "description": "Flag That Client helps freelancers spot risky client messages before they say YES. Paste a message, get a red flag score, see the warning signs, and generate a professional reply so you can protect your time, scope, and sanity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:08:15.522Z",
   "createdAt": "2026-05-02T12:08:14.617Z",
   "updatedAt": "2026-05-02T19:11:12.292Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Farvin",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777748906652_888473834738e2909b02f95d1b6bc2c7.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:08:15.522Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

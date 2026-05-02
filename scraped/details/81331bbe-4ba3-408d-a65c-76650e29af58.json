@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "81331bbe-4ba3-408d-a65c-76650e29af58",
   "name": "Smart Kitchen",
   "description": "MiCocina is an application that helps plan meals, automatically generate shopping lists, and manage food at home.\nIt simplifies the daily question \u201cwhat to cook and what to buy,\u201d saves time and money, and helps use food more efficiently while reducing waste.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T05:51:18.906Z",
   "updatedAt": "2026-04-02T19:49:01.190Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alex Bukharov",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLAW2xA2r2U7R8ESwbD1ix6hlCS4rqbBrXVPsIOKGXRVwCLKb6VRQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

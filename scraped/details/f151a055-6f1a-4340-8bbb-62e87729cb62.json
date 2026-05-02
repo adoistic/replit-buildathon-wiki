@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f151a055-6f1a-4340-8bbb-62e87729cb62",
   "name": "Xenon Study",
   "description": "Xenon Study: The Sovereign AI Academic Engine\nXenon Study is the world\u2019s first high-intensity, all-in-one academic weapon designed to give students total sovereignty over their learning. Built to replace fragmented toolsets like StudyFetch, Quizlet, and Mindgrasp, Xenon Study integrates over 45+ specialized tools into a single, cohesive glassmorphic ecosystem.\n\nAt its core, Xenon Study transforms static documents and YouTube links into a dynamic \"War Room\" for your brain. Whether you are in a 24-hour exam sprint or a 6-month academic cycle, our engine ensures that every second of study is backed by automated intelligence.\n\nKey Powerhouse Tools:\nYuki Notes AI: A command-driven sidebar that allows you to chat with your materials. Use @quiz to instantly generate practice tests, @flashcards for rapid-fire recall, or @read to engage our high-fidelity audio engine.\n\nThe Interactive Notes Area: A \"Draft & Approve\" workspace where the AI builds structured summaries and mind maps. You remain the master of your data with our unique Accept or Decline logic.\n\nXenon Hyper-Graph: A 3D knowledge web that visually maps the connections between your notes, textbooks, and video transcripts, turning abstract ideas into a visible logic network.\n\nXenon Arena: The ultimate proving ground featuring Sudden Death and Rally modes. Compete in real-time with live host telemetry and a high-stakes podium reveal.\n\nNeural-Link YouTube Sync: Drop any video link into the command bar to instantly deconstruct transcripts into study-ready data without ever leaving the platform.\n\nThe \"Sovereign\" Commitment:\nWhile competitors like StudyFetch focus on passive consumption, Xenon Study is built for active mastery.\n\nXenon Study isn't just a study app\u2014it's an engine for those who refuse to lose.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T15:46:54.780Z",
   "createdAt": "2026-05-02T15:46:54.104Z",
   "updatedAt": "2026-05-02T16:11:36.064Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Xenon Study",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1768177643051_beda4d981b874966cdafb806397c28f4.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:46:54.780Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

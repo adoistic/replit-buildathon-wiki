@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0c075a20-b415-4cca-9cc7-93dc8b666896",
   "name": "Sacred Luck Games",
   "description": "Sacred Luck Games is a high-octane, neon-infused digital temple where luck meets destiny. We\u2019ve combined the thrill of Vegas-style mini-games with the risk-free excitement of daily sweepstakes. Players earn 'Luck Points' through immersive games\u2014like the Divine Spin and the Sacred Vault\u2014to enter massive cash and physical prize draws. No purchase necessary, just pure, unadulterated energy",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:00:49.929Z",
   "createdAt": "2026-05-02T13:00:49.258Z",
   "updatedAt": "2026-05-02T13:34:08.211Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Pmoney46",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJPN1GHLDaGr_Ti64qiAfLBWRI59pRfGEAmu-FLCuSDPitxxh8=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:00:49.929Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

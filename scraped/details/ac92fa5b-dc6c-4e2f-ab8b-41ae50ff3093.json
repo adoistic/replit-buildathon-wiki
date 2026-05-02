@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ac92fa5b-dc6c-4e2f-ab8b-41ae50ff3093",
   "name": "ButterCup DApp",
   "description": "First AI + token-powered drag-and-drop Web3 DApp builder designed for builders who think visually.\n\nNo code required.\n\nThis platform bridges the gap between \u201cprompt-to-app\u201d tools and fully manual development. While existing systems can already convert text into applications\u2014and platforms like ButterCup DApp support similar flows\u2014this goes a step further: it empowers users who fall between those extremes. Not fully technical, not purely prompt-driven, but still capable of building real, functional Web3 applications.\n\nIt turns ideas into structured components, components into logic, and logic into deployable DApps\u2014visually, intuitively, and on-chain.\n\nBuilt for visual learners. Built for fast builders. Built for Web3 creators who were previously left in the middle.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:53:04.029Z",
   "createdAt": "2026-05-02T12:53:03.301Z",
   "updatedAt": "2026-05-02T13:01:40.167Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "cresbabiera",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWU3K_A8Yaa-FeakaV1IyBBcZFwcqsdk1EGBHsRrn3fO5Deg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:53:04.029Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

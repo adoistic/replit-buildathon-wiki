@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "32dceed9-a60c-4494-9ea7-fe85d8a274f6",
   "name": "AppForADay",
   "description": "AppForADay lets anyone launch a fully functional, branded mini-app in minutes \u2014 designed for events, pop-ups, and short-term experiences. No downloads, no complexity. Just one link or QR code that opens a smart web app with schedules, live updates, ordering, and engagement tools. Build it, use it, and let it disappear when the moment is over",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:24.922Z",
   "createdAt": "2026-05-02T12:25:23.929Z",
   "updatedAt": "2026-05-02T13:26:34.811Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "J Arts",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:24.922Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

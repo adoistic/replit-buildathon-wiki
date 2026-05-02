@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5dacc44e-92cf-4476-a38c-6845042ac84b",
   "name": "Walking Together",
   "description": "App for parents to helps their kids to achieve new and personalized goals",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:33:28.538Z",
   "createdAt": "2026-05-02T15:33:27.774Z",
   "updatedAt": "2026-05-02T15:47:07.305Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Walberto Flores",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:33:28.538Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

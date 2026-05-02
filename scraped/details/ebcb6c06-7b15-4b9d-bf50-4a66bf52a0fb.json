@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ebcb6c06-7b15-4b9d-bf50-4a66bf52a0fb",
   "name": "Bike Fly Agency Hub",
   "description": "Ag\u00eancia de Viagens Digital de Ciclo Turismo no Brasil e no mundo",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:38:21.373Z",
   "createdAt": "2026-05-02T14:38:20.581Z",
   "updatedAt": "2026-05-02T14:44:44.883Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Daniel Costa",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIEs_E0hoetRMk1FFAzX9cymxk1hiM8RUgm9k3VrJR7cNOCPi2N7A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:38:21.373Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

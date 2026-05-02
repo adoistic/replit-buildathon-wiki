@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c3a5fd1a-c3a3-47e4-9e25-9aac6470c58b",
   "name": "Dear Future Self. The letter you haven't written yet.",
   "description": "\"The mornings were yours. You knew that. The birds, the quiet, the thing forming under your hands before the day had opinions about it. You treated that time like a savings account. Something accumulating. Available later. Later had a shape I didn't expect. Not closed, exactly. But different. The silence in it wasn't the same silence.\" (ian's future self 7 years from now)\n\nYour future self already exists. They're living with every decision you're making right now. Brain imaging research shows that when you think about your future selves, your mind treat them like strangers, not you. \n\nSo you make choices that serve today, at the expense of a person you can't quite imagine. Hindsight is nearly perfect. Foresight is nearly blind.\n\nDear Future Self closes that gap. It is a correspondence app,  you receive postcards from three versions of your future self (the probable, the preferable, the possible), each one speaking from a different horizon across time. \n\nThey see the patterns you're inside. They warn you, without alarm. They encourage you, without flattery. They care for you the way an older version of yourself would \u2014 with the particular tenderness of someone who has been exactly where you are.\nAI can't predict your future. Neither can you. But together you can imagine it vividly enough to start living differently today.\n\nThis is not a goal-setting app. It will not tell you what to want. It will help you meet the stranger you are going to become, and, give you something to say to them.\n\nDear Future Self. The letter you haven't written yet.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 31,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T22:20:17.250Z",
   "updatedAt": "2026-04-16T12:49:56.137Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ian pollock",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774677784613_4c1bb6193d0a34d90a4e10efcc3e449a.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 31,
+  "bucksTotal": 13510,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

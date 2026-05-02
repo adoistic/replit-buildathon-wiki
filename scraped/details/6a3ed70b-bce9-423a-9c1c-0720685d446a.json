@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6a3ed70b-bce9-423a-9c1c-0720685d446a",
   "name": "AEO Pulse",
   "description": "A self-serve, multi-engine AI visibility scanner for local businesses. Users enter a business name, city, and vertical. The app fires parallel queries at ChatGPT, Claude, Perplexity, and Gemini, streams results into a live scoreboard, benchmarks against competitors, calculates a dollar-denominated revenue impact, generates a branded PDF report, and produces a content brief showing exactly how to fix every visibility gap. Free tier + paid tier ($49 single scan, $99/month unlimited rescans + content briefs). Lead capture wired into CloseSuite GHL pipeline.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:31:06.376Z",
   "createdAt": "2026-05-02T12:31:05.497Z",
   "updatedAt": "2026-05-02T12:53:48.995Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Matt Howe",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJpKctM7gotX7DdfEXvHjn1_gOJUTIcavbAwhMaQ9Oxn0p7gfAD=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:31:06.376Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

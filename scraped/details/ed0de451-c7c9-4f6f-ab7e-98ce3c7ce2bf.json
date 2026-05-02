@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ed0de451-c7c9-4f6f-ab7e-98ce3c7ce2bf",
   "name": "Fabrica+",
   "description": "The #1 platform for manufacturing, installation, service, and assembly companies \u2014 from order intake to delivery. 62+ industry profiles across 6 areas",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:58:55.622Z",
   "createdAt": "2026-05-02T12:58:54.949Z",
   "updatedAt": "2026-05-02T13:02:29.216Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Ondra Bumb\u00e1lek",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKAYLCi9hq0bIO450xqAWJNp49E9gAcKO9oMsQapm9nNgjHGg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:58:55.622Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

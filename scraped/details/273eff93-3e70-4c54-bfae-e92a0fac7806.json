@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "273eff93-3e70-4c54-bfae-e92a0fac7806",
   "name": "Ai'M BORED",
   "description": "Ai'M BORED - The Ultimate Antidote to Boredom\n\nWhat is it?\nAi'M BORED is an AI-powered mobile app that turns your idle, bored moments into short, creative experiences called \"Rituals.\" Instead of doom-scrolling or zoning out, you tap one button and the app instantly gives you a personalized activity; something you can actually do and create.\n\nHow it works:\nYou tap \"BORED?\" and the AI serves up a Ritual matched to your mood, location, and energy level. In under 30 seconds, you're doing something; writing a surreal micro-story, sketching against an AI opponent, recording a voice poem, or completing a real-world social challenge. Everything you create gets saved in your personal Vault.\n\nCore Features:\nAI Rituals: Five creative modes: story writing, art duels, voice recordings, social challenges, and AR exploration\nMood-Aware Engine: Learns your patterns and adjusts whether you need high energy or calm relaxation\nBoredom Genome: A personal profile that tracks your creative growth, mood history, and streaks\nThe Vault: A gallery of everything you've created, so boredom becomes a portfolio\nBoredom Streaks: Gamified streaks that reward consistency and keep you coming back\n\nWho it's for:\nAnyone who's tired of passive screen time; creatives, students, young professionals, and anyone who'd rather make something than scroll past it. Primary audience is Gen Z and digital natives.\n\nBusiness Model:\nFree tier - 3 AI suggestions per day, basic mood tracking\nAi'M BORED Club - $4.99/month for unlimited suggestions, advanced mood AI, gamified rewards, and community access\n\nTraction:\n10,000+ early access waitlist signups\nLanding page live with active waitlist collection\nFully built mobile app (iOS & Android via Expo)\nCinematic promo video produced\n\n'We're replacing passive scrolling with active creation. Every moment of boredom is an untapped creative opportunity; Ai'M BORED is the tool that unlocks it.'",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:10:47.932Z",
   "updatedAt": "2026-03-24T23:15:17.735Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Masai Zebe-Chaka",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bbf8746e-695d-427e-9d86-0684df52afab",
   "name": "SONAAR",
   "description": "O Sonaar (sonaar.com.br) \u00e9 um ecossistema focado em Visibilidade Digital que utiliza Intelig\u00eancia Artificial para ajudar marcas e profissionais a constru\u00edrem autoridade no cen\u00e1rio atual da Web 3.0 e das buscas baseadas em IA (como Perplexity, Gemini e ChatGPT).\n\nDiferente de ag\u00eancias de marketing tradicionais ou ferramentas simples de SEO, o projeto Sonaar atua no que chamam de Autoridade Sem\u00e2ntica. Abaixo, descrevo os pilares t\u00e9cnicos e operacionais do projeto:\n\n1. Combate \u00e0 \"Invisibilidade Digital\"\nO projeto parte da premissa de que o comportamento de busca mudou. Antes, os usu\u00e1rios navegavam em listas de links (Google); hoje, recebem respostas sintetizadas por IA. Se uma marca n\u00e3o \u00e9 citada por esses assistentes, ela sofre de \"invisibilidade digital\". O Sonaar estrutura dados e conte\u00fados para garantir que os algoritmos de IA reconhe\u00e7am e recomendem a marca.\n\n2. Metodologia de Autoridade Sem\u00e2ntica\nO foco do Sonaar n\u00e3o \u00e9 apenas volume de tr\u00e1fego, mas sim:\nConfiabilidade: Garantir que as informa\u00e7\u00f5es sobre a marca em toda a web sejam coerentes.\nRecorr\u00eancia: Fazer com que a marca seja mencionada em contextos relevantes de forma constante.\nDom\u00ednio de Territ\u00f3rio: Posicionar a marca como a principal resposta para problemas espec\u00edficos dentro do seu nicho.\n\n3. Solu\u00e7\u00f5es Oferecidas\nO ecossistema Sonaar costuma oferecer:\nDiagn\u00f3stico de Visibilidade: An\u00e1lise de como a marca aparece (ou n\u00e3o) nos principais modelos de linguagem (LLMs).\nEstrat\u00e9gia de Rela\u00e7\u00f5es P\u00fablicas Digitais (PR): Foco em conquistar men\u00e7\u00f5es em portais de alta autoridade para alimentar o \"conhecimento\" das IAs.\nConsultoria Estrat\u00e9gica: Direcionamento para CEOs e l\u00edderes que desejam tornar-se refer\u00eancias de pensamento (Thought Leadership) em seus setores.\n\n4. P\u00fablico-Alvo\nO projeto \u00e9 voltado principalmente para empresas B2B, executivos e marcas que dependem de alta credibilidade para fechar neg\u00f3cios e que precisam se adaptar \u00e0 transi\u00e7\u00e3o das buscas tradicionais para a era da intelig\u00eancia artificial generativa.\n\nNota: O projeto \u00e9 frequentemente associado \u00e0 estrategista de comunica\u00e7\u00e3o Mayra Reis, que \u00e9 uma das principais vozes no Brasil sobre o fen\u00f4meno da invisibilidade digital e o impacto da IA no marketing de autoridade.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:20:55.707Z",
   "updatedAt": "2026-03-27T05:25:34.348Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Roberto Oliveira",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1772016983922_46043d404490edc79d76ae715c88e2c8.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

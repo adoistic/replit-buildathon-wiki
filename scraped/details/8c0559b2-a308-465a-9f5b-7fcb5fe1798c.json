@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8c0559b2-a308-465a-9f5b-7fcb5fe1798c",
   "name": "canter-health-solutions",
   "description": "I am building Canter, an AI predictive health engine designed exclusively for high performance equestrian stables. The biggest problem in horse care today is that critical daily health observations are scattered across casual WhatsApp or Telegram voice notes sent by the stable staff. Because this data is unstructured, early signs of fatal conditions like colic are often missed until it is too late. Furthermore, current solutions rely on expensive and invasive hardware sensors or force the staff to learn complex new management apps, creating unnecessary friction.\n\nCanter solves this by acting as an invisible layer of intelligence. Our AI integrates directly into the communication channels your team already uses. When a groom sends a regular voice note about a horse sweating unusually or eating less, Canter instantly transcribes, analyzes, and converts that audio into structured clinical metrics like heart rate, respiratory rate, and stress levels.\n\nThe benefits for stable owners and veterinarians are immediate. You get a real time health dashboard and automated early warning alerts without changing your teams daily routine. It means zero learning curve, zero hardware to install, and absolute peace of mind knowing your horses are monitored around the clock. Canter brings the precision of artificial intelligence to the natural rhythm of your stable, preventing emergencies before they happen.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:39:43.358Z",
   "updatedAt": "2026-03-26T14:52:10.754Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Said Velasquez",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

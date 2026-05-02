@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "82f4f4eb-b9d2-4fd8-9e95-2086e19eb3f2",
   "name": "Habitforge",
   "description": "HabitForge is a psychology-powered habit builder designed for busy Indian students, professionals, and families. Unlike simple checkbox trackers, it uses proven principles from Atomic Habits (James Clear), Tiny Habits (BJ Fogg), and behavioral science to create personalized, progressive plans that actually stick.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:21:55.278Z",
   "updatedAt": "2026-03-27T12:10:10.224Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Nawaz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLZt4EAU-FMCkgUoHjxxFL6IBvoSbnOAKCprEBSbw049nrXZA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 3703,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

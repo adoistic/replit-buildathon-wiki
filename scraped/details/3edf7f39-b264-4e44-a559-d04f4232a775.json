@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3edf7f39-b264-4e44-a559-d04f4232a775",
   "name": "Redfeet - The travelers community",
   "description": "Modern social media was built for fast consumption, not deep connection. Travel photos are compressed, stories are chopped into 10-second clips, and the authentic human experience of exploring the world gets lost in an endless, noisy feed. As a result, travelers lack a dedicated space where they can genuinely share the emotion, scale, and narrative of their journeys without competing against viral trends and algorithmic doomscrolling.\n\nI created this project for travelers who to share their adventures to some fellow travelers. I believe travelers deserve their own community to share their travels. Travelers can also share blogs, suggest bookings and everything about traveling kit. Instead of exploring the web about travel ideas why put it all in one website to make everything on the go. And the best part? it feels comfort because the ideas and advises comes from fellow travelers.\n\nI use vercel for this project my apologies. I got hit my quota in replit and will gonna comeback next month, and I can't afford the subscription. I hope by participating using external links such as vercel is counted. Thanks guys I  appreciate your help\ud83d\ude4f \n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-04T19:22:43.615Z",
   "updatedAt": "2026-04-09T17:57:55.035Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "noa ignacio",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIDd9hSaDdXQA9EK36ob9Spq8khzzOXSziGTHhU0FCgRFb49w=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 11600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9282abbd-f843-4b04-a184-b4de321b235f",
   "name": "Blog to Podcast",
   "description": "Blog to Podcast is a professional creative studio that breathes life into your written words. We don't just read your text; we stage a professional, two-person performance.\n\nImagine your best articles transformed into high-fidelity, long-form conversations\u2014delivered with the warmth and nuance of a late-night recording session.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:15:21.575Z",
   "createdAt": "2026-05-02T15:15:20.899Z",
   "updatedAt": "2026-05-02T19:01:24.424Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Femi Sojobi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJKSbVXZ2EPjP7D5hZpbYNOSN7PHnaWKaMg-WlG5IqXAF4Vvw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:15:21.575Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

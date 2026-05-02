@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "be2c508e-dbfc-411a-9956-af0a6a3f8888",
   "name": "TruckIntel",
   "description": "I tried asking Claude to vet a US trucking carrier and watch it stall. The data is public, it's federal, but it's locked behind 1990s government databases nobody designed for AI consumption. Every AI agent has this same wall the moment you ask about a regulated industry.\n\nSo I built TruckIntel. It's an MCP server. Paste one URL into your Claude Desktop config and your agent can vet motor carriers and brokers, pull FMCSA safety records, check insurance, compare carriers for specific loads, flag lapsed authority, and overlay real-time route conditions from state DOT 511 systems.\n\nSix tools shipped: vet_carrier, vet_broker, compare_carriers, check_route_conditions, monitor_carrier, search_carriers. Each returns reasoning, verdicts a freight broker can defend in court, with cited evidence and confidence levels. Raw FMCSA JSON is meaningless if you don't know what a 23% out-of-service rate means against the 5.5% national average. TruckIntel does the interpretation.\n\nReal-time route conditions are integrated for CA, WA, OR, AZ, and NY. Combine that with carrier vetting in a single query: \"Compare two carriers for a Seattle to LA lane and tell me about current weather alerts.\" Nothing else does this.\n\nTrucking is the wedge. I picked it because it's a $940B sector running on infrastructure that wasn't built for AI. The bigger thesis: every regulated vertical sits on public data that AI agents can't reach, healthcare credentialing, real estate due diligence, financial KYC. Same shape, different data.\n\nThe point isn't to build another dashboard. It's to make the right safety decision the easiest one, for brokers, dispatchers, and the AI agents increasingly making these calls.\nBuilt in 24 hours for the Replit 10-year buildathon on the MCP standard. Works with Claude Desktop, Claude.ai, Cursor, Replit Agent, and any agent framework that implements MCP.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:08:57.413Z",
   "createdAt": "2026-05-02T13:08:56.070Z",
   "updatedAt": "2026-05-02T18:28:43.877Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Umid Saidkhuja",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI_c27tAbZ7d-9yqs7yvvjBBKPwGYqvPMeXglZJyzcKgvMU5Od6iQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:08:57.413Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "22230538-23b0-4a16-9cbf-440392a61f26",
   "name": "SubLedger \u2014 Because Subscriptions Can Drain You Dry",
   "description": "I'm not a developer. I'm a creator. I write, I make videos, I cook gumbo, and apparently, now I build apps because I couldn't find one that solved my problem.\nThe problem: \nI woke up one day last week and a subscription I had forgotten about had taken $70 from my bank account. I wasn\u2019t surprised because I wasn't paying attention, but because the number is genuinely complicated. Some plans send reminders. Others don\u2019t. Some I split with my adult kids. Some tools my employer partially reimburses. And nearly every tracker I found either wanted my bank login or gave me a number that didn't reflect reality. So, I built SubLedger.\nNo bank linking. No selling your data to a mortgage company. You can add your subscriptions, flag the ones you share, mark the ones that work reimburses, and SubLedger shows you what you're actually spending. Renewal reminders hit your inbox before you get charged. \nI built the entire thing on Replit \u2014 solo, as a non-developer \u2014 using Agent 4. It's live at app.mysubledger.com, with real people beta-testing. It has Stripe billing, Supabase auth, a PostgreSQL database, email through Resend (once fully configured), and a reports dashboard I'm genuinely proud of.\nI entered this Buildathon because SubLedger deserves to exist for people like me who don\u2019t want to share their financial data with a company just to track subscriptions and get control of their finances. And because Replit made it possible for someone like me to build it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T15:49:35.735Z",
   "updatedAt": "2026-04-10T16:07:52.429Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michele Barard",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 4950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

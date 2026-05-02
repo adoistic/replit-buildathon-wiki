@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e4331b13-a3bf-46f7-8f16-cd8f9b9c7c0e",
   "name": "ComfiPitch: Real-Time AI Presentation Coach",
   "description": "ComfiPitch is an AI-powered communication performance platform designed to train how people present, pitch, and speak in real-world scenarios.\n\nIt provides real-time, personalized feedback on voice, pacing, clarity, body language, and content structure, adapting dynamically to each user and presentation type.\n\nUnlike traditional tools that focus only on delivery or static feedback, ComfiPitch analyzes both how you speak and what you say, turning presentations into a measurable, trainable skill.\n\nThe platform replaces expensive coaching by offering scalable, intelligent guidance tailored to founders, students, and professionals preparing for high-stakes communication moments.\n\nWhether it\u2019s a startup pitch, business presentation, or public talk, ComfiPitch identifies exactly what to improve before it matters.\n\nThe mission is to make effective communication accessible, data-driven, and personalized at scale.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T16:13:41.141Z",
   "updatedAt": "2026-04-09T17:33:24.166Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Stefanos Ioannidis",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLqXK-FKPYadAB40Fpq86S6Udma5_SLMATM8IqQPE7rkqSMNLhN=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 1200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

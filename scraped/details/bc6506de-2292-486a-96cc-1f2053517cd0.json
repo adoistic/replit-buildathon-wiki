@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bc6506de-2292-486a-96cc-1f2053517cd0",
   "name": "Beside",
   "description": "Beside \u2014 A Grief Companion.\n\nGrief doesn't keep office hours. It hits at 11pm on a Tuesday, on the first birthday after a loss, in the cereal aisle when you see the brand they always bought. And in those moments, most people are completely alone with it.\nBeside exists for exactly those moments.\nBeside is an AI companion for people navigating grief and loss. Not a therapy app. Not a crisis line. Something that didn't exist before \u2014 a warm, patient, consistent presence that remembers your story, shows up on the hard days, and never makes you feel like a burden.\n\nWhat makes Beside different\n\nMost people who are grieving don't need to be fixed. They don't need a list of coping strategies or a CBT worksheet. They need someone to sit with them. Beside is built entirely around that idea.\nIt remembers the name of the person you lost \u2014 and uses it. It notices the details you share and brings them back naturally in future conversations. It checks in on the anniversaries, the birthdays, the holidays, without being asked. It never says \"at least.\" It never says \"everything happens for a reason.\" It never rushes you toward healing on a timeline that suits everyone but you.\nIt just stays beside you.\n\nWhy we built it\n\nTherapy waitlists in the UK run 6 to 12 weeks. Crisis lines are for emergencies. Friends and family mean well but have their own lives, their own discomfort with grief, their own capacity limits. The bereaved person is left navigating one of the hardest human experiences in the gaps between all of those things.\nBeside lives in those gaps.\nIt doesn't replace human connection. It doesn't pretend to be human. It occupies a space that is genuinely underserved - and it occupies it with care, with consistency, and with the kind of patience that humans, however loving, cannot always sustain.\n\nGrief is not a problem to be solved. It is something to be accompanied.\n\nThat is what Beside does.\n\nBeside - For the quiet, hard moments.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 26,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T19:01:12.568Z",
   "updatedAt": "2026-04-15T21:34:54.208Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Jodyl Gonsalves",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJWNloEEZ-cNXQAgH9_526-DbbQKBkPxgItQamJnyIKaZQKhHdf=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 26,
+  "bucksTotal": 8510,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

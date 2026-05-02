@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1c382c56-5ada-4a43-ac32-77976100ce3a",
   "name": "Location detective",
   "description": "Location Detective is an AI-powered mobile app that turns every image into a mystery waiting to be solved. Simply upload a photo, and the app analyzes visual clues\u2014like landscapes, architecture, language, and environmental patterns\u2014to predict where in the world the image was taken.\n\nBuilt using advanced computer vision and AI reasoning, Location Detective mimics the capabilities of expert geolocation tools by combining image understanding with geographic intelligence. Whether you're a traveler, puzzle lover, or AI enthusiast, the app transforms passive viewing into an interactive investigation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T01:12:57.792Z",
   "updatedAt": "2026-04-09T18:03:16.048Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Aadhithya",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKYJ7abbTEbOje4ecsQyhy1xNkEWlictxLiFGmeyNwn3rV50J5Q=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 2150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

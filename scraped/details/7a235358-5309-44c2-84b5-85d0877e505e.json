@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7a235358-5309-44c2-84b5-85d0877e505e",
   "name": "Nonner.com - Find Government Contracts, Get Back to Work",
   "description": "Find US government contracts, but with a twist - we use AI to evaluate the contract value BEFORE you bid. As an approved US-based search entity by SAM, we use are increased API usage and sort through thousands of contracts, to help companies find contracts, and job seekers get back to work! \n\nAI Capabilities:\n- Made in America models only  \n- Get AI bid values on contracts based on heightened government API access\n- AI will suggest team composition needed for the contract \n- Using ONET job databases, suggests hourly wage and salary for each job \n- Generate contract response to RFQ's!   \n\nSpecial perks helping veterans find jobs, or create companies: \n- Input you military job (AFSC, MOS, rating), and find 1000's of contract matches\n- Find career pathways based on your military experience \n- Easily find Veteran owned business set-asides       \n\nOther top features: \n- Powerful search featuring vector embeddings and sentiment search across 30K contracts \n- Team builder. Create contract rosters and form a team\n- Find talent. AI extracts embeddings from uploaded word and PDF resumes to help companies find relevant talent. \n\nOur design partner covers 11 NAICS's (industries), and growing! \n\nnotes:  in order to bid on contracts in the US, your company must be 51% American owned (not the case for overseas contracts).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:36:35.732Z",
   "createdAt": "2026-05-02T14:36:35.061Z",
   "updatedAt": "2026-05-02T17:42:58.972Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Bryan Rodvold",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:36:35.732Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

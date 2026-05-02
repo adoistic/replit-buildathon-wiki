@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "103cb72c-6476-4af5-ac1d-db708e7b9d29",
   "name": "OpenHouseProspecting",
   "description": "Real estate brokerages of any size that want their open houses to be more than just a sign in the yard. If you want your team fired up, organized, and competing in a healthy way \u2014 this platform gives you the structure to make that happen.\n\nOpen House Prospecting turns the entire open house cycle \u2014 from neighborhood outreach to event day to follow-up \u2014 into a fun, gamified team effort that drives results and builds team culture at the same time.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:03:47.832Z",
   "updatedAt": "2026-04-16T13:20:39.711Z",
   "tags": [
@@ -33,6 +33,13 @@
     "displayName": "Brett Meade",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1dN1E3FHEfK2R3IFyR3hXm6VbUNxOvOuVk-tbp4o9L76n-xCs=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 3400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -252,7 +259,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

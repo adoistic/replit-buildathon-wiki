@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "99fb8b98-7c24-4d5a-aeef-57f4a3481c5d",
   "name": "WebMCP Unpacked",
   "description": "WebMCP Unpacked is an interactive demo and explainer for WebMCP \u2014 an experimental browser API proposal that lets AI agents call your website's tools directly, no server needed. Point any MCP-compatible agent (Claude Code, Codex, GitHub Copilot) at your personal session URL and watch it browse a live coffee store, add items to a cart, and check out in real time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:29:58.509Z",
   "createdAt": "2026-05-02T15:29:57.113Z",
   "updatedAt": "2026-05-02T15:44:01.336Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mahesh Rijal",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1734269851176_4396bd95f994f6bbd259cc354811fe0d.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:29:58.509Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "36b8a82e-f2a3-4427-9a3f-2ff6249fa37a",
   "name": "PivotPay",
   "description": "PivotPay is a cash flow intelligence platform that helps people stop running out of money before payday \u2014 not by tracking spending, but by fixing timing.\n\nMost financial tools look backward and tell you where your money went. PivotPay looks forward and shows you exactly where your cash flow breaks before it happens.\n\nBy mapping income and bills across time, PivotPay detects pressure points, protects a real financial floor, and shows users what they can safely shift to stay in control.\n\nThis isn\u2019t about budgeting harder... it\u2019s about seeing clearer.\n\nBuilt from a real system I created for my mother over 20 years ago and validated again when my son called me before payday. PivotPay turns financial stress into visibility, and visibility into control.\n\nYou\u2019re not broke.\nYour timing is.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T11:33:35.566Z",
   "updatedAt": "2026-04-09T17:39:38.181Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "DeShouna Dee",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKiLdKuFH9eCrcUvx_enE-J3dj__GsNL_YW0KFPE5wDgNvlg9f4=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0228590b-fa1f-4056-95cb-114876891d4b",
   "name": "Field Voice",
   "description": "Deploy AI voice agents to call businesses at scale and collect data that doesn't exist online. Inspired by the engineer who called 3,000 Irish pubs to track Guinness prices, FieldVoice democratizes large-scale phone research.\n\nDefine your question, target businesses via Google Places, configure your AI agent's voice and personality, then launch. Your agent makes hundreds of calls simultaneously while Claude extracts structured data from transcripts. Track prices, check inventory, verify hours, or update outdated statistics\u2014research that takes humans 40 hours now takes 90 minutes.\n\nPerfect for price tracking, availability checks, competitive intelligence, or filling gaps in public data. Built on ElevenAgents, Firecrawl Search, and Replit. Primary research that used to cost thousands now costs pennies per call.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:37:44.575Z",
   "updatedAt": "2026-04-03T11:49:03.114Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-31766313",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIXJv-_4aGkCv1PpNtsH47ZtCrLn56FKuA8W-FX0gMH=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 2500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

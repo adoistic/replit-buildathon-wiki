@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "69d35b59-145a-45c1-b216-651d8f5abcf0",
   "name": "Peter bleep",
   "description": "Roblox",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:45:36.051Z",
   "createdAt": "2026-05-02T16:45:35.217Z",
   "updatedAt": "2026-05-02T16:49:42.267Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Peter",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL5rK4_adTZT4PK4INVNGDSwFHGL2UDiCvac-oSGVyYCkPxkh2R=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:45:36.051Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

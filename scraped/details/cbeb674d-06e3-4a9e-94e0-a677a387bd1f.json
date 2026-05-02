@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "cbeb674d-06e3-4a9e-94e0-a677a387bd1f",
   "name": "WWIII - Strait Dominion",
   "description": "A premium real-time strategy/naval warfare simulation set in a near-future World \nWar III scenario. Players command naval task forces to control, defend, or \nblockade the five most critical oil shipping chokepoints on Earth. The game \nfeatures a 5-act narrative single-player campaign and 5 distinct multiplayer \nmodes supporting 2-8 players simultaneously.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:17:29.477Z",
   "createdAt": "2026-05-02T12:17:28.844Z",
   "updatedAt": "2026-05-02T12:25:40.803Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Sustainability Global EduTech Pte Ltd",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1765783073627_a3cea5504e8c60e8b8f243c070d410a7.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:17:29.477Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ee47c21b-5efd-4673-8146-065b50c9887e",
   "name": "essayboba",
   "description": "essayboba is a college application essay management platform that simplifies the overwhelming process of applying to multiple colleges by giving students a centralized dashboard to write and track their essays, manage target colleges, and stay on top of deadlines with smart reminders, so students can focus on writing their best work. Students can use it to generate ideas, get AI feedback on their drafts, and keep track of deadlines across the schools they're applying to.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T17:36:46.308Z",
   "updatedAt": "2026-04-09T17:33:11.399Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "arinpt",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

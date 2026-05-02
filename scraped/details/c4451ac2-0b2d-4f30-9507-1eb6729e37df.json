@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c4451ac2-0b2d-4f30-9507-1eb6729e37df",
   "name": "Scalable YouTube Tools Plugin with Secure License & API System",
   "description": "This project is a fully functional WordPress plugin that provides 30+ YouTube tools designed for creators, marketers, and website owners.\n\nThe main focus of this upgrade is solving a critical scalability issue \u2014 API quota limitations. Most YouTube tools rely on a shared API key, which leads to quota exhaustion and limits growth.\n\nTo solve this, the plugin introduces a user-based API system where each user adds their own YouTube API key. This completely removes dependency on a central API and enables unlimited scaling.\n\nAdditionally, the plugin includes a secure license system with domain locking and 1-year expiry, ensuring controlled access and commercial viability.\n\nKey features:\n\n* 30+ YouTube tools integrated into WordPress\n* User-based API key system (no shared quota usage)\n* Secure license verification with domain lock and expiry\n* AES-256 encrypted API key storage\n* HMAC-secured communication between plugin and server\n* 12-hour user-specific caching system for performance optimization\n* Dedicated admin panel for API setup and validation\n\nThis upgrade transforms the plugin into a scalable, secure, and SaaS-like product ready for real-world deployment and monetization.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": "2026-05-02T12:02:34.448Z",
   "createdAt": "2026-05-02T12:02:33.739Z",
   "updatedAt": "2026-05-02T12:25:28.431Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shubham Pal",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJw2cltm-J5U6sRdyjpd1wMGqqoWbPV5E2PjaQFElpxMAWojO9=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:34.448Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

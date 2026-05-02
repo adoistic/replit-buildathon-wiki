@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "252a9c11-e331-4d64-8aee-9f9d20e8f1c0",
   "name": "Dog Walker central",
   "description": "This is a platform for dog walking companies to manage their dog walking business.  This includes everything from staff management, auto scheduling and routing, in depth reporting, Invoicing, post card marketing, and AI assisted features from a virtual COO, to automated review of report cards.  Important to note this is a multi tenant platform for business and client.  There will be a future market place replacing rover and wag coming.  ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:37:29.563Z",
   "createdAt": "2026-05-02T12:37:28.856Z",
   "updatedAt": "2026-05-02T12:51:16.386Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Chad Parkhurst",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI7dALufSygwr968UcEDZEPnGBQqi5_4SQsvgNnbC06jiCtd0tC=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:37:29.563Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

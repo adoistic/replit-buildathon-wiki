@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3f8dfbcf-9f03-4087-a508-055eac815bbc",
   "name": "TasFlow",
   "description": "TasFlow turns every website enquiry into a booked job automatically. Instant WhatsApp alerts, client emails, Calendly bookings, and Stripe deposits, all without lifting a finger.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:07:46.538Z",
   "createdAt": "2026-05-02T12:07:45.829Z",
   "updatedAt": "2026-05-02T12:15:20.019Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Tasneem Esmailjee",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJbnjNyp5r4p7TEDGy0zQub-oK33i65biGLdKtwjjMxMrR9G_b7=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:46.538Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

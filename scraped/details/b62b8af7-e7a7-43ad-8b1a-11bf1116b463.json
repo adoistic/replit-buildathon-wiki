@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b62b8af7-e7a7-43ad-8b1a-11bf1116b463",
   "name": "Match Actors",
   "description": "Match Actors is a high energy cinematic pathfinding game that challenges users to connect any two actors through their shared film credits. Whether you are bridging the gap from a 1960s legend like William Daniels to a modern powerhouse like Jake Gyllenhaal or finding the shortest link between obscure character actors, Match Actors turns movie trivia into an addictive, visual puzzle experience.\nThe Vision\n\nInspired by the \"Six Degrees\" phenomenon, this app is built for the mobile era. It transforms static film data into a dynamic playground. The goal is to move beyond simple search and create a \"vibe coded\" interface where users feel the thrill of discovery as they traverse decades of Hollywood history. It\u2019s a tribute to the interconnectedness of cinema, built entirely from scratch during the Replit Agent 4 Buildathon.\nKey Features\n\n    The Link Engine: A custom algorithm that calculates the degrees of separation between any two performers in seconds.\n\n    Interactive Chains: A fluid, card based UI where users \"play\" their way through a connection (e.g., William Daniels in The Graduate with Dustin Hoffman, who starred in Moonlight Mile with Jake Gyllenhaal).\n\n    Daily Connections: A community wide challenge featuring a \"Path of the Day\" with global leaderboards for the fewest moves.\n\n    Native Mobile Feel: Leveraging React Native and Expo for a smooth, responsive experience including haptic feedback and gesture based navigation.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T22:01:17.189Z",
   "updatedAt": "2026-04-05T14:03:30.570Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Tino Galante",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIeCz4Bl-EJHePXEoqM0R8zOsbe1KDqvbFcQISjoeJY02haBN_-=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 2150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

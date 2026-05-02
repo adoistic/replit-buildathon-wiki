@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "04a1b3af-5ef3-4ee5-8ffe-55276564de3e",
   "name": "Car Buying Bouncer \u2013 Automotive Consumer Defense System helps detect, fight, and expose dealership scams.",
   "description": "Car Buying Bouncer is designed as a self-distributing consumer defense system for car buyers.\n\nhttps://youtu.be/Ono5nEUa3zM?si=BPQ4WGE44bpXtReG\n\nEvery user interaction \u2014 deal analysis, scam detection, and negotiation planning \u2014 produces shareable outputs like deal breakdowns, dealer \u201croasts,\u201d and negotiation insights. This turns users into distribution channels.\n\nWe combine:\n\nHigh-intent SEO + AI search optimization around queries like \u201cdealer fees\u201d and \u201cout-the-door price\u201d\nShort-form video content generated from real scenarios using our roast and video tools\nIn-the-wild distribution via QR cards placed at high-intent locations (dealerships, auto shops, lenders)\nA retention layer (\u201cClub\u201d) that converts one-time users into repeat advocates\n\nThe system is designed as a loop: users analyze a deal \u2192 generate insights \u2192 share or expose the outcome \u2192 attract new users \u2192 strengthen the dataset and community.\n\nhttps://youtu.be/edqZiaSEg2Q?si=2IbKXs_XBwpIBE5y\n\nhttps://music.apple.com/us/album/car-buying-bouncer-bounce-that-scumbag-single/1889938170\n\nhttps://carbuyingbouncer.com/pitch-deck/slide1\nhttps://carbuyingbouncer.com/pitch-deck/slide2\nhttps://carbuyingbouncer.com/pitch-deck/slide3\nhttps://carbuyingbouncer.com/pitch-deck/slide4\nhttps://carbuyingbouncer.com/pitch-deck/slide5\nhttps://carbuyingbouncer.com/pitch-deck/slide6\nhttps://carbuyingbouncer.com/pitch-deck/slide7\nhttps://carbuyingbouncer.com/pitch-deck/slide8\nhttps://carbuyingbouncer.com/pitch-deck/slide9\nhttps://carbuyingbouncer.com/pitch-deck/slide10\nhttps://carbuyingbouncer.com/pitch-deck/slide11\nhttps://carbuyingbouncer.com/pitch-deck/slide12\nhttps://carbuyingbouncer.com/traps\nhttps://carbuyingbouncer.com/go\nhttps://carbuyingbouncer.com/scripts\nhttps://carbuyingbouncer.com/scanner\nhttps://carbuyingbouncer.com/otd\nhttps://carbuyingbouncer.com/club\nhttps://carbuyingbouncer.com/garage\nhttps://carbuyingbouncer.com/video-hooks\nhttps://carbuyingbouncer.com/roast\nhttps://carbuyingbouncer.com/press",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T00:10:45.773Z",
   "updatedAt": "2026-04-14T03:57:29.487Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Russell Nomer (russellnomerconsulting.com) (russellnomermusic.com)",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 2800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1071040c-8b6b-4b0d-bc62-4495fec91866",
   "name": "Male AI creator suite",
   "description": "It is four apps in one. Built for the male AI avatar creator. You can create your AI avatar by uploading pictures and then having AI write a description. Then you can pick from an aesthetic and it writes you five prompts in that aesthetic. Then you can plan and schedule your content labeled by what avatar you want and what aesthetic. Then you can get generate photos or videos In that aesthetic and it includes the description written and the reference photos with every generation prompt. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:48:08.334Z",
   "createdAt": "2026-05-02T15:48:07.681Z",
   "updatedAt": "2026-05-02T15:58:08.588Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Cheevernate",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJEN1naZpbcefTQhezUx7Cg1qVSAvIKdCp_-FbkykuttyZ0HA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:48:08.334Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

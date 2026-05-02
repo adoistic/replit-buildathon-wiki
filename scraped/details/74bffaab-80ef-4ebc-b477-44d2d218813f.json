@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "74bffaab-80ef-4ebc-b477-44d2d218813f",
   "name": "Grade Hub",
   "description": "This web application, is designed to streamline the scoring of exam scripts for teachers and examiners. Users can upload scripts directly or provide links (e.g., from Google Drive), allowing the system to access and process even thousands of documents swiftly. Once uploaded, the AI-powered tool analyzes each script, scores them based on customizable marking schemes, and generates detailed, interactive reports showing individual student grades in both tabular and narrative formats. The platform is built for scalability, ensuring rapid processing even with large datasets. Additionally, administrative access allows supervisors to tweak marking schemes, re-grade scripts if needed, and adjust settings, all within a user-friendly, visually engaging interface tailored for high school and university-level education.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:07:39.887Z",
   "updatedAt": "2026-04-02T18:03:21.254Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Bryt Sakyi",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1738,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

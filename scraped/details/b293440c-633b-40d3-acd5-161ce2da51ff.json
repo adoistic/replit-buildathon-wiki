@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b293440c-633b-40d3-acd5-161ce2da51ff",
   "name": "AppSeeds",
   "description": "AppSeeds are dynamic, modular application starters that AI agents can use to rapidly deploy real software for users.\n\nToday, agents repeatedly rebuild the same apps (CRMs, resume sites, internal tools) from scratch. AppSeeds replace this with a reusable \u201cSeed\u201d \u2014 a minimal, functional core that an agent can initialize instantly and grow into a full application through iteration (\u201cvibe coding\u201d).\n\nEach Seed contains \u201capplication DNA\u201d that defines what the app does and how it behaves. Instead of users learning complex systems, the system guides the user \u2014 for example, a CRM Seed doesn\u2019t just store data, it knows how to sell.\n\nIn this build, I\u2019m focusing on Seed initialization, agent-driven app evolution, and an early self-expansion model where the app improves over time.\n\nThe core idea: software shouldn\u2019t be rebuilt \u2014 it should be grown.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:35:23.404Z",
   "updatedAt": "2026-04-10T15:45:38.456Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alex Garcia",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1771599938664_cb70d79ff02c6c3bef044f58f99c352a.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 1850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dff836f6-f77e-41bc-9ee4-1dd24a86d735",
   "name": "Trstprep",
   "description": "Educational Test Plateform ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:58:39.126Z",
   "createdAt": "2026-05-02T15:58:38.295Z",
   "updatedAt": "2026-05-02T16:03:14.642Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "IQ Dose",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKOuCVIi6y0sT5TCcyJa8WeSjRLag_A0GB6e3pn0gHIK8wJRw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:58:39.126Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

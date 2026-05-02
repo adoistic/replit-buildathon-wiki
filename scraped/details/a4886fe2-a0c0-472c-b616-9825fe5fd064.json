@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a4886fe2-a0c0-472c-b616-9825fe5fd064",
   "name": "Cataliza \u2014 The Psychometric Assessment Platform Built for Latin American SMBs",
   "description": "Small businesses, Headhunter or Coaches can't access the same psychometric hiring assessments Fortune 500 companies use \u2014 Cataliza makes enterprise-grade personality and cognitive testing self-service and affordable for SMBs across Latin America.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:43:36.071Z",
   "updatedAt": "2026-03-24T18:17:51.225Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Jens Meyer",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770389347801_4c75ed83ad93c9d95b65576a83462bd0.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

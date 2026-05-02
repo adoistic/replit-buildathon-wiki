@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "886a8366-17c7-4879-aa93-510fbce3b6a6",
   "name": "Aero Farm Simulator",
   "description": "Aero Farm Simulator is a full-stack aeroponic farming platform that simulates real-world crop growth using environmental parameters like temperature, humidity, CO2, pH, and EC. It helps users plan, monitor, and optimize indoor farming systems.\nThe platform includes an AI-powered assistant (Gemini AI) that provides crop recommendations, generates daily task schedules, and offers actionable insights for improving yield. It also features a financial ROI planner that calculates investment, break-even period, and long-term profitability.\nBuilt with React, TypeScript, and Supabase, the application supports real-time data interaction, interactive dashboards, and offline fallback functionality for uninterrupted usage.\nThe goal is to make precision farming more accessible, data-driven, and efficient for modern growers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:24:06.895Z",
   "updatedAt": "2026-04-09T18:41:14.699Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Aditya Kumar",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 23,
+  "bucksTotal": 3500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

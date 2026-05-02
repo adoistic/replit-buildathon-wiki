@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c658c859-eb00-4305-9f87-5e949bcf54a0",
   "name": "Drift",
   "description": "A real-time \"mood board\" that evolves. You paste a URL, upload an image, or type a vibe, and AI continuously re-generates a living visual collage that shifts as you add inputs.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:35:51.091Z",
   "updatedAt": "2026-03-27T09:34:12.439Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ethan Perez",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

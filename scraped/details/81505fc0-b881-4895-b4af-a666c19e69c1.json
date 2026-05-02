@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "81505fc0-b881-4895-b4af-a666c19e69c1",
   "name": "VocalVision",
   "description": "The Problem: Traditional screen readers are linear and passive, making complex web forms and dynamic UIs a \"locked door\" for the visually impaired.\n\nThe Solution: VocalVision is a next-gen accessibility tool built with Replit Agent 4. It uses Multi-Agent Orchestration to transform how users interact with the web:\n\nAgent A (The Observer): Uses Vision LLMs to map UI components into a spatial coordinate grid.\n\nAgent B (The Narrator): Provides high-fidelity verbal summaries of page intent rather than just reading raw text.\n\nAgent C (The Executor): Translates natural language voice commands into precise browser actions (clicks, typing, and navigation).\n\nImpact: Built 100% on Replit, VocalVision proves that agentic workflows can bridge the accessibility gap, making the internet truly open to everyone.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:47.361Z",
   "createdAt": "2026-05-02T12:00:46.558Z",
   "updatedAt": "2026-05-02T12:37:27.004Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Areeb Ahmed Khan",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:47.361Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

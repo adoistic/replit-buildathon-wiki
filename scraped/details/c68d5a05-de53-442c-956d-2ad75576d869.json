@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c68d5a05-de53-442c-956d-2ad75576d869",
   "name": "DevGuard QA",
   "description": "DevGuard QA: An automated AI-security auditor that identifies vulnerabilities and fixes them instantly using a \"One-Click Auto-Fix\" engine. Built entirely on Replit for the 10th Anniversary Buildathon.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:06:29.516Z",
   "createdAt": "2026-05-02T12:06:28.806Z",
   "updatedAt": "2026-05-02T18:23:53.980Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Simon",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJIAix0GzC-2eHCw0ngkpM6B4xM_neiE33snfmm-6fIBq1S=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:06:29.516Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

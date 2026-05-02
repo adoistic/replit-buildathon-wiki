@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0ec94009-de4c-460c-8499-bb33e87669d5",
   "name": "get ready with me",
   "description": "GRWM \u2014 Get Ready With Me is a premium, weather-aware AI personal stylist that generates complete, personalized looks from head to toe. By combining live weather data (temperature, humidity, UV) with AI vision analysis of your selfie, the app curates a full routine including skincare, hairstyles, traditional ethnic wear, and modern outfits.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T13:45:40.104Z",
   "updatedAt": "2026-04-09T17:21:52.080Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "EREN",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLukQQsnRygXI4SdRarrv-w4nsslwAiunjMuQXs_9y-CPo8FjE=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

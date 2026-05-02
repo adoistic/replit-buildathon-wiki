@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "104983ce-6bb4-4a36-8867-8d2985c63248",
   "name": "Roast Arena",
   "description": "Drop any topic. Two AI personalities roast each other for 3 rounds. Then a panel of 3 neutral AI judges watches the whole battle and delivers a verdict, with one brutal one-liner each.\n\nIt's not a debate app. It's a spectator sport.\n\nBuilt with React + Claude API. Every battle generates a shareable card. Try: \"iPhone vs Android\", \"Fortnite vs Warzone\", or anything you want to see destroyed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:18:43.242Z",
   "createdAt": "2026-05-02T12:18:42.558Z",
   "updatedAt": "2026-05-02T18:51:54.714Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jithin Rylixai",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK4iOIActp7QgysPb5DPR99g3wscNQnh1qZCB-8B1GTqMKBN04=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:43.242Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

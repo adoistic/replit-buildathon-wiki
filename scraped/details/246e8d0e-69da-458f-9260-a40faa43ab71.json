@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "246e8d0e-69da-458f-9260-a40faa43ab71",
   "name": "CalorieWallet",
   "description": "CalorieWallet tracks your calories like your finances - a simple, intuitive \u201cwallet\u201d system. \n\nInstead of complex diet plans or rigid fitness coaching, CalorieWallet focuses on awareness, consistency, and accountability. It transforms calories into a budgeting experience: food becomes \u201cspending,\u201d activity becomes \u201cearning,\u201d and staying in a calorie deficit becomes \u201csaving.\u201d\n\nThe app begins with a smart onboarding process that understands the user\u2019s daily routine \u2014 wake-up time, work schedule, meal timings, activity levels, and habits. Based on this, it creates a personalized daily flow with intelligent reminders and check-ins.\n\nUsers interact with the app conversationally. They can log meals in natural language (e.g., \u201cI had grilled chicken and rice\u201d), and the AI estimates calorie intake. Similarly, activities like walking or workouts are translated into approximate calorie output. The system continuously updates the user\u2019s \u201cdaily budget,\u201d \u201cspending,\u201d and \u201cremaining balance.\u201d\n\nCalorieWallet is not a fitness coach \u2014 it does not prescribe workouts or strict diets. Instead, it acts as a smart companion that helps users stay aligned with their own plan through timely nudges, simple insights, and a clean dashboard.\n\nKey features include:\n\n- AI-based meal and activity tracking\n- Personalized reminders based on daily routine\n- Wallet-style dashboard (budget, spend, balance, savings)\n- Daily summaries and habit insights\n- Lightweight, non-intrusive user experience\n\nBy combining behavioral psychology with AI, CalorieWallet makes calorie tracking more relatable, less stressful, and easier to sustain \u2014 especially for busy professionals.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:54:05.878Z",
   "updatedAt": "2026-04-14T05:47:12.974Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mohamed Idris Maricar",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 2100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

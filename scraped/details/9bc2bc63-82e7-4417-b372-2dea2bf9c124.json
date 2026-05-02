@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9bc2bc63-82e7-4417-b372-2dea2bf9c124",
   "name": "Zakir",
   "description": "My grandma takes multiple medicines at different times. I can't always be there to remind her. She might forget, take the wrong pill, or skip a dose. Her phone is confusing for her \u2014 too many buttons, too easy to mess things up.\n\nI need to control everything from MY phone and just have HER phone show reminders with pictures of the exact medicine she needs to take.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:02:07.720Z",
   "createdAt": "2026-05-02T12:02:06.881Z",
   "updatedAt": "2026-05-02T12:38:10.163Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Samir George",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:07.720Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

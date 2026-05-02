@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6ad996e5-507f-4ad3-b064-4f7a17b8121e",
   "name": "Easy Replit",
   "description": "A learning platform on how to use Replit in a simple and hands-on way.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:13:38.237Z",
   "createdAt": "2026-05-02T17:13:37.375Z",
   "updatedAt": "2026-05-02T17:32:47.213Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "OTAVIO Pinheiro",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIz-zU31huLzyaOFtkfmaFESgA4tUcqGRZcsfWHcFh29kPmogI=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:13:38.237Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

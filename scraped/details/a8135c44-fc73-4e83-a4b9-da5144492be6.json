@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a8135c44-fc73-4e83-a4b9-da5144492be6",
   "name": "Api Vault",
   "description": "Manage your API keys with confidence",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T19:37:34.092Z",
   "updatedAt": "2026-04-01T19:40:31.254Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Iris",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLE9Dgj0g6ncobhAVDkm_B3GhOuiL0lYFO6T8r7j2YQzcQrXw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8868a18a-52cb-4074-a2e8-b6ad31e424c6",
   "name": "Primifyco",
   "description": "Primify aims to help you take back control of your life , get back in your prime , be it getting back in shape or progressing towards any of your goals . primify builds you your own dashboard and gamifies it , so you can split your goal into daily achievable bite size chunks which you can complete everyday gain points and actually see yourself progress. We included mini games that work when you gather points to make sure you stay consistent! Go get your crown king !",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T04:51:41.738Z",
   "updatedAt": "2026-03-28T07:08:02.987Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Abhudaya Singh",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

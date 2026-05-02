@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "835d21d6-c067-4702-941f-830a896f8bbd",
   "name": "DawnScore",
   "description": "Have you ever moved into an apartment or house during the summer with great natural light, only for winter to come around and all of the natural light to vanish. DawnScore uses my proprietary ML algo to map natural light across the there so that know the light before you buy. Natural light is the new square footage and plays one of the most important parts in a decision on where you want to live. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:49:29.170Z",
   "createdAt": "2026-05-02T15:49:28.495Z",
   "updatedAt": "2026-05-02T15:54:42.628Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Demarcus Luckett",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:49:29.170Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

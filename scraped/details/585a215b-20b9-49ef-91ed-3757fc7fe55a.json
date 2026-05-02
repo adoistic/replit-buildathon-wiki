@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "585a215b-20b9-49ef-91ed-3757fc7fe55a",
   "name": "MutualMatch AI: The hiring system\u2014fixed for both sides.",
   "description": "No ignored applications. No inflated resumes. Just real matches.\nMutualMatch AI is a new kind of hiring platform built to fix what\u2019s broken on both sides.\n\nInstead of candidates sending resumes into a black hole\u2014and employers sorting through endless, AI-generated applications\u2014MutualMatch AI creates real, two-way matches based on skills, location, and salary alignment.\n\nCandidates build a simple profile focused on what they can actually do, not how well they can game a resume. Employers define what they truly need. From there, MutualMatch AI identifies qualified matches and lets employers review candidates anonymously\u2014based on signal, not bias.\n\nWhen an employer expresses interest, the candidate is notified and chooses whether to engage. Only when both sides opt in does a connection happen.\n\nThe result: no more ignored applications, no more inflated resumes\u2014just faster, more accurate hiring built on real fit and mutual interest.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:05:58.398Z",
   "updatedAt": "2026-03-26T18:07:11.812Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Monica Lloyd",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

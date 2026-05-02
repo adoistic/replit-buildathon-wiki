@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e79047cb-50c8-4486-a723-1f70c6a02b64",
   "name": "The biggest takeaway from the buildathon was the successful integration of traditional Brazilian financial systems with decentralized infrastructure on the **Gnosis Chain**, creating a compliant and scalable ecosystem for asset tokenization. The project demonstrated that regulatory compliance, specifically with **CVM Resolution 88**, can be treated as a core technical feature by embedding a **KYC Registry and Whitelist protocol** directly into the smart contracts to ensure that tokens are only minted for or transferred between validated participants.  Architecturally, the use of the **UUPS (Universal Upgradeable Proxy Standard)** for the `LoorToken.sol` contract proved essential for future-proofing the platform, allowing for necessary regulatory adjustments without disrupting the existing ledger. This was complemented by a robust payment layer utilizing the **Bcodex API**, where the implementation of **webhooks** and **idempotency logic (via txid)** ensured that fiat payments via Pix 2.0 were perfectly synchronized with the on-chain minting of tokens.  Furthermore, the development process highlighted that tokenization is only the first step toward true financial utility. The transition into **Phase 3 (Fintech)**\u2014which incorporates **Gnosis Pay, Visa cards, and Smart Wallets (Safe)**\u2014showcased how tokenized assets can bridge the gap to real-world spending. By leveraging tools like the **Account Kit SDK**, the team was able to abstract the complexity of multi-module wallet management, ultimately delivering a user experience that combines the speed of modern fintech with the security and transparency of blockchain technology.",
   "description": "Loor operates as a sophisticated hybrid of a fintech infrastructure provider and a business intermediation firm, specifically structured to navigate the regulatory landscape of the Brazilian capital markets under **CVM Resolution 88**. The core of its business model is the creation of a **tokenization ecosystem** that bridges traditional fiat-based finance with decentralized ledger technology on the **Gnosis Chain**. Registered for activities including **business intermediation, sales promotion, and customizable software development**, the company generates value by providing a secure, compliant platform where entrepreneurs can raise capital and investors can manage digital assets through specialized portals.\n\nThe platform\u2019s revenue and operational model are supported by a high-reliability **Payment Layer** and a **Compliance-first Blockchain Layer**. A key differentiator is the seamless **fiat-to-crypto integration** powered by the **Bcodex API**, which utilizes **Pix 2.0** standards to allow for real-time **Cash-In and Cash-Out** operations. This technical synergy ensures that when an investor confirms a payment, the backend automatically triggers the **minting of LoorTokens** (ERC-20 UUPS) through a synchronized webhook system, maintaining absolute consistency between bank balances and on-chain holdings.\n\nCompliance is not merely a legal requirement but a \"hardcoded\" feature of the business model. By utilizing a **KYC Registry and a Whitelist protocol**, Loor ensures that all digital assets issued are only held or traded by validated participants, thus mitigating the risks associated with anonymous secondary markets. The business strategy follows a **phased roadmap** designed for long-term scalability: starting with a **Compliance-focused MVP (Phase 1)**, moving toward **Advanced Asset Management (Phase 2)**, and culminating in a **Fintech Ecosystem (Phase 3)**. In this final stage, the business model achieves maximum utility t",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:13:54.698Z",
   "updatedAt": "2026-04-10T15:52:29.990Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "HUGO GIALLANZA",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

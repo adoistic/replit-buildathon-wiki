@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "71fbace1-5dea-4592-93e3-087bf6feb7d8",
   "name": "My Little Plantation (Mylip)",
   "description": "My Little Plantation (Mylip) is a gamified Agrotech SaaS designed to ensure food security for small-scale farmers and family plots (up to 2 hectares). Operating as a \"Real-life Tamagotchi,\" Mylip creates a digital twin of the user\u2019s land by integrating real-time geolocation, climate, and soil data. The platform provides intelligent planting prescriptions tailored to the family's specific nutritional needs and generates an automated, weather-resilient management agenda. By logging every interaction and harvest outcome, Mylip builds a persistent learning engine that adapts to local soil health and historical pest patterns, transforming complex agronomic data into a simple, cartoon-style intuitive dashboard.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T00:08:35.846Z",
   "updatedAt": "2026-04-09T18:04:47.505Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jorge Campelo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLWzXwtUjlimeLtAkvTES5M71y4JQOYQ-M2_pH8cbtuY0laceWbBg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

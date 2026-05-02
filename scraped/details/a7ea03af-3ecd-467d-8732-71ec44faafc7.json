@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a7ea03af-3ecd-467d-8732-71ec44faafc7",
   "name": "Clear <Code>",
   "description": "Understand your code.\nClear <Code> turns your codebase into simple explanations and custom quizzes. \n\n(Demo available to try on the public URl) \n\nWho is Clear <code> for?\n\nClear Code is for anyone building apps with AI or modern tools who wants to better understand what they\u2019ve created.\n\nWhether you're early in your journey or already shipping projects, it helps you feel more confident in your code, especially when explaining it to others.\n\nWhy did I make it?\n\nI\u2019ve built apps quickly using AI, but kept getting asked questions about how things worked, especially around security and core logic.\nAt the same time, there\u2019s a lot of noise around \u201cvibe coders\u201d not really understanding coding basics. That gap between building and understanding didn\u2019t feel great. I wanted a way to understand my code and stand behind what I\u2019d built with confidence. Clear Code came from that.\n\nWhat does Clear <Code> do?\n\nClear Code looks at your codebase and turns it into simple, clear learning.\nIt breaks things down, shows how everything connects, and explains key concepts like APIs, authentication, data flow, and security in a way that actually makes sense.\nIt also creates quizzes based on your project, including real-world style questions you might get from clients, employers, or investors, so you can test your understanding and explain your product with confidence. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T16:20:22.818Z",
   "updatedAt": "2026-04-10T15:56:55.865Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Craig Isaia",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 2713,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

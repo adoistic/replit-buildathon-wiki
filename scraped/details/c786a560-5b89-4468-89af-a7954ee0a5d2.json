@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c786a560-5b89-4468-89af-a7954ee0a5d2",
   "name": "The Loved App",
   "description": "#1 Funeral & Cemetery Tracking App: When my grandmother passed, it was one of the hardest things I had to do in 2017 was to plan her funeral. No experience. No guidance. Except for the Funeral Director, who let's be honest, is running a business and had a responsibility to make a profit. I get it. But this one hit different. It changed how I view deathcare as an industry. Long story short, we paid $3k+ for the casket alone. After some research, we could have gotten the exact same casket for less thann $1,500. That's why we created Loved. This apps will allow children, grandchildren and loved ones to connect directly to funeral services providers and cemeteries to plan, purchase and execute homegoing's for their deceased on a simple-to-use, secure platform designed transparency and fairness in the deathcare industry.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:05:18.091Z",
   "createdAt": "2026-05-02T12:05:17.140Z",
   "updatedAt": "2026-05-02T12:27:30.553Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Cecil Ivey",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7xZayoGhCyAWszf2ubb-F4yfgN8i70fvxWdrfhYsOPgjm-A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:05:18.091Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

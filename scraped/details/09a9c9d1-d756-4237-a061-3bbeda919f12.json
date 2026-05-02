@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "09a9c9d1-d756-4237-a061-3bbeda919f12",
   "name": "TRBL",
   "description": "TRBL is a real-time Australian legal guidance app that helps people understand their rights and next steps when they\u2019re dealing with police, arrests, questioning, searches, charges, or urgent legal situations. It uses AI to guide users through what\u2019s happening, asks relevant questions, and gives practical information based on Australian law in plain English.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:27:31.704Z",
   "createdAt": "2026-05-02T12:27:30.883Z",
   "updatedAt": "2026-05-02T18:12:25.267Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Aleks Capeski",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:27:31.704Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

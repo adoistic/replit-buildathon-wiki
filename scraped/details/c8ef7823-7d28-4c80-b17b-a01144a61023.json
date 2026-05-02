@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c8ef7823-7d28-4c80-b17b-a01144a61023",
   "name": "SaveMate",
   "description": "SaveMate is a modern finance and savings assistant designed for students. It allows users to track expenses through simple chat inputs, analyze spending patterns, and receive personalized insights to make smarter financial decisions and build better saving habits.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:19.504Z",
   "createdAt": "2026-05-02T12:00:18.635Z",
   "updatedAt": "2026-05-02T12:30:57.108Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shradha",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLXy_qvRyg6oiNGeh_EU-vcQ6ZM_jXVeRb7-gkqHdzgTjrwrg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:19.504Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

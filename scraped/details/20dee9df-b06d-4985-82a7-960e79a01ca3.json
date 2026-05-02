@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "20dee9df-b06d-4985-82a7-960e79a01ca3",
   "name": "Book Club",
   "description": "Book Club is a community-driven reading app that turns reading into a shared, interactive experience. Users can connect with others, form digital book clubs, and discover books through personalized recommendations.\n\nThe platform blends social features, light gamification, and creative sharing tools to make reading more engaging, collaborative, and fun - both within small groups and across a broader community.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 37,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:38.624Z",
   "updatedAt": "2026-04-14T05:49:58.369Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Sigourney",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJgUxxcS03tAugzhyNcsP0_gjC26CBE78zCrW0V88NNq-7b4Q=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 37,
+  "bucksTotal": 18860,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -267,7 +274,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56474502",
@@ -277,6 +283,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJPNjiYBHEJcO87uNXcOmC8xHMzEQ0NV8Lno6huLhlFVtovYw=s96-c",
       "inviteId": "7ce543fb-afae-4339-b2c0-37ed9f83030a"
     }
-  ],
-  "awards": []
+  ]
 }

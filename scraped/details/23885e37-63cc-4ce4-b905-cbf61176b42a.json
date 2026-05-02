@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "23885e37-63cc-4ce4-b905-cbf61176b42a",
   "name": "KeyNest",
   "description": "KeyNest is a secure license key and digital access platform for developers, game creators, and software sellers. It helps teams generate license keys, manage sellers and resellers, protect downloads, activate customers, and track usage through a clean dashboard and simple API.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:51:14.927Z",
   "createdAt": "2026-05-02T14:51:14.041Z",
   "updatedAt": "2026-05-02T14:55:46.434Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "yoman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL6CLIZDVId1FAXr4M6X56XN1-OaGO_5gVvLD95W50DPkqFUVI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:51:14.927Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4b62a5a1-fc8f-4615-b14e-85ad18005a39",
   "name": "Zyphora: Visual Cloud ERP for HVAC & Plumbing Professionals",
   "description": "Zyphora is a specialized web application designed to bridge the gap between field technicians and office management for SMEs. It replaces rigid tables with an intuitive visual canvas workspace, allowing office staff to manage workflows with a natural, visual feel.\n\nKey Features:\n\nCustom Quote Editor: A built-in editor to create professional quotes and bids using industry catalogs (NPK/IGH) with automated image integration.\n\nVisual Scheduling: A canvas-based planner for technician dispatching, vacation tracking, and project timelines.\n\nResource Management: Comprehensive management of construction objects, addresses (TelSearch/TwixTel integration), and employee records.\n\nDigital Reports & Mobile Tools: Seamless sync between the office and mobile devices for real-time tracking of hours, materials (barcode scanning), and site reports.\n\nInvoicing: Automated billing based on reports and quotes, featuring integrated QR-code payment standards.\n\nTechnical Architecture:\nBuilt on a Microservice foundation, Zyphora utilizes a dedicated IAM service and Ory Keto for authorization logic. Developed on Replit and deployed via Railway, it combines agile development with production-grade hosting.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T15:31:00.755Z",
   "updatedAt": "2026-04-09T17:48:00.483Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "trays trays",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocINWT92l2MkVZe9smsramfwj5-WNL5nqlT643FiSFaRgiFO3mI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

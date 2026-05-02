@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7613ed86-96bd-4af8-b2c0-9d4a10a352c6",
   "name": "CalledIt",
   "description": "Turn arguments into accountability. CalledIt is a platform for structured 1v1 prediction challenges \u2013 challenge someone to a public bet on the future, both sides publish their reasoning, and Elo ratings track who's actually good at forecasting vs. who's just loud.\n\nThink chess.com meets prediction markets meets Twitter beef.\n\nThe problem: people argue about the future constantly \u2014 on Twitter, podcasts, group chats \u2014 but there's zero accountability. Someone predicts the economy will crash, it doesn't, and they quietly move on. CalledIt makes predictions personal, tracked, and consequential.\n\nEvery duel is a shareable social object: two people, opposing views, public reasoning, skin in the game. The platform turns idle speculation into competitive forecasting \u2014 and aims to move users from impulsive betting toward well-researched, publicly-reasoned predictions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T10:08:09.038Z",
   "updatedAt": "2026-04-10T15:37:05.635Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Dan Reitman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJoft54DoIi8gbhrU2Gio1101Wy2566KqKyvhVA_S2mjLv6ndc=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 11330,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

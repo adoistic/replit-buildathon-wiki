@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "07a0640e-a3cd-429a-9870-a586a9988c37",
   "name": "TaskFlow Hotel Operations Saas",
   "description": "TaskFlow AI is a smart hotel operations platform designed to replace scattered communication like WhatsApp, phone calls, and paper logs.\n\nHotels often struggle to track service requests, maintenance issues, and staff tasks across multiple departments. TaskFlow centralizes everything into one system with real-time updates, accountability, and performance tracking.\n\nThe platform includes department-based ticketing (Housekeeping, Engineering, IT, F&B, Front Office), QR code request creation, and live task monitoring.\n\nThe key innovation is TaskFlow Insight \u2014 an AI-powered feature that analyzes operational data to identify recurring issues, highlight slow response times, detect problem areas (such as specific rooms or departments), and generate actionable recommendations for hotel management.\n\nBuilt with a focus on luxury hospitality, TaskFlow AI improves efficiency, reduces delays, and enhances the overall guest experience.\n\nThis project is inspired by real operational challenges observed in hotels in Seychelles.\n\nPlease find the demo credentials and login to try for yourself!!!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:11:36.804Z",
   "createdAt": "2026-05-02T12:11:35.953Z",
   "updatedAt": "2026-05-02T13:27:02.406Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jeffrey Morin",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJrYzrb33EmMlfzCrwD63xeswIWgNF1Gp0X8ZjbW45xnaDQsg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:11:36.804Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

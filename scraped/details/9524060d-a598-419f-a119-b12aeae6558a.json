@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9524060d-a598-419f-a119-b12aeae6558a",
   "name": "Live OS",
   "description": "This is a smart play to earn \u201cLife OS\u201d that runs your day-to-day life, not just tracks it. It brings everything, school schedules, lifts, meals, social plans, and tasks, into one place, then uses AI to organise, assign, and remind the right people at the right time. Instead of one person carrying the mental load, Live OS distributes responsibilities across the family, plans ahead, and makes sure nothing gets forgotten. When tasks are completed family members earn points that can be converted into real life rewards that family members decide upon. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:09:40.169Z",
   "updatedAt": "2026-04-15T21:33:41.702Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "leora hessen",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 2400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

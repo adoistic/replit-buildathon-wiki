@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "04d2f221-d352-4496-8868-b3370386d488",
   "name": "mind-bloom",
   "description": "Mind Bloom recognizes what anxiety feels like for you, then helps you work through it in a personalized soothing session, breathing, grounding, audio, and reflection, which becomes a developing visual garden of care.\n\nAnxiety is different for everyone, so should relief. Mind Bloom crafts a quiet, personal space in under 10 seconds, using pattern-based understanding and generative ambient audio, all done in the browser.\n\nEach session becomes a bloom in your Reflection Garden, a visual history of your growth, care, and quiet progress.\n\nNo account needed. No tracking. Just a quiet space to find yourself again.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T18:28:48.049Z",
   "updatedAt": "2026-03-27T04:17:48.255Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Simon\u00e9 Govender",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

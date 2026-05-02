@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b5946034-0087-408a-8eb5-03be03afe73d",
   "name": "Clarion Health",
   "description": "Clarion Health translates complex medical jargon into \nplain English that a 5th grader can understand. Patients \npaste or upload a doctor's note, lab result, or diagnosis \nand get back a warm, clear explanation \u2014 in English, \nSpanish, or Mandarin. Built by a \nnurse who watched people leave appointments \nconfused for years. For patients(you and I) who deserve to understand \ntheir own health. For practices drowning in callback \nquestions. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T05:15:12.770Z",
   "updatedAt": "2026-04-10T15:33:18.766Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Emmanuel A",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJeO3GBpT68fzaiPVonsRV1muBD5YTwyeGvc6giZbk_sUfedBvY=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 4850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

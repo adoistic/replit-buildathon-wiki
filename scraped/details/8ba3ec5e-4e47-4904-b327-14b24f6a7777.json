@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8ba3ec5e-4e47-4904-b327-14b24f6a7777",
   "name": "Superfecta Horse Racing App",
   "description": "Superfecta Horse Racing App is designed to sync with the Racetrax game and predicting the 4  winning horses in each position. It features 345 races as the Maryland Racetrax 24/7 everyday race. It also help to fasten the time for users who want to purchase tickets in the store and deciding what numbers to pick from.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:43:17.878Z",
   "updatedAt": "2026-04-08T14:11:46.078Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Oritsemeyiwa Abalo",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

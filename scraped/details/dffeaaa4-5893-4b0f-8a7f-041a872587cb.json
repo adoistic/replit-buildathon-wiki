@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dffeaaa4-5893-4b0f-8a7f-041a872587cb",
   "name": "Toussaint",
   "description": "A digital space for people in the kingdom of God to grow and build with community. Cultivating a spirit of heaven on earth promoting all of our purposes. Matthew 5:14,\n1 Corinthians 13; Galatians. As a people of God with gifts of the spirit and no longer under the law, we are empowered by the grace of the Lord to surrender all fear and build upon our faith",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:05:57.830Z",
   "updatedAt": "2026-03-25T04:15:16.247Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Nadine Toussaint",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

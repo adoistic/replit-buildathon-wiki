@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "556f7be0-c384-41ed-a080-03ed38301ad8",
   "name": "StackSim",
   "description": "StackSim is a gamified financial simulation that shows borrowers the system their combined loans create, before they make their next decision. Kenya is where digital credit went further and faster: 195 licensed digital credit lenders, over 6.6 million active loans, and a generation of borrowers navigating multiple overlapping digital mobile loan products. The mobile-first, multi-lender complexity that makes Kenya the stress test is now replicating in Nigeria, India, Indonesia, and Brazil.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:14:14.626Z",
   "createdAt": "2026-05-02T12:14:13.943Z",
   "updatedAt": "2026-05-02T15:37:10.161Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jeremiah",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:14.626Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

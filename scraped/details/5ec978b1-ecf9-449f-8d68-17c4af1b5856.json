@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5ec978b1-ecf9-449f-8d68-17c4af1b5856",
   "name": "Washly",
   "description": "Laundry tracking and notes",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T11:42:42.705Z",
   "updatedAt": "2026-04-09T17:43:51.607Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Vamsi venkat",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLmbZNyXuUVQnYulJ7NfVhDuwGQk8TUv9ptnFwzyYhQ4tfaIw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

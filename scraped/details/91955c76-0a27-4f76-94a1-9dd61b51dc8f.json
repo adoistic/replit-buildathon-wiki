@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "91955c76-0a27-4f76-94a1-9dd61b51dc8f",
   "name": "Jump the Book",
   "description": "Jump the Book is an experimental reading companion that lets users experience a book visually while they read or listen. The goal is to combine text, audiobook context, AI scene extraction, visual generation, and timeline-based storytelling into something that feels like a live comic, animated storyboard, or cinematic companion for books.\n\nThe MVP focuses on letting a user add a story, process chapters into scenes, generate visual moments, and move through the book as an immersive visual journey. Long term, the platform could connect to personal libraries such as Kindle or Audible where supported, while respecting copyright and platform limitations.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:13.893Z",
   "createdAt": "2026-05-02T12:15:13.252Z",
   "updatedAt": "2026-05-02T12:30:44.671Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Jarrud van der Merwe",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:13.893Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

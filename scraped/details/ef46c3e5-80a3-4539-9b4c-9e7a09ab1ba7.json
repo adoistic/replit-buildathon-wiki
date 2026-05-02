@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ef46c3e5-80a3-4539-9b4c-9e7a09ab1ba7",
   "name": "Open Lab Sanbox",
   "description": "\nOpenLab Sandbox is a browser-based physics simulation platform that lets students and engineers build real-time 3D simulations by connecting drag-and-drop nodes, such as wave sources, springs, pendulums, and fluid tanks, without writing a single line of code. It exists because physics has always been invisible: students memorize equations they never truly understand because they've never seen a spring oscillate, a wave propagate, or a fluid drain in response to their own parameters. Professional simulation tools lock this experience behind coding expertise or expensive software, and when students do find something that works, there's nowhere to share it, remix it, or get their science verified by anyone. OpenLab solves all of that in one place. Simply drag nodes, connect them, hit Play, and watch the physics come alive in a 3D viewport at 60fps. Tweak the frequency mid-simulation. Fork someone else's pendulum experiment from the gallery and modify it. Earn a Verified Science badge when the community confirms your simulation matches the real math. It's the creative, collaborative physics sandbox that should have existed in every classroom already.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T17:19:08.395Z",
   "updatedAt": "2026-03-30T20:07:26.191Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "skibidi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI9nnYkam9UZvK7qoBMVdiuzczu6bqhPy0vd38v9tU51wgR-pBk=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

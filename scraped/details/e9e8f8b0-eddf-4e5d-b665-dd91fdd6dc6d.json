@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e9e8f8b0-eddf-4e5d-b665-dd91fdd6dc6d",
   "name": "sana",
   "description": "sana (latin: \"to heal\") is a Universal Health Passport that revolutionizes patient-physician interactions through seamless appointment scheduling, prescription management, and secure medical record access. \n\nBuilt for patients, doctors, and emergency responders, sana provides universal identification across the healthcare ecosystem with military-grade security (Face ID, password, clinician credentials).\n\nKey capabilities: specialized care scheduling, real-time prescription tracking, emergency medical history access for licensed physicians, vaccination credentials for travel, and cross-platform patient identification. sana empowers patients with control while giving healthcare providers the tools they need to deliver exceptional care, anywhere, anytime.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T02:06:11.658Z",
   "updatedAt": "2026-04-10T15:45:25.123Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gavin Ngabonziza",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

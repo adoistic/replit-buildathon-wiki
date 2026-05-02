@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "95ec8348-17a4-45de-8b75-43069e137456",
   "name": "ContextLens",
   "description": "ContextLens is an MVP screenshot and still-image analysis app that lets users upload an image, extract visible text, and receive a plain-language explanation of what the content appears to mean, plus lightweight reference cards and a cautious checklist of visible manipulation signals. Its purpose is not to prove authenticity or detect AI with certainty, but to help users understand what they are looking at and decide whether the content is likely safe to share immediately, unclear without more context, or should be verified before acting on it.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:11:31.576Z",
   "updatedAt": "2026-03-24T17:31:40.846Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Oliver Bruekers",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

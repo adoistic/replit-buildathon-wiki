@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8f3b62eb-fb6b-4a27-bfed-5ed4e9130739",
   "name": "Stay SAYF",
   "description": "Stay SAYF is a personal safety app designed for real-life situations \u2014 walking home alone, meeting someone new, or checking in with loved ones. Instead of relying on passive location sharing, SAYF introduces smart, discreet features like \u201cRing Me\u201d for a natural exit and hidden check-ins disguised as everyday interactions.\n\nFor example, in Date Mode, a normal-looking alarm becomes a safety tool \u2014 \u201cSnooze\u201d means you\u2019re fine, while \u201cDismiss\u201d quietly triggers a call or alert. Combined with timed check-ins, trusted contacts, and escalation if something feels off, SAYF adds a layer of real support without drawing attention.\n\nBuilt to feel simple, private, and genuinely useful, SAYF is about making everyday situations feel a little safer \u2014 for you and the people who care about you.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 37,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:28:51.533Z",
   "updatedAt": "2026-04-09T20:47:34.098Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rufio Studio",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLKwO7ay-6BLn5jYg8SBaD77Fm_D1-6u-7zK-cDIQXra_mZLg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 37,
+  "bucksTotal": 11100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

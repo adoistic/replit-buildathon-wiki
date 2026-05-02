@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5cfd645e-1907-423d-95d1-bae5246c2737",
   "name": "Univers Flow",
   "description": "Where music meets intelligence.\nUnivers Flow is the next-generation music streaming experience \u2014 built for listeners who demand more than just playback.\n\nUnivers Flow was built with one belief: music deserves a smarter home. We combined cutting-edge AI, crystal-clear audio engineering, and a community-first philosophy to create an app that doesn't just play music \u2014 it understands it.\n\nWhether you're deep in a workout, chilling at midnight, or discovering your next favorite artist, Univers Flow adapts to you. Not the other way around.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:00:15.589Z",
   "createdAt": "2026-05-02T12:00:14.911Z",
   "updatedAt": "2026-05-02T12:28:10.228Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ERROR MATIRX",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:15.589Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

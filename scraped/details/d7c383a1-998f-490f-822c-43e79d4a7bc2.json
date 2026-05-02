@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d7c383a1-998f-490f-822c-43e79d4a7bc2",
   "name": "Whistle - Football social network",
   "description": "Football social media, simplified. Whistle is a clean mobile app for true fans. No clutter, no noise - just pure football conversation, match-day \"Buzz,\" and verified profiles. Built for the modern fan who wants a premium experience on the go.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T09:41:12.362Z",
   "updatedAt": "2026-03-27T15:19:46.256Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-55810302",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLggMp5hLRxHrO0BTFh1uNqUP7gD14Zm9WEvQsQn-5vTF55dl-yiw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

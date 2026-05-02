@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "78dffb77-3fe2-4627-bbde-749399f1c270",
   "name": "Morpheus",
   "description": "Morpheus: Gamified Dating. Love is a path of discovery.\nThe Problem: \"Swipe Fatigue\"\nDating apps are boring catalogs. Infinite scrolling generates empty chats, ghosting, and wasted time. People meet without knowing each other, only to discover fundamental dealbreakers in person.\n\nThe Solution: Morpheus\nMorpheus turns connection into a collaborative game. We pair visual attraction with deep Myers-Briggs psychological compatibility. Instead of giving away the full profile upfront, users \"scratch\" it off step-by-step on a shared journey.\n\nHow It Works: The User Experience\n\nThe Encrypted Showcase (The Hook): No endless bios. Users see high-quality photos with three enigmatic clues (e.g., INTJ + Leo + \"Netflix all-nighter\") to spark mystery.\n\nThe Shared Map (The Journey): Matches get a board game-style map instead of an anxiety-inducing blank chat. Two avatars start at opposite ends and must converge.\n\nThe \"Scratch Card\" (Progressive Unlock): Interacting via mini-games and targeted questions literally unlocks hidden profile sections, giving value to effort.\n\nThe Minefield (Dealbreakers): Pre-set lifestyle incompatibilities (e.g., \"Smoker\") act as \"mines.\" Stepping on one forces the couple to discuss critical topics before wasting weeks chatting.\n\nOur \"Killer Feature\": The AI Wingman\nAn invisible \"Cupid\" AI guides users without ever speaking for them (anti-catfish).\n\nTailored Icebreakers: Suggests perfect conversation starters based on both Myers-Briggs types.\n\nQuicksand Alarm: Injects provocative prompts to revive dying or boring chats.\n\nThe Goal: The Safe Meetup\nThe map's center is a real-world date, unlocked via a Double-Key Safe. Both users must secretly press \"I'm ready to go out,\" ensuring zero pressure and eliminating the fear of direct rejection.\n\nIn summary: Morpheus transforms the superficiality of modern dating into a safe, fun, and deep psychological adventure.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T08:38:53.834Z",
   "updatedAt": "2026-04-09T17:35:42.613Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Damiano De Simone",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

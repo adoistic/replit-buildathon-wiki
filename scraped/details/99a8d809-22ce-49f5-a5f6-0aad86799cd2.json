@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "99a8d809-22ce-49f5-a5f6-0aad86799cd2",
   "name": "JobBoard Pro",
   "description": "JobBoard Pro is a full-featured, production-ready job board platform that connects employers with top talent. Built with React, Node.js, PostgreSQL, and TypeScript, it delivers a complete hiring ecosystem for three distinct user roles.\n\nCandidates can browse and search thousands of job listings with powerful filters (job type, location, salary range, experience level, remote options), save favorites, apply with cover letters, and track their application status in real time from a personal dashboard.\n\nEmployers get a dedicated workspace to post job listings, review and manage incoming applications, shortlist candidates, and monitor hiring metrics through an analytics dashboard.\n\nAdmins maintain platform quality by approving or rejecting job postings and managing all user accounts from a central control panel.\n\nKey features include:\n\u2022 Smart search with multi-filter support (category, salary, experience, remote)\n\u2022 Featured and Urgent job badges for promoted listings\n\u2022 Role-based dashboards for candidates, employers, and admins\n\u2022 Session-based authentication with secure password hashing\n\u2022 Fully responsive design optimized for all screen sizes\n\u2022 Real-time job stats (total jobs, companies, candidates)\n\u2022 Company/employer profile pages with active job listings\n\u2022 One-click job save/bookmark system for candidates",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T10:58:36.676Z",
   "updatedAt": "2026-03-27T11:05:12.578Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "dfghjkl",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c0c947ce-94cd-4c38-93c4-f8ac423fecf0",
   "name": "Baby bloom",
   "description": "Experts based early child development",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:50:39.540Z",
   "createdAt": "2026-05-02T13:50:38.684Z",
   "updatedAt": "2026-05-02T14:48:12.873Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Grv Baldy",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIq_a9W8uzLTg2gdPB0v-JQlCE62WNuZySiUPVQhRmWy1jEHg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:50:39.540Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

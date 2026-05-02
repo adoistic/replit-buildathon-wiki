@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6a3933df-a6d5-4e9e-9901-e3f79133bf08",
   "name": "A 3D interactive virtual living  Room",
   "description": "A 3D interactive virtual living room is a web-based experience that lets you explore a fully rendered three-dimensional room right inside your browser \u2014 no downloads or special software needed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T18:56:06.967Z",
   "updatedAt": "2026-04-16T19:27:06.566Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "kl",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

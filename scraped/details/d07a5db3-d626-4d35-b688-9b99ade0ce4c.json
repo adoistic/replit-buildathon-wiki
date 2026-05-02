@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d07a5db3-d626-4d35-b688-9b99ade0ce4c",
   "name": "Theme park Tycoon",
   "description": "This is a game that I made based on what I watch(credits to poppy playtime, indigo park, and giggle land), I made this, its interactive, I don't think you can ride the rides like literally, but some maybe you can, you can also customize your avatar too",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:45:13.457Z",
   "updatedAt": "2026-04-09T19:48:41.965Z",
   "tags": [
@@ -34,6 +34,13 @@
     "displayName": "Elizabeth Solis",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

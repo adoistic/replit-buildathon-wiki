@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a1b242c6-8834-4286-892d-b506b9698e6a",
   "name": "Fine Print Hero",
   "description": "FinePrint Hero turns confusing contracts, policies, and bills into clear, actionable insights in seconds.\nUpload a document or snap a photo, and the app highlights hidden fees, deadlines, and risky clauses\u2014then generates the exact message you need to take action. Built with an evidence-backed, dual-verification system, every insight is traceable to the source text for maximum trust.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T05:38:55.339Z",
   "updatedAt": "2026-04-02T19:57:12.967Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Jay Elggren",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

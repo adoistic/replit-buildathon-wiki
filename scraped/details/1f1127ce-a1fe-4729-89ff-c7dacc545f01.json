@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1f1127ce-a1fe-4729-89ff-c7dacc545f01",
   "name": "Auraa",
   "description": "AURAA is an event vision platform that helps people plan and communicate their dream event aesthetic. Users describe their ideal vibe in their own words, and AURAA instantly generates a complete visual identity, including a color palette, ambience mood, d\u00e9cor, and lighting direction. The result is a downloadable Vision Card and Invitation Card that clients can share directly with their event organizer, venue, or vendors, eliminating miscommunication and making professional event planning accessible to everyone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T15:07:10.622Z",
   "updatedAt": "2026-04-02T20:01:48.697Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Kenneth K",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

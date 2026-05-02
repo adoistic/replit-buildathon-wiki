@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ee4a7568-819a-4426-aaca-ab9e90ffd2e9",
   "name": "WIMONET Published !",
   "description": "Swarmins by Wimonet makes the internet visible, interactive and intelligent.\n\nUntil now, websites have often been static. Users arrived, scrolled and left. Swarmins changes this experience. People should no longer visit websites alone. They should experience digital swarms.\n\nSwarmins places interactive profile bubbles as a live layer over websites. These profiles move, form groups, show interests, react to content, enable chat and emoji interactions, and can be filtered by language, continent, location or interests.\n\nThis creates a new kind of social media: not as a single app, but as an intelligent experience layer across the internet.\n\nSwarmins combines community, live presence, discovery, interaction and AI. It is not a traditional network. It is a social intelligence platform for the web.\n\nUsers can discover new digital worlds, find matching people, follow profiles, see interest clusters and start shared swarm journeys across websites. Shopping sites, real estate platforms, business websites, learning platforms, creator pages and digital marketplaces become more alive, more social and more emotional.\n\nThe vision is clear:\nThe internet is no longer just visited.\nIt is experienced.\n\nSwarmins shows how websites can feel in the future: alive, dynamic, personal, intelligent and full of social energy.\n\n**Purpose of this output:**\nEnglish project description for Swarmins by Wimonet, suitable for Replit, investor materials, landing pages or public project presentations.\n\n2. Mai 2026 17:26 Uhr\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:41:22.397Z",
   "createdAt": "2026-05-02T13:41:21.724Z",
   "updatedAt": "2026-05-02T16:04:01.774Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Orhan Ayhan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIoB6o-rGMHVXClvLGee3myOX-F8J-tmqKLlfRKdO9KsTQjJUovtA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:41:22.397Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

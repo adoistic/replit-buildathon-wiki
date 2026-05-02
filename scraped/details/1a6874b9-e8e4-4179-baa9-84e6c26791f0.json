@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1a6874b9-e8e4-4179-baa9-84e6c26791f0",
   "name": "Boxy",
   "description": "You have the UI in your head, but struggle with CSS positioning or getting an AI agent to build the layout exactly as you imagined? Boxy is a visual canvas that turns your rough sketches into a technical source of truth for AI agents.\nBoxy aims to bridge the gap between design and vibecode by providing a fast, intuitive, and code-friendly way to:\nSketch layouts visually without the overhead of traditional design tools\nExport production-ready HTML/CSS with accurate positioning, sizing, and styling\nGenerate mockup images with a realistic browser frame for presentations\nGuide ai agents with precise measurements and layer organization\nWhether you're a developer who needs to quickly prototype an idea or a designer who wants to hand off pixel-perfect specs, Boxy keeps things simple and focused.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:01:57.242Z",
   "createdAt": "2026-05-02T12:01:56.354Z",
   "updatedAt": "2026-05-02T14:08:28.052Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "yomi",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777740690939_52503f4f542ac65de5a21bf521fe277f.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:01:57.242Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

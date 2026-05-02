@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d6878877-0570-4e86-b731-56e6a1d7b927",
   "name": "Brix AI",
   "description": "SUB\u00b7PM\u00b7AI is an AI-powered construction platform that acts as a substitute project manager for general contractors and PM teams, transforming uploaded drawings into a complete, ready-to-use project package in minutes. Using an 8-agent workflow, it automatically analyzes plans to generate compliance checks, quantity takeoffs, cost estimates, CPM schedules, risk assessments, and full project documentation\u2014eliminating hours of manual work, reducing errors, and helping teams bid faster, stay compliant, and execute projects with greater accuracy and efficiency.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:46:12.011Z",
   "updatedAt": "2026-04-07T03:32:55.663Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Wally Saunders",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ec8deb91-8f52-45ee-a393-db6595b4c59e",
   "name": "Resume Craft AI",
   "description": "From resume to job match \u2013 all in one AI workspace.\n\nResume Craft AI is an AI\u2011powered resume and portfolio builder that helps job seekers create professional application materials in minutes. Users can generate and edit resumes with multiple modern templates, build a personal portfolio website, and export their resumes to PDF or Word. The app also includes an integrated Job Matcher that searches real job listings, scores how well a candidate\u2019s profile matches each role, and suggests tailored resume improvements. Built with a dashboard for managing documents, live preview for portfolios, and automated formatting for A4-ready exports, Resume Craft AI streamlines the entire application workflow from resume creation to targeted job alignment.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T00:05:19.565Z",
   "updatedAt": "2026-03-28T14:43:02.614Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Avdhesh Painuly",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

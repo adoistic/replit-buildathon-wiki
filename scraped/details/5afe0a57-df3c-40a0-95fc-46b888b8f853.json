@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5afe0a57-df3c-40a0-95fc-46b888b8f853",
   "name": "VibeCost",
   "description": "Upload your Replit PDF invoices and instantly see spending broken down by project, category, and month. Bulk upload multiple invoices, track costs per Repl UUID, visualize trends with charts, and separate your own platform costs from client work \u2014 all secured with Replit login.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T05:07:55.632Z",
   "updatedAt": "2026-03-27T07:43:49.714Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Mrinal Pant",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

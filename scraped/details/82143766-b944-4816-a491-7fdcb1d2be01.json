@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "82143766-b944-4816-a491-7fdcb1d2be01",
   "name": "The Career Edge",
   "description": "Job searching in 2026 requires intelligence and hustle. The spray-and-pray method rarely works anymore. Stop applying blindly. Start winning deliberately. \n\nCareerEdge turns your job search into a strategic operation with matched opportunities, hiring manager intelligence, warm network introductions, and a pipeline CRM that actually keeps you on track.\n\nThis is the tool every job seeker needs in 2026 to stay on track toward their goal of a rewarding career.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T23:39:34.327Z",
   "updatedAt": "2026-04-09T00:23:35.885Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "therealadele",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "da3a320e-ff7d-4f75-a367-943da4495aea",
   "name": "Eliteeffect",
   "description": "We are building a platform that enables football players to generate fully individualized gym training programs designed to enhance on-pitch performance. At the same time, we empower clubs to ensure their players complete the strength and conditioning work required to reach elite levels, all at a fraction of the cost of a personal trainer.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:27:23.130Z",
   "updatedAt": "2026-04-09T18:42:34.970Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Auryn schmiegelow",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

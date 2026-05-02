@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ef67fcc3-54eb-4fb7-acb7-ec7078f8f01d",
   "name": "BuildingID",
   "description": "BuildingID is a premium post-sale property management platform \nfor real estate developers. We turn the chaos after handover \nscattered emails, paper warranties, phone calls into one \nintelligent system. \nA Digital Passport for every unit, proactive \nwarranty tracking, and a self-service owner portal.\n\n\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:16:21.485Z",
   "updatedAt": "2026-04-02T20:57:47.232Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "STEICE RIBEIRO",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK725flT-dk-bWV0zcT0Oss8IAcN5f1Tg0_YOTu00PBc3mQo1jX=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

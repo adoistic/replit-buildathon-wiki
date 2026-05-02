@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fac700fe-d75b-4045-93de-71b4aa3195f8",
   "name": "Shams & Laylah Classrooms",
   "description": "Shams & Laylah Classrooms is an open-and-go Islamic Studies curriculum, scripted daily lessons, Seerah stories, Names of Allah, character building, and printable student worksheets; teachers open a lesson and teach. Zero prep.\n",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:10:27.021Z",
   "updatedAt": "2026-04-10T16:48:31.562Z",
   "tags": [
@@ -52,6 +52,13 @@
     "displayName": "maryam Khan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL8HBXrdE1m3MKkeSZr1F5hDTkPSCmicPrrcABmlkoExn01KmE=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 9700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -253,7 +260,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

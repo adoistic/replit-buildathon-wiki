@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "af514637-fc77-41ad-a329-dbbd17d81f0c",
   "name": "sellerbot",
   "description": "a chatbot for helping sell products in social media platforms and websites ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:24:42.296Z",
   "createdAt": "2026-05-02T13:24:41.470Z",
   "updatedAt": "2026-05-02T13:36:54.685Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Obolexap54",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL9QzH75Lx9exzBMbsXfbZSMFtFSHRnRY9ivBmG15GVxZnkGQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:24:42.296Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2092a652-491c-43fd-8744-a7f93428a741",
   "name": "The Charcoal Club Website",
   "description": "A gallery website for showcasing my white-on-black charcoal portraits of famous musicians, based (almost) entirely on my own original photography. The website consists of a clean, white-on-black design, mirroring the style of my art. It contains a clickable section showing large thumbnails/cards of my art, each of which leads visitors to a separate, dedicated page for that piece when clicked/tapped. Those separate pages each contain a high-definition image of the art work, alongside the original photo upon which it is based and a playable embed of an Instagram post showing the creation process in action. On the main page, visitors can scroll down to read more about my artistic process and my bio, as well as find links to my Etsy shop.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:57:47.008Z",
   "createdAt": "2026-05-02T15:57:45.733Z",
   "updatedAt": "2026-05-02T16:12:03.592Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-57019898",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLSBZe1aBdUskbC7TslfptMWVAnGrJmS8t6BsS_QW0y-3dapQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:57:47.008Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

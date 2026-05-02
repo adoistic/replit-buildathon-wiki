@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4954a069-1768-4233-a092-2f0e4a4ad5a1",
   "name": "Wavely AI Radio Builder",
   "description": "Wavely AI Radio Builder lets creators launch their own 24/7 live radio station in minutes.\n\nUsers can upload music, organize continuous playback, and generate AI-powered voice ads (\u201cAd Drops\u201d) to monetize their station instantly.\n\nInstead of relying on platforms for exposure, creators become owners \u2014 controlling their audience, content, and revenue.\n\nThis turns every artist, DJ, or business into a digital broadcaster with built-in monetization.\n\nKey Features:\n\u2022 One-click radio station creation\n\u2022 Continuous 24/7 streaming playback\n\u2022 AI voice ad generator (Ad Drops)\n\u2022 Built-in monetization model for creators\n\nWavely is not just streaming \u2014 it\u2019s ownership.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:30:51.161Z",
   "createdAt": "2026-05-02T15:30:50.319Z",
   "updatedAt": "2026-05-02T15:55:55.883Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Tarik Jackson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1772929894621_18e6d286b670d2140c9b49e40affb11e.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:30:51.161Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

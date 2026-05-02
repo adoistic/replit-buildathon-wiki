@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f5bbe4dd-7eca-4f93-b502-f2bd8af18042",
   "name": "Wait Watchers\u2122  We Are Flipping the Script on Long Lines",
   "description": "Wait Watchers\u2122   Do you love Waze?  Share your wait & earn rewards while stuck in long lines.\nThe World's 1st Crowd Sourced Wait Times Intelligence platform to help you avoid being late to work because of waiting in line.  Convert your frustration into rewards and help everyone plan more strategically.  We are growing rapidly to be the world's dependable resource for predicting wait times: \nTSA at Airports, Restaurants. Banks. Pharmacies. DMVs. If people queue there, we clock it.  Get help with parking spots that have just opened up, nearby restaurant alternatives that will reward you for a last minute switch.  Wait Time Arbitrage for Business Owners who want to entice you to switch at the last minute.  Are you Mad as Hell about Waiting and Not going to Take it Anymore? (Network plug) Now you can do something about it.  Join the #wwrevolutionReplitAgent4\nBuilt on the same community flywheel that made Waze the smartest map on the planet \u2014 every user who checks in makes the data sharper for everyone behind them. The more people use it, the more accurate it gets. The more accurate it gets, the more people use it. That's not a feature. That's a moat.\n\nFor customers:\nSkip the surprise. See the wait. Choose your moment.\nFor businesses:\nWhen a customer is about to walk \u2014 you'll know. Our enterprise dashboard lets operators intervene in real time, send an offer, hold a spot, or just say \"5 minutes, we see you.\" Turn a lost customer into a loyal one with a single tap.\n\n\ud83d\udfe2 Short wait \u00a0|\u00a0 \ud83d\udfe1 Getting busy \u00a0|\u00a0 \ud83d\udd34 Come back later\n\nWait Watchers \u2014 Powered by the crowd. Perfected by the data. Built for people who'd rather live their life than stand in line.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:42:57.381Z",
   "updatedAt": "2026-04-10T15:19:26.604Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Joel Archer",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774552180682_fd02eb0b306426a10c80c56fd54ccefe.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 1620,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

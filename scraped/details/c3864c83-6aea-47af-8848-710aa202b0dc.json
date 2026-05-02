@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c3864c83-6aea-47af-8848-710aa202b0dc",
   "name": "FILAHA_TECH_DZ",
   "description": "FILAHA - Smart Oasis Management Platform\nFILAHA is an AI-powered IoT platform for sustainable desert oasis agriculture in Algeria. Built with Rust, JavaScript, and modern web technologies, it provides real-time monitoring and intelligent control of water, soil, and crop health in harsh arid environments.\n\nKey Features\nIoT Sensor Integration: Real-time monitoring via MQTT/ThingSpeak of soil moisture, temperature, humidity, and water levels\n\nAI-Driven Automation: Predictive analytics and automated irrigation control using machine learning\n\nWEFEH Nexus Integration: Holistic management of Water-Energy-Food-Environment-Health resources\n\nSolar-Powered SCADA: CSP & PV solar energy systems with industrial automation controls\n\nResponsive Dashboards: Interactive data visualization with Chart.js for farmers and administrators\n\nMulti-Platform Deployment: Hosted on Replit/GitHub with CI/CD automation via GitHub Actions\n\nImpact\n40% water savings through precision irrigation\n\nIncreased crop productivity in desert regions (50ha pilot in Laghouat, Algeria)\n\nSustainable development aligned with UN SDGs and Algerian national agricultural goals\n\nProtected IP: International PCT patent covering 6 MENA countries\n\nTech Stack\nRust HTML/CSS/JavaScript IoT (MQTT) ThingSpeak Chart.js GitHub Actions SCADA AI/ML SolidWorks/Blender (3D modeling)\n\nTarget Users\nDesert farmers, agricultural authorities, sustainability researchers, and climate-tech investors in Algeria and MENA region.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:50:39.419Z",
   "createdAt": "2026-05-02T13:50:38.216Z",
   "updatedAt": "2026-05-02T14:06:53.404Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Belkacem MAHROUG ERRAS",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773004832571_899f707484a329e21dd4f8364e2e6cab.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:50:39.419Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

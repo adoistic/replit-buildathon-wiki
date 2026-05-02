@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f4e0a26e-1594-40ab-8c21-dfdb56ff4310",
   "name": "Green Ledger",
   "description": "Green Ledger is a financial-recovery platform designed to help users quit or reduce cannabis consumption by visualizing the Total Economic Cost of their habits. While traditional recovery tools focus solely on health, Green Ledger treats sobriety as a high-yield investment.\n\nThe application calculates \"Hidden Losses\"\u2014combining direct product spend with \"Time Poverty\" (commute times to dispensaries and procurement frequency)\u2014to provide a 360-degree view of a user's reclaimed resources. By syncing these savings to tangible life goals (e.g., a car down payment or travel), the app utilizes Loss Aversion and Goal-Setting Theory to drive long-term behavioral change.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:28:08.938Z",
   "updatedAt": "2026-03-27T18:35:41.642Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "EV",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

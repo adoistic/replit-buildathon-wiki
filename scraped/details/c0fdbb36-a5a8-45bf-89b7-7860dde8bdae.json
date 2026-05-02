@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c0fdbb36-a5a8-45bf-89b7-7860dde8bdae",
   "name": "WrapGenie",
   "description": "Your genie for gift-giving. Tell WrapGenie who you're shopping for - their age, interests, the occasion, your budget - and the AI finds the perfect gift in seconds. No more wandering Amazon for 45 minutes. No more gift cards out of desperation. Just smart, personalized recommendations with direct purchase links. Built on Replit Agent 4.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:39:19.182Z",
   "updatedAt": "2026-03-26T19:38:52.148Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Katie Stipec",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "88bc55f6-ed33-465a-b9b4-74374e48fd77",
   "name": "trinkt",
   "description": "Trinkt is a social affection web app inspired by the penguin courtship ritual of gifting pebbles. In a world full of noisy, demanding social networks, Trinkt provides a quiet, intimate space to simply say \"I'm thinking of you.\"\n\nUsers receive 3 unique, procedurally-generated digital art pieces (\"trinkts\") every day to send to close friends. With a carefully structured friend tier system\u2014limiting users to Inner (5), Close (15), and Extended (50) connections\u2014Trinkt focuses entirely on quality over quantity.\n\nFeatures include custom gesture-seeded art generation, a rarity system (Common, Rare, Legendary), emoji reactions, and streaks. Say more with less by gifting a daily trinkt.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:47:37.444Z",
   "createdAt": "2026-05-02T12:47:36.775Z",
   "updatedAt": "2026-05-02T15:22:30.582Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jason Too",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:47:37.444Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

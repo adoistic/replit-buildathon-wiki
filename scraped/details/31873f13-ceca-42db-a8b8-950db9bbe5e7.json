@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "31873f13-ceca-42db-a8b8-950db9bbe5e7",
   "name": "Arlo Media",
   "description": "My goal is to build a brand. I am a creative brand strategist for multiple collegiate sports teams, and a photographer/videographer for couples, events, real estate and much more I am going to differentiate myself by using eye catching photos, aesthetically pleasing visuals and easy to use services I will create albums for different categories and events and create a seamless way to buy my services. I am doing this to create a brand for myself and be able to publish and profit off of the work I'm doing. I want to be able to tell a story through my work and allow people to capture the highlights of their life.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:20:27.326Z",
   "updatedAt": "2026-03-26T15:14:14.618Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Arlo Dobbie",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKFUGoywe6Kxo6MySjz06WmioHir3GBOB_eXWFTX1Z2DfWd_g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

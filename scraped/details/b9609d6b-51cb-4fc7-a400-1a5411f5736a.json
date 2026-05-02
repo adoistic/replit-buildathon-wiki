@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b9609d6b-51cb-4fc7-a400-1a5411f5736a",
   "name": "ClarifAI - Cut through the AI noise",
   "description": "ClarifAI is a personal AI tool advisor that helps you decide which AI tool to use for any given task. Describe what you're trying to do and get instant recommendations \u2014 split between tools you already own and new ones worth trying. Browse the full catalog, track your monthly AI spending across subscriptions and API usage, and keep your growing stack organized in one place.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T16:39:38.985Z",
   "updatedAt": "2026-04-09T14:57:02.095Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Chi Hoang",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJoMfYQmFfQIRzxFk_gjeOc9d04UNs01Z3SnBG2Cd2NPX6gTDg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

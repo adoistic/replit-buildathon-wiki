@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "14bdbbdb-8de2-46a4-a3d7-4b8a152e04f8",
   "name": "DollarVibeClub.com",
   "description": "Dollar Vibe Club is a $1/month community-powered resource hub that makes vibe coding accessible to everyone. Built for beginners and backed by experts, it gives everyday people a simple way to explore, learn, and grow in the new world of AI-powered creation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 51,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:13:28.818Z",
   "updatedAt": "2026-04-16T20:49:35.134Z",
   "tags": [
@@ -47,6 +47,43 @@
     "displayName": "Tommy Yipxyz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKO7KrgUpL9KUV3oHy1H-aFeAcv2rfFJFzMAktxWvDvOlUrwGnR=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "97fa65ae-92d2-42b3-843b-f0b23d47405b",
+      "projectId": "14bdbbdb-8de2-46a4-a3d7-4b8a152e04f8",
+      "prizeId": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:46:35.194Z",
+      "prize": {
+        "id": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Crowd Favorite)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Crowd Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 12,
+        "createdAt": "2026-03-26T18:56:52.580Z"
+      }
+    }
+  ],
+  "favoriteCount": 51,
+  "bucksTotal": 50460,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,37 +303,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "97fa65ae-92d2-42b3-843b-f0b23d47405b",
-      "projectId": "14bdbbdb-8de2-46a4-a3d7-4b8a152e04f8",
-      "prizeId": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
-      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-10T15:46:35.194Z",
-      "prize": {
-        "id": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (Crowd Favorite)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "Crowd Favorite",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 12,
-        "createdAt": "2026-03-26T18:56:52.580Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

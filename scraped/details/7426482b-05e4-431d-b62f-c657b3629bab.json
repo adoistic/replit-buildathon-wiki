@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7426482b-05e4-431d-b62f-c657b3629bab",
   "name": "BabelFlow",
   "description": "BabelFlow is basically the real-world version of the Universal Translator from Men In Black, except it actually works and doesn\u2019t require neuralyzing your date afterward.\n\nThis voice translator app turns those painful \u201cpoint-and-grunt\u201d conversations into something that almost resembles normal human dialogue. No more awkward hand gestures or shouting \u201c\u00bfD\u00f3nde est\u00e1 el ba\u00f1o?\u201d into Google Translate like a confused tourist from the 90s.\n\nSpeak freely with three ridiculously useful modes:\n\u2022 Split Headset \u2013 share one pair of earbuds like civilized people (each hears their own translation)\n\u2022 Solo Earbud \u2013 you get the comfy earbuds, your friend gets to enjoy the phone speaker like it\u2019s 2009\n\u2022 Speakerphone \u2013 because nothing says \u201cromantic dinner\u201d like yelling translations at each other across the table\n\nFree offline mode included, so you can get lost in the mountains and still argue about directions without Wi-Fi. Premium starts at just $10 for 100 minutes (because even your terrible accent deserves quality help).\n\nDownload BabelFlow before your next trip embarrasses you again. Just don\u2019t blame me when aliens start asking for directions too.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:37:29.140Z",
   "updatedAt": "2026-04-10T15:21:13.466Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "David Amaral",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774623108420_94be055e2c08fcbfbab03e2e97fbec46.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 3100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

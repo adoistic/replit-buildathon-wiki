@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cd59760a-b87b-49ac-b13a-a6207412d221",
   "name": "ForgeAI",
   "description": "ForgeAI is an AI-powered field operations platform built to elevate technician efficiency and streamline service workflows. It delivers intelligent diagnostics, automated data capture through smart scanning, and real-time job insights before work begins. The native iOS and Android app enables seamless task management, digital documentation, and instant synchronization with the office, helping teams reduce downtime, improve accuracy, and operate with full visibility across every job.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:05:34.947Z",
   "updatedAt": "2026-03-27T12:13:27.177Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Gorkem Hazar",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 2403,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

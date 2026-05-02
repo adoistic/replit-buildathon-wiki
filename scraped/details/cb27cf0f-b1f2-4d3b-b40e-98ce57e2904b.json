@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cb27cf0f-b1f2-4d3b-b40e-98ce57e2904b",
   "name": "Heimdall",
   "description": "An AI agent that replies to your Slack messages while you're in deep work. Not as a bot, but as you.\n\nYour first line of defense against the Hyperactive Hive Mind.\n\nIn Norse mythology, Heimdall watched the bridge to Asgard so the gods could work undisturbed. He didn't fight every battle. He listened, assessed, and only raised the alarm when it truly mattered.\n\nHeimdall does the same for your workday.\n\nThe problem: \nCal Newport calls it the Hyperactive Hive Mind. The always-on messaging culture that has hijacked knowledge work. Every Slack ping costs you 23 minutes of focus. But you can't just go silent. Silence creates anxiety, confusion, and follow-up storms.\n\nThe solution: \nHeimdall pulls from your connected work context (tasks, calendar, docs) to craft replies that are thoughtful, natural, and human. No one knows you're heads-down. No one feels ignored.\nWhat makes it different: This isn't an auto-responder. It's not \"I'm in focus mode.\" Those create more friction. Heimdall is invisible. It replies as you, satisfies the sender, and buys you uninterrupted hours to do work that actually matters.\n\nHeimdall watched the bridge so the gods could build worlds. Now it watches your Slack so you can build yours.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T10:46:36.393Z",
   "updatedAt": "2026-04-09T18:50:53.065Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jamin H.K.",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

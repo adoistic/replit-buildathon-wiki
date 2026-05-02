@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a8a8d9e5-03c2-4e96-a27c-c67f431b88be",
   "name": "Proquoment",
   "description": "Proquoment is full stack procurement solution for international buyers to source from anywhere in the world, powered by AI Agents. From onboarding, understanding product specs, finding best suitable manufacturer and supplier, calculating right freight, documentations and shipment. All done with precise precision using native artificial intelligence agents. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:45:20.022Z",
   "createdAt": "2026-05-02T17:45:18.721Z",
   "updatedAt": "2026-05-02T18:00:14.035Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Opmahadevg",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLOYMpDaajLFGHRHiAdmyRh-MbwSh-OAyaTELFBWjO9K4_V3Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:45:20.022Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

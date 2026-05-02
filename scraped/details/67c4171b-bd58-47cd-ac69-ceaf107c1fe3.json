@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "67c4171b-bd58-47cd-ac69-ceaf107c1fe3",
   "name": "AjoWealth",
   "description": "A modern thrift contribution management app (popularly known as Ajo/Esusu) in Nigeria. \n\nIt is an informal, trust-based group savings system where members contribute a fixed sum monthly or as agreed. Managed by a trusted co-participant, and members take turns to receive the total accumulated sum monthly, providing access to capital, promoting discipline, fostering financial inclusion and improving savings habits.\n\nThe App named \"AjoWealth\" will have features that would make the whole process easy and more secure to collect the contributions from each member and automatically transfer to the member whose turn it is to get the total accumulated sum for the month or the period agreed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T17:09:41.457Z",
   "updatedAt": "2026-03-31T18:38:43.768Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Grace Odenigbo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1xMbo-CgbRPiVljfF6Hkjbc_6EWrDo-DGpgaigLpLLJo9tQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

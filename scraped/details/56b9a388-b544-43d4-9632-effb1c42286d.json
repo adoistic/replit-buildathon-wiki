@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "56b9a388-b544-43d4-9632-effb1c42286d",
   "name": "Meridian Watch App",
   "description": "What MERIDIAN Is\nA geopolitical intelligence dashboard for traders. It watches the world for events that move markets \u2014 wars, sanctions, elections, energy disruptions \u2014 and turns them into actionable trade signals.\n\nWhat It Actually Does\nVisualization layer (the front page):\n\nA 3D WebGL globe showing every country tinted by current risk level\nA 2D fallback map for the same data\nA \"MTI\" (Meridian Threat Index) score 0\u2013100 broken into 5 sub-scores (military, nuclear, economic, political, territorial)\nHotspots HUD \u2014 live conflict zones with severity, scenarios, and \"WATCH/MONITOR\" actions\nRelationships panel \u2014 bilateral ties between countries\nIntelligence Signals \u2014 bullish/bearish trade ideas with entry/stop/target\nBrain layer (the AI):\n\nClaude (Sonnet + Haiku) produces all the analysis\nA RAG system feeds Claude relevant context from a Postgres database of stored news, previous scores, prior intelligence, and country history \u2014 so Claude isn't guessing in a vacuum\nA self-calibrating loop scores Claude's old predictions against actual price moves and feeds the bias correction back into future prompts\nData ingestion (the eyes):\n\nRSS rotation: 30 geopolitical feeds (BBC, AP, Reuters, Foreign Policy, etc.)\nGDELT: global event database polled by region\nAPINews (NewsAPI): targeted queries for war/sanctions/conflict\nYahoo Finance: live spot prices for gold, oil, currencies\nWorld Bank / FRED: macro indicators\nUser layer:\nEmail OTP login (SendGrid)\nRazorpay subscription for Indian users (\u20b9199/mo, \u20b9449/qtr, \u20b91199/yr)\nStripe for international users\nSaved Intel \u2014 bookmark hotspots, signals, articles, country reports\nPaper trading simulator with ranks and analytics\nPDF upload \u2192 RAG-based document analysis\nWhy it exists:\nGeopolitical events drive markets but most retail traders don't track them systematically. MERIDIAN does the watching, the AI synthesis, and the trade-idea generation \u2014 letting you act on geopolitics without spending all day reading news.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:41:59.964Z",
   "createdAt": "2026-05-02T15:41:58.662Z",
   "updatedAt": "2026-05-02T16:08:18.146Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Vishwas Siwach",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:41:59.964Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

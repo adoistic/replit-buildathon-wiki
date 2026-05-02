@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e5102ef8-737e-4341-a1e5-48b61e5e687d",
   "name": "SkinTrix 360",
   "description": "Skintrix 360 is an advanced AI-powered skincare companion designed to give you a complete, data-driven understanding of your skin. Using a simple selfie, the app performs a deep skin analysis to generate a detailed skin health score, detect concerns such as wrinkles, fine lines, acne, pigmentation, pores, and texture irregularities, and provide a personalized overview of your skin condition in seconds.\n\nBeyond analysis, Skintrix 360 delivers tailored skincare routines based on your unique profile, helping you choose the right treatments and products with confidence. One of its standout features is the smart compatibility check, which evaluates whether specific cosmetics and skincare products are suitable for your skin type and current condition. By analyzing ingredients, potential irritants, and your skin\u2019s sensitivity, the app helps you avoid harmful combinations and select products that truly benefit your skin.\n\nThe app also includes a progress tracking system that monitors your skin over time, allowing you to compare results, measure improvements, and adjust your routine based on real data. With intuitive visuals, insightful reports, and continuous updates, Skintrix 360 transforms skincare into a precise, personalized experience.\n\nWhether you\u2019re targeting specific concerns or simply maintaining healthy skin, Skintrix 360 acts as your intelligent skincare assistant\u2014helping you make smarter decisions, maximize results, and achieve clearer, healthier skin with confidence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T13:27:54.773Z",
   "createdAt": "2026-05-02T13:27:53.904Z",
   "updatedAt": "2026-05-02T14:02:00.131Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Everlast Wellness",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocItbxiG6NsfNDY_rBvaEgcWvobG1nEA9Dt8Zs0e8ObwXppIVeHv=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:27:54.773Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

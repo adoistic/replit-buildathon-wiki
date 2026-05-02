@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c308a9d9-3aad-4d07-b7d0-7979c24b66f8",
   "name": "Dewdrop",
   "description": "Dewdrop is a daily memory companion for people living with dementia and their families. Caregivers build a personal memory world \u2014 uploading photos, familiar faces, and routines. Their loved one wakes up to a calm, large-print morning screen with warm AI-generated prompts, today's schedule, and friendly faces. Small drops of familiarity, every single day.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:41:07.498Z",
   "updatedAt": "2026-04-10T15:50:29.761Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Aathira Khusi",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 3840,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

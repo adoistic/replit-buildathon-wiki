@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b363a7b1-e31e-4777-a0e1-cfe96521453d",
   "name": "4DStory",
   "description": "4DStory is an interactive storytelling platform where creators build living stories powered by AI characters called Kinetic Avatars. At its heart is the M\u00f6bius \u2014 a story-world submarine that runs the PersonaWeb, a network where productions, characters, and audiences connect through resonance instead of advertising.\n\nCreators command the Launch Room, Scene Machine, and casting tools to produce ongoing narratives. Participants build their own Kinetic Avatars and earn through engagement. Explorers drift through the story network for free, chatting with characters and earning Bond Capital \u2014 a trust-based currency that flows between fans, creators, and the brands woven into each story.\n\nIt's a creative ecosystem disguised as a submarine, where every character is alive, every brand belongs to a story, and no one gets profiled or sold.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:34:06.838Z",
   "createdAt": "2026-05-02T13:34:05.786Z",
   "updatedAt": "2026-05-02T15:13:45.301Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "James Craddock",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocImfV6qdNbX7z85mHQjd81mTWND9A4qFdL-H6iGIkLDxVodcw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:34:06.838Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

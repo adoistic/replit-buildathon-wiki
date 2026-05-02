@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c26119d9-6e6a-4a7c-8012-dc8e4a8dad07",
   "name": "Titan Architect",
   "description": "Titan Architect is an AI-powered content pipeline for developers. Senior engineers build incredible systems, but often struggle to translate that into readable content to build their personal brands and land opportunities. Titan Architect solves the \"blank page\" problem.\n\nBy leveraging Replit Agent 4, vision models, and specialized LLMs, the tool extracts core system design concepts (like load balancing or database sharding) from user-uploaded architecture diagrams and instantly formats them into punchy, algorithmic-friendly social media posts.\n\nBuilt for immediate launch, this tool is backed by my existing, proven distribution channel of 90,000+ software engineers on LinkedIn. This guarantees Day 1 waitlist traction, immediate user feedback, and high market validation.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:32:27.929Z",
   "updatedAt": "2026-03-24T18:05:06.162Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "David Oyelade",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

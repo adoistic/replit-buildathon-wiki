@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "de14d1af-2fb5-4cc2-88c1-374cde25a803",
   "name": "Prime Cricket Club Manager",
   "description": "Prime Cricket Club Manager",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:53:56.360Z",
   "createdAt": "2026-05-02T14:53:55.707Z",
   "updatedAt": "2026-05-02T16:54:48.174Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Stoy Thomas",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLUwbuzP19tNzKS5Hy9SX8Onhv1hy8lTEfnVZEhWcfLnvqDyI1m=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:53:56.360Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

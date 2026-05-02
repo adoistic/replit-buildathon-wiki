@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "224c5af5-f900-4612-9858-d37304612707",
   "name": "Circulapp Platform",
   "description": "SaaS platform for corporate recycling management. Companies track their recyclable materials in real-time, schedule pickups on-demand, and generate ESG sustainability reports. Built for Latin America's circular economy.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:40:36.542Z",
   "updatedAt": "2026-03-27T05:56:47.268Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Jhon Miranda",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774384829827_d9faed1ef76f388d17bc8a99656c6e16.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 1200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4143d9cc-67ce-4b24-b812-64dd7c677c89",
   "name": "Agent Canvas",
   "description": "Agent orchestration on canvas. Build, connect and manage your agents. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:36:54.425Z",
   "createdAt": "2026-05-02T12:36:53.740Z",
   "updatedAt": "2026-05-02T16:15:07.764Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Baki",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:36:54.425Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

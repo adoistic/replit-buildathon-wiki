@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "63c9c331-8f1b-4e0b-a3bf-223226f03c76",
   "name": "ToneYourSelf@FitRoast",
   "description": "FitRoast is an AI-powered fitness and nutrition mobile app that makes calorie tracking entertaining by pairing it with five distinct AI coach personalities \u2014 each with their own attitude toward your food choices.\n\nWhat it does:\n\nSnap your meal \u2014 take or upload a photo of any food and the AI instantly identifies it, estimates calories, protein, carbs, and fat, and assigns a health score\nGet coached (or roasted) \u2014 your chosen AI persona reacts to every meal in character, from gentle encouragement to brutal honesty\nTrack your day \u2014 a live calorie gauge and macro rings show your progress against your daily targets\nPersonalised targets \u2014 enter your height, weight, age, activity level, and fitness goal; the app calculates your BMI and sets your exact daily calorie and macro goals using the Mifflin-St Jeor formula.                                                                                                                    The five AI coaches:\n\nCoach\tStyle\n\ud83d\udc75 Grandma Rose\tWarm, loving, always worried you're not eating enough\n\ud83c\udfbd Coach Alex\tMotivating, energetic, sports-focused\n\ud83d\udcaa Trainer Maya\tStrict but fair, macro-obsessed\n\ud83e\ude96 Sgt. Crunch\tMilitary discipline, zero tolerance for junk food\n\ud83e\udd16 ROBO-7\tCold, data-driven, emotionless calorie analysis\nSupporting features:\n\nMeal history with category detection (breakfast / lunch / dinner / snack)\nDaily AI feedback that knows your BMI, goal, and eating patterns\nProfile picture upload\nEmail waitlist landing page for early access sign-ups\nWorks on iOS, Android, and web via Expo Go",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:14.619Z",
   "createdAt": "2026-05-02T12:14:13.939Z",
   "updatedAt": "2026-05-02T14:33:26.373Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Phani Prabhatkar Jonnalagadda",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKL1Ug23DHmCqG8DMfVrbxVkXnvbmKSXKKhfbuI3WNsHiswZStt=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:14.619Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

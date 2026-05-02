@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "37b5ff44-c5ce-4bd1-ba1a-05b69bcad3a6",
   "name": "Call the Game",
   "description": "Call the Game is a simple tool for broadcasting live play-by-play with audio, a live scoreboard, and automatic transcription\u2014then turning it into a permanent, shareable game page with a recap after it ends.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:06:19.193Z",
   "updatedAt": "2026-03-24T20:00:17.979Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Eric Ancker",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

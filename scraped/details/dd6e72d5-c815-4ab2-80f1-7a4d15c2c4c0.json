@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dd6e72d5-c815-4ab2-80f1-7a4d15c2c4c0",
   "name": "VOW",
   "description": "An all-in-one coordination dashboard for wedding professionals to manage timelines, vendors, tasks, notes, and event details in one place. Designed to simplify wedding-day operations and reduce mental overload.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:25:50.500Z",
   "createdAt": "2026-05-02T15:25:49.515Z",
   "updatedAt": "2026-05-02T15:44:41.720Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Brittany Callahan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKm1tTxQ3iEQ29qzGMiwAgsrFDT_-jPUcK_g-nZeIC1Lcg5Gmh9=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:25:50.500Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

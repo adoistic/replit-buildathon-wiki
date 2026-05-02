@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c6040eaa-de42-4d91-86ec-c01f51adaf44",
   "name": "MARGARITA GO RIDE",
   "description": "Margarita Go Ride \u00d7 A.L.M.A. es un innovador mercado de alquiler de veh\u00edculos en la Isla de Margarita, respaldado por un asistente conversacional inteligente. Dise\u00f1ado para resolver problemas como la fricci\u00f3n digital, la falta de resiliencia operativa y la desconexi\u00f3n contextual, permite a los usuarios realizar reservas en solo 90 segundos. Con una infraestructura de 5 capas que opera incluso durante apagones, ofrece asistencia hiperlocal 24/7, un dise\u00f1o accesible y una experiencia personalizada tanto para turistas como para agencias locales. Es tecnolog\u00eda caribe\u00f1a para problemas caribe\u00f1os.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:39:06.752Z",
   "updatedAt": "2026-03-27T20:51:46.885Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "JB DR",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK6cY8FDxb4wQe-G97hP3dtcgzTnhhQhQWKBRMZx8RCvNj_5Q=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

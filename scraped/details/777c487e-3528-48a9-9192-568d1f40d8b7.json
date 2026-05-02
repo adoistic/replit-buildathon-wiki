@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "777c487e-3528-48a9-9192-568d1f40d8b7",
   "name": "EPI Profile",
   "description": "Every human deserves to self-actualize.\n\nYou've asked yourself \u2014 what's my purpose? Who am I? The assessments out there categorize you but don't reveal you. So something always feels amiss.\n\nEPI Profile reveals your essence. Then it guides you to build from it.\n\nUsing 13 Essence Archetypes across Creation, Strategy, Care, Connection, and Transformation, it generates your personal Essence Constellation \u2014 a map of who you are, translated into professional strategy and income pathways.\n\nIt is the flagship product of ISA \u2014 the Infrastructure for Self-Actualization.\n\nTake the free assessment. You'll feel truly seen for the value you're meant to contribute \u2014 and you get to start building from it immediately.\n\nJoin the Founding Circle.\nA small group of early testers shaping the EPI experience. You'll get early access, your feedback will directly influence the product, and Founding Circle members unlock the full premium experience \u2014 free.\n\nSpots are limited. Apply below.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:39:57.389Z",
   "updatedAt": "2026-04-09T18:12:16.035Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tadhkirah UQ",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKzEtQOjfnBgg8fl0L-pRCMGsWevdAE5vruYtIywGcOxc_H5E4=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1088,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

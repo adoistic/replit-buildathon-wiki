@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4bc21301-09bc-49bd-8ae9-f5cfdb2351d7",
   "name": "EmpathIQ",
   "description": "EmpathIQ is a real-time emotional intelligence companion that reads \nyour facial expressions and voice tone simultaneously to understand \nwhat you're truly feeling \u2014 not just what you say.\n\nPowered by Claude AI + Hume EVI, it responds like a human \u2014 with \nwarmth, empathy, and emotional variation in its voice. Switch between \nmodes: Therapist, Dating Coach, Sales Coach, Meditation Guide, Focus \nCoach, Sleep Guide, and Smart Glasses (real-time social coaching).\n\nThe future of EmpathIQ is smart glasses \u2014 pointing the camera outward \nto read the person in front of you, giving you live coaching in your \near for dating, sales, negotiations, and human connection.\n\nBuilt in 24 hours for Replit 10 Buildathon. \ud83e\udde0\u2764\ufe0f",
@@ -15,9 +16,8 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:25:28.358Z",
   "createdAt": "2026-05-02T15:25:27.593Z",
-  "updatedAt": "2026-05-02T17:51:43.300Z",
+  "updatedAt": "2026-05-02T19:57:00.436Z",
   "tags": [
     {
       "id": "f2820930-4b99-4295-83c6-5f4da0e6f172",
@@ -39,6 +39,13 @@
     "displayName": "Varun Dasharadhi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:25:28.358Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -93,10 +100,10 @@
       "userId": "58513097",
       "projectId": "4bc21301-09bc-49bd-8ae9-f5cfdb2351d7",
       "formId": "3d1c68f8-0438-478e-b687-eaaaad5a903d",
-      "submittedAt": null,
+      "submittedAt": "2026-05-02T19:56:57.893Z",
       "isLate": false,
       "createdAt": "2026-05-02T18:20:10.690Z",
-      "updatedAt": "2026-05-02T18:20:17.768Z"
+      "updatedAt": "2026-05-02T19:56:57.893Z"
     }
   ],
   "criteria": [
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

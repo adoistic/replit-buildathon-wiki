@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "678566f0-ed8d-46df-847f-69d10c20c433",
   "name": "Workflow Translator",
   "description": "For small business owners and operators who don\u2019t have clearly defined systems:\n\nWorkflow Translator is an agentic workflow tool that converts unstructured business processes into structured systems with clear logic, gaps, and actionable recommendations.\n\nUsers input a plain-language description of how they currently handle a workflow. The system interprets that input and generates a structured analysis including workflow stages, step-by-step process flow, identified gaps and friction points, recommended system structure, and prioritized improvements.\n\nThe concept is designed for small teams, operators, and founders who often run processes without formal systems. By translating informal workflows into structured outputs, the tool makes operational issues visible and provides a foundation for better tracking, consistency, and decision-making.\n\nTo increase realism and clarity, the output incorporates analyst-style reasoning. It classifies the process type, identifies a primary failure mode, and includes assumptions derived from the input. Recommendations are intentionally grounded and flexible, avoiding overly prescriptive or tool-specific solutions.\n\nThe interface prioritizes usability and clarity, with a single input, a structured results dashboard, and clearly defined sections. A lightweight usage limit ensures accessibility while managing compute resources.\n\nThis project demonstrates how AI can be used not just to generate content, but to structure and analyze real-world business processes in a practical, usable way.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 32,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-05T20:36:21.152Z",
   "updatedAt": "2026-04-09T08:35:04.826Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Amy Frank",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ7bFW6naaxVqzCtvOAEw_tf_Z7Tr8JZysZ7nR0tHKl6uBjWuNX=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 32,
+  "bucksTotal": 4800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

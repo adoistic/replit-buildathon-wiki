@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3a55bdd6-84ed-4df9-969b-d943b2a6525c",
   "name": "SnapCaddy",
   "description": "SnapCaddy is an intent-based screenshot tool that fixes the moment screenshots are taken. Instead of letting screenshots pile up in your camera roll, SnapCaddy instantly overlays customizable drop zones so you can drag each screenshot into what it\u2019s for, like notes, study material, code tips, memes, or even sending to a friend. By organizing screenshots in real time and enhancing them with AI summaries and smart reminders, SnapCaddy turns forgotten screenshots into structured, actionable information so what you save actually gets used.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:16:38.426Z",
   "updatedAt": "2026-03-29T23:35:58.024Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Shane Kelly Reyes",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 3700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

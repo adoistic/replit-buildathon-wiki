@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "65af3af9-332b-4b8a-8ddc-88eabbe289c0",
   "name": "FlowLens",
   "description": "FlowLens is a visual, explainable AI workflow that analyses a codebase and shows how the AI understands it\u2014so developers can understand, trust, and reuse AI reasoning.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:54:58.874Z",
   "updatedAt": "2026-04-02T20:58:01.560Z",
   "tags": [
@@ -45,6 +45,13 @@
     "displayName": "Nusalexia Soft",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1759276158540_58f27bdbd26f2dadfb9a76570877aa49.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -228,7 +235,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

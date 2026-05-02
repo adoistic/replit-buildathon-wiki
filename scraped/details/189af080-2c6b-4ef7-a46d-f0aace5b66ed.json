@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "189af080-2c6b-4ef7-a46d-f0aace5b66ed",
   "name": "ThoughtAmp",
   "description": "ThoughtAmp is the AI human thought amplifier built for thought leaders.\nSpeak your unfiltered ideas into the mic. We transcribe, preserve the spiritual core \u2014 your metaphors, emotion, wisdom, and unique voice \u2014 and instantly generate optimized, ready-to-share content that maximizes reach and resonance. No writing required. Just pure human thought, powerfully amplified.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:52:49.114Z",
   "updatedAt": "2026-03-26T16:01:18.091Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Benjamin Kamp",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

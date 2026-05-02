@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b2917e31-4607-40ed-986c-8202ea2ae69e",
   "name": "Think Like Legends: Build Your Council. Change Your Life in 7 Days.",
   "description": "1. Build Your Personal Council\nAssemble history\u2019s greatest minds to guide your real-life decisions.\n\n2. Change Your Life in 7 Days\nA structured reset for your thinking, direction, and execution.\n\n3. Discover Your Thinking Archetype\nA guided quiz that reveals how you think, and how to think better.\n\n4. Learn from Legendary Decisions\nStories, turning points, and hard-earned lessons from history\u2019s greatest minds.\n\nIn the future, the biggest advantage won\u2019t be access to information. It will be the ability to make better decisions, consistently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 29,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:51:39.523Z",
   "updatedAt": "2026-04-15T22:01:44.299Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Katrina Huang",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 29,
+  "bucksTotal": 12528,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

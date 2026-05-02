@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a832f140-3c32-427e-8b28-c30000012d4c",
   "name": "PLAYER",
   "description": "Online Xtream and M3u player",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:00:31.164Z",
   "createdAt": "2026-05-02T13:00:30.321Z",
   "updatedAt": "2026-05-02T13:03:20.695Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "\u0627\u0634\u062a\u0631\u0627\u0643 IPTV \u0631\u062e\u064a\u0635 \u0645\u0639 \u062a\u062c\u0631\u0628\u0629 \u0645\u062c\u0627\u0646\u064a\u0629 IPTV ",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1700304981197_ca20b207fc673133409adf4d37cabd9d.webp"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:00:31.164Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

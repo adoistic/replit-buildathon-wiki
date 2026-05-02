@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ed5fda59-7559-49ad-8f81-c06b5d77c6f4",
   "name": "WhisperTales",
   "description": "WhisperTales brings bedtime stories to life. Read, listen, and share magical tales anytime, anywhere.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:37:59.674Z",
   "updatedAt": "2026-03-24T19:17:48.054Z",
   "tags": [
@@ -38,6 +38,13 @@
     "displayName": "User-30440279",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -202,7 +209,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

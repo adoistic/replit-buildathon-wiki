@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
   "name": "Vaani",
   "description": "An AI-powered speech therapy platform designed specifically for stroke patients to rebuild their communication skills. It enables structured, daily practice through interactive lessons, visual cues, and speaking exercises, helping patients improve speech, comprehension, and confidence from the comfort of their home.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 41,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T11:13:28.012Z",
   "updatedAt": "2026-04-10T15:43:51.507Z",
   "tags": [
@@ -47,6 +47,43 @@
     "displayName": "Shipra M",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "842b7856-1ad4-46f2-9d2d-6d34c2ae91a9",
+      "projectId": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
+      "prizeId": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:44:01.043Z",
+      "prize": {
+        "id": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Judges Favorite)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Judges Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 13,
+        "createdAt": "2026-03-26T18:56:52.754Z"
+      }
+    }
+  ],
+  "favoriteCount": 41,
+  "bucksTotal": 980,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,37 +303,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "842b7856-1ad4-46f2-9d2d-6d34c2ae91a9",
-      "projectId": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
-      "prizeId": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
-      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-10T15:44:01.043Z",
-      "prize": {
-        "id": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (Judges Favorite)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "Judges Favorite",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 13,
-        "createdAt": "2026-03-26T18:56:52.754Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

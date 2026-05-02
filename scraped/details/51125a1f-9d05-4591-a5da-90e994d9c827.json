@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "51125a1f-9d05-4591-a5da-90e994d9c827",
   "name": "Escudo Digital \u2014 Ecossistema de Prote\u00e7\u00e3o e Seguran\u00e7a Humana para Mulheres e Meninas em Situa\u00e7\u00e3o de Viol\u00eancia Dom\u00e9stica",
   "description": "Escudo Digital \u00e9 um ecossistema digital de prote\u00e7\u00e3o e seguran\u00e7a humana \u00e0 mulher e \u00e0 menina em situa\u00e7\u00e3o de viol\u00eancia dom\u00e9stica, criado por um Oficial aposentado da Pol\u00edcia Militar com mais de 30 anos de experi\u00eancia em seguran\u00e7a p\u00fablica.\n\nO ecossistema \u00e9 composto por quatro solu\u00e7\u00f5es integradas:\n\n\ud83d\udd34 App ALICE \u2014 Assistente com IA especialista em viol\u00eancia dom\u00e9stica: acolhe, orienta juridicamente, aciona autoridades e monitora o caso em tempo real. Benef\u00edcios integrados: telemedicina, telepsicologia, seguro de vida e aux\u00edlio funeral. Bot\u00e3o de emerg\u00eancia com acionamento silencioso.\n\n\ud83d\ude94 App Viatura \u2014 Recebe acionamentos em tempo real, guia agentes at\u00e9 a ocorr\u00eancia e registra o atendimento em campo, reduzindo o tempo de resposta.\n\n\ud83d\udce1 Tornozeleira Eletr\u00f4nica Inteligente \u2014 Monitoramento do agressor com alertas autom\u00e1ticos ao aproximar-se da v\u00edtima, integrado ao App ALICE e \u00e0 central de comando.\n\n\ud83c\udfa5 C\u00e2meras com IA \u2014 Vigil\u00e2ncia inteligente com reconhecimento de padr\u00f5es de comportamento de risco, integrada \u00e0 plataforma de gest\u00e3o.\n\n\ud83d\udda5\ufe0f Plataforma Web \u2014 Painel institucional com coordena\u00e7\u00e3o de ocorr\u00eancias, m\u00e9tricas em tempo real e suporte \u00e0 decis\u00e3o operacional.\n\n\u26a1 DIFERENCIAL: O Escudo Digital rompe o paradigma reativo da seguran\u00e7a p\u00fablica. Sa\u00edmos da l\u00f3gica de responder ao crime para PREDIZER e PREVENIR. A IA ALICE cruza dados comportamentais, hist\u00f3rico de ocorr\u00eancias e sinais de risco para antecipar situa\u00e7\u00f5es de perigo \u2014 protegendo vidas antes que a viol\u00eancia aconte\u00e7a.\n\nEscudo Digital: tecnologia e intelig\u00eancia que salvam vidas.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:53:06.412Z",
   "createdAt": "2026-05-02T12:53:05.733Z",
   "updatedAt": "2026-05-02T17:24:40.854Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Admsafci",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKhpWpMzj-m-keNpQ8bZnq3q4Ntnr1gcGgQduBNOObIwGHnew=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:53:06.412Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

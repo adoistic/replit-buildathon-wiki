@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1acfbf69-a82b-4cec-b37b-4539bbd53220",
   "name": "Taskmatch.pro",
   "description": "TaskMatch is a next-generation job marketplace redefining how local services are discovered, priced, and delivered. Built as a seamless web and mobile platform, it connects clients with skilled professionals in real time \u2014 eliminating friction from the hiring process.\n\nUnlike traditional marketplaces that rely on subscriptions or low-quality lead systems, TaskMatch introduces a performance-based, pay-per-deal model, where professionals only pay when they successfully secure a job. This creates a fair, high-signal ecosystem that benefits both sides of the marketplace.\n\nClients can post jobs in seconds, receive competitive bids from verified professionals, and select the best fit based on price, availability, and trust signals. Service providers gain access to real, high-intent opportunities without upfront costs, enabling them to grow efficiently and compete on value.\n\nTaskMatch is engineered for scale, featuring real-time messaging, cross-platform synchronization, and a clean, intuitive user experience. The platform is designed to support millions of users, making local service hiring as simple and efficient as ordering a ride or booking a stay.\n\nOur vision is to become the infrastructure layer for local services across the U.S. and beyond \u2014 empowering independent professionals, increasing transparency, and fundamentally improving how work is distributed in the on-demand economy.\n\nTaskMatch is not just a marketplace \u2014 it\u2019s a new standard for how people connect, hire, and get things done.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T03:16:28.221Z",
   "updatedAt": "2026-03-27T03:34:57.350Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Maks Chyhryk",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

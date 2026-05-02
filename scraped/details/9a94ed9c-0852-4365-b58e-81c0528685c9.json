@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9a94ed9c-0852-4365-b58e-81c0528685c9",
   "name": "Fliq",
   "description": "Fliq is a simple decision-making app designed for couples.\n\nInstead of spending 20+ minutes deciding what to watch, where to eat, or what to do, couples can pair, swipe through options, and instantly match on something they both like.\n\nThe experience is fast, fun, and frictionless.\n\nPair \u2192 Swipe \u2192 Match.\n\nFliq removes decision fatigue and turns everyday choices into a quick and enjoyable experience.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:29:33.388Z",
   "createdAt": "2026-05-02T15:29:32.412Z",
   "updatedAt": "2026-05-02T15:49:17.474Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ArchanRaj",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJHL6JjdE8EyfWKrKzxaMY4o09XthGqeWuLsC3pQXRLDsP2Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:29:33.388Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

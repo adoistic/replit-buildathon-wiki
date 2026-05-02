@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d03bd70c-1478-4e5c-a5b3-3b249fe70f35",
   "name": "LoanShark",
   "description": "LoanShark is a student loan repayment tracker and optimizer built for the 45 million Americans stuck in the interest trap set by their loan servicers. Most borrowers are handed a repayment plan designed to maximize the interest they pay,  not minimize it. LoanShark bites back.\nThe app tracks every loan in one place, accrues interest daily so borrowers always know exactly what they owe, and generates personalized repayment strategies that can save thousands in interest and years off a payoff timeline. Free users get access to the two proven debt elimination methods \u2014 Avalanche and Snowball. Premium users unlock hybrid AI-powered strategies that go further, including a Momentum Method that balances mathematical savings with psychological motivation, a Cash Flow Optimizer that aligns payments to payday cycles, and a Forgiveness-Aware Router that stops borrowers from overpaying debt that will eventually be forgiven anyway.\nBuilt by someone who paid off $22,000 in student loans in two years \u2014 because the best products are built by people who lived the problem.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T17:35:59.061Z",
   "updatedAt": "2026-04-10T15:55:02.374Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Alex McQueen",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJjGq2a3uuR8DH9_Gc23ZgpjAZTOLQ81D2ZLbo2u52o5MiVaw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 5150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

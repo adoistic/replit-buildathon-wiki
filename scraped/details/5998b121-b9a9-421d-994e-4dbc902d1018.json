@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5998b121-b9a9-421d-994e-4dbc902d1018",
   "name": "LIMON",
   "description": "LIMON is a Brazilian all-in-one collaborative platform that eliminates the context switching caused by using multiple fragmented tools like Trello, Notion, Slack, and Miro.\nIn a single environment, LIMON centralizes project management (Kanban, Gantt with automatic CPM), documents (Word/DOCX, PDF, Markdown), a bidirectional-linked knowledge base, real-time chat and forums, infinite canvas (LIMONStudio), and a powerful multi-agent AI system with 9 specialized agents.\nKey highlights include: natural language project generation via GPT-4o, automatically calculated Critical Path Method (CPM), interactive 3D/2D Knowledge Graph, autonomous Digital Workers that proactively manage tasks, RAG pipeline with semantic search across documents, gamification with XP and streaks, and native LGPD (Brazilian data privacy law) compliance. The stack combines React 19, TypeScript, Node.js, PostgreSQL (Neon), Redis, Qdrant (vector DB), and OpenRouter for intelligent LLM routing.\nLIMON is the only Brazilian workspace that unifies enterprise project management, contextual AI, real-time collaboration, and knowledge management \u2014 all with a premium design and gamified onboarding.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T00:17:31.229Z",
   "updatedAt": "2026-04-09T16:08:08.450Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Renato Brand\u00e3o",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

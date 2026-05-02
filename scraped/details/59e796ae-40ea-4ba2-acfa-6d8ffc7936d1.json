@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "59e796ae-40ea-4ba2-acfa-6d8ffc7936d1",
   "name": "Pick and Predict",
   "description": "Pick and Predict \u2014 Think you know me? Prove it.\nPick and Predict is a two-player social prediction game for iOS. Player 1 rates how much they like 10 activities on a 5-point emoji scale from \ud83d\ude21 Hate It to \u2b50 Love It. Player 2 tries to predict exactly how Player 1 rated each one. The closer your prediction the more points you score.\nScoring:\nExact match = 2 points | One emoji off = 1 point | Two or more off = 0 points | Perfect round bonus = +5 points | Maximum score = 20 points per round\nFree tier includes 3 daily questions, AI Mystic opponent for solo play, global comparison showing how other players rated the same questions, basic share card, and ads on home and results screens only.\nPremium tier ($2.99/mo or $14.99/yr) unlocks 10 daily questions, role flipping, all 10 core rounds, seasonal packs (Spring, Summer, Halloween, Christmas), perfect round bonus, streak protection, ad free experience, and full branded share card.\nKey features:\n\nDaily Pick & Predict with streak counter \u2014 new questions every midnight\nAsync multiplayer via shareable link \u2014 no app needed to predict\nAI Mystic opponent for solo play\nSeasonal content drops keeping the game fresh year round\n\nTagline: Think you know me? Prove it.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T19:48:27.202Z",
   "updatedAt": "2026-04-04T11:10:39.039Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Margaret at Action Lab HQ",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

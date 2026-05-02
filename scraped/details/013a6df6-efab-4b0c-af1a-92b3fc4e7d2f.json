@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "013a6df6-efab-4b0c-af1a-92b3fc4e7d2f",
   "name": "Huddl (TBD)",
   "description": "group chats are a mess. huddl keeps the decisions, reminders, and lists somewhere everyone can actually find them. one place for the people you share a life with. polls, notes, lists, calendar. cuts the noise to make planning easier for the stuff that matters.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:02:17.815Z",
   "updatedAt": "2026-03-27T05:54:01.217Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Rachna Ravi",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

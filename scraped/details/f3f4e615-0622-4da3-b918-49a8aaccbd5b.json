@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f3f4e615-0622-4da3-b918-49a8aaccbd5b",
   "name": "SmashCoach AI",
   "description": "SmashCoach AI turns a phone into a real badminton coach: it teaches the science of shots, compares your movement to ideal and elite references, tracks your progress from beginner to master, and generates personalized game plans from your own footage and opponent videos.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T08:42:57.560Z",
   "updatedAt": "2026-03-31T10:52:24.040Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Shakthi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

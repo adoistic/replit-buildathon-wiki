@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c99e858-5bff-4d7b-84c8-f1276e7ac60d",
   "name": "MultiCast",
   "description": "This will be full stack app that will detect people throwing garbage on the street.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:03:47.454Z",
   "updatedAt": "2026-03-27T06:44:49.666Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Praveen Mishra",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLQ9aCIcsrcTR5J6fKaVrFzdUgBIUskMKxfDB1RyHkk-ihn0xQZ=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

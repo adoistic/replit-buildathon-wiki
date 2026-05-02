@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "728aa536-13b8-44a6-942c-50163ec85168",
   "name": "Ezzypoint POS",
   "description": "ezzypoint POS \n\nezzypoint POS is a multi-tenant, cloud-based restaurant management platform purpose-built for full-service restaurants. It unifies front-of-house, back-of-house, and management operations into a single connected system \u2014 so one restaurant or a hundred can run on the same backbone without losing speed at the table or visibility in the back office.\n\nAt its core, ezzypoint POS is the operational nervous system of a full-service restaurant. The POS Terminal drives the front counter with a fast, intuitive interface designed to hold up during peak hours \u2014 quick order entry, flexible bill splitting, and seamless payment handling. The Mobile POS extends that same capability to any handheld device, letting servers take orders and process payments tableside, on patios, or at events where fixed terminals don't reach.\n\nOrders flow in real time to the Kitchen Display System, which routes tickets to the right station, tracks prep times, and replaces the chaos of paper tickets with prioritized, timestamped digital queues. The Reservation System handles online bookings with automatic table assignment and confirmation reminders to cut down on no-shows. And the Admin Portal ties it all together \u2014 a single dashboard for menus, staff, inventory, stock monitoring, reporting, and customer loyalty.\n\nA Pay at Table module lets guests settle the check without waiting for a server to walk back to the terminal, speeding up turn times and improving the end-of-meal experience.\n\nFull-service restaurants \u2014 single locations or multi-tenant operators managing several brands or outlets from one platform.\nKey differentiators\n\nMulti-tenant architecture \u2014 operators can run multiple restaurants on a single shared platform\n\nEnd-to-end coverage \u2014 POS, mobile, KDS, reservations, stock, and admin in one stack rather than stitched-together third-party tools\nBuilt for peak service \u2014 speed and reliability prioritized for the hours that actually matter to a restaurant'",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:54:58.650Z",
   "createdAt": "2026-05-02T15:54:57.791Z",
   "updatedAt": "2026-05-02T16:50:12.146Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Bertrand Payet",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJSkLmjR0lJzldOnsTgwbe-tUAUwELthaftX7JE4vdLcLN39gk=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:54:58.650Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

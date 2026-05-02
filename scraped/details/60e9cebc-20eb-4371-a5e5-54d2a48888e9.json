@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "60e9cebc-20eb-4371-a5e5-54d2a48888e9",
   "name": "Ging",
   "description": "\ud83d\udea8 I built an alarm app that literally won't let you sleep in.\n\nMeet Ging \u2014 named after \"gising,\" the Filipino word for wake up.\n\nThe concept is simple but ruthless: your alarm will NOT stop unless you scan a QR code. No snooze. No dismiss button. The only way out is to physically get up, find your printed QR code across the room, and scan it with your camera.\n\nSounds brutal? That's the point. \ud83d\ude05\n\nDownload the public apk here and feel free to use:\nhttps://expo.dev/accounts/alexisvalentino/projects/ging-alarm/builds/a8b726c7-7cda-4b92-8730-379cb33e3d89\n\nCheck the video demo here on my latest post at Linkedin: https://www.linkedin.com/in/alexisvalentino/",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:50:52.030Z",
   "createdAt": "2026-05-02T17:50:51.344Z",
   "updatedAt": "2026-05-02T19:40:39.145Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alexis Valentino",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:50:52.030Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

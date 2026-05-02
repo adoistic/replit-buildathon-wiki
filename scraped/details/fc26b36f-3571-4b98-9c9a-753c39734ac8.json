@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fc26b36f-3571-4b98-9c9a-753c39734ac8",
   "name": "All My News",
   "description": "All My News is a cross-platform AI news aggregator using agentic AI to curate daily feeds based on specific user interests. It transforms news consumption by offering high-quality AI-generated audio and video summaries. The platform features a unique \"Multi-Modal\" experience that can automatically detect motion to transition into a hands-free, voice-responsive \"Driving Mode\" for safe, premium commuting.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:42:01.776Z",
   "updatedAt": "2026-03-27T05:58:00.260Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ezekiel Amazigo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLjFLdCNzROWEC7h_G7LiFZiueJUQVnhEPW01pDsgVPCHmzMw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "79a9428b-3b2f-4b41-8fe5-a95ca27ad88e",
   "name": "InstaDeal",
   "description": "InstaDeal is an AI-powered real estate agent assistant that engages, qualifies, and progresses leads across messaging platforms\u2014while seamlessly connecting agents to move deals forward faster.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:19:11.348Z",
   "updatedAt": "2026-04-09T18:53:29.977Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Gatis Cinovskis",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJMyCdf7-r1b21VqbId8nvtM1i9XLNOvHvHJblxEO_r-j1rR2To5A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "676de706-2bc4-4454-9d2c-621f933116bf",
   "name": "Planudge",
   "description": "Planudge is a daily planner that turns your tasks into a clear, structured schedule.\n\nJust tell it what you need to do, and it organizes your day, manages your time, and keeps you on track with reminders and helpful nudges.\n\nBuilt for people who want to stop procrastinating and start getting things done.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T17:04:33.359Z",
   "updatedAt": "2026-04-10T19:30:24.732Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Faruk Suleiman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJaTLk7R9-tsgG02pFXGVxwflFAFxKw9UamxIB09VDqcnta=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

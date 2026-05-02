@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d401bc0d-06dd-4a9e-8f6c-2b6da6ff0010",
   "name": "FlyBrain",
   "description": "A live, interactive whole-brain simulation of Drosophila melanogaster built on the complete FlyWire connectome (138,617 neurons, 54.5 million synapses). \n\nA GPU-accelerated spiking neural network runs the brain in real time while a local LLM generates the fly's environment in a closed loop. The brain perceives, decides, and acts. \n\nThe public web platform streams every cycle live: 3D brain visualization, behavioral arena, drive states, and a crowd-sourced injection queue where anyone can submit stimuli and watch the brain react. \n\nEvery injection is logged as experimental data for peer-reviewed publication. This is not a toy, it's the complete brain map of the only organism we've ever fully mapped at synaptic resolution, running live. \n\nLet's break a neuroscience record!",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 45,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:19:54.025Z",
   "updatedAt": "2026-04-16T20:25:45.530Z",
   "tags": [
@@ -53,6 +53,43 @@
     "displayName": "Nate Askins",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ4lkuCnUZVksI3PliY7GscVDNk7DAOpZqSXJgD9Xmm1tseHg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "ce88bd0d-d47e-46dd-abe6-47b97b1480a1",
+      "projectId": "d401bc0d-06dd-4a9e-8f6c-2b6da6ff0010",
+      "prizeId": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
+      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-03T15:52:38.196Z",
+      "prize": {
+        "id": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (At Large)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "At Large",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 16,
+        "createdAt": "2026-03-26T18:56:53.099Z"
+      }
+    }
+  ],
+  "favoriteCount": 44,
+  "bucksTotal": 10100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,37 +309,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "ce88bd0d-d47e-46dd-abe6-47b97b1480a1",
-      "projectId": "d401bc0d-06dd-4a9e-8f6c-2b6da6ff0010",
-      "prizeId": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
-      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-03T15:52:38.196Z",
-      "prize": {
-        "id": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (At Large)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "At Large",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 16,
-        "createdAt": "2026-03-26T18:56:53.099Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

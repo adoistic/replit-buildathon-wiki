@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0d48ea82-dacd-43da-b01b-58fc91394a33",
   "name": "stAirCase",
   "description": "Terraform for AI Agents.\n\nThe Problem: AI agents write terrible code directly to main, hallucinate file paths, and leave artifacts everywhere. There is no safe CI/CD infrastructure for local autonomous swarms.\n\nThe Solution:\nstAirCase is a compiled Go daemon that orchestrates LangGraph/Python swarms. It features a Zero-Trace isolation policy, automatically stashes and branches your Git tree before agent execution, and forces every file mutation through a beautiful Terminal UI (TUI) for Human-in-the-Loop (HITL) approval. It manages state via an embedded, CGO-free SQLite database, ensuring a SOC2-compliant, tamper-proof audit log of every decision the AI makes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T16:50:10.326Z",
   "updatedAt": "2026-03-27T05:09:10.664Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Botond Biro",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

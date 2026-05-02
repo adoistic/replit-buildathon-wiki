@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a2e1c9ad-0a1c-4205-b9a4-1644868efc8e",
   "name": "Lex guard",
   "description": "Lex Guard ist ein KI-gest\u00fctzter Rechtsassistent f\u00fcr den deutschen Alltag. Millionen Menschen erhalten j\u00e4hrlich Schreiben von Beh\u00f6rden, Jobcentern, Gerichten oder Inkassounternehmen \u2013 und verstehen sie nicht. Wer sich keinen Anwalt leisten kann, ist oft auf sich allein gestellt.\n\nWas Lex Guard macht:\nNutzer fotografieren oder laden ein offizielles Schreiben hoch. Die KI analysiert es in Sekunden und liefert:\n\n\ud83d\udd34\ud83d\udfe1\ud83d\udfe2 Eine Ampel-Bewertung (dringend / pr\u00fcfen / sicher)\n\ud83d\udcc4 Eine verst\u00e4ndliche Erkl\u00e4rung in einfacher Sprache\n\u23f0 Automatisch erkannte Fristen und Deadlines\n\u2709\ufe0f Ein professionelles Antwortschreiben auf Knopfdruck\n\ud83d\udcc1 Fallgruppierung bei zusammenh\u00e4ngenden Dokumenten\n\nTechnologie:\nGemini 2.5 Flash (Replit AI Integration) f\u00fcr die rechtliche Analyse, React + Vite (PWA) als Frontend, Node.js/Express als Backend, PostgreSQL f\u00fcr Datenpersistenz. Vollst\u00e4ndiges Authentifizierungssystem mit Benutzernamen und Passwort \u2013 keine externe Anmeldung n\u00f6tig.\n\nWirkung:\nLex Guard demokratisiert den Zugang zu rechtlichem Verst\u00e4ndnis. Menschen ohne juristische Kenntnisse k\u00f6nnen Beh\u00f6rdenpost selbstst\u00e4ndig einordnen, Fristen wahren und professionell antworten \u2013 diskret, sofort und kostenlos.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T18:20:13.104Z",
   "updatedAt": "2026-03-31T18:33:25.583Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Frank",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLdKBunsfRYYrm0YiY8v2m7cQD5DWE_wyUoESmVdKMYQ7i-eA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

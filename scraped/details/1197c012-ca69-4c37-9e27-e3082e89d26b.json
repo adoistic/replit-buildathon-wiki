@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1197c012-ca69-4c37-9e27-e3082e89d26b",
   "name": "SEOScaleUp",
   "description": "Stop Doing Boring SEO Tasks.  Start Being an SEO Superhero.\nYou're great at strategy, understanding what Google wants, and knowing what makes content work. What's hard is spending 6 hours doing stuff a computer could do in 6 minutes. That's where SEOScaleUp comes in.\n\nThink of us as your really fast assistant who never gets tired.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T06:57:28.449Z",
   "updatedAt": "2026-04-16T07:01:48.666Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Khaliqe ul ul",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e952821f-acee-4812-9138-5176ecf4e2f1",
   "name": "Yo",
   "description": "---wiil update here",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:34.337Z",
   "createdAt": "2026-05-02T12:13:33.689Z",
   "updatedAt": "2026-05-02T12:17:32.072Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Experiment User",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIXVETDCm37B1H6ZeOcpT3QcXrrhO7stKPtCEkuNWI-K1gjmA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:34.337Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

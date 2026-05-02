@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ef76cd56-2216-40cf-9cec-a2ea9cf68168",
   "name": "Stack HQ -  Learn Fast. Build Smart. Launch Now. Spend Less.",
   "description": "Check Out The Demo, and find out \"How much is this prompt really costing me?\u201d\n\nWe are entering the era of the 'Vibe Coder,' where software is built at the speed of thought.\n\nBut there\u2019s a hidden friction point threatening to stall this revolution: \nCredit Shock.\n\nThe Problem: The \"Credit Shock\" Bottleneck \nModern AI development is currently a \"black box\" of expenses.\n\n     Hidden Unit Economics: Developers are shipping blind, with no real-time       \n     visibility into API burn across different models (OpenAI, Anthropic, Google).\n\n     The \"Bill Shock\" Cycle: Innovation stops when the invoice hits. Builders are \n     abandoning projects not because the code failed, but because the costs \n     became unpredictable.\n\n     The Gap: Existing cloud monitors are too slow and too complex for the fast-\n     paced world of AI prototyping.\n\nThe Solution: Stack HQ\nStack HQ is the \"Gas Gauge for AI Development.\" We provide a professional-grade resource monitor that gives builders a single source of truth.\n\n     Unified Dashboard: Real-time spend tracking across every major AI platform in \n     one view.\n\n     Prompt Optimization: Insights into which iterations are driving costs and where \n     to optimize.\n\n     Sustainable Shipping: We turn \"Credit Shock\" into \"Credit IQ,\" allowing \n     developers to build with confidence and financial clarity.\n\nLearn Fast. Build Smart. Launch Now. Spend Less.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:25:36.090Z",
   "updatedAt": "2026-04-16T13:29:14.034Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Linnzi Ek",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 21,
+  "bucksTotal": 6200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

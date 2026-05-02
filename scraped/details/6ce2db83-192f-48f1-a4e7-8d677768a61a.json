@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6ce2db83-192f-48f1-a4e7-8d677768a61a",
   "name": "PitchBack",
   "description": "PitchBack is a brutally honest AI startup idea validator. Speak or \ntype your idea, and in under 10 seconds get a comprehensive validation \nreport - powered by Anthropic's Claude.\n\nWhat you get:\n- A catchy auto-generated product name and tagline\n- A 1-10 viability score with a clear reasoning\n- 3 specific strengths and 3 brutal-but-constructive weaknesses\n- 3 real competitors you'll be up against\n- 5 actionable improvements to sharpen your idea\n- A market reality check\n- A sharp, witty final verdict\n\nEvery result generates a beautiful shareable card you can download and \npost on social media, plus a unique link so others can see your idea's \nreport. The homepage features a live wall of recent validations, giving \nthe platform a buzzing, community-driven feel.\n\nBuilt for founders, indie hackers, and curious creators who want fast, \nno-fluff feedback before pouring weeks into the wrong idea. No corporate \nspeak. No vague advice. Just clear, witty, useful truth \u2014 like a top-tier \nVC and a stand-up comedian rolled into one.\n\nTech stack: Next.js, TypeScript, Tailwind CSS, Anthropic Claude API, \ndeployed on Replit.\n\nBuilt in 24 hours for the Replit 10 Year Buildathon \u2014 celebrating a \ndecade of vibe coding by shipping the kind of tool every builder wishes \nthey had on day one.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:02.581Z",
   "createdAt": "2026-05-02T12:14:01.944Z",
   "updatedAt": "2026-05-02T12:52:49.752Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "junaid najam",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI9gHVW7Nwcv-7ef10qDUt-3CXDSBUOl_Cm5zJ67V9GU2wkBQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:02.581Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

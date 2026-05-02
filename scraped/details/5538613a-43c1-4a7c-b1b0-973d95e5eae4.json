@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5538613a-43c1-4a7c-b1b0-973d95e5eae4",
   "name": "The Boardroom",
   "description": "The Boardroom turns vague ideas and messy client briefs into structured Build Packages ready to paste into any AI coding agent \u2014 Replit Agent 4, Claude Code, Lovable, Bolt, or Cursor. Six expert AI personas analyze your idea in parallel across brand, growth, engineering, data, monetization, and execution. The output is ten machine-readable artifacts including an Agent Master Prompt that gives your AI builder everything it needs to start without asking follow-up questions.\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:41:59.448Z",
   "updatedAt": "2026-03-27T08:50:07.900Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Juan Rodriguez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIyv-hfKFHvn5r0pK0P0tL8PZiaDf-LdA72KV2drmR-M88gSA=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 2200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

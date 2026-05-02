@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5e911037-bb4e-4b9e-b8c5-524977e80cf8",
   "name": "PrepMergency",
   "description": "PrepMergency \u2013 Instant Lessons. Zero Panic. \n\nPrepMergency is a high-speed, AI-powered web application designed to solve one of education\u2019s most common but overlooked problems: teachers walking into classrooms unprepared\u2014often with no time, no resources, and no plan.\n\nIn real schools, this happens every day. A teacher is absent. A substitute is called in. A free period disappears. And suddenly, someone is standing in front of 30+ learners with nothing but pressure and a ticking clock. The result is predictable: disengagement, discipline issues, and lost learning time.\n\nPrepMergency changes that in seconds.\n\nWith a single click, the app generates a complete, structured lesson tailored to the classroom context. Each lesson includes a quick starter activity, a guided core task, and an instant assessment\u2014ensuring that even the most unexpected lesson becomes purposeful and engaging.\n\nAt the heart of PrepMergency is a powerful General Knowledge Engine, featuring a growing bank of structured multiple-choice questions enhanced by AI. This system doesn\u2019t just provide content\u2014it adapts, scales, and supports both teaching and learning. Teachers can instantly generate quizzes, reinforce concepts, and maintain control of the classroom, while learners stay engaged through interactive and rewarding challenges.\n\nThe platform is designed with real classrooms in mind:\n\nFast, intuitive interface for high-pressure situations\nAI-generated content that is structured and classroom-ready\nGamified quiz elements to drive learner engagement\nScalable question banks that evolve over time\n\nPrepMergency is not just a tool\u2014it is a safety net for teachers and a momentum engine for learning. It transforms moments of panic into moments of confidence, ensuring that no lesson is ever wasted.\n\nFrom chaos to control. From unprepared to unstoppable. In under a minute.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:40:50.186Z",
   "updatedAt": "2026-04-14T05:49:49.282Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Lourens Breytenbach",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770854341548_dd1f4fdb5b04d1ad565a96c7879c48ae.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 2603,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9a42970d-b3d5-4598-8e52-a557bcaf17e2",
   "name": "Family Tree",
   "description": "A Family Tree website where users can create, view, save, and share their tree.  They will be able to invite their family members so they can build and update the tree collaboratively.  Family members will also be able to upload pictures of themselves and relatives.  They will be able to update the pictures over time but the site should maintain older pics so it becomes like a family album.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:26:28.053Z",
   "updatedAt": "2026-04-10T16:39:48.278Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-265038",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 1500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

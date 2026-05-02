@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "615a0b8e-4736-4a3f-9f86-8a9f45b8b134",
   "name": "BloomSocials (Your AI Content Atomization Engine)",
   "description": "10min Interactive App Demo is LIVE NOW \ud83d\ude80 Would love some feedback/scoring \ud83d\udc9b.\n\nI've decided to cloned LinkedIn, Instagram, and X. Why? To fix one of the biggest time sinks in marketing: content repurposing. \n\nToday that process is messy, manual, and mentally exhausting. Rewriting for every platform, reviewing in docs and spreadsheets, scheduling one post at a time.\n\nBloomSocials changes this. Upload a blog post or newsletter and AI atomises it into channel-ready posts. Preview and edit them inside cloned feed simulators \u2014 visually, in context, the way your audience will actually see them.\n\nRefine. Approve. Bulk schedule. One source asset in, a full campaign out.",
@@ -14,8 +15,7 @@
   "legacyTags": null,
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 37,
-  "communityTagSyncedAt": null,
+  "peakFavorites": 38,
   "createdAt": "2026-03-24T23:10:48.990Z",
   "updatedAt": "2026-04-14T05:48:32.975Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jules",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 37,
+  "bucksTotal": 15660,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

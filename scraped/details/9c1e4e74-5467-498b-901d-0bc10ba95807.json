@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9c1e4e74-5467-498b-901d-0bc10ba95807",
   "name": "HomeAid Monitor",
   "description": "HomeAid Monitor is a personal health tracking and organisation app designed to help you stay on top of your daily routine, simply, privately, and clearly.\n\n\ud83d\udcca All your daily readings, in one place\nLog and track your day-to-day health data with ease.\nView your latest readings at a glance and keep everything organised in a single timeline.\n\n\ud83d\udcc8 Spot trends with clear, readable charts\nVisualise your data over time with simple charts that help you understand patterns and changes.\n\n\ud83d\uddd3\ufe0f Appointments, reminders, recurrence - sorted\nManage appointments, set reminders, and organise recurring events so nothing slips through the cracks.\n\n\ud83d\udc8a Set reminders for your medications\nKeep track of medications taken and scheduled doses throughout the day.\n\n\ud83e\udde0 60-second daily cognitive check-in\nA quick daily memory and orientation check to help you track cognitive patterns over time.\n\n\ud83e\udd57 Read and review food label information\nUse the Food Scanner to view ingredient and nutrition details from food labels for easy reference.\n\n\ud83d\udd12 Your privacy comes first\nAll health data is stored locally on your device.\nYou stay in control of your information at all times.\n\n\ud83d\udcbe Backup and restore your data anytime\nExport your data and restore it whenever needed, giving you full control and peace of mind.\n\n\u26a0\ufe0f Important\nHomeAid Monitor is a personal health monitoring aid only.\nIt does not provide medical advice, diagnosis, or treatment.\nAlways consult a qualified healthcare professional for medical decisions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:40:41.664Z",
   "createdAt": "2026-05-02T12:40:40.975Z",
   "updatedAt": "2026-05-02T12:54:33.992Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Darren Williamson",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJyO5RGEtYFAdsz3f8b3vA1g2jnf-K9YuqAlHixrdTWIc6J0g=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:40:41.664Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

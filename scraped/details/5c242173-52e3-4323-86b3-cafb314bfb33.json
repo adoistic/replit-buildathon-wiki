@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c242173-52e3-4323-86b3-cafb314bfb33",
   "name": "Scholarhub",
   "description": "Creating Education based cocurricular apps which will transform a learner's journey",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T07:29:54.060Z",
   "updatedAt": "2026-04-01T07:33:27.736Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Siddhesh Joglekar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI8cMYJhdRVZhu8hPtimoA6xba43lvbpyde09A6OTea7Sx2HHzHLg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

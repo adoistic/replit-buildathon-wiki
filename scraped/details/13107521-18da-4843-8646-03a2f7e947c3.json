@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "13107521-18da-4843-8646-03a2f7e947c3",
   "name": "RevCatcher",
   "description": "RevCatcher.com is a revenue leak intelligence platform for service businesses.\n\nIt helps owners estimate where inbound demand may be slipping before it becomes booked revenue: missed calls, slow response, unclear contact paths, weak booking flow, and poor follow-up.\n\nBuilt during Replit\u2019s 10 Year Buildathon, RevCatcher includes a futuristic revenue leak calculator, live monthly and annual leakage estimates, a contact-path audit, SEO/GEO/AI-search readiness, a $97 Revenue Leak Map flow, Stripe checkout, webhook-based unlock logic, admin controls, monitor waitlist, robots.txt, sitemap.xml, structured data, and compliance-safe estimated/directional language.\n\nThe goal is a fully autonomous product: no manual founder fulfillment, no manual report writing, and no manual onboarding. A user can run the scan, see a free preview, unlock a paid diagnostic, and receive the result automatically.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:28:28.867Z",
   "createdAt": "2026-05-02T18:28:28.155Z",
   "updatedAt": "2026-05-02T18:49:05.882Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dave Ferdinand",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIQbK4Kww3NW8p02hg3v_hfTp2K28fLldma1mDtl6badGdzpQQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:28:28.867Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

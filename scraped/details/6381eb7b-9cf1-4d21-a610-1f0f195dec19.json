@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6381eb7b-9cf1-4d21-a610-1f0f195dec19",
   "name": "Global tracker",
   "description": "A next-generation platform for understanding global events in real time, powered by AI and community insight",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:11:27.720Z",
   "updatedAt": "2026-04-10T16:48:00.109Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "lethukuthula Masinga",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ6YrCVXFl6utUJlD1SS5DtfK5FwYZyFz25ZdOSRDYdCyqFpQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -249,7 +256,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

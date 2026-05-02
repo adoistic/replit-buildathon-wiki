@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a61d5b61-f59f-426c-a828-46f8abc3a91c",
   "name": "Hostwiko \u2014 Full-Stack Docker Hosting Panel with Payments & Multi-Server Support",
   "description": "A production-ready cloud hosting platform built entirely from scratch on Replit. Hostwiko lets users deploy Node.js, static, and Dockerfile-based apps instantly \u2014 with real Docker containers, live subdomains via Caddy reverse proxy, and full resource monitoring \u2014 all managed through a polished React dashboard.\n\nCore platform:\n\nDocker-based app deployment with real container management (start, stop, restart, rebuild)\nCaddy reverse proxy auto-configured per app \u2014 live .hostwiko.site subdomains on deploy\nMulti-server architecture \u2014 register and provision remote servers over SSH, deploy apps across them\nGitHub integration \u2014 auto-deploy on push via polling, with deployment history and log streaming\nLive metrics \u2014 real-time CPU, RAM, and disk usage per app pulled from Docker stats\nBilling & payments:\n\nM-Pesa (STK Push) + Paystack payment integration \u2014 built for the African market\nSubscription plans with configurable RAM, CPU, disk, and app limits\nFree trial support, plan upgrades, and auto-expiry with smart scheduler (skips suspension when user has upgraded)\nReferral system \u2014 users earn commission when referred users subscribe\nAdmin panel:\n\nFull user management \u2014 suspend, assign plans, view joined date and usage\nPlan, server, subscription, and transaction management\nAudit log, announcements & maintenance notice system\nCustom packages for enterprise users\nDeveloper experience:\n\nLog viewer with built-in diagnosis engine \u2014 detects OOM, crashes, and error patterns automatically\nEnvironment variables manager per app\n2FA (TOTP), Email OTP, GitHub OAuth\nEmail notifications \u2014 expiry reminders, suspension alerts, welcome emails\nStack: React + Vite + TypeScript \u00b7 Node.js + Express \u00b7 PostgreSQL + Drizzle ORM \u00b7 Docker \u00b7 Caddy \u00b7 SSH provisioning\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T08:41:40.942Z",
   "updatedAt": "2026-03-31T09:19:46.289Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nico",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

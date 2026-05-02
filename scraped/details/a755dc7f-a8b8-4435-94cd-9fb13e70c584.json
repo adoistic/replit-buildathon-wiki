@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a755dc7f-a8b8-4435-94cd-9fb13e70c584",
   "name": "VibeMap",
   "description": "VibeMap is an AI-powered code intelligence platform that helps people understand apps they didn\u2019t build or don\u2019t fully understand.\n\nMillions of people are now creating software using AI tools, freelancers, templates, and no-code builders. But many end up owning apps they cannot confidently explain, fix, scale, or improve.\n\nVibeMap solves that problem.\n\nUsers can upload a project, connect a GitHub repository, or paste code. VibeMap scans the codebase and instantly translates it into plain English.\n\nIt shows:\n\n* what the app does\n* how the app works\n* architecture flow maps\n* bugs and risky patterns\n* missing SEO or launch essentials\n* business readiness issues\n* security concerns\n* context-aware prompts to fix bugs or add features\n\nInstead of blindly prompting coding tools, users get intelligent guidance based on their real codebase.\n\nVibeMap is built for:\n\n* AI builders\n* Replit users\n* founders\n* indie hackers\n* developers inheriting legacy code\n* freelancers auditing projects\n* anyone confused by a codebase\n\nCore Mission:\n\nTurn confusing software into clarity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:59:39.995Z",
   "createdAt": "2026-05-02T12:59:39.323Z",
   "updatedAt": "2026-05-02T13:01:01.278Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Shabdin Hachintu",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:59:39.995Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

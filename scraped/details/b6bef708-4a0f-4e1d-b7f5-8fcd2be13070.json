@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b6bef708-4a0f-4e1d-b7f5-8fcd2be13070",
   "name": "LINGUA AFRIKA",
   "description": "Over 98% of African languages are invisible to artificial  intelligence. Of the 2,000+ languages spoken across Africa, only four receive consistent support from major AI models. \n\nAfrican languages represent just 0.02% of all internet content, meaning the training data that powers GPT-4, Gemini, Claude, and every other frontier model has effectively erased 1.4 billion people from the future of technology.\n\nThe gap is not evenly distributed. While Anglophone African  languages like Swahili, Yoruba, and Hausa have attracted  research attention from initiatives like Lelapa AI, \nMasakhane, and Nigeria's N-ATLAS, Francophone Central and West Africa remains completely unclaimed. No foundation model. No coordinated dataset. No commercial application. 200 million speakers of Ewondo, Fulfulde, Wolof, Lingala, Bambara, Bassa, and dozens of related languages have been left out of every major AI initiative, not because their languages are less valid, but because the market incentives of frontier AI labs do not reach them.\n\nThe consequences are not abstract. In Cameroon, 28.8% of the population is literate in neither French nor English, the only two languages digital public services support. \nMobile money platforms that represent critical economic  infrastructure for rural communities require French-language interfaces that millions cannot navigate. AI-driven healthcare tools, agricultural advisory systems, and educational platforms fail entire regions not because the technology does not exist, but because it was never \ntrained to speak to them.\n\nLingua Afrika is the first AI language intelligence platform built specifically for Francophone African languages. This prototype demonstrates three things: that these languages can be translated with cultural context and nuance using current AI as a bridge model, that the data gap is real and measurable and can be visualized clearly, and that building language infrastructure for these communities is both tech.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:01:28.828Z",
   "createdAt": "2026-05-02T12:01:28.051Z",
   "updatedAt": "2026-05-02T16:00:28.238Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Darryl Wassi",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773329806764_711f0f2e50abe045dcdfcab71fd62372.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:01:28.828Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "07b18c0c-3360-4930-98a7-fcb66fb08c24",
   "name": "Not sure yet",
   "description": "Fun stuff",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:39:40.775Z",
   "createdAt": "2026-05-02T12:39:39.947Z",
   "updatedAt": "2026-05-02T12:44:01.218Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Derrick Flemming",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFBYCSFoAsbTfMLfMlffmUOldNFDv7iZeNCAbW--PpYiq8Bg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:39:40.775Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

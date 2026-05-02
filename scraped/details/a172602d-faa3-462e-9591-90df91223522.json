@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a172602d-faa3-462e-9591-90df91223522",
   "name": "Thouc-Intel",
   "description": "A consulting-grade FMCG market intelligence platform called Industry Research Pod for Thoucentric, a supply chain and procurement consulting firm.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:57:56.871Z",
   "createdAt": "2026-05-02T15:57:56.028Z",
   "updatedAt": "2026-05-02T16:26:00.663Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kautilya Parmar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJf11bNTbcS0DccpdeAT29KSPyA8CpyucAM7YlXBgDBK9R7epRk_g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:57:56.871Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

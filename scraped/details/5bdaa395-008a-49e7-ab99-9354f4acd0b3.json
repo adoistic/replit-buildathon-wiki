@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5bdaa395-008a-49e7-ab99-9354f4acd0b3",
   "name": "\ud83d\udd10 AuthBase \u2014 \"Production-Ready Auth & Session System for Any App\"",
   "description": "\ud83d\ude80 THE PROBLEM\nEvery developer building on Replit hits the same wall: users keep getting logged out due to session limits, the server crashes under heavy traffic, and there\u2019s no clean, scalable way to handle authentication at scale. Worse, every time they build an app, they waste days rebuilding the same auth system from scratch\u2014only to face the same issues: users logged out too soon, servers buckling under traffic, and no pre-built structure to start from.\n\n\ud83d\udca1 WHAT I BUILT\nAuthBase: One Package, Five Solutions\nAuthBase is a plug-and-play authentication and stability platform that any developer can drop into their Replit project in minutes, solving all your core issues in one drop-in package.\n\n\ud83d\udd11 30-Day Sessions\nJWT + Refresh Token rotation keeps users logged in silently for 30 days. Tokens auto-renew in the background\u2014no unexpected logouts, ever.\n\u26a1 Traffic Stability & Performance\nGzip compression cuts response size by ~70%, while rate limiting (200 req/15min general, 10 req/15min on auth routes) blocks abuse. Servers stay stable even under heavy global traffic.\n\ud83d\udee1\ufe0f Security Built-I\nHelmet.js secures every response header, bcrypt hashes passwords, and HttpOnly cookies protect sessions. Enterprise-grade security out of the box.\n\ud83c\udf0d Global-Ready Architecture\nCORS configured for cross-origin frontends, Cloudflare-compatible design, and a health check endpoint ensure fast, stable access for users worldwide.\n\u26a1 Frontend + Deploy-Ready\nOne import handles login, logout, and auto token refresh. Works seamlessly on Replit Autoscale (just deploy and go)\n\n\ud83d\udee0\ufe0f TECH STACK: \n\u2022 Backend: Node.js + Express \n\u2022 Auth: JWT (access) + UUID Refresh Tokens (30-day) \n\u2022 Security: bcrypt (12 rounds), Helmet.js, HttpOnly cookies \n\u2022 Performance: compression, express-rate-limit \n\u2022 Frontend client: auto-refresh auth.js (zero-config)\n\n\ud83d\udce6It's a real starter kit. Every line of code is production-grade, documented, and ready to deploy on Replit Autoscale. Plug in Supabase/PlanetScale (scales globally)\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:09.216Z",
   "createdAt": "2026-05-02T12:15:08.387Z",
   "updatedAt": "2026-05-02T14:08:28.069Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Talitha Syifa Al Fath",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJmRXiSSMaFZQ_hKRh8r6e0F-7i8ZpYb8aTVhXrjiySLFMbQpA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:09.216Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

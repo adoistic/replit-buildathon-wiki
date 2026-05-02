@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a383bdf6-0dda-479d-89ac-3636ec188312",
   "name": "LUMIN",
   "description": "Built by a Pediatric Neuropsychiatrist. Every child has a universe inside. Some find words hard. Some find stillness hard. Some feel everything too much, or need things in a very specific order to feel safe. None of this is a problem to fix \u2014 it's a profile to understand.\nLUMIN is not a single app. It is the premium child growth ecosystem built for exactly this moment \u2014 before any diagnosis, before any waiting list, before you even know what questions to ask. It starts with what you already know: your child. You describe what you've noticed, in your own words, in any language. LUMIN builds the rest.\nEight real games \u2014 not quizzes, not flashcards \u2014 each targeting a different dimension of how your child thinks, communicates, focuses, and feels. VoiceBloom helps children find their voice, one symbol at a time. FocusUp trains attention through missions that get exactly as hard as your child can handle. MoodBloom teaches children to read their own emotional world. WordSpark builds language that grows richer every session. ChunkIt breaks the impossible into steps a child can actually take. MoveOn turns daily routines into adventures your child wants to repeat. PeerSmart lets children practice being with others in a world where it's safe to get it wrong. LearnQuest builds mastery through four worlds, each teaching the same skill a completely different way.\nEvery session adapts in real time. The system targets the optimal learning zone \u2014 challenging enough to grow, supported enough to succeed \u2014 calibrated not to your child's age but to their actual functional level. Nothing counts down. Nothing flashes red. Wrong answers get a gentle redirect, never rejection. When your child comes back after days away, the characters celebrate. There is no streak to break, no guilt to carry.\nAs your child plays, a living profile takes shape. A dashboard of concentric circles that expands visibly over weeks and months \u2014 not because you entered data, but because your child played.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:21:03.778Z",
   "updatedAt": "2026-04-09T18:41:35.011Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-48811402",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK5zGA7pabvEbdUIrD65UipVy_YOT8iTWHhGr1C-AqAaP86yg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 6260,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

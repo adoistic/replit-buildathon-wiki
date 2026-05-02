@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "84be8a7d-986d-404a-8b2b-d8264123369a",
   "name": "xRelay",
   "description": "xRelay is a simple workspace for developers and clients to manage projects without the usual mess of chats, calls, and scattered notes. \nIt centralizes feedback, screenshots, links, progress updates, and time tracking, then helps turn that input into clear prompts for faster implementation, so solo builders can move quicker and clients can stay aligned without extra friction.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:47:29.435Z",
   "updatedAt": "2026-03-27T07:02:09.652Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Vladimir Denisov",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJytRxDrXOJxuqtozHF4vmXjb4LJTiVPbtTZp7TVRj6EimnzA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 3250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

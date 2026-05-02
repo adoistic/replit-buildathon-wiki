@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d82f76b3-c048-44e7-8270-2c349eec962e",
   "name": "BoardForge",
   "description": "Nonprofit boards are full of people who want to help\u2014but there\u2019s no system to activate that between meetings.\n\nBoardForge is an AI-powered platform and board operating system that turns a list of names into an active network.\n\nBoardForge is designed as a platform\u2014any nonprofit can spin up its own instance in minutes. An Executive Director or Board Chair simply describes their organization, and BoardForge generates a tailored workspace with engagement opportunities, connection asks, and board workflows\u2014so members can take action, not just attend meetings.\n\nBoard members can respond to real-world needs (\u201cWho can introduce us to a sponsor?\u201d), RSVP to opportunities, share ideas, and track action items\u2014all in one place.\n\nBuilt with Agent 4, BoardForge demonstrates how AI can structure, generate, and evolve real-world systems\u2014not just code\u2014by orchestrating product design, workflows, and user experiences in parallel.\n\nBecause boards shouldn\u2019t just meet\u2014they should move.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 45,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:41:07.148Z",
   "updatedAt": "2026-04-10T15:45:29.219Z",
   "tags": [
@@ -43,6 +43,43 @@
     "displayName": "Sharon Klardie",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJDFCzpjn5zjKkT-G4Jfz1NFbruu8QuyFcqlDLLHK-6L49D=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "97bacfef-dbc0-477c-abb6-ff064c73f33b",
+      "projectId": "d82f76b3-c048-44e7-8270-2c349eec962e",
+      "prizeId": "df738448-fcb9-4092-8d50-2c49daea9c77",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:45:22.703Z",
+      "prize": {
+        "id": "df738448-fcb9-4092-8d50-2c49daea9c77",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Most Improved)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Most Improved",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 14,
+        "createdAt": "2026-03-26T18:56:52.923Z"
+      }
+    }
+  ],
+  "favoriteCount": 45,
+  "bucksTotal": 26250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,37 +299,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "97bacfef-dbc0-477c-abb6-ff064c73f33b",
-      "projectId": "d82f76b3-c048-44e7-8270-2c349eec962e",
-      "prizeId": "df738448-fcb9-4092-8d50-2c49daea9c77",
-      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-10T15:45:22.703Z",
-      "prize": {
-        "id": "df738448-fcb9-4092-8d50-2c49daea9c77",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (Most Improved)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "Most Improved",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 14,
-        "createdAt": "2026-03-26T18:56:52.923Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

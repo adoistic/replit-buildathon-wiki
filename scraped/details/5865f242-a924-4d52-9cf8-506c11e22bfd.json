@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5865f242-a924-4d52-9cf8-506c11e22bfd",
   "name": "Salah Horizon",
   "description": "A simple, elegant islamic prayer time app with a cool visual of how prayer times show across the world. Also has a feature for simulating how prayer times \"move across the horizon\" in 24 hrs (within a minute)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:15:37.629Z",
   "createdAt": "2026-05-02T16:15:36.795Z",
   "updatedAt": "2026-05-02T18:32:51.279Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "GUFRAN VANJARA",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI22bt__yFohwbRzTBVdN3ejA8s3_oJdg6AhMct2AFVyMMYmyV4Fw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:15:37.629Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a5de419b-fd0d-413e-a959-3a2af3c22550",
   "name": "Ganapathi-Mnetor-AI",
   "description": "A Next-Gen AI Mentor for developers: RAG-powered learning, real-time code analysis, and interactive interview prep in one seamless platform.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:59:56.120Z",
   "updatedAt": "2026-03-25T15:07:37.313Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "G R Harsha",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

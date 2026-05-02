@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fd66f43d-e7f5-466e-8329-fe1fb5a97b79",
   "name": "DG",
   "description": "Students often struggle to recall and apply what they study, and without proper practice, that first \u201caha\"or shock moment may just happen on exam day. Recall guides them through a full study session, moving step by step through Bloom\u2019s Taxonomy\u2014from understand to apply, analyze, evaluate, and create\u2014while checking their answers and providing feedback so they can correct mistakes and strengthen memory.\n\nIt\u2019s based on a proven learning science principle dating back to 1956, ensuring learning not only feels faster but actually sticks. Rather than letting AI do the thinking, students stay actively engaged, because learning only happens when the brain makes an effort.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:59:52.204Z",
   "updatedAt": "2026-04-10T17:10:22.493Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Nour imane ",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

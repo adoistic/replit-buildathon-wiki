@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0e18d784-9fd2-4ecd-b5bf-30b7f993e45b",
   "name": "VerifID",
   "description": "Counterfeit food, pharmaceuticals, and consumer goods pose a serious public health and economic threat in Africa. Consumers often lack simple tools to verify product authenticity or stay informed about recalls. We focus on Nigeria, Africa's largest consumer market and population.\nWe propose a partnership with NAFDAC and leading manufacturers to deploy a mobile-first product verification platform that enables:\n\u2022\tInstant product authentication via QR/code scan\n\u2022\tReal-time recall alerts\n\u2022\tConsumer reporting of suspected counterfeit goods\nThis initiative will strengthen consumer trust, regulatory enforcement, and brand protection.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:58:39.766Z",
   "updatedAt": "2026-03-27T04:12:34.093Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Imoh Okon",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL1JOb4M5Hho9BYRF9x3WCVblN0297TcmsHxZz9l-33zAUr6w=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 2400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

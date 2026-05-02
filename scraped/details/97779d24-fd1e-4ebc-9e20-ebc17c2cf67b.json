@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "97779d24-fd1e-4ebc-9e20-ebc17c2cf67b",
   "name": "I Space",
   "description": "Want to mentor anyone? This is the - I Space. I Space is a network for anyone who wants to mentor a group of people based on whichever criteria they want. Mentors have full freedom; they can select whom to mentor, when, what to provide, and everything else as per their wish. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T06:36:43.911Z",
   "updatedAt": "2026-04-09T17:49:04.372Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mohammed Jameel",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLvwKyJbBSLoUim0Z8tjv_CgGs18QpTTOZDbhneQCzdtI5lS6LO=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

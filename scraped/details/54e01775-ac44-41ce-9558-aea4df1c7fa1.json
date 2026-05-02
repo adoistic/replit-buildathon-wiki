@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "54e01775-ac44-41ce-9558-aea4df1c7fa1",
   "name": "Spread Some Joy",
   "description": "Spread Some Joy Today is the simple web app where kindness is contagious. Share uplifting messages, get rewarded for your genuine positivity through joyful gamification, and make someone\u2019s day even brighter with optional gift cards and physical (paid) gifts.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T12:48:47.068Z",
   "updatedAt": "2026-04-09T17:28:08.513Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Jeremy Horne",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLU5IxuURW6vF1teaNTAGbRVaHRItd4LE_l1I5uGkOC_391mJR4ig=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 2350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

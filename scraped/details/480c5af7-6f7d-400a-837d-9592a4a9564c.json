@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "480c5af7-6f7d-400a-837d-9592a4a9564c",
   "name": "Synkro",
   "description": "Synkro is a multi-tenant revenue operating system for short-term rentals.\n\nIt enables property managers and agencies to manage multiple properties, synchronize booking channels, and optimize revenue from a single platform.\n\nUnlike traditional channel managers that only synchronize calendars, Synkro acts as a control layer for the entire rental business. It orchestrates pricing, availability, automation, and payments in real time, transforming fragmented distribution into a scalable revenue engine.\n\nThe platform includes real-time multi-channel synchronization, centralized property and reservation management, and a unified dashboard with performance insights.\n\nSynkro integrates AI-driven dynamic pricing, providing real-time recommendations and revenue simulations to improve profitability. It also includes automation tools such as guest messaging, check-in workflows, and rule-based operations.\n\nAdvanced analytics deliver insights into profit, performance, and optimization opportunities across properties.\n\nA key innovation is its smart payment infrastructure, combining traditional systems with blockchain-based technology. Synkro introduces an escrow payment system where booking funds are securely held and automatically released at check-out based on predefined conditions.\n\nAdditionally, retained funds can generate controlled yield during the reservation period, with full transparency and traceability.\n\nDesigned for scalability, Synkro supports multi-property management, role-based access, and multi-company usage.\n\nSynkro is not just a channel manager, it is a complete system to automate operations, optimize revenue, and scale rental businesses efficiently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:57:38.646Z",
   "updatedAt": "2026-04-02T00:51:04.858Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Israel garcia",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKiQdULucD0KU-msghgry7zoxGexV0vP-n8fNQAfbUg9958VtbX=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

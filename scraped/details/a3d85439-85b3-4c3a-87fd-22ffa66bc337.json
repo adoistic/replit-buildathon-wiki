@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a3d85439-85b3-4c3a-87fd-22ffa66bc337",
   "name": "CastLog",
   "description": "CastLog is the global fishing diary built for every angler, everywhere. Log your catches with AI-powered species identification, track measurements and personal bests, mark fishing spots with privacy controls, and access fishing regulations for any location worldwide. Your catches. Your records. Your water.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T17:06:39.520Z",
   "updatedAt": "2026-04-08T08:46:43.433Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Radoslav Petrzel",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

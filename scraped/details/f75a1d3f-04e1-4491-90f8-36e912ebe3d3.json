@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f75a1d3f-04e1-4491-90f8-36e912ebe3d3",
   "name": "They\u2019re Waiting For You",
   "description": "Everyone has that one message they never send.\nNot because it\u2019s hard \u2014 but because it\u2019s uncomfortable.\n\nThis app removes hesitation by flipping the pressure.\n\nInstead of reminding you to act, it simulates the person you\u2019re avoiding \u2014 messaging you first.\n\n\u201cHey, didn\u2019t hear back from you.\u201d\n\nSuddenly, the fear disappears.\n\nBecause now\u2026 they\u2019re waiting for you.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:54:01.881Z",
   "createdAt": "2026-05-02T12:54:01.037Z",
   "updatedAt": "2026-05-02T13:01:27.671Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "replit-god",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKnLpfhVTPzBAu5V7UiDHnZCs_eRcyRRMA-EnK-KQrHX3gytBk=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:54:01.881Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

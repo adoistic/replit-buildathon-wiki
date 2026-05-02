@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0f2d0b30-7443-465b-bdac-165f0e4432ad",
   "name": "Singosingo",
   "description": "Sing your voice out. ",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:08:14.575Z",
   "updatedAt": "2026-03-24T18:27:22.278Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "josephtd",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKIdDnvx671AI-xkN7fl_45_DCOvtXX7MAHflQCFWOIMU4T1Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -212,7 +219,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

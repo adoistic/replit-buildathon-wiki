@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bef3ed56-aae0-4d95-9fdd-114c8086c481",
   "name": "Awakened",
   "description": "Awakened is a high-performance, gamified habit-tracker designed for users seeking to achieve social and physical mastery through a Korean Manhwa-inspired interface.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:16:08.210Z",
   "createdAt": "2026-05-02T12:16:07.516Z",
   "updatedAt": "2026-05-02T12:44:57.462Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Kashawn Hernandez",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:08.210Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

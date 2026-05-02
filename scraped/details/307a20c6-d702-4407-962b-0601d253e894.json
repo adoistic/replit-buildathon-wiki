@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "307a20c6-d702-4407-962b-0601d253e894",
   "name": "LAUNCH.md",
   "description": "LAUNCH.md is a GTM diagnostic platform for startups. Paste your URL. Get a surgical launch readiness report in 60 seconds \u2014 no login required.\n\nThe Launch Doctor analyzes five weighted dimensions: AI Visibility, Positioning Clarity, Workflow Governance, Market Timing, and GTM Readiness. Every score is fully deterministic \u2014 temperature 0, fixed seed, point-based rubrics. Same URL always produces the same result.\n\nThe report includes a Launch Readiness Score (0\u2013100), a Croms\u2122 score measuring preventable AI workflow waste, a technical SEO audit with severity rankings and code fix snippets, an LLM View Analysis showing how AI models perceive your startup vs. your intended positioning, a content gap analysis, and auto-generated SKILL.md and ETHOS.md templates for AI governance.\n\nNo accounts. No paywalls. Lead capture happens post-diagnosis, when value has already been delivered.\n\nBuilt on React + Vite + Express + PostgreSQL + GPT-4o. Part of the Cromus ecosystem \u2014 an AI Workflow Intelligence platform helping founders detect, measure, and eliminate AI workflow waste before it compounds.\n\nLive at launch-md.com",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 51,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:08.797Z",
   "updatedAt": "2026-04-16T20:36:30.339Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alva Cardona",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJbOFUuPQDK-976XNb8YxBzLcb8aoBJJERTvuCcb9d6FhsbNVX2=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 53,
+  "bucksTotal": 31903,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

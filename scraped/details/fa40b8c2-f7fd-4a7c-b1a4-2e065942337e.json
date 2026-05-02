@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fa40b8c2-f7fd-4a7c-b1a4-2e065942337e",
   "name": "Learna - Every post is a lesson",
   "description": "A Social Learning Network Built on Skill-Based Posts\n\nI am building a new kind of social platform where learning is not just consumed \u2014 it is structured, measurable, and directly tied to skills.\n\nAt the core of the platform is a simple but powerful concept:\nEvery post is a learning unit.\n\nUnlike traditional social platforms such as Facebook or LinkedIn, where content is primarily informational or promotional, each post on our platform is designed to teach a specific concept or skill. These posts are structured with clear learning objectives, estimated duration, and explicitly linked skills.\n\nUsers don\u2019t just read posts \u2014 they join them.\n\nBy joining a post, users actively engage in a learning experience. Once completed, they earn the associated skills, which are automatically added to their profile. This creates a verifiable and dynamic skill graph based on actual learning behavior, not self-declared abilities.\n\nHowever, learning is not complete without reflection.\n\nDiscussion is a core part of the learning experience.\n\nEach learning post includes a dedicated discussion space where learners are required (or encouraged) to reflect on what they have learned. This can include:\n\n- Summarizing key insights\n- Asking questions\n- Sharing interpretations\n- Applying the concept to real scenarios\n\nThis transforms passive consumption into active learning.\nUsers don\u2019t just finish a post \u2014 they articulate their understanding, which reinforces knowledge and improves retention.\n\nAnyone can be both a learner and a creator:\n\n- Users can publish educational posts (free or paid)\n- Users can join and complete posts created by others\n- Users engage in meaningful discussions to validate and deepen their understanding\n- Posts can be interconnected to form structured learning paths\n\nThis transforms fragmented content into a connected knowle",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:18:50.727Z",
   "updatedAt": "2026-04-10T12:10:43.869Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Emad Sarhan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK3BkCDyXEmqlcFtGhc3Whq643Y8QU5JWLHQ0T7b1a1W4QiTHw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 1840,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

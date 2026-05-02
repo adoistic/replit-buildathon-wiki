@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c91ee5a7-7e87-4f04-9709-f4db110c1b10",
   "name": "JobTrack Pro",
   "description": "JobTrack AI organizes every application, generates tailored cover letters in seconds, and shows you exactly where you stand \u2014 so you can focus on landing the offer.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:05:55.318Z",
   "createdAt": "2026-05-02T13:05:54.479Z",
   "updatedAt": "2026-05-02T18:58:58.457Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "kavi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFFEAaPWbjApsF_5Xwcos2k95S1nn682oAqiv_ete6ZFCeORxh=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:05:55.318Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7e116ac0-d205-4eae-8317-937b7f473f09",
   "name": "The Layer - by Wing People",
   "description": "Everyone\u2019s been trying to crack networking for years.\nPlatforms, apps, AI matchmaking, swipe-this, scan-that\u2026 and still, most of it comes down to luck.\n\nWrong conversations. Missed opportunities. So much noise.\n\nAfter working at the coalface of human connection as a Wing Person, I\u2019ve seen exactly where it breaks.\nAnd more importantly, what actually works.\n\nTogether, Ludde and I have built something different.\n\nThe Layer.\n\nIt\u2019s human connection infrastructure.\nPart platform, part curated network, part experience design.\n\nBut more than anything, it\u2019s a system that makes sure the right people meet at the right time, for the right reasons.\n\nNo more hoping.\nNo more \u201clet\u2019s see who I bump into.\u201d\n\nThis sits between people and opportunity, using trusted Superconnectors and human-led intelligence to guide who meets who, and why.\n\nBecause the problem was never access.\nIt was relevance.\n\nWe\u2019re not creating more connections.\nWe\u2019re creating the ones that actually matter.\n\nShaena - Professional Wing Woman & Founder of Wing People",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T12:36:41.327Z",
   "updatedAt": "2026-03-27T16:44:34.305Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Shaena Harrison (Wing Woman)",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1771078001208_a0c0704410e342c2d5e5091621114ca2.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

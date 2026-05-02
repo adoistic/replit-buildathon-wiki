@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b138246d-d96b-44cf-a05a-91e8490f299a",
   "name": "Planar3D",
   "description": "Design and visualize spaces effortlessly with a powerful 3D Floor Plan Designer that works entirely in a unified 3D environment. Seamlessly switch between precise top-down editing and immersive 3D exploration while creating walls, placing furniture, and connecting network devices. Built for performance and flexibility, it brings architecture and infrastructure planning together in one intuitive tool.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:04:09.435Z",
   "updatedAt": "2026-04-10T16:49:11.962Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "min wei",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 2850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

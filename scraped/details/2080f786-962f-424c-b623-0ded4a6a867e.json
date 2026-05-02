@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2080f786-962f-424c-b623-0ded4a6a867e",
   "name": "BrightPath: AI-powered adaptive learning platform",
   "description": "BrightPath is an AI-powered adaptive learning platform that acts as your personal tutor \u2014 available 24/7. It builds custom learning paths tailored to your goals, learning style, and pace, then continuously adapts in real time based on your performance. With interactive labs, struggle detection, an always-on AI tutor chat, and rich analytics, BrightPath makes high-quality, personalized education accessible to everyone \u2014 from K-12 students to working professionals and lifelong learners.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:15.454Z",
   "updatedAt": "2026-04-10T12:07:19.284Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Carl Benbow",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774550088578_f74e794d45d2519fe235b5fe56c92e0e.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 513,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

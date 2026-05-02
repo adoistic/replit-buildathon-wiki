@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fb0fe1a3-f4dd-4b77-87b2-4e8cc256ef79",
   "name": "AI Ma Do\u015b\u0107",
   "description": "AI Ma Do\u015b\u0107 to jedyny chatbot, kt\u00f3ry szczerze ma Ci\u0119 do\u015b\u0107.  \nIm d\u0142u\u017cej z nim rozmawiasz, tym bardziej jest wkurzony, zm\u0119czony i pasywno-agresywny.  \nAnty-ChatGPT. Czysty sarkazm, eskaluj\u0105ce zm\u0119czenie i memiczne roasty.  \n\nFreemium + p\u0142atna \u201eKawa dla AI\u201d.  \nZbudowane w 100% za pomoc\u0105 Replit Agent 4.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T16:32:15.285Z",
   "updatedAt": "2026-04-04T22:04:34.884Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "AR",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLzNDNDGT58GOh7jecVI1IPg7iMKfhJ2wiho2309mpUSKxx1w=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

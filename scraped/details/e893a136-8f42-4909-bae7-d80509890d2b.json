@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e893a136-8f42-4909-bae7-d80509890d2b",
   "name": "DOCZILIA",
   "description": "Doczilia is an interactive document platform that transforms traditional reading into an engaging, playable experience. Instead of static text, documents become dynamic spaces where learning and interaction happen together.\n\nUsers can create and explore documents that include embedded mini-games, quizzes, puzzles, and challenges directly inside the content. As you read, the system turns sections of text into interactive experiences such as matching games, multiple-choice quizzes, memory challenges, and story-based decision paths.\n\nDoczilia blends documentation and gameplay to make information more engaging, memorable, and fun. It is designed for education, storytelling, and interactive learning, where every document can evolve into an experience rather than just something to read.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:52:46.033Z",
   "createdAt": "2026-05-02T12:52:45.052Z",
   "updatedAt": "2026-05-02T13:36:46.625Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Sahnil Bhatnagar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ7CwZbrgoJYzXJsF7rbcaSZeJR9-hR7JBuqc72Evh52OQb0A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:52:46.033Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

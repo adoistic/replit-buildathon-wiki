@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "38d10eeb-1662-4ed4-940b-ed4b298361a1",
   "name": "TapTapTune",
   "description": "TapTapTune is a mobile-first rhythm game that lets you play to any song on YouTube \u2014 no downloads, no sign-ups, just tap. \n\nPaste any YouTube URL and the app auto-generates a beatmap synced to the music. Four glowing neon lanes (pink, cyan, amber, and lime) cascade with falling note circles that you tap in time to the beat.\n\nThe game features a combo scoring system that rewards precision and streaks, three difficulty modes (Easy, Medium, Hard), and a global leaderboard so you can compare your best runs with other players. A built-in song library gets you started instantly.\n\nBuilt as a Progressive Web App (PWA), TapTapTune works on any phone or tablet \u2014 no app store required. Its neon-noir aesthetic feels right at home on OLED screens, and the tight YouTube integration means the entire music catalog of the internet is your playlist.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:36:13.486Z",
   "updatedAt": "2026-03-26T21:02:12.161Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Giorgio G",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

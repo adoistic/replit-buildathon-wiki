@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f783eb02-1606-447a-99fb-5e53d181e47a",
   "name": "Highvibe MVP",
   "description": "I'm taking my startup ~ Highvibe ~ from 0-1 building out our first app / tool. I've been working on this idea for 5 years so it's time to manifest our product into real life. It's a ConsciousnessOS designed to help you enhance and evolve your consciousness. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:04:10.749Z",
   "createdAt": "2026-05-02T12:04:09.925Z",
   "updatedAt": "2026-05-02T13:35:23.263Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Brett Wilson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777604228736_a093912c1dd20ae04999e85be074ec81.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:04:10.749Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

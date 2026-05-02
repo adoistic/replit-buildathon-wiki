@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dab7c404-5c51-435d-a44f-85fc6a7bff9c",
   "name": "Herbal Remedies School",
   "description": "\n\nWilderness Herbals \u2013 Herbal Remedies School\n\nWilderness Herbals Herbal Remedies School is an online learning space dedicated to teaching the timeless art of herbal medicine in a practical, approachable, and modern way. Designed for beginners, wellness enthusiasts, and aspiring herbalists, our courses guide students through the foundations of herbal actions, remedy formulation, traditional preparation methods, and the safe use of herbs in everyday life.\n\nWith a focus on empowering individuals to reconnect with nature\u2019s medicine cabinet, students learn how to create herbal teas, tinctures, salves, syrups, poultices, capsules, and wellness blends with confidence. Our teachings combine traditional herbal wisdom with practical formulation skills, helping you build knowledge you can use for personal wellbeing, family care, or as the foundation for a herbal business.\n\nAt Wilderness Herbals, we believe herbal medicine should feel grounding, accessible, and beautifully integrated into daily life\u2014bringing people back to slower living, natural healing, and the wisdom of plants.\n\nWilderness Herbals Herbal Remedies School teaches practical herbal medicine, remedy making, and formulation skills to help you confidently create natural wellness products for yourself, your family, or your future business.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:43:43.824Z",
   "createdAt": "2026-05-02T14:43:43.150Z",
   "updatedAt": "2026-05-02T15:09:56.143Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Wildernessherbals",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLAUHPKy2HqsgkhF8-zcU2NxdSUhGAjH-hAJFxKyfbquK6m4w=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:43:43.824Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

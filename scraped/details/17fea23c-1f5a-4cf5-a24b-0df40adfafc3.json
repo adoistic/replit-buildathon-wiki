@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "17fea23c-1f5a-4cf5-a24b-0df40adfafc3",
   "name": "VideoSnapper Pro",
   "description": "VideoSnapper Pro is an AI-powered web app that extracts the perfect screenshots from any video \u2014 whether uploaded directly or pulled from YouTube, TikTok, Vimeo, Instagram, Twitter/X, and 1,000+ other platforms via URL.\n\nBuilt entirely with Replit Agent, the app features two extraction modes: Interval Mode (evenly-spaced frames) and AI Smart Mode (powered by Google Gemini 2.5 Flash, which analyzes every frame to detect scene changes and key visual moments automatically).\n\nKey features:\n\u2022 Drag-and-drop video upload (MP4, MOV, AVI, MKV, WebM up to 500MB)\n\u2022 Social media URL support via yt-dlp (YouTube, TikTok, Vimeo, Instagram, and more)\n\u2022 AI-powered keyframe detection using Gemini 2.5 Flash\n\u2022 Per-screenshot enhancement: upscale up to 4\u00d7, brightness & contrast adjustment\n\u2022 Full screenshot gallery with individual download and batch ZIP export\n\u2022 Per-user session history with video and job management\n\u2022 Admin panel with live usage stats, user management, system health checks, and configurable site-wide settings (upload limits, AI toggle, maintenance mode)\n\u2022 Fully responsive \u2014 works seamlessly on mobile, tablet, and desktop\n\u2022 Dark mode support\n\nTech stack: React + Vite, Express 5, PostgreSQL + Drizzle ORM, TanStack Query, Tailwind CSS, Framer Motion, Gemini AI, FFmpeg, yt-dlp, Sharp, and Recharts.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T09:48:00.247Z",
   "updatedAt": "2026-04-09T17:35:31.691Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Abbas Ali",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocILLVTI2FW82CMCZhzeGvp5qj08xAe868EuFpQ6sH78z4YTeg=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 3600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

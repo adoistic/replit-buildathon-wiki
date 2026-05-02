@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "12916791-3929-4f08-bc36-613e24b3d18a",
   "name": "Medigo",
   "description": "Ubuntu Pulse is a unified digital health and wellness ecosystem built for South Africa\u2019s unique healthcare landscape. It connects verified practitioners, individuals, and organizations through a two\u2011sided marketplace that blends clinical credibility, real\u2011time data, and community\u2011driven care. Rooted in the Ubuntu philosophy \u2014 \u201cI am because we are\u201d \u2014 the platform delivers scalable, tech\u2011enabled wellness for consumers and enterprises.\n\nUbuntu Pulse integrates directly with the HPCSA iRegister, ensuring every practitioner is officially verified across all fourteen professional boards. Users discover care through an intelligent search engine that ranks practitioners by proximity, experience, ratings, and verification status. Practitioners manage profiles, availability, service areas, and clinical notes through a built\u2011in practice management suite.\n\nThe platform is structured around four high\u2011impact wellness pillars:\n\u2022 Wellness Management \u2014 preventive care, screenings, chronic monitoring, and personalized health goals.\n\u2022 HIV/AIDS & TB Management \u2014 confidential treatment tracking for South Africa\u2019s most critical disease burdens.\n\u2022 Health & Productivity \u2014 enterprise wellness analytics linking workforce health to organizational performance.\n\u2022 SHERQ \u2014 workplace safety, incident reporting, risk registers, and compliance workflows.\n\nA full booking engine manages scheduling, reminders, session documentation, and practitioner performance analytics. Crisis support includes 24/7 hotline access, trained counselors, and an AI assistant that detects distress and escalates based on severity.\n\nUbuntu Pulse integrates with Apple Health, Samsung Health, Fitbit, Garmin, and Withings to generate AI\u2011powered insights and predictive risk assessments. Corporate clients access multilingual, enterprise\u2011grade wellness tools with compliance reporting and workforce analytics.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:20:19.384Z",
   "createdAt": "2026-05-02T12:20:18.724Z",
   "updatedAt": "2026-05-02T12:46:08.227Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ntsika Tetani",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1747679690599_51aac7903315d9ec3401ee3cf68de09d.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:20:19.384Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

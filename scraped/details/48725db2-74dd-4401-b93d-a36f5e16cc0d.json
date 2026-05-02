@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "48725db2-74dd-4401-b93d-a36f5e16cc0d",
   "name": "Triagent",
   "description": "Triagent takes meeting transcripts (from AI note-takers like Fireflies, Fathom, Granola, Otter, Zoom AI Companion) and uses Claude to extract every action item, then classifies each into one of four buckets:\n\n- AGENT: An AI agent can do this task right now (e.g., draft an email, do research, summarize)\n\n- AUTOMATE: A recurring rule-based task that should be set up in Zapier/Make once\n\n- HUMAN: Requires human judgment, presence, or relationship\n\n- KILL: Low-value busywork that shouldn't actually be done",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:06:53.305Z",
   "createdAt": "2026-05-02T15:06:52.371Z",
   "updatedAt": "2026-05-02T15:48:54.272Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Imran Rahman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKaXh-aKhOojCoflVacB9DJYhK63as2NulORFdalx9mBSW-DkU=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:06:53.305Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

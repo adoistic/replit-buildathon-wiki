@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "df6992e0-df13-4534-bb1f-738a7cafa7bc",
   "name": "ParentOS",
   "description": "ParentOS is the daily operating system for stay at home parents. It helps parents run the day with less stress by turning the mental load of parenting into a clear, personalized plan. Instead of juggling routines, meals, activities, learning time, and household tasks across scattered apps and notes, ParentOS brings everything into one place.\n\nA parent enters their children\u2019s ages, energy level, available supplies, budget, and what kind of day they are having. ParentOS then generates a realistic daily plan with activity ideas, meal suggestions, routine support, and simple next steps. It is designed for real life, including messy days, low energy days, rainy days, and tight budget days.\n\nThe standout feature is Survival Mode, which simplifies the day when a parent is overwhelmed and helps them focus on what matters most. ParentOS is not just a planner. It is a supportive home command center built for parents carrying the invisible load of running family life.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T20:35:22.788Z",
   "updatedAt": "2026-03-31T01:57:10.590Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Samuel Bifalco",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJLcan4o2nRfPg201hlgnsjjfJrfORwFt3m8f3zQdasNsIUg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

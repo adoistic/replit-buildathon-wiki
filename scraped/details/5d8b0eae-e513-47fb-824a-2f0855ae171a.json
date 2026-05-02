@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5d8b0eae-e513-47fb-824a-2f0855ae171a",
   "name": "Rafiq (Muslim Companion App)",
   "description": "A companion app which lists mosques and restaurants on an app, providing both residents and travellers with helpful options helping them to decide where to eat and pray. The app can provide halal certificates of restaurants, prayer timings, community gatherings etc. These halal organisations can also use our app to attract people as a useful alternative to social media platforms like Facebook and Instagram.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:04:17.043Z",
   "updatedAt": "2026-04-16T13:03:21.916Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Zaki Khalid",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9Xwq34r5T2qDHegvuS87gAUQTY-QEXWag8B7Wd9j_aJILt46l=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 6550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56494166",
@@ -272,6 +278,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKgxfAJubKUMdr5ApnBqx0-wAp0GixPXeK1xrXd135gnJ6gdKA=s96-c",
       "inviteId": "2738729b-8596-4c77-b898-dca0ba687314"
     }
-  ],
-  "awards": []
+  ]
 }

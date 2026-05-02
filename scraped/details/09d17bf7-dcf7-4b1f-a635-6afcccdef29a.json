@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "09d17bf7-dcf7-4b1f-a635-6afcccdef29a",
   "name": "Dresso",
   "description": "Dresso helps you find your perfect dress that matches your vibe and under your budget in minutes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T18:36:15.121Z",
   "updatedAt": "2026-04-09T17:38:22.221Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nida Fatima",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIz9oZDu4vqZ1nXSAJIyVikrJUPo3zSAmKxPtkdNjo_Vg3C668=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

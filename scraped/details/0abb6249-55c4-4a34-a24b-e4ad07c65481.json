@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0abb6249-55c4-4a34-a24b-e4ad07c65481",
   "name": "nmu AI",
   "description": "\"I want you to act as my Comprehensive Assistant and an expert in Startup Building and Artificial Intelligence. We are currently launching a new project called 'Numu'. Below is the context and the goals I aim to achieve; I need you to internalize this framework for all our future interactions:",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:46:37.705Z",
   "createdAt": "2026-05-02T15:46:36.845Z",
   "updatedAt": "2026-05-02T17:35:27.610Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "waleed almasaabi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:46:37.705Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

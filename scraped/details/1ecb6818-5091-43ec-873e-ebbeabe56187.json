@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1ecb6818-5091-43ec-873e-ebbeabe56187",
   "name": "AZ-OS (Aqua-Zonics Operating System)",
   "description": "Autonomous Edge-AI for Resilient Agriculture\n\nThe Problem:\nThe Ag-Tech industry is obsessed with building \"brains in a jar\"\u2014cloud-based AI models that look great on a dashboard but have absolutely no idea how to survive in the dirt. Modern Controlled Environment Agriculture (CEA) relies on $5 hardware sensors that inevitably corrode and fail. When a cheap sensor shorts out and tells the system it's freezing, legacy cloud controllers blindly blast the heat. They execute a lie, destroying million-dollar crops in a matter of hours.\n\nThe Solution:\nAZ-OS is a decentralized, zero-trust edge operating system. We didn't just build another monitoring dashboard; we built the physical nervous system that sits between the dirt and the cloud, engineered specifically for when things go wrong.\n\nCore Architecture:\nThe Truth Engine: An asynchronous Python AI worker intercepts local MQTT telemetry before it hits physical relays. It validates every data point against the laws of thermodynamics. If a sensor violates physics, AZ-OS quarantines it. It never acts on bad data.\n\nEncrypted Biological IP: Crop lifecycles are stored as AES-encrypted .azos files. The OS tracks the exact age of the plant and dynamically shifts HVAC and hydroponic thresholds based on the sun cycle and vegetative stage, optimizing for Vapor Pressure Deficit (VPD).\n\nPredictive Maintenance: Using TimescaleDB continuous aggregates, AZ-OS tracks sensor drift over 7 days to catch dying hardware before it breaks, calculating a real-time, FICO-style \"Farm Score\" to quantify facility risk.\n\nHardware Autonomy: If Wi-Fi drops, localized ESP32 actuator nodes immediately enter \"Limp Mode\" to keep the crop alive offline.\n\nAZ-OS isn't just monitoring the farm. It is the defensible, physical infrastructure required to automate global food sustainability.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T17:55:51.559Z",
   "updatedAt": "2026-04-02T11:53:41.088Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Andrew Nelson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774460581394_06bb1867d925ee1ec783438bc523a609.webp"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 2760,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

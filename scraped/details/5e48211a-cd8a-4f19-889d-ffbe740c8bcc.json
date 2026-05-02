@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5e48211a-cd8a-4f19-889d-ffbe740c8bcc",
   "name": "TelePro",
   "description": "A plataforma completa para profissionais gerenciarem sua agenda, realizarem consultas por v\u00eddeo e conquistarem mais pacientes/clientes!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:34:21.789Z",
   "createdAt": "2026-05-02T12:34:20.964Z",
   "updatedAt": "2026-05-02T12:51:43.272Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Fernando Queiroz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJrw9Esy8jIUsVyOtXUwWW2GSYXgCNlwnxZPxaWk1fZKZJYS94Zvw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:34:21.789Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

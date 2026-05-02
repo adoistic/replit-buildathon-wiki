@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "073d6fa4-1e35-4a59-9578-4b016d279324",
   "name": "Trialyze",
   "description": "An AI-powered research platform that guides users from research idea to publication by helping define research objectives, sub-objectives, and variables, while seamlessly integrating with routine healthcare databases. It automatically generates interactive tables and real-time dashboards, provides instant interpretation of findings, and drafts key sections of scientific papers, including background and discussion. Designed as a \u201cdigital researcher,\u201d the platform enables collaborative editing, allowing authors to refine AI-generated content while maintaining full control over the final publication.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:14:07.399Z",
   "updatedAt": "2026-04-16T13:20:24.517Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Anna Grigoryan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL1qXA0SsrQ6os7DjHX3PKLkEUKRU4jFnzT_gCmemcmS50Cp2BA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 6438,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

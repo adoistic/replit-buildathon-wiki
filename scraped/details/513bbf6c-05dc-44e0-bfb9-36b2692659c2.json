@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "513bbf6c-05dc-44e0-bfb9-36b2692659c2",
   "name": "Juvenile court dependency wizard",
   "description": "I am distributing Dependency Wizard as a practical support tool for parents and families navigating CPS and dependency court. My goal is to make it accessible through app platforms, direct outreach, advocacy communities, legal aid networks, and online awareness so the people who need it can find it quickly and use it easily.\nA stronger Buildathon-style version:\nDependency Wizard is being distributed as a mission-driven digital tool designed to reach underserved families facing dependency proceedings. My distribution strategy focuses on making the app easy to access, easy to understand, and visible to the communities most likely to need it, including parents, family advocates, support groups, legal aid organizations, and reform-focused networks.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T04:35:17.112Z",
   "updatedAt": "2026-04-08T05:50:33.867Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jacob nocita",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLba6iljTsSi3OR5d8ASZkIyisSXPR-TK_hCyNozzwdIUnk-Q=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 2078,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

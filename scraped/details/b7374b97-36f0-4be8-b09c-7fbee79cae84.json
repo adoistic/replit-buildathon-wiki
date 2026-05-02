@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b7374b97-36f0-4be8-b09c-7fbee79cae84",
   "name": "proyectoVentas",
   "description": "Proyecto destinado a organizaci\u00f3n de ventas y selecci\u00f3n de ranking de mejores ventas por cero y por categor\u00eda",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:11:06.916Z",
   "createdAt": "2026-05-02T13:11:06.082Z",
   "updatedAt": "2026-05-02T13:41:25.565Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-58530779",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKOGFJW6hOph1NPx7bBSQMXP09HRQTrtBLVtiZhglSVxmVcSw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:11:06.916Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

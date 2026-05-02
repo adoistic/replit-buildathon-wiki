@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b633d79a-4dfc-4364-8476-3bc595b98d51",
   "name": "FitScout",
   "description": "FitScout is a marketplace for fitness classes and activities that allows users to find classes, activities and facilities near them, on the dates and times that suit them. \n\nThe current process for fitness booking is scattered and tedious, and requires users to put in considerable effort. To find classes and activities, the onus is on users to research: classes, dates, timings, pricing, instructors, booking rules, equipment needed, virtual vs. in-person, location and availability. Currently, there is no cohesive platform for fitness that provides all this information to users, all in one place. Activities require effort to book, and it is hard to just do a spontaneous activity.\n\nAdditionally, small businesses in the area, that are lower on Google search often miss out on exposure, and it can be hard for them to fill spots. But what if there was a better way for users to find what they want, and for businesses to reach users?\n\nFitScout aims to solve this problem. Users can search the class/sport/activity they're interested in, the days they're available, the number of spots that are available, the equipment needed, the booking requirements, the cost of the class, duration and commitment in their area. FitScout will show users the classes and activities they want to attend, in their area. \n\nFor businesses, FitScout allows them to have exposure (particularly home-based businesses) on the platform, and allows businesses to fill classes, activities and facilities with ease. Additionally, FitScout will provide businesses information to plan future activities, and see what users truly want and demand. \n\nFitScout aims to be \"the fitness marketplace\", to help both users and businesses thrive and stay active!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:15:17.315Z",
   "updatedAt": "2026-03-27T15:34:39.051Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Amber Ali",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 7190,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

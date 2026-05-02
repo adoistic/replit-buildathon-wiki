@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "33acdde2-7a74-489a-aa6b-136cfe84e94f",
   "name": "Smartpath SL",
   "description": "Closing the \"Trust Gap\" in Sierra Leonean Education through Agentic Accountability\n\nIn Sierra Leone, the \"home lesson\" market is massive but completely unregulated. Parents spend significant portions of their income on tutors, yet have zero visibility into whether the lessons align with the National Curriculum. This \"trust gap\" leads to poor exam results and wasted resources, while talented university graduates remain underemployed.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T09:08:58.998Z",
   "updatedAt": "2026-03-26T11:03:29.205Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-16359792",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

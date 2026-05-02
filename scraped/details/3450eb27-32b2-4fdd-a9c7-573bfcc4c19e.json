@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3450eb27-32b2-4fdd-a9c7-573bfcc4c19e",
   "name": "Lume AI",
   "description": "Lume is your 24/7 celestial sanctuary for emotional clarity. In a world of uncertainty, Lume combines the Tarot with an empathetic AI companion to offer instant emotional relief. Whether you\u2019re feeling overwhelmed at 3 AM or need a judgment-free space to reflect, Lume provides personalized insights that feel less like mysticism and more like a warm conversation with a wise friend.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:38:06.331Z",
   "updatedAt": "2026-04-14T04:03:20.736Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Lily Deng",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

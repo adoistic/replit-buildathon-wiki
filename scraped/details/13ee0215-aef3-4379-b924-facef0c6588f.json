@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "13ee0215-aef3-4379-b924-facef0c6588f",
   "name": "Oltre",
   "description": "Oltre is a public-facing research platform designed to help researchers, students, journalists and civic communities collect structured responses, publish readable results, and build shared knowledge around complex social and institutional issues.\n\nIt combines three layers: a survey engine, a public results explorer, and an editorial knowledge layer. Instead of treating questionnaires as isolated forms, Oltre turns them into a transparent research workflow: questions are designed, administered, analysed and then returned to the public through curated visualisations, methodological notes and accessible interpretive outputs.\n\nDuring the Replit Buildathon, the project was pushed from a functional MVP towards a more complete public research product: clearer respondent flows, a stronger admin experience, improved questionnaire creation, more intuitive public exploration, and the first foundations of the Atlante dei termini, a collaborative glossary for defining and debating key concepts in civic, criminological and policy research.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:44:42.143Z",
   "createdAt": "2026-05-02T12:44:41.306Z",
   "updatedAt": "2026-05-02T13:08:40.648Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "colazeta",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIj0kJZSftUNBBZIzfh_X7u6_0oqWdW-zQVCoyeTWHry0rQBQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:44:42.143Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

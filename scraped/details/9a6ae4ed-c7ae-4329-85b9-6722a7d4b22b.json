@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9a6ae4ed-c7ae-4329-85b9-6722a7d4b22b",
   "name": "Your Thesis Supporter",
   "description": "All-in-one workspace to turn thesis chaos into clarity.\n\n\ud83e\udde0Concept Mapping Engine \u2014 build and visualize your thesis structure, from big idea to chapter-level flow\n\ud83d\udcda Smart Literature Hub \u2014 upload sources like Zotero, auto-cite them directly in your writing\n\u2728 AI Summarize & Translate \u2014 instantly extract key insights and translate papers into your language\n\ud83d\udcc5 Integrated Timeline \u2014 manage deadlines, milestones, and reminders in one place\n\ud83e\udde9 Methodology Dashboard \u2014 track every research step with a guided, visual workflow\n\ud83d\udcdd Auto Formatting Studio \u2014 generate perfectly structured, submission-ready thesis layouts\n\nOne app. Zero friction. Thesis done.\n\nYou Think, We Cook ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T09:28:04.060Z",
   "updatedAt": "2026-04-01T10:50:57.023Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "fra cotta",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "69049b0c-2fcc-4cb8-ba80-2b1726a58bff",
   "name": "AI Design Assistant (AIDA)",
   "description": "\u201cAIDA is an AI\u2011powered design assistant that supports interior designers from concept through construction. It generates project plans, analyzes schedules, highlights risks, and recommends mitigation strategies. Its most powerful capability is assessing existing building conditions and providing sustainability insights that help designers create greener spaces and work toward green\u2011building certifications.\u201d",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:47:01.479Z",
   "createdAt": "2026-05-02T18:47:00.799Z",
   "updatedAt": "2026-05-02T18:57:15.101Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mourad Elshokiry",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLRz8aJa4GfZPPYA7UToXUatJwA5RCZ3oIrlrp62EHonNXz9g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:47:01.479Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

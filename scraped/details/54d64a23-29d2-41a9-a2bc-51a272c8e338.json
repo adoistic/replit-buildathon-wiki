@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "54d64a23-29d2-41a9-a2bc-51a272c8e338",
   "name": "YouRange",
   "description": "52% of professionals identify as generalists. They've worked across multiple industries, functions, and titles. They're good at what they do. But ask them \"so what do you do?\" and the answer takes five minutes, three caveats, and still doesn't land.\n\nThe hiring market was built for specialists. Job boards filter by title. ATS systems match keywords. Recruiters scan resumes in six seconds looking for a clean, linear story. If your career doesn't fit that mold, the system makes you feel like the problem. You're not.\n\nRange is a career positioning tool for people whose breadth is a feature, not a bug. The core product is a 7-question situational quiz that identifies which of five generalist archetypes you are ,Connector, Integrator, Serial Explorer, Adaptive Specialist, or Portfolio Architect, and gives you three things you can use right away:\n\n1.A career reframe that explains why your nonlinear path actually makes sense\n2.A positioning statement you can put on LinkedIn, in a cover letter, or use the next  time someone asks what you do\n3.Recommended roles that specifically reward your kind of cross-domain thinking\n\nNo account required. No AI language anywhere. No \"pick a lane\" advice. Range starts with recognition. We know exactly who you are and delivers language that turns breadth into a competitive advantage.\n\nThe target user is a professional in their late 20s to early 40s with experience across two or more meaningfully different industries or functions. \nThe kind of person who got curious, followed the thread, built real skill in every chapter, and now can't make a resume that tells the whole story.\n\nRange is live and actively being built. More coming soon.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:23:43.040Z",
   "updatedAt": "2026-04-17T18:03:02.750Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "DY",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIEH36deOdU1zlP4fAQ47Knh4PiVSalh3Zakeymd55o0DVxUg=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 1160,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

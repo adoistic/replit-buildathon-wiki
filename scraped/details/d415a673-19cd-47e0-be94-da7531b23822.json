@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d415a673-19cd-47e0-be94-da7531b23822",
   "name": "Currated",
   "description": "Currated is the world\u2019s first psychographic marketplace. While the rest of the world uses AI to predict what you\u2019ll buy, we use it to understand why you love it. We are building the 'Taste Layer' of the internet. \n\nThe Core Philosophy:  \nCurrent e-commerce relies on collaborative filtering (the \"People who bought this also bought...\" model). This creates an echo chamber of trends. \n\nCurrated flips this by focusing on Psychographic Alignment. \n\nThe Problem: Retailers dictate trends to 8 billion people, treating them like a monolith. The Solution: Taste is a fingerprint. Currated treats shopping as an act of self-expression, not just a transaction. Imagine it as a taste education in a machine, or like a pogo stick: it learns, so you don\u2019t have to browse shop by shop. You jump, it sends you further. Or, in this case, it currates products that maybe, just maybe, you might like.\u00a0\n\nThe Experience:  \nInstead of a search bar, the user journey should feel like a discovery engine. You go through the Psychometric onboarding once. Currated keeps recommending new products always. User selects a category. Currated filters 10,000 items down to 10 \"hyper-fits.\" \n\nThe internet tells you what\u2019s popular.\nWe tell you what\u2019s you.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:35:13.637Z",
   "updatedAt": "2026-04-09T18:52:55.412Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ina Catrinescu",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

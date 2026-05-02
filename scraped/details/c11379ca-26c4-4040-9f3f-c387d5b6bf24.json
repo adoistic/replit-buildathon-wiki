@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c11379ca-26c4-4040-9f3f-c387d5b6bf24",
   "name": "Stock Manager",
   "description": "StockFlow is a mobile-friendly inventory management app that makes stock tracking simple and fast. Using your phone's camera, you can scan a product's QR code and instantly record items coming in or going out, no manual data entry needed.\n\nEvery product gets its own unique QR code when added to the system. Staff can scan it on the spot, enter the quantity, and the stock level updates right away. The app also tracks every transaction, sends low stock alerts, and shows a live dashboard with your total stock value and recent activity.\n\nOther features include a product catalog with categories, a transaction log you can export to CSV, a QR label printing page, and two user roles so admins and staff each see only what they need. The app works on any smartphone browser, with large buttons, a full screen scanner, and bottom navigation designed for one handed use in the field",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T06:58:46.590Z",
   "updatedAt": "2026-03-28T07:38:27.670Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ndwano Emma",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIlYNSp_499tnqT3rUSNysWoN2k6ZPQy5e2wr_NLQXVz8L7jA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

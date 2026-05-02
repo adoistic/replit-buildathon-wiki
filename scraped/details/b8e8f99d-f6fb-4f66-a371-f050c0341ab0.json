@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b8e8f99d-f6fb-4f66-a371-f050c0341ab0",
   "name": "Mediverse Medications Hospital System",
   "description": "Mediverse: Intelligent Clinical Decision Support System\n\nThe Problem\nDrug interactions cause 100,000+ preventable deaths annually. Patients increasingly combine prescription medications with traditional remedies, yet no existing tool checks interactions across all medicine systems. Pharmacogenomic data remains heavily skewed toward European populations, leading to adverse reactions in billions of patients worldwide.\n\nThe Solution\nFirst unified clinical platform integrating modern medicine with traditional healing systems, featuring population-specific pharmacogenomics and intelligent clinical reasoning.\n\nCore Capabilities\n\u2713 Comprehensive interaction checking: drug-drug, drug-herb, drug-food\n\u2713 Pharmacogenomics: CYP2D6, G6PD, ALDH2, CYP2C19 predictions across ethnicities\n\u2713 6 role-based interfaces: Doctor, Pharmacist, Nurse, Patient, Student, Public\n\u2713 Emergency triage dashboard with critical alerts\n\u2713 AI clinical consultant with report generation and email delivery\n\u2713 Traditional medicine databases: Ayurveda, TCM, African ethnomedicine.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:51:32.934Z",
   "updatedAt": "2026-04-10T15:52:47.204Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Emmanuel Bain Oduwo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLQpD2rmURE8kw6dN7mX43gpihBrs_5fcTbuqSMJM9zS_0dBi-n=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 2653,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

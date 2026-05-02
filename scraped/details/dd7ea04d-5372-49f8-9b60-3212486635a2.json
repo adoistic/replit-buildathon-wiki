@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dd7ea04d-5372-49f8-9b60-3212486635a2",
   "name": "Talk it Right!",
   "description": "Talk it Right! is a fun, interactive web and mobile app that helps language learners speak confidently. Many people can read and understand a new language but struggle with pronunciation \u2014 that\u2019s exactly where Talk it Right! shines! Our app gives you phonetic transcriptions adapted to your native language (example: Spanish speakers see \u201cOpen the door\u201d as \u201cu-pen de d\u00f3r\u201d). With interactive games, phonetic subtitles for series and videos, real-time speaking practice, and AI feedback, you\u2019ll finally master the hardest part of learning any language: speaking it naturally.Supports all language pairs globally \u2014 not just English-Spanish. Perfect for professionals in Latin America and around the world who need fluent English (or any other language) for remote jobs and international opportunities. Practice anytime, anywhere and Talk it Right!\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T04:30:47.495Z",
   "updatedAt": "2026-04-16T13:05:36.279Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Antonio Altamirano",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 4910,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

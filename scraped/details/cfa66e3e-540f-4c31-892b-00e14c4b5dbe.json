@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cfa66e3e-540f-4c31-892b-00e14c4b5dbe",
   "name": "I have NOTHING to wear!!",
   "description": "When you wake up in the morning and you can't find anything that goes together...and it's raining in the morning and 100 degrees later; this app will help you create a weather appropriate outfit with what you have. It will also suggest accessories and other items to go with your new outfit, available for purchase.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T18:45:46.111Z",
   "updatedAt": "2026-04-10T20:28:29.559Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Sarah",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJRNbQGxyFHADnCv2ndFp-uw02ehwCebzK5R9xo5tY_yf1n8A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -245,7 +252,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

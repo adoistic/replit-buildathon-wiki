@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "17e0d744-95d2-454c-9a46-00761715e18a",
   "name": "Testing",
   "description": "This is the test",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T20:37:47.462Z",
   "updatedAt": "2026-03-27T04:21:05.759Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Raymmar Tirado",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1749747437167_455a614bd017bef8765755e71849defa.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

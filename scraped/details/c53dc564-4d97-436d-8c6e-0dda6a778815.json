@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c53dc564-4d97-436d-8c6e-0dda6a778815",
   "name": "Is This Sus?",
   "description": "Is This Sus? is an AI\u2011driven fact\u2011checking web app hosted on Replit that lets users paste claims or content and get a \u2018sus\u2011o\u2011meter\u2019 style verdict (Real, Misleading, or Fake), with an interactive UI built and iterated using Replit\u2019s AI agents.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:58:12.771Z",
   "updatedAt": "2026-03-28T23:21:51.104Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Palash Bhasin",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1756365135008_bf50991f5cca39aa1cb0ef20c30cfa23.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

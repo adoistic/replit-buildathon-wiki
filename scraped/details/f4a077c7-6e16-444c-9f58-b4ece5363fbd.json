@@ -1,8 +1,9 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f4a077c7-6e16-444c-9f58-b4ece5363fbd",
   "name": "LeadPortal",
-  "description": "High-Converting No-Code website builder",
-  "thumbnailUrl": "/objects/uploads/4efd3fb7-6023-4866-a00a-855b5299d259",
+  "description": "LeadPortal helps you turn your skills into something clients can trust at a glance.\n\nCreate a polished landing page, capture leads properly, and manage conversations in one simple system.\n\nNo complicated setups. No scattered tools.\nJust a clean way to look professional and stay organized.",
+  "thumbnailUrl": "/objects/uploads/c7a4131c-e62d-4e09-ac7a-9ae559f654e5",
   "demoUrl": "https://getleadportal.com",
   "replitProjectUrl": "https://replit.com/@13516604/LeadPortal",
   "videoUrl": null,
@@ -15,13 +16,20 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:33:53.003Z",
   "createdAt": "2026-05-02T12:33:52.317Z",
-  "updatedAt": "2026-05-02T12:38:36.754Z",
+  "updatedAt": "2026-05-02T19:53:50.005Z",
   "tags": [
     {
-      "id": "8c13656a-63de-43fd-a3d6-40bd5d0f55e2",
-      "name": "builder"
+      "id": "b864ee39-cf22-4f52-8d39-0dff5b9db916",
+      "name": "website builder"
+    },
+    {
+      "id": "1369a149-41aa-4e88-9ef2-336b709487c4",
+      "name": "business crm"
+    },
+    {
+      "id": "d5a5418e-aa26-4d87-9897-7a92221778fa",
+      "name": "b2b saas"
     }
   ],
   "user": {
@@ -31,6 +39,13 @@
     "displayName": "Bryan Betez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzQy1nD_enAB2M4ztHVT-mAjzs8SVP6SUClHvF_bDBGRNNP-y8=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:33:53.003Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "80742f62-7b61-4de7-a8f5-638fd30d2172",
   "name": "AATOR SENTINEL",
   "description": "AATOR Sentinel est un agent d\u00e9cisionnel de microstructure con\u00e7u pour naviguer dans les phases critiques de liquidit\u00e9. Contrairement aux outils classiques bas\u00e9s sur le prix (le thermom\u00e8tre), Sentinel mesure la friction r\u00e9elle des \u00e9changes (la temp\u00e9rature) via un algorithme de convergence propri\u00e9taire : le Score S_d.\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T02:26:06.522Z",
   "updatedAt": "2026-03-26T02:40:22.470Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "ATL",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "afaa1ec8-92cd-41cf-b5df-09fd1d175a87",
   "name": "AgentGuard",
   "description": "Agent Guard secures apps and AI agents by monitoring their behavior in real time, preventing risks, and continuously improving protection as they evolve.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:30:38.833Z",
   "createdAt": "2026-05-02T12:30:37.887Z",
   "updatedAt": "2026-05-02T17:27:01.120Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Gatis Cinovskis",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJMyCdf7-r1b21VqbId8nvtM1i9XLNOvHvHJblxEO_r-j1rR2To5A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:30:38.833Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

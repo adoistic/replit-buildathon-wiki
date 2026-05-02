@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6c0d35ae-ccc0-4f8c-b508-c3a01a62e4c6",
   "name": "Anam",
   "description": "Anam is a private app for chosen family \u2014 the people you chose, and who chose you back. Weekly AI soul prompts, shared memory board, and monthly rituals for your circle of 3-8 people. For anyone who knows that family is more than biological. \nEliminate loneliness, a global epidemic by building soulful and meaningful connections, and hence  care and support that endures over moves and life changes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:22:44.402Z",
   "updatedAt": "2026-04-15T22:03:06.524Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Zara",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1776361335457_431dc09d630e9781da1ca75292180626.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 6360,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

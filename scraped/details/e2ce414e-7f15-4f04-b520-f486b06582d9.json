@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e2ce414e-7f15-4f04-b520-f486b06582d9",
   "name": "AWESOME PEOPLE List",
   "description": "Recently I was 1 of 1000+ AWESOME PEOPLE laid off from Epic Games. Within a couple of hours I created the AWESOME PEOPLE List to help those affected land their next job. Within hours it went viral across LinkedIn, and make people are getting interviews and now jobs!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-10T23:01:55.613Z",
   "updatedAt": "2026-04-10T23:11:33.985Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Lee Graham",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777640710729_2b35e7665d31d4c6e0168b3a19fd3907.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

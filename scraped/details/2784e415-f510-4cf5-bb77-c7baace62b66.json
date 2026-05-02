@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2784e415-f510-4cf5-bb77-c7baace62b66",
   "name": "Fewo Standort Location analysis",
   "description": "To launch a new short-term rental business, you need a detailed and comprehensive location analysis. Unfortunately, in Germany, no one offers this service for under \u20ac350 per analysis. Coaches charge thousands of euros to teach people how to do it, but very few truly understand it. Therefore, I decided to create something that takes 90% of the work out of such an analysis, allowing me to offer it at a very affordable price to those who need one.\n\nSomething like this doesn't yet exist on our market, and since I've worked as a business consultant in this sector for years, I decided to take on the challenge.\n\nI've also created a side project for this, but I'm not sure if I can submit both. They're actually related. It's a list of 2,057 German cities and municipalities that can be used to determine whether a city has a so-called \"Zweckentfremdungssatzung.\" In Germany, some cities are regulated for this purpose, meaning that apartments cannot be converted into vacation rentals. This is something you need to know from the outset. But so far, it's not possible to find this information in a single list. Instead, you have to painstakingly search through numerous official websites, and even then, you don't always find what you're looking for. I've done a lot of research and compiled this list.\n\nPS: If my English isn't very good, sorry... I'm trying my best.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T06:07:27.724Z",
   "updatedAt": "2026-04-09T17:39:48.180Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Claudia Schiffer",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9oM-tpICeeSjeArecSGDA8wnDreotilJggEIxJu0e_Mo90g=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

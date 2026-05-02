@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d843a1b7-d65b-4c26-802a-a1e6c76fd859",
   "name": "\u5c0f\u516d\u58ec\u5360\u535c",
   "description": "Xiao Liu Ren is one of the traditional Chinese divination techniques, originating in the Tang and Song dynasties.\nXiao Liu Ren divination is characterized by its speed and accuracy, and is suitable for various questions in daily life. We combine traditional numerology theories with modern artificial intelligence technology to provide you with professional and detailed divination interpretation services.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:36:56.953Z",
   "createdAt": "2026-05-02T16:36:55.828Z",
   "updatedAt": "2026-05-02T16:46:10.545Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-40375372",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL12MxNItgkHrylgeC1FK6fGA4wKDHFE6Zxfa3eF6duD0yQ8g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:36:56.953Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

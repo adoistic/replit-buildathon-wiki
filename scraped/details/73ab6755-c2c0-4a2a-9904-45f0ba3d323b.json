@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "73ab6755-c2c0-4a2a-9904-45f0ba3d323b",
   "name": "TEST PROJECT",
   "description": " TEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECTTEST PROJECT",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:46:57.712Z",
   "createdAt": "2026-05-02T12:46:56.881Z",
   "updatedAt": "2026-05-02T12:53:12.012Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Pnbachduong",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJGm5KkigPzd5J0sfdIUwBtJyV7iDGjSajp6pBN8OkPvRPbMw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:46:57.712Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

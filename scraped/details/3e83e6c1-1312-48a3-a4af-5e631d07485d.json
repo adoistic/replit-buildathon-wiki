@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3e83e6c1-1312-48a3-a4af-5e631d07485d",
   "name": "NEXUS AI",
   "description": "The core idea: Enabling companies to leverage artificial intelligence within their corporate environment\u2014from document analysis and intelligent conversations to task and team management and performance tracking\u2014all in Arabic first.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T16:45:16.275Z",
   "createdAt": "2026-05-02T16:45:15.404Z",
   "updatedAt": "2026-05-02T16:52:43.010Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Nmo Ai",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIHlNp420TR2LuRhbREe-fV88vfZk5lwn0UQPGvbgt13lRl8A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:45:16.275Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

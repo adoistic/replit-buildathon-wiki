@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ba4610b2-0bd5-4b6b-886f-057fdf31fcd8",
   "name": "Itechtime AI Automation SaaS Tool",
   "description": "Itechtime AI Automation SaaS Tool",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:44:01.192Z",
   "createdAt": "2026-05-02T12:44:00.549Z",
   "updatedAt": "2026-05-02T12:52:57.983Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Husnain AI Engr.",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ2GDh2R1E4v40zz1Xt6sUQAdQUsEaNVVOw3NPw-fVORhbKaw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:44:01.192Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

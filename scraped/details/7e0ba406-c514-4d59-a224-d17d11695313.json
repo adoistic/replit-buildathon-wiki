@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7e0ba406-c514-4d59-a224-d17d11695313",
   "name": "RosterOpt \u2013 Smart Volunteer Scheduling",
   "description": "RosterOpt is a constraint-based scheduling tool designed for volunteer organizations like youth groups and committees.\n\nIt uses optimization (MILP) to generate fair and feasible rosters based on availability, preferences, and constraints such as minimum staffing, experience balance, and scheduling conflicts.\n\nThe goal is to reduce manual planning effort and improve fairness and transparency in scheduling.\n\nThis project focuses on building a working MVP that allows users to:\n- Define volunteers, groups, and shifts\n- Input availability and preferences\n- Generate an optimized roster\n- Evaluate fairness and constraint satisfaction\n\nBuilt with Python, Flask, and PuLP.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:46:27.246Z",
   "updatedAt": "2026-03-27T02:12:01.290Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Koen Bidlot",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 810,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

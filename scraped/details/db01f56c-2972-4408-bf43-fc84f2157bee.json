@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "db01f56c-2972-4408-bf43-fc84f2157bee",
   "name": "BeaconFlow",
   "description": "A low-cost case management and impact reporting platform for CICs and small charities that deliver real community services. It helps teams track beneficiaries, referrals, case notes, outcomes, and safeguarding in one simple, mobile-friendly system built for small organisations with limited time and budget.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:59:37.075Z",
   "createdAt": "2026-05-02T12:59:36.385Z",
   "updatedAt": "2026-05-02T13:04:49.808Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58525915",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIuUjQOyQQSZZz0b2UDta5LWsut7--J0zAGYq1r2C8m1jPZfg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:59:37.075Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

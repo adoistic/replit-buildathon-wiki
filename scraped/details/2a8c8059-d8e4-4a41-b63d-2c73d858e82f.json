@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2a8c8059-d8e4-4a41-b63d-2c73d858e82f",
   "name": "Rx Autonetics",
   "description": "A systems to pull data together and host agents to make operating a pharmacy more profitable.  Automating work and evaluating compute time vs human time and updating the tasks that need to be done.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:53:32.251Z",
   "createdAt": "2026-05-02T13:53:31.567Z",
   "updatedAt": "2026-05-02T14:03:10.241Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Jamie Williams",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJZodTs8D_4fpm2XaAW4qS_yoWVx5SH27S_tlvpxNZVa0PaIw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:53:32.251Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

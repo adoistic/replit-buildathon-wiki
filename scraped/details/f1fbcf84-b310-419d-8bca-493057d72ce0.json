@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f1fbcf84-b310-419d-8bca-493057d72ce0",
   "name": "Betoch",
   "description": "A platform for renting and buying houses in Addis Ababa, Ethiopia. Search properties by location, price, and type. Built with modern web technologies as part of the Buildathon challenge. \ud83c\udfe1\ud83c\uddea\ud83c\uddf9",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:41:30.074Z",
   "updatedAt": "2026-04-16T13:25:02.524Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Lakachew Tadesse Lakew",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK3_8_P4HdUtv_C7qgVvkvmY0vHmVvG9xkXB9Eu7Wm2Ts2SiWGqWg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

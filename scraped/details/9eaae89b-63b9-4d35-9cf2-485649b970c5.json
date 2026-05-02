@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9eaae89b-63b9-4d35-9cf2-485649b970c5",
   "name": "NurtriShopper",
   "description": "NutriShopper is your personal nutritionist and shopper, taking meal plans and ordering them from your local supermarket straight to your door. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T07:26:12.949Z",
   "updatedAt": "2026-04-09T14:18:51.085Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Rishi Kapoor",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJZ4NctyM2fpzo6PevmgznlCn4UdZVmrTNERZLdMoKVo_pbsg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

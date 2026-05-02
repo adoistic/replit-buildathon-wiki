@@ -1,9 +1,10 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f4511ce5-d9b1-4b6d-a0e2-8e9aff78a494",
   "name": "Rise of the Outcasts",
   "description": "Rise of the Outcasts is a near-future crime strategy-action game being created by my nine year old son Kilian guiding me and built from his original ideas. Set in a divided city ruled by seven rival families, the game follows The Outcasts as they grow from a small neutral crew into a force powerful enough to challenge the whole city. Players use stealth, persuasion, combat, smuggling and influence to complete missions, build alliances, take risks and shape the balance of power.\n\nHe is the creative director, the writer, and the world builder. I am a mere tool user. ",
   "thumbnailUrl": "/objects/uploads/4e127a94-facc-4a6e-bfc9-85eb19e8cd47",
-  "demoUrl": null,
+  "demoUrl": "https://rise-outcasts--mikebeukes.replit.app/",
   "replitProjectUrl": null,
   "videoUrl": null,
   "websiteUrl": null,
@@ -15,9 +16,8 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:17:16.166Z",
   "createdAt": "2026-05-02T16:17:14.664Z",
-  "updatedAt": "2026-05-02T17:09:33.606Z",
+  "updatedAt": "2026-05-02T20:01:42.615Z",
   "tags": [
     {
       "id": "f2820930-4b99-4295-83c6-5f4da0e6f172",
@@ -35,6 +35,13 @@
     "displayName": "Mike Beukes",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLd6Hf2GP2r0McWhd3OH_RlkO7bHFFw_wTQIg2r5n0ZeMmj7HPb=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:17:16.166Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

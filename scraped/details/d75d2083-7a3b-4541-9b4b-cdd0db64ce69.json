@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d75d2083-7a3b-4541-9b4b-cdd0db64ce69",
   "name": "Vizable - Vibe Analytics",
   "description": "Vizable is an AI-native platform for building and publishing data dashboards and infographics. Instead of wrestling with code or drag-and-drop tools, you describe what you need \u2014 a sales performance dashboard, a product analytics report, a board-level KPI infographic \u2014 and Vizable generates a complete, interactive visual in seconds.\n\nWhat makes Vizable different from a general-purpose AI coding tool is what happens under the hood. Every prompt is pre-processed with analytics-specific context: chart types, data structures, layout patterns, and design system defaults are encoded into the system prompt so the model spends zero tokens on boilerplate and all of its attention on your data story. Complexity scoring routes prompts to the right-sized token budget automatically.\n\nVizable is built on a BYOAK (Bring Your Own API Key) model. Connect OpenAI, Anthropic, Google Gemini, Mistral, or any OpenAI-compatible endpoint. You pay your provider directly \u2014 no markup. Keys are stored encrypted, never logged.\n\nOnce built, dashboards can be published instantly with a shareable link, access controls, automatic versioning, and scheduled delivery to stakeholders. Analysts can build a public portfolio of their work. Teams can iterate with natural language refinements \u2014 no re-generation required.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:24:55.306Z",
   "updatedAt": "2026-04-10T16:35:46.707Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Eric Summers",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

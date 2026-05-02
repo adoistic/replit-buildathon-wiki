@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b048bf60-4f9c-44b3-8672-1217555b04a0",
   "name": "Paper Trail",
   "description": " It\u2019s a flash card app that automatically schedules your practice so you can focus on learning instead of creating and managing flash cards",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:34.033Z",
   "createdAt": "2026-05-02T12:14:33.388Z",
   "updatedAt": "2026-05-02T13:43:55.025Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Zafer Abdul",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:34.033Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

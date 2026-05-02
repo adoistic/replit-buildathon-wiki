@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0927d1b3-4c4c-4272-9d24-4e75cbd30d22",
   "name": "GetRankora \u2013 AI SEO, AEO & GEO Optimization Platform",
   "description": "GetRankora is an AI-powered content optimization platform built for the future of search.\n\nIt helps users analyze and improve their content across SEO (Search Engine Optimization), AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) \u2014 ensuring visibility not just on Google, but also on AI platforms like ChatGPT and Google SGE.\n\nUnlike traditional tools that only provide scores or suggestions, GetRankora:\n\nAnalyzes content in real-time\nIdentifies gaps in structure, intent, and optimization\nRewrites content into a fully optimized, ready-to-publish version\n\nBuilt for marketers, founders, agencies, and content creators, the platform simplifies complex SEO workflows into a plug-and-play experience.\n\n\ud83d\udc49 Just paste your content \u2192 Get AI-optimized, future-ready output instantly.\n\nGetRankora is not just an SEO tool it\u2019s a next-generation content optimization engine designed for the AI-first internet.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 40,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:15.486Z",
   "updatedAt": "2026-04-16T13:36:53.427Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Deepak",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIc4wX46Bimava3lVXcWFsmcR5-Km4pg4_nOyTP3SnvudrM3g=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 40,
+  "bucksTotal": 3013,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a8be022d-a51c-4556-ad7e-513f9afd6620",
   "name": "meetOS",
   "description": "MeetOS is an AI meeting intelligence system designed for organizations to capture, understand, and remember everything discussed in meetings \u2014 both online and in-person.\n\nInstead of meetings disappearing into memory, MeetOS turns conversations into structured organizational knowledge.\n\nYour own document describes this as building a timeline-aware knowledge base from every conversation a business has.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:49:11.978Z",
   "updatedAt": "2026-03-24T17:59:35.098Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Deepak Kumar",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

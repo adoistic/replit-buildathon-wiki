@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0c5d40c1-7497-4ce1-a6f0-73f517081d89",
   "name": "The Capability Engine",
   "description": "The Capability Engine is a behavioural capability-building platform for leaders. Rather than putting people through conventional training programmes that fade within days, it works through structured capability sprints \u2014 short, focused cycles of skill-building paired with real-world application and AI-powered feedback. Leaders practise the behaviours that matter most to their role, get critique on how they're applying them, and build genuine capability over time through repetition and reflection. The platform closes the gap between knowing what good leadership looks like and actually doing it consistently \u2014 turning intent into embedded behaviour.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:02:39.815Z",
   "updatedAt": "2026-04-09T15:53:39.903Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Amie Lockwood",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 3000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

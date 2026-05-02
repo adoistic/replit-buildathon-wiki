@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8081a4eb-1324-44b5-9291-732355fd819e",
   "name": "AI CX Design",
   "description": "Your AI is already deployed. Your governance isn't. aicxdesign.com maps healthcare AI exposure across 7 regulatory pillars, 6 delivery channels, and the full care continuum \u2014 free.\n\nHealthcare organizations are already using AI \u2014 in EHRs, clinical decision support, patient-facing apps, and care workflows. Most don't know where their governance gaps are. aicxdesign.com maps AI governance across the full care continuum, seven regulatory pillars, and six delivery channels, so you can see your exposure, understand the consequence questions, and know what regulation applies \u2014 before you deploy, not after.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:15:25.745Z",
   "updatedAt": "2026-04-01T17:16:14.034Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Joan Kelly",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 3300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

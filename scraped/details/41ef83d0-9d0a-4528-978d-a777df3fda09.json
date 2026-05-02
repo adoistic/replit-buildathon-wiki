@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "41ef83d0-9d0a-4528-978d-a777df3fda09",
   "name": "Dance Vault",
   "description": "DanceVault is a platform that allows dance studios to upload and organize photos and videos from competitions, rehearsals, and recitals, giving parents access through a private membership portal.\nA digital archive of a dancer\u2019s journey.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:31:35.290Z",
   "createdAt": "2026-05-02T16:31:34.382Z",
   "updatedAt": "2026-05-02T16:41:07.174Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Unity Creative Agency",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:31:35.290Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

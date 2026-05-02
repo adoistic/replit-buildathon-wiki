@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ad1cd6af-0bda-4982-86be-45a32130bbb9",
   "name": "Modal Literacy For Deaf Students",
   "description": "As a Teacher of the Deaf and Hard of Hearing, I've spent over a decade adapting reading materials by hand because the tools my students needed did not exist. With Replit, I finally built the app I had been trying to create in pieces for my entire teaching career.\n\nMost reading apps are built for one kind of learner, then (maybe) accessibility is added later. I built this one the opposite way: access first.\n\nThe app includes 100 illustrated books across levels A\u2013Z, with multiple ways for students to engage: reading, listening, sign language, dictation, drawing on a built-in canvas, and an ASL-centered reading mode. A Deaf-Blind mode shifts the entire app into large text, high contrast, audible cues, and focused one-screen reading.\n\nStudents practice vocabulary through Teddy, a 3D mascot inspired by my real hamster, who guides them through quests and mini-games like Word Match, Sight Hunt, and Sentence Builder. Teachers and parents can track progress, reset quests, and use shuffled answers so students are truly reading, not memorizing patterns.\n\nI built this solo on Replit for the 10-Year Buildathon. For me, this project is personal: it turns years of classroom problem-solving into a real literacy tool for students who are too often left out of EdTech design.\n\nSee the youtube video here: https://www.youtube.com/watch?v=gNS1xdnFkbw\nSee my buildathon page here: https://read.modaleducation.com/replit-10-year\nSee the app home page here: https://read.modaleducation.com/welcome",
@@ -14,8 +15,7 @@
   "legacyTags": null,
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:46:24.043Z",
+  "peakFavorites": 2,
   "createdAt": "2026-05-02T12:46:23.146Z",
   "updatedAt": "2026-05-02T16:19:10.077Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nadia Iftekhar",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:46:24.043Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

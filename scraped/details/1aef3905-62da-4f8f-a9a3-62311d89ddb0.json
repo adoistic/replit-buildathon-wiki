@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1aef3905-62da-4f8f-a9a3-62311d89ddb0",
   "name": "WebClinic",
   "description": "Audit your platform before it becomes a liability.\n\nWebClinic is an AI-powered platform scanner that helps teams identify accessibility gaps and public legal-risk signals early. Enter a URL to receive a governance score, flagged findings, clear legal context, and actionable next steps\u2014all delivered through a fast, visual dashboard built for modern web teams.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:29:46.843Z",
   "updatedAt": "2026-03-24T23:43:36.061Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Solomon O.",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

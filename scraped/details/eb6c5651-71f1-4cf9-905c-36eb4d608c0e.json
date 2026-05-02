@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "eb6c5651-71f1-4cf9-905c-36eb4d608c0e",
   "name": "DateNite",
   "description": "DateNite is a social tool designed to ease the pain of couples looking for enjoyment.  As a husband who struggles to create original curated experiences for my wife, I've had to look thru multiple platforms, and spend too much time finding something we can both enjoy.  With DateNite users will be able to login, provide a location, and filter through options to ensure a fun filled night is had by all.  Food, activities, overall enjoyment.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:01:00.339Z",
   "updatedAt": "2026-04-09T17:50:45.710Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jason Ramsey",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIegxzufyBHcS7jqsLTcsAyolw2gga1mUca8oA972y7ns30jicyZQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,8 +1,9 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "81e0ab5c-574c-4e8f-875f-746b24b0c5b3",
   "name": "ReliefConnect",
   "description": "ReliefConnect \u2014 AI-Powered Disaster Relief Coordinator\nWhen disaster strikes, every second counts.\nReliefConnect is an AI-powered platform that bridges the gap between disaster-affected communities and volunteers worldwide. Traditional disaster relief is slow, unorganized, and often reaches people too late. ReliefConnect changes that.\nHow it works:\nAffected communities post exactly what they need \u2014 medical help, food, shelter, transportation. Volunteers register their skills and location. Our AI instantly matches the right volunteer to the right need, in real time.\nWhy it matters:\nEvery year millions of people are left waiting for help that arrives too late. ReliefConnect removes the chaos from crisis response and replaces it with intelligent, fast, human coordination \u2014 powered by AI.\nBuilt for the world. Inspired by humanity.\n\ud83c\udf0d Live disaster tracking\n\ud83e\udd1d AI-powered volunteer matching\n\ud83c\udd98 Emergency SOS system\n\ud83d\udcca Real time relief dashboard\n\ud83d\udcf1 Mobile friendly, accessible anywhere\nReliefConnect \u2014 Because no one should face a disaster alone.",
-  "thumbnailUrl": "/objects/uploads/ae0340ca-d377-49bc-adbf-bd7747105517",
+  "thumbnailUrl": "/objects/uploads/d6e011b2-6c34-4403-ba54-f3e06b9623f4",
   "demoUrl": "https://relief-coordinator-ai--abdullahrasul19.replit.app",
   "replitProjectUrl": null,
   "videoUrl": null,
@@ -15,9 +16,8 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:20:15.540Z",
   "createdAt": "2026-05-02T17:20:14.902Z",
-  "updatedAt": "2026-05-02T17:31:11.807Z",
+  "updatedAt": "2026-05-02T19:57:16.522Z",
   "tags": [
     {
       "id": "9f4d62e2-d4d0-490c-9e76-2554f049b582",
@@ -31,6 +31,13 @@
     "displayName": "Abdullah rasul",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL_lIOiz6r1wsP6U6OpznpJL6E74HwkkloIQzUpr04SzKQVGQif=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:20:15.540Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "601f6c95-2523-4190-a73d-dc9836f2c22f",
   "name": "PowerSports Dealer Sync",
   "description": "DarkSeas Dealer Sync is a dealer automation platform built to stop powersports dealerships from losing margin to constant vendor price changes.\n\nParts Unlimited, Drag Specialties, and Lemans price files change frequently, but most dealers still manage those updates manually through spreadsheets, emails, PDFs, or delayed QuickBooks edits. By the time updated costs and MSRP changes make it into QuickBooks, the dealership may already be selling parts at outdated prices and absorbing the margin loss.\n\nDarkSeas Dealer Sync solves this by pulling Lemans price files daily, comparing every new cost, MSRP, and MAP update against the dealer\u2019s existing QuickBooks inventory, and queuing the changes for review before anything touches the books.\n\nThe workflow is simple:\n\nConnect the vendor portal\nDealers enter their Parts Unlimited or Drag Specialties credentials once. Credentials are encrypted and stored securely.\nPull price files automatically\nDealer Sync downloads the latest Lemans price files daily or on demand.\nReview and push to QuickBooks\nDealers see a side-by-side diff of old price vs. new price, approve or skip changes, and push approved updates into QuickBooks Online with one click.\n\nThe MVP focuses on safety, visibility, and margin protection. Dealers stay in full control with manual approval, while optional auto-mode allows low-risk updates to be approved automatically using configurable safety thresholds, such as only pushing price changes under 5%.\n\nKey features include daily vendor price-file downloads, QuickBooks Online OAuth integration, side-by-side price change review, approve/skip controls, encrypted credential storage, audit logs, and margin protection alerts.\n\nDarkSeas Dealer Sync is launching with a Founding Dealer Plan at $149/month plus a $299 setup fee, locked for 12 months. The goal is to give small and mid-sized dealerships a simple, affordable way to automate price-file management without needing a full dealership management system.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:19:47.478Z",
   "createdAt": "2026-05-02T16:19:46.599Z",
   "updatedAt": "2026-05-02T19:07:45.855Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Jamie Evans",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:19:47.478Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

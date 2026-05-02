@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ae87cf8b-0b8b-4bd3-b8c8-f138ef961cf0",
   "name": "BrutalAI",
   "description": "BrutalAI is an AI-powered feedback engine that delivers honest, unfiltered, and brutally accurate evaluations of your ideas, code, resumes, or life decisions.\n\nUnlike typical AI tools that sugarcoat everything, BrutalAI is designed to tell you the truth \u2014 even if it hurts.\n\nUsers can submit anything and instantly receive.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T12:13:53.878Z",
   "updatedAt": "2026-03-30T13:33:03.791Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "aadi v patil",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLriyTJnXcK_KpRekqxcuFui58tGZdxsTNELENY8V9ri9wn=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0a4d2180-7f27-45e6-aa0b-ba35a3ebcea5",
   "name": "Life Is Cool Outdoors",
   "description": "E-commerce website for selling outdoor camping and outdoor accessories. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:43:34.190Z",
   "createdAt": "2026-05-02T14:43:33.493Z",
   "updatedAt": "2026-05-02T14:51:40.735Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Will Bang",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKR4npL65VykhR-9CDkGDDrJg3MRISfZEOZqfhSPWWPo68QWA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:43:34.190Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

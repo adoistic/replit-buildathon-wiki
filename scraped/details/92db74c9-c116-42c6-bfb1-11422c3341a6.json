@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "92db74c9-c116-42c6-bfb1-11422c3341a6",
   "name": "What Do I Say",
   "description": "We all have messages we dread replying to. The breakup text. The \"hey, can we talk?\" from your boss. The friend who reached out three weeks ago and now it's awkward. The Hinge match who said something you didn't know how to match.\n\nWhat do I say? is a tone-aware reply assistant. You paste or screenshot the message, tell it how you want to come across \u2014 funny, firm, kind, flirty, professional \u2014 and it drafts replies in YOUR voice. Not generic AI slop. Your voice.\n\nThe trick: it learns your voice from a handful of your own past messages. Short sentences, your favorite words, your weird capitalization, your humor. Then every draft sounds like something you'd actually send.\n\nBuilt solo in 24 hours for the Replit 10 Year Buildathon, by someone (me) who has spent way too many evenings staring at a half-typed reply. Built end-to-end with Replit Agent \u2014 multimodal screenshot OCR, voice fingerprinting, and a UI you can use on your phone in 3 taps.\n\nIf you've ever left someone on read because you didn't know what to say, this is for you.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:15:47.774Z",
   "createdAt": "2026-05-02T15:15:46.866Z",
   "updatedAt": "2026-05-02T17:32:31.699Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michael Curry",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIG4r1Xg_rpwJBdtQ51g_hJvvScbHpVL885jcp7YN0EKS3cnGgxCg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:15:47.774Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

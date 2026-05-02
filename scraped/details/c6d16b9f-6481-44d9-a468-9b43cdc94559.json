@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c6d16b9f-6481-44d9-a468-9b43cdc94559",
   "name": "Agent Medic",
   "description": "Agent Medic is an AI debugging assistant for AI applications whose code \u201cruns fine\u201d but still behaves wrong. It helps builders fix broken prompts, agents, tools, and RAG pipelines, and explains why things failed so they don\u2019t ship blind. \ufffd\ufffdInstead of only catching syntax or runtime errors, Agent Medic focuses on AI behavior bugs: models ignoring constraints, agents skipping tools, retrieval returning noisy or irrelevant chunks, memory bleeding across sessions, and fragile tool schemas that quietly fail in production. Users paste code, prompts, logs, or outputs, select an issue type (Prompt Issue, Tool Calling, RAG / Retrieval, Agent Logic, Memory / State, API / Integration, Performance, or Not Sure), optionally add expected vs actual behavior, then click \u201cFix My AI App.\u201d \ufffdThe app returns a fixed version, root cause, a clear explanation of why the AI behaved that way, an improved best-practice version, and a concrete debugging checklist, plus a confidence score. This structure is enforced both in the UI and in the internal model contract, so every result is immediately actionable. \ufffdAgent Medic is built for indie hackers, founders, and full\u2011stack developers using OpenAI, Gemini, Groq, Anthropic, LangChain, Vercel AI SDK, or custom stacks who need fast, reliable answers when their agents, tools, or RAG flows \u201ckind of work\u201d but break under real usage. It ships with a simple Debug \u2192 Result \u2192 Feedback loop and a lightweight History view so users can quickly iterate across multiple AI bugs in one session.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T05:17:48.023Z",
   "updatedAt": "2026-03-27T02:25:50.542Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Eugene  mcmillian",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1288,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

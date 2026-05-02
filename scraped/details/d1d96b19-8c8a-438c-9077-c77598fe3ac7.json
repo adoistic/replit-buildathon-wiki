@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d1d96b19-8c8a-438c-9077-c77598fe3ac7",
   "name": "Sintetika: AI Synthetic Market Research",
   "description": "Sintetika is a premium, enterprise-grade SaaS platform that revolutionizes market research in Latin America by simulating hyper-realistic synthetic consumers. Traditional research takes weeks and costs thousands; Sintetika delivers statistically validated insights in under 15 minutes at a fraction of the cost.\n\nDesigned specifically for LATAM marketing teams and research agencies, Sintetika overcomes the language and cultural biases of US-centric tools. It moves beyond simple chatbots to offer dynamic multi-agent Focus Groups, Boardroom simulations, and mass batch testing of up to 1,000 parallel interviews.\n\nBuilt with a \"less is more\" philosophy inspired by Apple's premium minimalism. The UI features a clean, white-space-heavy design, sophisticated Framer Motion animations, and a minimalist aesthetic using Space Grotesk and Inter typography. The interface ensures a trustworthy, professional user experience that immediately evokes status and reliability.\n\nSintetika includes a native Statistical Engine calculating sample sizes, confidence levels, and margins of error, bringing academic rigor to synthetic data generation. To ensure scalable functionality without crashing or burning through tokens, it employs a highly optimized \"sliding context window\" and efficiently routes tasks between gpt-4o-mini and gpt-4o to maximize performance and minimize API costs.\n\nSintetika pushes the boundaries of Replit Agent 4 by leaning heavily into the platform's native capabilities. The architecture bypasses third-party bloat by natively integrating Replit Auth for seamless user management, Replit PostgreSQL for complex multi-table relational data handling, Replit Secrets for secure API key management, and Replit Deployments for instant hosting. It was specifically orchestrated to utilize Agent 4's Plan Mode, Design Canvas, and parallel agent capabilities for secure API key management.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:25:30.691Z",
   "updatedAt": "2026-03-27T00:15:55.632Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Juan Del Alcazar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWDfeK0ScodRUCz8lj-aWCcXuDw1IQnoq8a62uhXLlglmy8wtghQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

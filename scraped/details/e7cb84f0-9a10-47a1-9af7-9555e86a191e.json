@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e7cb84f0-9a10-47a1-9af7-9555e86a191e",
   "name": "Ballotbox360",
   "description": "What if you could see exactly where your tax dollars are going, who's spending them, and what they're doing on your behalf?\n\nBallotBox360 makes that possible \u2014 and puts it all in the palm of your hand.\n\nSet your state. Know your government:\nThe moment you open the app, BallotBox360 personalizes everything around where you live. Your senators, your representatives, your governor, your mayor \u2014 surfaced instantly, no digging required. Politics gets personal when it starts at home.\n\nFollow the money:\nCampaign finance and government budgets are public record \u2014 but they've never been this accessible. BallotBox360 lets you see how much was raised, how much was spent, and what budgets are actually funding. When you can follow the money, accountability becomes easy.\n\nTrack legislation as it happens:\nThousands of bills move through Congress every year. BallotBox360 brings you real-time bill tracking so you can watch legislation evolve \u2014 and AI-powered summaries that translate complex legal language into plain English in seconds. You don't need a law degree to know what Congress is up to.\n\nYour representatives, fully visible:\nFrom U.S. senators to city mayors, BallotBox360 shows you every official representing you at every level of government. Track their voting records, recent activity, and how they're spending their time in office. Representation only works when you know who's representing you.\n\nOfficial news, Centralized:\nNo algorithms or aggregators pushing outrage \u2014 just the latest political developments pulled directly from official government sources, organized and delivered in one clean feed. Stay current without all the noise.\n\nRace season, You\u2019re Covered:\nSenate, House, Governor, and Mayor races across the entire country \u2014 all in one place. Follow candidates, track election timelines, and watch results as they come in, whether it's your district or a key race across the country.\n\nCivic deadlines, never missed:\nRegistration cutoffs, election days, filing deadlines \u2014 B",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:24:48.437Z",
   "createdAt": "2026-05-02T12:24:47.792Z",
   "updatedAt": "2026-05-02T12:37:41.568Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tykee Stamper",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLND-jbWS72TZYUVq8ozaGRiYHw9G7WkdXUd2BhqHPmjt5mZg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:24:48.437Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

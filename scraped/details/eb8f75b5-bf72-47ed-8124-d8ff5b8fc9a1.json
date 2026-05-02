@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "eb8f75b5-bf72-47ed-8124-d8ff5b8fc9a1",
   "name": "Lucky Draw",
   "description": "Online Lucky Draw System",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:00.309Z",
   "createdAt": "2026-05-02T12:24:59.642Z",
   "updatedAt": "2026-05-02T15:18:05.904Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Hariskhanpk82",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:00.309Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

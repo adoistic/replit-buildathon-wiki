@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d0af7ed0-58d0-418d-afea-a00125326e64",
   "name": "InterviewFromHell \ud83d\udd25",
   "description": "InterviewFromHell is an AI-powered interview simulator that prepares users for real-world interview pressure by simulating different interviewer personalities\u2014from rude and impatient to FAANG-level technical depth.\n\nMost interview tools are overly polite and unrealistic. This app fixes that by exposing users to challenging, uncomfortable, and high-pressure scenarios that closely reflect actual interviews.\n\nUsers select a role and interviewer mode, then face dynamic, AI-generated questions with real-time follow-ups based on their answers. Each mode behaves differently, creating a unique and engaging experience every time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:54:54.804Z",
   "createdAt": "2026-05-02T13:54:54.138Z",
   "updatedAt": "2026-05-02T16:41:59.650Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Amit Chigare",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:54:54.804Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

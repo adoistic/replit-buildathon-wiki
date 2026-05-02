@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d500e9a2-3715-4939-8aee-3191d6b50cbc",
   "name": "SabiSync",
   "description": "SabiSync is an offline-first Progressive Web App designed for micro-merchants in connectivity-challenged environments. It enables seamless tracking of sales, inventory, and expenses directly on a smartphone without requiring internet access. Using robust local storage, it securely queues data and automatically syncs with the cloud once a reliable connection is restored.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T15:03:33.583Z",
   "updatedAt": "2026-04-02T20:01:58.492Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "EL",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK0aW_8xRBk2W-L6dlwby6786YsEN9ZuQpQLCfw3gLqAt4UxA=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e81aabab-4479-40ac-8423-7076f4962a1a",
   "name": "Tattle TV (web and mobile app)",
   "description": "Tattle TV is the UK's first dedicated vertical microdrama platform for mobile-first audiences. It offers bite-sized, binge-worthy series-such as Dog Dates and Tramp-focused on British culture and, in some cases, reframing classic films like Hitchcock's The Lodger into vertical formats.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:53:42.524Z",
   "createdAt": "2026-05-02T14:53:41.850Z",
   "updatedAt": "2026-05-02T15:11:28.061Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Philip McGoldrick",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocImPQlvvO0HuWV7BQYo1gveRATAJ_iVv0DnDDkD--5Aif9LCA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:53:42.524Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "881aa2bc-e171-468a-b671-26574c209f5f",
   "name": "Witness Daily Dashboard",
   "description": "The Witness Daily Witness Dashboard is your private daily sanctuary. A simple, powerful practice to observe the mind, release the leakage, and meet your true essence \u2014 every single day.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T22:31:20.032Z",
   "updatedAt": "2026-04-15T22:36:25.428Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Chet Thakkar",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1755975696167_d60aa86eea1ffc50cd745ef5afa4e83d.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

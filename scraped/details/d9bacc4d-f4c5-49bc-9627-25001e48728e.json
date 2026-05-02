@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d9bacc4d-f4c5-49bc-9627-25001e48728e",
   "name": "FACT-IS",
   "description": "Automate those inevitable Excel reports that fall through the cracks of your current ERP and BI.\nWhy choose FACTIS? It\u2019s non-invasive, requires zero coding, and offers a low barrier to entry for rapid, organization-wide deployment and data gathering.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:42:10.890Z",
   "updatedAt": "2026-04-09T18:53:09.220Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Andrey S",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

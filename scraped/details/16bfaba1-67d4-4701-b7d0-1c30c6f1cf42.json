@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "16bfaba1-67d4-4701-b7d0-1c30c6f1cf42",
   "name": "Studiamo",
   "description": "Studiamo is an AI-powered Italian learning app that turns static lesson materials into interactive study sessions.\n\nThe learner can upload a Word lesson, and the app transforms it into a beautiful scrollable lesson page with highlighted vocabulary, verbs, grammar structures and useful speaking phrases. Claude helps explain difficult sentences, identify verb forms, translate fragments and create examples. Google Cloud Text-to-Speech helps the learner listen to correct Italian pronunciation. Useful words and sentences can be turned into flashcards for active practice.\n\nI am building Studiamo for Italian learners who want to study smarter from real materials, but also for myself as a personal AI learning assistant. I use teacher materials, Word documents, vocabulary lists and songs, and I want one place where I can read, understand, listen, ask questions and prepare for speaking practice.\n\nThe MVP includes a landing page, lesson upload, interactive lesson reader, Claude helper panel, text-to-speech audio, flashcards and a songs learning section.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:18:06.143Z",
   "createdAt": "2026-05-02T12:18:05.296Z",
   "updatedAt": "2026-05-02T17:51:57.392Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dariusz Buchalski",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:06.143Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

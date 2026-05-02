@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9df9fd72-e44c-430e-9c99-b02c62325adb",
   "name": "Courtside | Clubhouse",
   "description": "We are a grassroots tennis and padel apparel brand, building a platform that enables clubs to launch and manage their own custom team kit.\n\nEach club receives a personalised portal where members can browse, customise, and contribute to a shared order \u2014 removing the friction, delays, and hassle of traditional kit coordination.\n\nBy combining premium, Portugal-made apparel with a community-driven ordering system, we turn team kit into a seamless, transparent, and engaging experience.\n\nOur platform grows alongside our brand \u2014 unlocking new products, sports, and eventually a community layer where players can connect with supporters and receive sponsorship through kit",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T08:36:59.768Z",
   "updatedAt": "2026-04-09T18:52:10.919Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tom Williams",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLzINeSXKfvN701Ohg71jFv-5H4zC68tFD46457KTYhvzrzqg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

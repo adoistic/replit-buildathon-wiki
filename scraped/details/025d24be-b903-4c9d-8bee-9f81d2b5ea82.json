@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "025d24be-b903-4c9d-8bee-9f81d2b5ea82",
   "name": "StrategyStudio",
   "description": "StrategyStudio is an AI strategy system that helps leadership teams set a clear North Star, stress-test every initiative against it, kill misaligned work, and keep strategy coherent as conditions change. It goes beyond planning or dashboards \u2014 it acts as a continuous strategic coherence engine for the business ecosystem.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T17:25:51.659Z",
   "updatedAt": "2026-04-09T11:27:01.432Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Muhammad Zeeshan Zahid",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLJx_-phF8UatFO0dQOm2gh0Y2beHUXr95mZFbKW4OmrmpEkA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

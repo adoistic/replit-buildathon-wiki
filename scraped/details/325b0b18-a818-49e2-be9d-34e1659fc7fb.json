@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "325b0b18-a818-49e2-be9d-34e1659fc7fb",
   "name": "App CRS - Nutrition, Fitness e Suplement",
   "description": "metodocrs.app is an application designed to help each person create a healthier, more practical, and personalised routine according to their goals.\n\nIn the app, users can find snack recipes, healthy meal recipes, and weekly meal plans, with meat/fish, vegetarian, and vegan options.\n\nThe app also allows users to calculate important metrics such as BMI, ideal weight, BMR, ideal hydration, and recommended protein intake, helping them better track their progress and daily needs.\n\nIt also includes tools to improve daily routines, such as sleep guidance, indicating the best time to wake up or go to bed, training plans, achievements, and gamification to keep motivation high.\n\nWith artificial intelligence features, the app allows users to scan foods and meals using an AI scanner, helping identify macros, nutrients, and calories according to the user\u2019s goal. It also includes AI photo progress analysis, allowing users to visually track their results over time.\n\nThe app also offers personalised supplement recommendations based on goals, so each person receives guidance that is more aligned with their current stage, objective, and lifestyle.\n\nIn summary: metodocrs.app brings together nutrition, training, body metrics, sleep, progress tracking, gamification, and artificial intelligence in one single tool to help users reach their goals in a simpler, more organised, and personalised way.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:17:11.013Z",
   "createdAt": "2026-05-02T16:17:10.028Z",
   "updatedAt": "2026-05-02T16:40:14.252Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Paulo Meira",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIEd33LXxzwt1Uz4EDqLlfe-q5q0vG9NkrzF3RFyKLJYiwGCjklJQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:17:11.013Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

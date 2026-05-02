@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c08a31a9-251b-4218-aaec-a72e4e322899",
   "name": "RAROC interactive calculator - Price it right!",
   "description": "RAROC calculator is designed as a practical Corporate Banking pricing assistant for Relationship Managers, helping them price credit facilities correctly before submission for approval. It  go beyond calculating RAROC by showing whether the proposed pricing meets the bank\u2019s target return and what price adjustment is needed.\n\nThe tool captures both customer-level and facility-level inputs. Customer inputs include segment, industry, internal risk rating, existing exposure, relationship income, and risk flags. Facility inputs include product type, facility amount, utilization, tenor, repayment structure, collateral, PD, LGD, CCF, FTP rate, base rate, margin, upfront fee, annual fee, add-on fee, CIR, and target RAROC.\n\nThe calculator supports funded facilities such as term loans, overdrafts, and revolving loans, as well as unfunded facilities such as letters of credit and letters of guarantee. It should calculate average EAD, gross income, FTP cost, expected credit loss, operating cost, economic capital, risk-adjusted net income, and final RAROC.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:03:21.891Z",
   "createdAt": "2026-05-02T13:03:21.195Z",
   "updatedAt": "2026-05-02T13:37:38.147Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Saleem AlSuliman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKUN_DXUaw097aRoYzH-hRQjxiaora6U4ROHK_aJr5OR5LWtmtHqw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:03:21.891Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

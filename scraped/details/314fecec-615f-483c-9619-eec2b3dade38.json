@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "314fecec-615f-483c-9619-eec2b3dade38",
   "name": "GR Agent - AI-Powered Google Review Management Agent for Local Businesses",
   "description": "The core problem is staggering: 97% of consumers read business responses to reviews, yet the majority of\nlocal businesses fail to respond due to time constraints and lack of expertise. Each unanswered review\ndirectly damages local SEO rankings (reviews contribute 15% to Google Local Pack rankings) and erodes\ncustomer trust. This creates an urgent, emotionally-charged pain point that businesses are already spending\n$29-$150/month to address through fragmented tools.\nThe Opportunity: Build an AI agent that connects to a business's Google Business Profile, monitors for new\nreviews in real-time, and automatically generates contextually appropriate, brand-voice-matched replies\nwithin minutes. The product requires minimal onboarding (authenticate with Google, set brand tone, go live),\ndelivers instant value (first auto-reply within hours), and can achieve first-month revenue through a\nfreemium-to-paid conversion model targeting the 200+ million Google Business Profiles worldwide.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:45:53.041Z",
   "updatedAt": "2026-04-10T15:23:18.460Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ehab Fathy",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJrAuHE26RBHCsN1ItIizliCaBiNajsZ9LRwG5zF6xuEHs8Wg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 18463,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

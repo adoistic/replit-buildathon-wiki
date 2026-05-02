@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4a3e1a93-4914-47e4-8de7-ab347ececcdd",
   "name": "Cheer App",
   "description": "Cheer App is a training ground for play.\n\nIt is a mobile-first experience designed to help people break out of routine, dullness, and stagnation by adding small adventures to everyday life.\n\nIt is not a traditional creativity course, an overly positive self-help app, or a strict learning platform. Instead, Cheer gives users tiny sparks \u2014 intriguing ideas, perspectives, aesthetic clues, and playful dares \u2014 that make ordinary days feel more alive, curious, and charged.\n\nThe app is built around the idea that creativity is not only a skill for artists, but a mode of being. Users move through themed challenge boards focused on noticing beauty, breaking patterns, seeing ordinary things differently, and adding small acts of play and expression to daily life. Each challenge invites the user to carry a secret little mission through the day, complete it in their own way, and leave behind a small trace: a photo, phrase, sound, title, or private proof that the day changed shape a little.\n\nCheer is meant for people who feel creatively blocked, emotionally grey, disconnected from their own spark, or simply stuck in routine. It is designed to feel elegant, mischievous, and emotionally smart. There is no place for fake positivity or forced heavy introspection.\n\nThe user begins in solo play, then grows into something bigger: a global system of sparks, traces, and playful creative echoes shared between people in light, surprising ways.\n\n\nIn one line: Cheer App helps people get their spark back by turning ordinary life into a playful creative adventure.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:44:38.913Z",
   "updatedAt": "2026-04-09T17:51:54.170Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "VE are The Artist",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

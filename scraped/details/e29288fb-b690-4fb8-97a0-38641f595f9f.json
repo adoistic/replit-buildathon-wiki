@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e29288fb-b690-4fb8-97a0-38641f595f9f",
   "name": "Kudos HumGPT cards",
   "description": "This app helps you to celebrate special moments in a more personal way. Users can create a digital kudos card, share a simple link, and collect messages, photos, and videos from friends, coworkers, or family in one beautiful space.\n\nIt is designed for various sorts of occasions such birthdays, farewells, work anniversaries, promotions, retirements, and many other milestones. The goal is to make online celebrations feel warm, easy, and meaningful, even when teams are working from different places.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T12:53:05.724Z",
   "updatedAt": "2026-04-09T17:32:54.083Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mo Ahmed",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

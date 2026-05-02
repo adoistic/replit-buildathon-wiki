@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1d686a0b-5667-4060-a35d-0923a67c540a",
   "name": "Worship Tracks",
   "description": "WorshipTracks is a web-based platform built for worship teams, music directors, and church musicians. It brings together everything a worship team needs \u2014 song management, backing track playback, setlist building, team collaboration, and AI-powered practice tools \u2014 into one focused, mobile-friendly application. It is designed with the African worship community in mind, built to work on low-end devices, function offline, and support local payment currencies from Nigeria, Ghana, Kenya, South Africa, and beyond.\n\nThe Problem It Solves\nRunning a worship team is more work than most people realise. Music directors spend hours each week preparing songs, adjusting keys, coordinating rehearsals, and communicating updates to band members and choir. Backing tracks are scattered across WhatsApp groups, USB drives, and personal phones. Setlists are typed on paper or in basic notes apps. When a key needs to change last minute, the track has to be re-recorded or the team simply adjusts on the fly \u2014 often poorly.\n\nFor band members, practicing at home means either playing over a full mix where every instrument competes for space, or practicing with no reference at all. There is no easy way to isolate the bass line, learn a vocal harmony, or drill a drum pattern from a real recording.\n\nWorshipTracks was built to fix all of this in one place.\n\nSong and Track Library\nAt the heart of the platform is a structured song library. Every song has a title, artist, key, tempo (BPM), and time signature. Music directors can upload multiple backing tracks per song \u2014 full mix, instrumental, click track, or any combination they choose. Tracks are served with efficient streaming and long-lived caching so they load quickly even on slow connections.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T16:14:16.585Z",
   "createdAt": "2026-05-02T16:14:15.919Z",
   "updatedAt": "2026-05-02T16:38:44.290Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Francis Aremo",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:14:16.585Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "93d78dd4-8ee7-402a-a7a2-1621e16f86c8",
   "name": "Bill Pay Reminder App",
   "description": "Finally \u2014 an easy way to track your bills & avoid late fees (no more scattered due dates)\n\nPost:\u2028\nIf you manage multiple monthly bills, you probably know the pain:\u2028\n\u2705 Forgetting due dates and getting hit with annoying late fees\u2028\n\u2705 Losing track of what\u2019s already paid vs what\u2019s still due this month\u2028\n\u2705 Scrambling to find the right login and payment link for every biller\n\nI got tired of the monthly mental gymnastics \u2014 so I built a simple web app that keeps your cash flow straight.\n\nHere\u2019s what it does:\n\nGet 5-day early email reminders (with a direct payment link included so you can pay in seconds)\nMark bills as Paid and upload receipts for proof (which automatically drops your running total)\nView this month's totals at a glance to see exactly what's due vs what's paid\nForecast your upcoming cash flow with a clear preview of the next 2 months\n100% private and secure design that only stores what\u2019s needed\nIt\u2019s basically a one-stop \u201cBill Pay Dashboard\u201d for people who want to stay ahead of their expenses and never miss a due date again.\n\n\ud83d\udcbc It\u2019s $3.99/month (or $34.99/year) \u2014 way cheaper than a single late fee.\u2028\nYou can check it out here \ud83d\udc49 https://iconnectguru.com/bill-pay-reminder/",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:43:30.769Z",
   "createdAt": "2026-05-02T14:43:30.105Z",
   "updatedAt": "2026-05-02T14:59:57.114Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-45348397",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIUmgdTbXHWMMiPuBxbJzZ8MJvPxp9Cu7IP0GVVqhLs2fiUksQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:43:30.769Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

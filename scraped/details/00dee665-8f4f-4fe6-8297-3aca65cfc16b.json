@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "00dee665-8f4f-4fe6-8297-3aca65cfc16b",
   "name": "NSDM AI ARENA",
   "description": "NSDM AI Arena is a gamified practice platform where digital marketers solve real SEO, PPC, ORM, SMM, Branding and disasters through interactive challenges and visual puzzle games, earning badges and climbing a global leaderboard to prove their skills. The Power of This App: Search Engine + Voice Eva Tutor its Amazing \n1. Learn By Doing, Not Watching \ud83c\udfae\n\nStop watching 10-hour courses\nSolve actual broken websites\nFix real penalized blogs\nRecover failed migrations\nEvery scenario = Real client disaster from 11 years of work\n\n2. Visual Puzzle Games \ud83e\udde9\n\nLink Building Network Game \u2014 Route backlink connections through quality domains while avoiding spam sites\nHidden node quality (discover on connect)\nStrategic pathfinding required\nGrade S for perfect routing\n\n3. Competitive & Rewarding \ud83c\udfc6\n\nGlobal ELO leaderboard\nCompete against 247+ marketers\nUnlock 8 badges (Bronze \u2192 Grandmaster)\nWin certifications, coupons, consulting credits, cash prizes\nProfile = Verified skills clients can hire\n\n4. Real Pattern Recognition \ud83e\udde0\n\nDiagnose issues under time pressure\nPrioritize fixes by business impact\nMake decisions like a senior marketer\nBuild muscle memory through repetition\n\n5. Multi-Discipline Future \ud83d\ude80\n\nNow: 12 SEO challenges (On-Page, Technical, Off-Page, Local)\nNow: 2 PPC Game, 2 Challenge\nNext: LinkedIn Marketing, Meta Ads, Snapchat Ads, Influencer Marketing\nFuture: Live 1v1 battles, Battle Royale tournaments\nFuture: Multi Player Battle\nFuture: Live Practice, Test, Challenge and Podcast to Showcase",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T17:08:49.207Z",
   "updatedAt": "2026-04-09T04:17:18.354Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Narayan Shukla",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIHwvQ3GOrkt5R_5HRdZv8P8pPvzARkFx5Rr-07oNUiqjEiIw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 4400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

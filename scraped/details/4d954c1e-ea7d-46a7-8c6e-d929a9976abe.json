@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4d954c1e-ea7d-46a7-8c6e-d929a9976abe",
   "name": "Moonflower Wolf",
   "description": "An AI-powered wellness platform focused on food intolerances, nutrition, symptom tracking, meal planning, and personalized health insights. It combines health data, AI analysis, accessibility features, and lifestyle tools into one intelligent ecosystem designed to help people better understand their bodies and daily wellness.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:53.314Z",
   "createdAt": "2026-05-02T12:23:51.512Z",
   "updatedAt": "2026-05-02T16:15:41.386Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kitty Goddess",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJBvtoQ4I-t8v1GynxVZ9_mRNQZKT8YH3U_xcVxUmXgLHm2X4RG=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:53.314Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

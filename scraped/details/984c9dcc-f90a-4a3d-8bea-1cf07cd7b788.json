@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "984c9dcc-f90a-4a3d-8bea-1cf07cd7b788",
   "name": "ProveIt",
   "description": "I applied to +50 jobs. I got ghosted by +50. That's the broken promise of modern hiring. A person with 10 years of real achievement is judged by a filtered piece of text optimized for a keyword algorithm. That is not hiring. That is noise filtering.\n\nProveIt flips it. You take one assessment, prove your skills once, and get a portable verified profile card you share with any company forever. No CV. No ATS. Just proof.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:59:24.534Z",
   "createdAt": "2026-05-02T12:59:23.856Z",
   "updatedAt": "2026-05-02T17:21:04.304Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Mohamed Almarakby",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKcnFLPK3mNK2rnuFDdaoYWPKlycjafv46m9MIQDBHziTrHGQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:59:24.534Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

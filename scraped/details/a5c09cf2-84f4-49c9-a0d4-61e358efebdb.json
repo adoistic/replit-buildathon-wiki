@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a5c09cf2-84f4-49c9-a0d4-61e358efebdb",
   "name": "FishTrackAI",
   "description": "Ultimate Fishing Companion",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:17:34.529Z",
   "createdAt": "2026-05-02T12:17:33.878Z",
   "updatedAt": "2026-05-02T12:24:31.099Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Kyle Kane",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKipsWTqR1ryCDQbXp4at-UIz9twlUv_uJ2cErrwHwCTuByN8nO=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:17:34.529Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

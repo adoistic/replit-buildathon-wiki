@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "387615bd-ea09-48a3-80c7-13241d5437bc",
   "name": "permitlify",
   "description": "The All-in-One Permit Platform for\nRoofing Contractors\nHVAC Companies\nPlumbing Companies\nElectricians\nGeneral Contractors",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T14:03:36.927Z",
   "createdAt": "2026-05-02T14:03:36.088Z",
   "updatedAt": "2026-05-02T14:32:51.704Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Khemiri Mohamed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7mzNOAqt-LlkExBRETIhAQ6U4jQNnaD8e0Rc_nZRqX6b-JYTe=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:03:36.927Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

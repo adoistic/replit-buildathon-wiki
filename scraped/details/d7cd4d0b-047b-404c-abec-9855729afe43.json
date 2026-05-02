@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d7cd4d0b-047b-404c-abec-9855729afe43",
   "name": "Letters From Your Future Self",
   "description": "Letters From Your Future Self is a behavioural investment platform built for UK financial advisory firms. It generates personalised behavioural investment profiles for clients through an interactive assessment, then delivers a letter written from the client's future self alongside a comprehensive behavioural coaching toolkit.\nThe platform includes six interactive calculators (Cost of Delay, Two Engines of Wealth, Investing Time Machine, 3 Retirement Levers, Your Hidden Wealth, Investing \u00a31 a Day), a crash visualisation simulator showing real historical data across six major market events with portfolio blend analysis, and a restructured Learning Hub with tools including Your Personal Market History and the Worst Day to Invest Simulator.\nAll market data is served from a live database pipeline. S&P 500 data updates daily via Yahoo Finance, monthly via FRED for CPI, and monthly via the ONS API for UK inflation. No static spreadsheets. No manual updates.\nBuilt entirely in Replit using React, TypeScript, Neon Postgres, Drizzle ORM, custom JWT authentication, ElevenLabs voice cloning, and HeyGen avatar video. Designed and developed by Mike LeGassick, an Independent Financial Adviser and Behavioural Investment Coach with over three decades of experience.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:23:05.084Z",
   "updatedAt": "2026-03-26T15:54:49.835Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michael LeGassick",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d9be4cc8-28d6-4ecf-ad6e-18c44315496f",
   "name": "DayLink",
   "description": "\nLibrary\nTasks\nPlan #1 - Command Centre Calendar App\n#1 - Command Centre Calendar Mobile App\nWhat & Why\nBuild a mobile app that acts as a personal command centre \u2014 a single place where users see their daily and weekly schedule alongside data from their productivity and fitness apps (MyFitnessPal, Heavy, Supershift, etc.). Each entry in the calendar is a deep link that opens the relevant screen in the connected app, so users never lose context. The app uses a dark, tactical theme designed for future theme customisation. Multiple user profiles are supported so different people (e.g. family members) can each have their own calendar and integrations. Push notifications alert users to upcoming events.\n\nDone looks like\nUsers see a Daily View showing the current day's schedule with blocks for workouts, nutrition targets, work shifts, and custom events \u2014 each sourced from a connected app\nUsers see a Weekly View with a grid overview of the week, colour-coded by app/category (fitness, nutrition, work, custom)\nTapping a workout block deep-links into the Heavy app on the correct day's workout\nTapping a nutrition block deep-links into MyFitnessPal on the correct day/meal entry screen\nTapping a shift block deep-links into Supershift on that shift's details\nUsers can switch between multiple profiles (e.g. \"Alex\", \"Jordan\") \u2014 each profile has its own events and integration settings\nUsers can create, rename, and delete profiles from the Settings screen\nPush notifications are sent for upcoming events (e.g. 15 minutes before a scheduled workout or shift)\nUsers can toggle notifications on/off per profile and per event category in Settings\nUsers can connect/disconnect integrations from a Settings screen (showing which apps are linked)\nThe app has a dark, command-centre aesthetic with the infrastructure for future theme switching\nThe API stores events, integration preferences, and profiles with a PostgreSQL backend\nOut of scope\nOAuth login flows for third-party apps (deep links only, no ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:48:33.260Z",
   "updatedAt": "2026-03-26T17:38:07.418Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Jon Eastland",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

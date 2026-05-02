@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9d4bf456-ef93-4835-95ba-c9f352a31f9c",
   "name": "Sawa",
   "description": "Sawa is a carpooling marketplace built for daily commuting in urban environments.\nIt connects drivers with empty seats to riders traveling along the same routes through scheduled, recurring trips.\n\nBy optimizing underutilized car capacity, Sawa reduces commuting costs, eases traffic congestion, and provides a scalable, efficient alternative to traditional transportation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:20:00.785Z",
   "createdAt": "2026-05-02T13:20:00.083Z",
   "updatedAt": "2026-05-02T13:32:46.614Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Abdallah Rahed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIGpYscTz280yQ9B1VgNoKlhkbLgiELPisF8J9B0hNichIudarx=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:20:00.785Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "24cea7fc-c1ee-4468-80fc-c5b44ca07793",
   "name": "Edu CRM",
   "description": "Leads, students, groups, attendance, grades, payments, payroll, reports and Telegram/SMS in one system. Uzbek, Russian, English.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:03:14.567Z",
   "createdAt": "2026-05-02T12:03:13.862Z",
   "updatedAt": "2026-05-02T12:18:06.439Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Umidbek",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:03:14.567Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

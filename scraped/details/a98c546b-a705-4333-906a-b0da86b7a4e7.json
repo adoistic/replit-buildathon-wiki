@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a98c546b-a705-4333-906a-b0da86b7a4e7",
   "name": "N.O.E.M",
   "description": "Next-generation blockchain ecosystem designed to modernize and democratize real-world property ownership.\n\nhttps://NOEM-Marketplace.replit.app\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T11:52:19.151Z",
   "updatedAt": "2026-03-27T15:36:19.938Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Khajieh Manbourian",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJPqjarsv73BkCLYd1vQEuNLIUpaxZD1fnaD2mVGqM7vDiP7A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

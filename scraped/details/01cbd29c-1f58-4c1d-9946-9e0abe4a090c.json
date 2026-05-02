@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "01cbd29c-1f58-4c1d-9946-9e0abe4a090c",
   "name": "CivicBrief",
   "description": "Educational platform designed to revive civic engagement in the California high school population. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:19:48.610Z",
   "createdAt": "2026-05-02T16:19:47.435Z",
   "updatedAt": "2026-05-02T16:57:57.694Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Andrew Bruey",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:19:48.610Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

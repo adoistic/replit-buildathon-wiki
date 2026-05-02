@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a513299d-94e6-4eab-b28b-836e0f82d554",
   "name": "VendeYa \u2014 Turn Any Phone Into a Street-Seller Growth Engine",
   "description": "VendeYa helps phone-first sellers turn raw inventory into revenue. A seller snaps products or a handwritten price board, records a short voice note about today\u2019s offer, and VendeYa creates a live mini-storefront, ready-to-post social assets, WhatsApp sales copy, and a shareable QR poster in minutes. Built as a Spanish-first mobile product for informal commerce in Latin America, VendeYa combines camera capture, AI extraction, auto-branding, and instant distribution so a seller can go from physical stall to digital presence without needing a laptop, designer, or marketer. For this Buildathon, I\u2019m using Agent 4 to build the mobile app, public storefront, landing page, pitch deck, and launch assets inside one unified Replit project.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:23:08.320Z",
   "updatedAt": "2026-04-02T01:44:01.957Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Andree Salazar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLIyxKLnzerNHoBVDLHYNAwq_uzvAQiG-usVUB_kK7fuShmPw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 610,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

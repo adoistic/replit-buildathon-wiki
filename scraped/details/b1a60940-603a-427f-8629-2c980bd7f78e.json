@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b1a60940-603a-427f-8629-2c980bd7f78e",
   "name": "Sarus - Plan. Calculate. Execute.",
   "description": "Sarus is the all-in-one platform for crane operations - built for operators, supervisors, and mechanics to plan, calculate, and execute lifts with precision. From real-time calculations to job tracking and team coordination, Sarus helps reduce downtime, cut costs, and keep every lift safe and efficient.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:47:44.846Z",
   "updatedAt": "2026-03-27T07:15:56.428Z",
   "tags": [
@@ -34,6 +34,13 @@
     "displayName": "Webskee",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56617555",
@@ -227,6 +233,5 @@
       "profileImageUrl": null,
       "inviteId": "ce2e0129-6c4c-4929-a51c-0ea3cdeb8843"
     }
-  ],
-  "awards": []
+  ]
 }

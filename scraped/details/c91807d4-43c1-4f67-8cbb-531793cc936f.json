@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c91807d4-43c1-4f67-8cbb-531793cc936f",
   "name": "WeReply",
   "description": "WeReply aims to be the easiest, most intuitive way to find, build, and chat with AI-chatbots.\n\nQuickly Create: Easily create plug-and-play AI-chatbots for you/your company with no cloud setup or coding needed - customize your bot using an intuitive UI until it is ready for the world.\n\nMake it visual: With a built in media gallery to keep your customers engaged and informed, a new wave of marketing is coming.\n\nShare to the World: WeReply lists all chatbots regardless of the vendor. If you have a chatbot, list it with us for the world to see -- more importantly, for people to chat with you quickly!\n\nHave your brand step into a Web 3.0 AI-chatbots era -- your customers are waiting for you to reply!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T23:36:20.261Z",
   "updatedAt": "2026-04-09T17:23:48.033Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Julius Domingo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJT3wRS9psZxfiyW0ewpgk58Pbm-4NjoZX2nKwELf0Ox8waRxBP=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

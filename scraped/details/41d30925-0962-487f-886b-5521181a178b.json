@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "41d30925-0962-487f-886b-5521181a178b",
   "name": "ExamCompete",
   "description": "Studying for AP exams and the SAT is notoriously grueling and boring\u2014so we turned it into a competitive esports arena.\n\nExamCompete is a real-time, multiplayer educational web app that gamifies test prep. Instead of staring at flashcards, students can compete in live 1v1 \"Countdown\" battles, multiplayer \"Race\" and \"Maze\" modes, or a multiplayer/solo \"Blocky\" survival challenge.\n\nKey Features:\n\nAI-Generated Infinite Content: We use AI to instantly generate, validate, and cache highly accurate AP Calculus, Physics, Biology, and SAT questions, ensuring students never run out of practice material.\n\nReal-Time Multiplayer: Powered by WebSockets for zero-latency, synchronous gameplay.\n\nLearn & Earn Economy: Players earn coins by winning matches, which can be redeemed for real-world rewards like Amazon Gift Cards, complete with an AI-vision verified social media bounty system to prevent fraud.\n\nPro AI Tutoring: Advanced analytics, performance heatmaps, and on-demand AI step-by-step tutoring for missed topics.\n\nBuilt with: Next.js, Node.js/Socket.io, PostgreSQL, Prisma, Replit Auth, and AI integration.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:58:23.159Z",
   "updatedAt": "2026-04-10T16:37:47.247Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tom  N",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK5mcWVWIE_iE_XbjKJ5I9_nF3y4qTn80uCYHB0L42W4GMkdOo=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

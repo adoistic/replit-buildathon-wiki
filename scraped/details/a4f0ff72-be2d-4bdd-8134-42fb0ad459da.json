@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a4f0ff72-be2d-4bdd-8134-42fb0ad459da",
   "name": "Arc",
   "description": "Arc is a Life Intelligence Platform for everyone \u2014 a living system that connects your mind, body and daily life and reshapes itself around exactly who you are. Built neurodivergent-aware from day one, Arc adapts its language, pacing, signals and coaching to the person using it, whether you're an athlete, a professional, navigating your cycle, working with ADHD or Autism, or simply trying to live better.\n\nFourteen personalised scores \u2014 sleep, focus, recovery, stress, emotional regulation, strain, energy, burnout risk and more \u2014 give you a real-time portrait of how you actually function. A discovery engine runs quietly in the background, hunting for correlations across weeks of your data: how Tuesday's workout shapes Wednesday's focus, why your energy dips every Thursday, which meals lift your cognition and which quietly drain it.\n\nAt the centre is an AI coach that learns who you are. It remembers every conversation, studies how you type and behave, adapts its tone to fit you, and reaches out before you hit the wall \u2014 not after. Proprietary signals like the Burnout Heat Gauge, Focus Readiness, Dopamine Indicator, Sensory Load Score, Workout Impact Rating and an ADHD Brain Score for meals turn raw biometrics into decisions you can actually act on.\n\nNutrition, supplements, training, sleep, mood and environment all link together \u2014 log meals by photo, scan supplement labels, track adherence, and watch each input ripple through your scores in real time. Athletes get ACWR load management and VO2 Max estimation. Professionals get calendar-aware deep-work protection. Women's Health adapts every recommendation to your cycle.\n\nArc also opens a direct line between you and the brands shaping your life: integrated supplement and performance partners run biometric-evidenced competitions and speak to their audience inside the app, with your real data proving what works.\n\nNot another tracker. The intelligence layer your life has been missing.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:45:56.149Z",
   "createdAt": "2026-05-02T12:45:55.309Z",
   "updatedAt": "2026-05-02T18:42:57.940Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Giles livesey",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJehXefNBsOmI3oc8zZRmjsfvRezaIDbzoFEWN8k_d3wLbFUsQV=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:45:56.149Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

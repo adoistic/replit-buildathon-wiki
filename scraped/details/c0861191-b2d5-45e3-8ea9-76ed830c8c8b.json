@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c0861191-b2d5-45e3-8ea9-76ed830c8c8b",
   "name": "Sifthn",
   "description": "A comprehensive vehicle import and management system designed for businesses that import and resell vehicles in Honduras and Central America. The platform provides:\n\nComplete Cost Tracking: Monitor all expenses from purchase to sale (purchase price, shipping, import taxes, repairs)\nProfitability Analysis: Calculate profit margins and ROI per vehicle and entire fleet\nLifecycle Management: Track vehicle status (in transit \u2192 in shop \u2192 published \u2192 sold)\nBusiness Intelligence: Executive dashboards, automated alerts, and action recommendations\nMulti-tenancy: Data isolation per user with platform administration capabilities for Super XL tier",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:19:29.955Z",
   "createdAt": "2026-05-02T18:19:29.092Z",
   "updatedAt": "2026-05-02T18:30:48.100Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "steven alvarez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLgbOI-0604XU_HrAo5Exi3TKRc2j4yoQT175iYpiblRifxoQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:19:29.955Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

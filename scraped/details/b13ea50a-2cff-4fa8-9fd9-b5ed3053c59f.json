@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b13ea50a-2cff-4fa8-9fd9-b5ed3053c59f",
   "name": "Agent Engine",
   "description": "ent 4 unlocks incredible building speed, but deploying autonomous agents can be terrifying if you're worried about infinite loops draining your wallet.\n\nAgent Engine is the open-source safety net designed to solve that. I built this invisible trust layer to monitor AI intent, intercept high-cost actions in real time, and empower you to scale into production with total confidence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:43:34.758Z",
   "updatedAt": "2026-04-15T21:56:21.543Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Justin Harris",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 3850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

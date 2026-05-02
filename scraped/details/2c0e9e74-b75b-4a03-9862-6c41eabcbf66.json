@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2c0e9e74-b75b-4a03-9862-6c41eabcbf66",
   "name": "To Build or Not To Build",
   "description": "*WE ARE LIVE! AND IT'S FREE*\nBuilt by vibe coders for vibe coders - This tool analyses your idea against the blueprint of a successful startup, letting you know if it's worth building and how to position it for the real market.\n\n\u26a0\ufe0f This is not a generic AI tool\n\u274c Not another AI wrapper\n\u274c No generic answers or guesswork\n\u274c Not a chatbot\n\u2705 Automates the research you should be doing before a single prompt is made\n\u2705 Only controlled, trusted sources are used as reference: Y Combinator, CB Insights, Kauffman Foundation founder research, and more.\n\nIn a world where anyone can turn an idea into code with a few prompts, the real problem is no longer building - it\u2019s knowing what\u2019s worth building and how to build it for the market.\n\nMost people waste months building ideas that will never work in the real world. This tool cuts through this.\n\nPaste your idea or a URL, and it runs a structured analysis report across 13 signals, from problem clarity and market timing to monetisation, competitors' landscape and failure risk...I personally will no longer be building without running my idea through this report first.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 31,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:56:08.160Z",
   "updatedAt": "2026-04-16T13:22:15.683Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jeebs",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIvJMIs0AmzIYlT6OUT6W2jAX1Dfab3FxPud8qdOtBaDUPLZUY=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 31,
+  "bucksTotal": 14850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

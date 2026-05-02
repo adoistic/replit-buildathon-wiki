@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d7ccdd79-140c-4e8a-9a6e-05cf1ae5fbe3",
   "name": "Smart School Hub",
   "description": "Smart School Hub is a full-stack, institution-ready Software-as-a-Service (SaaS) platform built to unify every dimension of school operations \u2014 student wellbeing, academic performance monitoring, community engagement, artificial intelligence assistance, revenue management, and mobile delivery \u2014 into a single, branded, deployable product.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:22:33.205Z",
   "createdAt": "2026-05-02T18:22:32.525Z",
   "updatedAt": "2026-05-02T18:40:09.030Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Raheem Morris",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJtoruPisxZaIHjATPCZWmlFD_jZG6okZFqpjG9_pOWJw5UzQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:22:33.205Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

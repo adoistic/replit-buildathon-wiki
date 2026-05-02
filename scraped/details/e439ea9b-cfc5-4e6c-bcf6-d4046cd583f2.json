@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e439ea9b-cfc5-4e6c-bcf6-d4046cd583f2",
   "name": "Second Pillar App",
   "description": "I'm building this app as a revert muslim. Learning to pray can feel intimidating, the Arabic, the positions, the order of everything. It's a lot, especially if you're just starting out or coming back to it after a while. You don't feel like you want to ask people for help and thats where this app comes in.\nSecondPillar makes it simple. Pick a prayer, tap play, and follow along step by step. Each position comes with a visual guide, the Arabic text, a phonetic transliteration so you can sound it out, and an English translation so you actually know what you're saying. You can slow the audio way down, repeat any step, or let autoplay walk you through the entire prayer hands-free.\nThere's a Wudhu guide too, so you're covered from the very beginning.\nNo pressure, no memorizing everything upfront, just open the app and go at your own pace in the comfort of your own space.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:29:18.933Z",
   "updatedAt": "2026-04-10T16:35:36.402Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Sami",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ4eK5f0IkJY4Qo6SF2e35pBjASd_6JDvAxJsTqeM3UtKIO_Q=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 9750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

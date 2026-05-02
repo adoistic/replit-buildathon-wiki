@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "87e110ba-548b-472a-89ba-286a128bba1f",
   "name": "Yearbook",
   "description": "Compound Interest for Small Wins!\n\nYearbook is a visual growth platform that helps people capture small wins and turn them into lasting progress through timelines, goals, and social accountability.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T20:50:21.010Z",
   "updatedAt": "2026-04-10T15:53:40.672Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Victor Mutunga",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 3000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

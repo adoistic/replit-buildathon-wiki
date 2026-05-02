@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "738d1e45-3a0e-42ba-8fd7-aa62a92b1c2c",
   "name": "Highway555  Track Debrief Lab",
   "description": "It acts as a structured sounding board after each session  helping users:\nBreak down what happened on track\nIdentify mistakes without ego\nReinforce correct technique\nImprove session-to-session performance\n Core Concept\nMost riders:\nForget key moments within minutes\nMisdiagnose problems\nRepeat the same mistakes\nTrack Debrief Lab addresses this by turning every session into a guided reflection  loop where riders/drivers log how it felt, before looking at lap times. Made for Lap top, tablet or mobile. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T09:25:41.764Z",
   "updatedAt": "2026-04-02T22:57:03.006Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Brian Easton",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a9450633-a8bf-4b51-ab43-e9e62298f8cb",
   "name": "MindEase AI \u2014 Mental Health Companion",
   "description": "AI-powered bilingual mental health companion for Indian users. Features: empathetic chatbot in Hindi & English, 4 breathing exercises with animation, mood tracker with graph, crisis support with iCall helpline, dark mode, notifications. 100% free, no API key needed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:04:18.364Z",
   "createdAt": "2026-05-02T12:04:17.309Z",
   "updatedAt": "2026-05-02T14:32:23.621Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58526645",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:04:18.364Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

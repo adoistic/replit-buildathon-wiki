@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "249b3f4e-60f5-461d-9f6f-5649aad2314b",
   "name": "vybe",
   "description": "Vybe is a personal page generator that turns your name, bio, and social links into a beautiful, shareable profile page \u2014 instantly. No design skills, no developer, no subscription required.\n\nPick one of three handcrafted themes: Midnight (dark and golden), Ivory (warm and minimal), or Ocean (deep navy with cyan). Every theme comes with animated gradient backgrounds, a glowing avatar ring, and full-width social link buttons that look premium on any screen.\n\nStuck on what to write? Vybe's built-in AI assistant writes your bio and suggests punchy taglines based on your name, role, and interests. Don't have a photo? The AI avatar generator creates a custom portrait just from your name \u2014 no upload needed.\n\nOnce you hit publish, you get a permanent shareable URL backed by a real database \u2014 so your page loads for anyone, anywhere, on any device. Come back later and edit your profile anytime from the same browser, no login required.\n\nVybe is built for builders, creators, founders, freelancers, and anyone who wants a clean corner of the internet to call their own",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:49:42.398Z",
   "createdAt": "2026-05-02T14:49:41.643Z",
   "updatedAt": "2026-05-02T19:09:14.583Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "demi02",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNS8qPvlmlzZ9CNOwekThwHHTFuKuB1fqb1g4eYLQ2lEl8iA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:49:42.398Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

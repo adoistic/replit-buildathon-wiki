@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bf94b488-1713-49f2-84fa-52c65401bca8",
   "name": "TablePulse",
   "description": "TablePulse is an AI-powered guest reactivation engine that plugs into a restaurant's existing booking and order data and automatically sends personalised campaigns across email, WhatsApp, and SMS to bring lapsed customers back. No new systems, no marketing team required.\u00a0It's built for independent restaurants, the owner-operated, 40 to 150 cover venues where guest data sits completely idle while midweek tables stay empty and delivery app commissions drain the margin. Fewer than 20% of these restaurants use any retention tool, yet keeping an existing guest costs a fraction of acquiring a new one. With WhatsApp now at 41 million UK users and AI making personalisation accessible without a marketing budget, the gap between what these restaurants could do with their data and what they actually do has never been more expensive to ignore.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:17:26.543Z",
   "updatedAt": "2026-03-24T17:48:55.612Z",
   "tags": [
@@ -38,6 +38,13 @@
     "displayName": "Emeka Ogbonnaya",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -202,7 +209,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

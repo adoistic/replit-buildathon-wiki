@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1c9931d2-355e-448d-a97d-90bb18016fcf",
   "name": "My Team Pulse",
   "description": "My Team Pulse is a digital platform designed for EPCM organizations operating in a matrix structure, aligning functional disciplines with multiple concurrent projects.\nIt provides real-time visibility on resource allocation, project progress, and performance metrics across engineering, procurement, and construction activities.\nThe platform enhances coordination between functional managers and project teams, ensuring seamless integration and execution.\nAn integrated AI agent analyzes workload distribution and project priorities to suggest optimal resource reallocation strategies.\nThese intelligent recommendations help minimize bottlenecks, reduce non-billable time, and improve overall efficiency.\nAs a result, Team Pulse transforms complex EPCM operations into a data-driven, agile, and performance-oriented system.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T12:42:38.802Z",
   "updatedAt": "2026-04-02T19:36:56.652Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Abdellatif Msammet",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

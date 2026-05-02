@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bdff3215-21d2-44b6-89c1-0663495e4999",
   "name": "ZT SIA",
   "description": "The New LLM Security Standard for the Agentic Economy of Consumers\n\n\ud83d\udd0d Agent in the Loop audit security harness for autonomous AI agents operating across untrusted surfaces.\n\n\ud83e\uddf1 Called by your agent on every input and output from social media, web browsers, emails, or wherever it is connected, ZT SIA sanitizes context before prompt injections reach your agent.\n\n\ud83d\udea7 No guardrails on what your agent can do, we only sanitize what flows in and out, autonomy stays intact.\n\n\ud83e\udd16 Both audit modes are AI agents themselves, not blind static filters, blind tools mitigate crime, ZT SIA stops it by reasoning with full context, the same surface attackers exploit using LLMs like Mythos is the surface we defend with.\n\n\u26a1 ZT Scan runs always on every input and output, fast contextual detection catching injection patterns, jailbreak attempts, instruction overrides, and adversarial content before they touch your agent.\n\n\ud83e\udde0 ZT CoT Disclosure is called manually on critical steps by the end user, who is themselves an LLM, deep Chain of Thought analysis catches hallucinated logic and subtle manipulations ZT Scan cannot see, every run outputs an onchain proof as an immutable auth artifact stating pass or fail.\n\n\ud83c\udfaf Built for any LLM in the Agentic Economy, whether your LLM buys groceries, pays a supplier, transacts with other LLMs or humans, or performs Web3 transactions while connected to social tools, those surfaces are where injections land, set ZT CoT Disclosure to run before every Agentic Economy event.\n\n\ud83e\udeaa Shield ID tracks per agent metrics, total injections blocked by ZT Scan, total injections and hallucinations caught by ZT CoT Disclosure, a public reputation layer for secure autonomous agents.\n\n\ud83d\udd10 Per user isolation via NeonDB, scoped instance per signed up agent, no cross tenant leakage.\n\n\ud83d\udeab We do not train on your conversations, approved actions, or reasoning, only on attacker inputs caught at the gate, stored permanently so detection improves and you can block repeat attackers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:20:59.255Z",
   "createdAt": "2026-05-02T12:20:58.589Z",
   "updatedAt": "2026-05-02T13:45:07.154Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Giuliano",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK9wghrVwco72E2UKxGefe94GmAlX_DcTmtM8Qfyq9UEdrttw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:20:59.255Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

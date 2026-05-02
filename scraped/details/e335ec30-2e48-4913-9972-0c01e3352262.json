@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e335ec30-2e48-4913-9972-0c01e3352262",
   "name": "Bookstore",
   "description": "Selling books",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:22:59.889Z",
   "createdAt": "2026-05-02T15:22:58.823Z",
   "updatedAt": "2026-05-02T15:27:00.514Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Mo7ammedabdulhakeem",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIBqcR1qA-9buz2IhwNDdD1imPneQbCf9J5NMy5csCv8HNdWs99=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:22:59.889Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

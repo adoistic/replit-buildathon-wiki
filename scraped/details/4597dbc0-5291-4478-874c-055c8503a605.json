@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4597dbc0-5291-4478-874c-055c8503a605",
   "name": "Level up Life",
   "description": "Core App Architecture\n________________________________________\n1. Onboarding & Avatar Selection\n\u2022\tSign-Up: Minimalist username and password entry.\n\u2022\tThe Dojo (Avatar Selection):\no\t12 base characters (6 ethnicities, 2 genders).\no\t\"Street Fighter\" art style: Bold outlines, dynamic poses, and martial arts attire.\no\tVisual Anchor: \ud83d\udc64 Characters start in \"Training Gear\" and evolve as they level up.\n2. Profile Page\n\u2022\tDisplays your current level and chosen avatar.\n\u2022\tShows cumulative XP and current Daily Streak count.\n\u2022\tProvides a summary of total tasks completed across all categories.\n3. Dashboard\n\u2022\tThe Daily Mission: A focused view of everything due today.\n\u2022\tCombines Daily Tasks and Household Tasks into one scrollable \"Quest List.\"\n\u2022\tDisplays your \"Streak Multiplier\" prominently at the top.\n4. Tasks Page \n\u2022\tDaily Tasks:\no\tQuick-add feature via a + button.\no\tStatus Icons: Incomplete (Red Arrow) \u2b95 Complete (Glowing Green Up Arrow).\n\u2022\tHousehold Tasks:\no\tShows task name and the assigned family member.\no\tIncludes a \"Weekly Calendar\" button for long-term planning.\no\tPrimary user acts as the \"Game Master\" by assigning tasks.\no\tDream Tasks \no\tLong-term goals with sub-task \"Combos.\"\no\tStatus Icons: Red Down Arrows until the \"Boss\" (Dream Task) is defeated.\n5. XP & Rewards Logic\nTask Type\tBase XP\tMultiplier Applied?\tCompletion Bonus\nDaily Task\t10 XP\tYes (Streak)\tN/A\nHousehold Task\t10 XP\tYes (Streak)\tN/A\nDream Sub-task\t1,000 XP\tNo\tN/A\nDream Task\t1,000,000 XP\tNo\tMassive Avatar Evolution\n________________________________________\n\ud83d\ude80 The Streak Multiplier: At the end of each day, the app calculates:\n[Tasks Completed] x [10 XP] x [Current Streak Days]\n\u2022\tUI/UX Wireframes: Designing the layout for the \"The Dojo\" or the \"Tasks Page.\"\n\u2022\tAvatar Descriptions: Detailed prompts to generate your 12 \"Street Fighter\" style characters.\n\u2022\tXP Tier Systems: Defining how many points are needed to reach Level 2, 10, or 50.\nHow would you like to proceed?\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:28:51.616Z",
   "createdAt": "2026-05-02T12:28:50.723Z",
   "updatedAt": "2026-05-02T13:56:16.838Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-58522429",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIG4LbymtqxJBpcR6LJ6MzCDr0MabmuOk1ZlO96RttR-gumrw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:28:51.616Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

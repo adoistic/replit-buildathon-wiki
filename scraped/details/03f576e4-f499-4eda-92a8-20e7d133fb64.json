@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "03f576e4-f499-4eda-92a8-20e7d133fb64",
   "name": "Excucise",
   "description": "Excucise - turns your excuses into exercise.\n\nNo time. Low energy. Traveling. Pain.\nInstead of skipping your workout, you get a simple plan that still moves you forward.\n\nTell us what\u2019s in the way today, and get a minimum workout you can actually do.\nNo overthinking. No all-or-nothing.\n\nJust show up. Even on bad days.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:25:42.120Z",
   "updatedAt": "2026-03-30T16:42:15.078Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Jacob Hellberg",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

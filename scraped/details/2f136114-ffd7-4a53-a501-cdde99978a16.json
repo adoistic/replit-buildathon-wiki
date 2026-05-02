@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2f136114-ffd7-4a53-a501-cdde99978a16",
   "name": "Emploi AI",
   "description": "\ud83d\ude80 Millions of talented people struggle to apply for jobs abroad due to complex requirements, language barriers, and poor application quality.\n\nEmploiGlobal AI solves this by turning any job offer into a ready-to-send application in seconds.\n\nUsers simply paste a job description and upload their CV. The system instantly generates:\n\u2013 A tailored, optimized CV\n\u2013 A personalized cover letter aligned with recruiter expectations\n\u2013 Smart suggestions to improve success rate\n\n\ud83c\udfaf Designed especially for candidates from countries like Algeria targeting opportunities in Europe and Canada.\n\n\u26a1 Built in less than 24 hours using Replit Agent to demonstrate how AI can transform a simple idea into a real, impactful product.\n\n\ud83c\udf0d Vision: democratize access to international job opportunities and give everyone a fair chance to succeed globally.\n\n\ud83d\udca1 This is the first building block of a larger platform (EmploiGlobal) that will help users find, analyze, and apply to jobs abroad more efficiently.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:25:14.621Z",
   "createdAt": "2026-05-02T13:25:12.999Z",
   "updatedAt": "2026-05-02T16:20:15.619Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Amine Aberbour",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI6L96zQK0zzlQ1P2ieGrU-NS1mcG7Nte1WsMPptc75xPP6PQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:25:14.621Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

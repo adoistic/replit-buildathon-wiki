@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "975da150-df47-4554-9794-ac7d3599b721",
   "name": "Down For",
   "description": "Down For (df.) is an intent-driven, proximity-aware app designed to kill the friction of spontaneous connection.\n\nDespite being constantly online, meeting up in real life has become a logistical nightmare. In dense urban environments, you are often surrounded by people who want to do the exact same thing as you\u2014whether that's grabbing a coffee, playing pickup basketball, or going for a run\u2014but the friction of coordinating \"who, what, and when\" keeps everyone isolated.\n\nDown For strips away the superficial profiles, endless scrolling, and addictive algorithms found on traditional social platforms. Instead, it gets you from screen to street in under 5 minutes through a simple, time-first process:\n\nPick your intent: State exactly what you're down for (e.g., \u2615 Coffee, \u26bd Football, \ud83c\udf7b Drinks).\n\nPick a time: Set your immediate availability window.\n\nMatch & Go: See a live feed of plans unfolding near you, tap \"I'm Down\" to join, and show up.\n\nThe platform relies on real-time, distance-based discovery so you only interact with people actually near you. To ensure meetups actually happen, group sizes are capped at 4 people (preventing bystander apathy), and the built-in chat is designed strictly for lightweight coordination.\n\nBuilt to handle complex geolocation matching and real-time status updates, Down For is designed for one purpose: to get you off your phone and into the real world.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:49:50.760Z",
   "updatedAt": "2026-04-02T21:07:57.607Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Karim Kawambwa",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJPSl1oWCuIKyES7GD4BIU1yaVWI23MU7X2a5QXzMsDZE0xeNA1=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

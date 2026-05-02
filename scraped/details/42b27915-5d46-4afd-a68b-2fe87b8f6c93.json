@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "42b27915-5d46-4afd-a68b-2fe87b8f6c93",
   "name": "A2-chemistry",
   "description": "Developed a scalable educational platform that allows students to enroll in courses,\nwatch lessons,take exam ,and track their learning progress.\nThe system includes role-based authentication for students and instructors,providing\nfeatures such as course management, content delivery,\nand user interaction in a responsive and intuitive interface.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:01:29.380Z",
   "createdAt": "2026-05-02T15:01:28.650Z",
   "updatedAt": "2026-05-02T15:27:21.746Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58537126",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJvTQ8rjnVRnrvMF5Wkzmgmg2aImRdwbVaI9GLFpiGG_nUZnveAZg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:01:29.380Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

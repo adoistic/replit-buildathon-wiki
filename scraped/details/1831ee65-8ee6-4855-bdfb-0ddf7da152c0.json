@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1831ee65-8ee6-4855-bdfb-0ddf7da152c0",
   "name": "SecurFich file sharing platerform",
   "description": "Files sharing plateform for accountant in our province to follow new regulation for PII information responsabilities. We will leveraging Replit agent to create the application for accountant helping them to follow the new regulation by applying contro, security and lifecycle management to the files. The application will be a SaaS application with accountants self onboarding, customers workspace creation, file sharing and signature integration with Docusign (if possible we will see :)), we need a strong audit log and a data retention policy, the solution should manage the accountant subscriptions with a 30 days trail.\n\nFor the infrastructure we will leverage replit agent to create a CICD pipeline with github actions and AWS Cloudformation template. The production environnment will be composed of multiple AWS components like Cloudfront, containers, load balancers, managed database, object storage, secret manager and more.\n\nfor the integration, we want to integrate the solution with docusign, stripe, AWS cognito for oauth authentication, and antivirus for file scanning.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:30:59.737Z",
   "updatedAt": "2026-03-27T09:33:14.658Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "jonathan pehau",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

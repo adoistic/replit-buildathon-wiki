@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "68bcd3d0-d233-4b39-b39b-b579cbca626f",
   "name": "Algo App MentorsWorld.",
   "description": "This app is an algo trading app, working on website presently. \nThe app operates mainly through trading signals that the strategies receive from the custom indicator in Trading View. Presently the platform is in beta stage. It will scale up to become multiuser in due course of time. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T11:39:38.180Z",
   "updatedAt": "2026-04-09T17:25:38.944Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "MentorsWorld Ventures Pvt. Ltd.",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dbf97133-1bff-4114-9af9-4833b927bc34",
   "name": "BRAIN-FIREBASE-RUNTIME: The Autonomous Code Architect",
   "description": "The Problem:\nMost AI coding tools are static and reactive. They require constant human prompting and lose context between sessions. They are also limited by local hardware (especially on mobile/tablets) or restricted to a single LLM provider.\n\nThe Solution:\nBRAIN-FIREBASE-RUNTIME is an Autonomous Repository Mutation Framework. It uses a Stateful Firebase Backend to maintain a persistent 'Brain DNA' and 'Death Registry' across sessions. It solves hardware limitations through a Hybrid LLM Strategy: executing lightweight inference via Local WebGPU (MLC-LLM) and offloading heavy reasoning to a Server-Side GPU Bridge (DeepSeek/Anthropic/RunPod).\n\nKey Features:\nSelf-Evolution Loop: Automatically scans, analyzes, and mutates its own repository to improve performance and fix bugs.\nHybrid Mind: Seamlessly switches between Local WebGPU, Direct Cloud APIs (Gemini/Grok/Cerebras), and High-Performance GPU Offloading.\n\nDeath Registry: A persistent memory of system failures that allows the Brain to learn from its \"deaths\" and avoid repeating errors.\n\nReal-Time Neural Dashboard: Visualizes entropy, complexity, and coherence metrics alongside AI-generated \"thought\" projections.\nZero-Text Policy: Optional AES-256-GCM encryption for all mutations, ensuring the code is only readable by the Brain itself.\n\nTech Stack:\nReact, Vite, TypeScript, Firebase (Firestore/Auth), WebGPU (MLC-LLM), Express (GPU Bridge), Tailwind CSS, Motion.\n\nCreated on a s22 only.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T21:57:31.918Z",
   "updatedAt": "2026-04-10T20:27:22.347Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Craig  Huckerby ",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIqSiN58mx3xEE-wgq8B53MsP5Ccx0nZqDeg999jpqC4A4ejw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -245,7 +252,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

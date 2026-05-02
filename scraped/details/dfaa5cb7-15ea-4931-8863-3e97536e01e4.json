@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dfaa5cb7-15ea-4931-8863-3e97536e01e4",
   "name": "Sovereign Transmission Protocol (STP)",
   "description": "PROJECT: Sovereign Transmission Protocol (STP) // Phase 1\n\nThe Problem: > The legacy resume is a failed compression algorithm. It forces high-fidelity human expertise into low-fidelity, static PDFs designed for 6-second keyword scans. This creates \"Agent Chaos\" for both the applicant and the recruiter, resulting in a system where noise outweighs signal.\n\nThe Solution: > The STP is a high-fidelity digital infrastructure that replaces unverified claims with immutable Logic Anchors. It is a two-sided marketplace for professional integrity, designed to facilitate a high-fidelity \"handshake\" between the individual and the organization.\n\nCore Architecture:\n\nThe Sovereign Declaration: A brutalist, intentional interface that rejects passive consumption. It utilizes \"Cognitive Speed Bumps\" to force deeper engagement with the user's proprietary logic.\n\nThe Matrix (Intelligence Infrastructure): A three-pillar framework organizing verified evidence layers across Systems Architecture, AI/JD Integration, and Sovereign Builder Logic.\n\nThe Manifest (Phase 2): A structured JSON-based data pipe that transmits verified live artifacts (GitHub/Replit) directly to a new class of \"Receiver\" ATS.\n\nThe Shamanic/Legal Handshake:\nI operate at the intersection of legal reasoning, artificial intelligence, and systems architecture\u2014not as three separate disciplines, but as one proprietary logic. The STP is the medium for that transmission. I don\u2019t fill roles; I build the logic that makes roles irrelevant.\n\nBuilt for the Replit Agent 4 Buildathon:\nThis build establishes the \"Master Builder\" standard\u2014moving past \"vibe-coding\" and into the engineering of professional sovereignty.\n\n\n\n\n\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:01:05.758Z",
   "updatedAt": "2026-03-27T12:31:29.456Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ralph Torres",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIYkPRKRdpiSrOEYgAYYuCKGeVkgAIic6Ri0fRgHLmEvWP_ZWRs=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

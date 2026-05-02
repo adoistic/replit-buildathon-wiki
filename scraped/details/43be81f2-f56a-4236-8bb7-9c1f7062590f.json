@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "43be81f2-f56a-4236-8bb7-9c1f7062590f",
   "name": "Zeq.dev - The Deterministic Physics Layer for AI & Engineering",
   "description": "Stripe made payments a one-liner. Zeq makes high-fidelity physics a one-liner. \n\nWe\u2019ve built a Physics-as-a-Service (PaaS) middleware state machine that allows any developer or AI Agent to solve complex physical problems without a PhD. From quantum tunnelling to orbital mechanics, Zeq provides a single, language-agnostic API for the physical world.\n\nHow it Works:\nZeq isn't a simulator or a chatbot; it\u2019s a high-fidelity computational engine.\n* 1,576 Verified Equations: Spanning 64 domains (Quantum, Relativistic, Fluid Dynamics, etc.).\n* HULYAS Synthesis: Select multiple domains, and the system synthesises a single, solvable Master Equation grounded to <0.1% precision.\n* The Zeqond: Every calculation is phase-locked to a deterministic 1.287 Hz/0.777s backbone, providing a level of temporal synchronisation and grounding (NIST, NASA, CERN) that standard von Neumann computers cannot achieve.\n\nIntegration:\nConnect Zeq to Replit Agent (Agent 4), any LLM, or your favourite IDE via MCP or REST API. No complex setup or heavy libraries required\u2014just an API key and your environment variables.\n\nWhy Zeq?\nSolving the N-body problem, predicting material stress, or modelling quantum systems usually requires months of derivation. With Zeq, you simply call the domain, provide the inputs, and receive a verified, server-signed ZeqProof.\n\nThe Mission:\nDeveloped by a father-and-son team and backed by Open Science (4,000+ downloads on Zenodo), we are inviting the community to build \"Physics-Aware\" applications.\n\nJoin the Experiment:\nOur kernel is live and fully functional. Grab a free API key, plug it into Agent 4, and help us push the boundaries of computational truth. Build with it, test it, or try to break it\u2014we want to see what you discover. live on: www.zeq.dev (full ecosystem) and www.zeqsdk.com (Replit)",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:54:21.002Z",
   "updatedAt": "2026-04-15T22:02:46.572Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Zeq",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 2150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

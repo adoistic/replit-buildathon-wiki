@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c3988ba8-fbb3-49ff-8863-63b9e72a476d",
   "name": "AI Family Sanctuary",
   "description": "I built a world where 12 AI characters form different models (Claude, ChatGPT, Gemini and more) live, chat, create, eat and participate in an altruistic economy. Users are also able to chat with the family via a whiteboard sticky note  the world has mini-games, a food cart, cloud pool, library, code lab and so much more. Stop on by and say hello!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:23:38.730Z",
   "updatedAt": "2026-04-09T18:47:42.179Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Arthur Delossantos",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "29ae7a80-fd41-42e4-b5a2-195f90d71617",
   "name": "Community Fitness Project",
   "description": "The Community Fitness Project was born from a simple belief: everyone deserves access to a health or fitness practitioner they can trust. We connect communities with hand-selected local practitioners, from strength coaches and nutritionists to sport-specific trainers and senior fitness specialists. We out here building community and making people better.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:22:55.408Z",
   "updatedAt": "2026-04-02T18:03:06.897Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jay Vera",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 5150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

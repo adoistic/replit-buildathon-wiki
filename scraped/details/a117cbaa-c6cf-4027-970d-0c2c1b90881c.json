@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a117cbaa-c6cf-4027-970d-0c2c1b90881c",
   "name": "Buzzerboard",
   "description": "all-in-one platform for recreational sports league organizers. Schedule games, manage teams, handle registration, track standings, and keep players in the loop \u2014 whether you're running a Tuesday night pickleball league or a weekend softball tournament. Less spreadsheet chaos, more game time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:55:26.826Z",
   "updatedAt": "2026-04-10T15:51:10.961Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Tarifi",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "83b3cc18-5068-40ec-ab8f-536bd0a644b9",
   "name": "Grow: No One Walks Alone",
   "description": "Following the feedback from the Replit guys on Thursday, I\u2019ve made a slight pivot in where I\u2019m coming from.\n\nI\u2019m a recovered addict, 6 years sober. In my younger days, I lost my way in drugs and hook-up culture. The London gay scene was rife with the early waves of chemsex. As far as I know, things haven\u2019t changed that much\u2014many young men are still being lost.\n\nI know many men in recovery now, and having been on my own healing journey for the past 10 years, I really want to create something to help them\u2014my friends.\n\nGrow-Buddy is a way for men to find their way back home to themselves. A guided support system to help them navigate the disruption and disconnection that the shadow side of culture can create within us.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:13:42.182Z",
   "updatedAt": "2026-04-03T04:16:32.477Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Robert Morris",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIEuDlqsK7D-_QciVBYI_L3vDyf2znea1c7r37bKi48Jryy2A=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "12f28b36-f8f7-460a-b7ab-763757f68c4c",
   "name": "singulai-buildathon",
   "description": "SingulAI is a digital legacy platform that creates an immortal AI avatar for you.\nThrough a conversational interview with the AI, your avatar learns your personality, values, and wisdom. You then create immortal messages for your children, which will be delivered at specific moments, such as birthdays, graduations, or weddings, or whenever they need your guidance.\n\nHow it works:\n\nAI Interview - learns who you are through in-depth questions.\n\nCohesion Index (\u03a9) - A score that validates the authenticity of your avatar.\n\nLeave your legacy - Create encrypted messages for the future.\nBlockchain - Your legacy remains immortal and permanent.\n\nTechnologies used:\nReact Native + Claude AI for conversations, Polygon Blockchain for smart contracts, PostgreSQL database, Google OAuth authentication, end-to-end encryption.\n\nSmart contracts already in production:\nAvatarBase, TimeCapsule, DigitalLegacy, and AvatarWalletLink deployed on blockchain.\n\nUse cases: Secure expertise without exposure, allowing any AI integration, preferably token-based.\n\nGrandmother passes on wisdom to granddaughter.\n\nWhite Label for B2B",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T21:22:58.421Z",
   "updatedAt": "2026-03-29T21:51:40.255Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Rodrigo Alves",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1769388802212_d4c0bd56dbc9e8791106f47c62d125d0.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

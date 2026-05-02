@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0edd8a06-12da-4721-9177-1cfeed5fc2ef",
   "name": "Rasa Solutions",
   "description": "Rasa AI is a \"Modern Apothecary\" platform that bridges the gap between ancient heritage and modern dermatological science. It is a culturally-aware AI skincare and beauty consultant designed to provide hyper-personalized routines for global skin tones. Specifically targeting South Asian, East Asian, South East Asian, and Middle Eastern heritages that are often overlooked by Western beauty algorithms.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:30:42.884Z",
   "createdAt": "2026-05-02T12:30:41.918Z",
   "updatedAt": "2026-05-02T12:51:28.790Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "AD'sFirstTime",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLeWfKlDGc5CBPNlCzs4oo1cOMQkYyATU5etmhd448JQ65Z_-Z5=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:30:42.884Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

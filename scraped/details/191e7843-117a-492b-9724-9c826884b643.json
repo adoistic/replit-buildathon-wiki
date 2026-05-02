@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "191e7843-117a-492b-9724-9c826884b643",
   "name": "hh",
   "description": "vh",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:35.457Z",
   "createdAt": "2026-05-02T12:13:34.643Z",
   "updatedAt": "2026-05-02T12:16:19.569Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Neev Modh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCMUVJ03JjBH1PdLijvwV0rt_RwFQ0DyJtkHqdQpLQEuNlD58=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:35.457Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

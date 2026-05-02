@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1150a3a8-031b-4fc5-b91f-eb6578449399",
   "name": "SangaSnap",
   "description": "SangaSnap is an AI-powered menu costing & profit intelligence tool built specifically for cafes, restaurants and hospitality venues.\n\nIt instantly analyses supplier invoices and menu data to uncover hidden profit leaks \u2014 often saving businesses $5,000\u2013$15,000+ per year on their top dishes. No spreadsheets. No guesswork. Just clear, actionable insights in under 60 seconds.\n\nCreated by a 15-year Gold Coast hospo veteran, SangaSnap turns complex costing into a simple mobile experience. We're building the full app on Replit as part of the 10 Year Buildathon to make professional-grade AI accessible to every small hospitality business.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:36:18.723Z",
   "createdAt": "2026-05-02T13:36:17.974Z",
   "updatedAt": "2026-05-02T13:50:35.377Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-29367034",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIGKD3vg7GpEMccDf7Zp8Qf3aHF8kuMTRlrPphDcxkvpXs=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:36:18.723Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

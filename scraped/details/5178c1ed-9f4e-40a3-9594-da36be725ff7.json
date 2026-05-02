@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5178c1ed-9f4e-40a3-9594-da36be725ff7",
   "name": "Learn At Home",
   "description": "An Educational App ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T15:33:41.920Z",
   "createdAt": "2026-05-02T15:33:41.276Z",
   "updatedAt": "2026-05-02T15:39:59.388Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Monir Sirrath",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLr01JlR6vs80GY9SjPwZG6nCE4tZ2oDPIOAzDeXYrS7n-jldnW=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:33:41.920Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

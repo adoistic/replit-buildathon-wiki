@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b0f52513-c308-4c57-9200-2605c03ee03d",
   "name": "DomainJourney",
   "description": "Everything you need to get your brand online: domain, website, email marketing and a business email, all set up in one simple flow.\n\nvideo: https://www.loom.com/share/344f9ae396034f01ac0934bc477aad16",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T08:02:59.213Z",
   "updatedAt": "2026-04-15T21:58:03.427Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ideal Ismail",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774416664153_6d734f6ae886ce99d3986b541c15280a.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

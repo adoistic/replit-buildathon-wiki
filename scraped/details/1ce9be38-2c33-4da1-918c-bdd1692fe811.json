@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1ce9be38-2c33-4da1-918c-bdd1692fe811",
   "name": "ComplyEasy",
   "description": "\ud83d\udd10 Introducing ComplyEasy\nA compliance co-pilot built for early-stage startups who are too busy building to think about security and compliance \u2014 until it's too late.\n\ud83c\udfaf The Problem:\nVanta and Drata are great \u2014 if you're Series A. Early-stage founders get overwhelmed or ignore compliance altogether. ComplyEasy reduces the barrier so startups build the compliance habit from day one.\n\u2705 What it does:\n\u2022 Describe your product in plain English \u2192 get a personalized compliance roadmap\n\u2022 Frameworks ranked basic to complex with indicative timelines\n\u2022 AI-generated compliance documents + checklists based on industry standards\n\u2022 Progress dashboard to track your compliance journey\n\u2022 No integrations, no overwhelm, no paywall\n\ud83d\udcb0 Business Model: (Work in progress)\nFreemium with tiers for number of frameworks and documents",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T04:22:33.288Z",
   "updatedAt": "2026-04-02T05:52:05.649Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ramesh Peesapaty",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLBgWYrURICCv2meDywbHyXy2I9Nxgx2krqjw01_Fu-ovOAfw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

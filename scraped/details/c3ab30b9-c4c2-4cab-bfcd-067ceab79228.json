@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c3ab30b9-c4c2-4cab-bfcd-067ceab79228",
   "name": "Tidy Turns",
   "description": "Sync your calendars, assign cleaners, and let TidyTurns handle the WhatsApp reminders automatically. No fuss, just brilliant peace of mind.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:21:55.053Z",
   "createdAt": "2026-05-02T12:21:54.390Z",
   "updatedAt": "2026-05-02T12:32:33.949Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-42535236",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ70DEQCZ0ISGR5gock99X9M0civ7TXJR0dNFKJh2BxQ7beUQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:21:55.053Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

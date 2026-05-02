@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a55a8be9-41d9-41bb-84fa-80f3e0b55ec1",
   "name": "Event AI",
   "description": "Event AI is a gamified event discovery app that helps students and professionals find events, join them, get reminded, and earn rewards.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:43:21.607Z",
   "updatedAt": "2026-03-28T14:35:43.879Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ahmed Jamal",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocISeHx9nQLrLUiqZGfE9gY-c-dUQbDbD44bTZt0_BWAY2HVw6DQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

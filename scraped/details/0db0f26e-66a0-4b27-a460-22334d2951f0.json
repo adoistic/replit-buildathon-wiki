@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0db0f26e-66a0-4b27-a460-22334d2951f0",
   "name": "Prompt Cinematica",
   "description": "The Story\n\nI am a \"Vibe Coder\" and a creative director. I don\u2019t write traditional code, but I use AI to build the tools I need.\n\nI noticed that when people try to make AI videos (using tools like Kling AI or Runway), the characters and backgrounds keep changing and looking messy. I built Prompt Cinematica to fix this. It\u2019s like a digital assistant that takes your one big idea and breaks it down into a \"Production Kit\"\u2014giving you separate, perfect instructions for your characters, your settings, and your camera moves.\n\nWhat the App Does\n\n* Separates Everything: If your story has two heroes and a spaceship, the app gives you three separate \"instruction sheets\" so they look the same in every shot.\n\n* Camera Notes: It tells the AI exactly how to move the camera (like a slow zoom or a pan) so the video looks like a real movie.\n\n* Privacy First: You use your own AI keys (from Google, OpenAI, or Claude). The app doesn't save your keys on any server; they stay safe on your own computer.\n\nThe 24-Hour Journey\n\nI built this entire app in few hours by talking to the Replit Agent. We started with a simple idea and kept making it better.\n\nFirst, we made it work with one AI.\n\nThen, we added the ability to choose between the world's best AI \"brains.\"\n\nFinally, we made it smart enough to recognize multiple people and objects in a single story.\n\nEven though I am a non-programmer, I used the Agent to build a tool that solves a real problem for filmmakers.\n\nMy Goal\n\nI want to show that if you have a clear vision, you can build powerful apps. You don't need to learn coding\u2014you just need to know how to describe your dream.\n\nWath Demo here: https://www.youtube.com/watch?v=ChAxxJi4Yrw",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T16:41:55.453Z",
   "createdAt": "2026-05-02T16:41:54.608Z",
   "updatedAt": "2026-05-02T19:40:06.621Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Abdul Basith",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocImc-dmmry8I5PyEsmBALfqtq-8ExaT23xlisgl88Yisp3ta3y3=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:41:55.453Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

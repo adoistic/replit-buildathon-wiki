@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "80ff1ba6-2c1f-4d8e-bb1f-9b3955e1fcee",
   "name": "Youth Basketball Development Program",
   "description": "This idea is to streamline the process around developing youth athletes. The goal is bring efficiency and structure to the process while also tapping into the competitive nature of the kids. I want to use this app to meet kids where they are at and to try and break through the noise of technology through the use of technology. My goal is to get some portion of market share of their current device time. This will help with both in-season and off-season I want to bring in their workouts, daily drill, goal setting, testing/evaluation, competitions, mindset/motivational videos, nutritional guidance, game film, and game film break down sessions, and highlight videos I want to use the app to help organize team practice and capture in practice team competitions as well and individuals results from certain drills that can be looked at over time. I want integrate the use of the ray-ban meta glasses 2 as way to capture evaluation videos. This app eventually will be used for many sports but for now and for this competition it will focus youth basketball players. This has the potential to be used by travel ball coaches and High School basketball programs. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:36:56.623Z",
   "updatedAt": "2026-04-02T20:44:37.832Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Dan Fenton",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

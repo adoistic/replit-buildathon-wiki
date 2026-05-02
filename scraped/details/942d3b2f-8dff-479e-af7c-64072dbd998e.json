@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "942d3b2f-8dff-479e-af7c-64072dbd998e",
   "name": "VITAL (HEALTH APP) 1$ A MONTH!!!",
   "description": "PITCH DECK: https://vital-health.replit.app/vital-deck/\nALL FOR 1 DOLLAR!!!\n\nVITAL is a mobile fitness app that combines workouts, nutrition tracking, AI coaching, and health analytics into one seamless experience, all for just $1/month. With 400+ exercises across 8 training disciplines, AI-powered coach check-ins, a smart food scanner, body composition tracking, and built-in gamification, VITAL makes world-class fitness guidance accessible to everyone. Founded by 18-year-old Yin-Ti Yip, VITAL was built to solve a simple problem: fitness apps are either too fragmented, too expensive, or too generic. VITAL is none of those.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 25,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:05:58.072Z",
   "updatedAt": "2026-03-31T23:08:35.279Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "YIP Labs",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKUvJcXqlAMXMZFa2Ys21bpk8iDWLryyXW5l52ycWoRtHGIXA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 24,
+  "bucksTotal": 12463,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

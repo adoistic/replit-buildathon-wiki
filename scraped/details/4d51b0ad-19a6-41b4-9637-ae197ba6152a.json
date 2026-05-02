@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4d51b0ad-19a6-41b4-9637-ae197ba6152a",
   "name": "FastAdz",
   "description": "FastAdz is a coach and builder that takes the manual work out of creating and posting Facebook Ads. It's an AI marketing coach helping to develop marketing themes, then a copywriter and creative builder that generates the ads. It even integrates with your Facebook Ads account to post the ads for you. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 31,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:05:05.647Z",
   "updatedAt": "2026-04-09T15:38:28.202Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Andy Wollen",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 31,
+  "bucksTotal": 13330,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

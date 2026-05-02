@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c9073b3c-7bc4-4ff3-8a5b-d7dbdae7b323",
   "name": "Thought Africa",
   "description": "Where imagination shapes reality. We introduce new ways of learning that help youth innovate sustainable thinking and tech skills.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:22.712Z",
   "createdAt": "2026-05-02T12:14:22.053Z",
   "updatedAt": "2026-05-02T13:03:37.552Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Joel Kaplan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIS5JfmcZIEXeOIH9H97-7uQknPE57K8zATYkR2GSEKVGJwMA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:22.712Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

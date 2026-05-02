@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d2af718d-6983-42dd-9469-3d7f13e15978",
   "name": "Academic Research",
   "description": "\ud83d\udc49 academicresearch.co.in is a platform that provides academic research support services to students and scholars, including help with thesis writing, research papers, dissertations, editing, and publication guidance. It focuses on assisting users throughout the research process\u2014from topic selection to final submission\u2014while emphasizing structured, high-quality academic work.\n\n\ud83d\udc49 In simple words:\n\u201cA one-stop service platform that helps students complete and improve their academic research work.\u201d",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-10T17:01:41.298Z",
   "updatedAt": "2026-04-10T17:07:35.197Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Academicresearch037",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLdRcGjt1E6Mw2QttPs12qpmY1pMgXTNZQzy3gM67Qb_Z2DDD0=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

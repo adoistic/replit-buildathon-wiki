@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9a03db1a-f624-46f6-abff-ee9ecfe0a163",
   "name": "A+ SECURITY",
   "description": "The Mini Intrusion Detection System (IDS) Dashboard is a smart cyber security web application designed to monitor, analyze, and respond to suspicious activities in real time. Built using modern web technologies like Python (Flask), JavaScript, and SQLite, this system acts as a digital security guard for web applications constantly watching user behavior and identifying potential threats before they escalate.\nFor developers and cyber security enthusiasts, the project demonstrates key security concepts such as authentication protection, rate limiting, anomaly detection, and secure data handling. It also includes a simulated attack feature, allowing users to test how the system responds to threats in a safe environment making it both a practical tool and a learning platform",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:03:56.950Z",
   "createdAt": "2026-05-02T12:03:56.263Z",
   "updatedAt": "2026-05-02T19:29:17.332Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Paschal Adama",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK1jMfPveLtzboHqZ4272OpdePFuL8A1Fu24rize_aj41NQbQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:03:56.950Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

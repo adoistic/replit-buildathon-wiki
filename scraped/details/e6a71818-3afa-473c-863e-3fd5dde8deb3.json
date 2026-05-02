@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e6a71818-3afa-473c-863e-3fd5dde8deb3",
   "name": "Money Scale - Financial Education for Everyone",
   "description": "Gen Z has the lowest financial literacy rate of any generation, and they're entering adulthood in the middle of the fastest-growing wealth gap in modern history. More than half of young adults don't have enough savings to cover a single unexpected expense. That's not a personal failing. Nobody taught them.\n\nMoney Scale is a free financial education website that makes money make sense. The site opens with a real-time counter showing how much purchasing power your paycheck loses to inflation every second. Then it takes you deeper: compare your salary across cities, see your national income percentile, and watch what your daily coffee habit actually costs over a career. Every tool is interactive, personalized, and designed to create a moment where you think, \"That can't be right,\" and then you check the math, and it is.\n\nFrom financial IQ quizzes to resources with real-time data, the goal of the website is to provide calculators and educational resources in a fun, engaging manner that can show people of all generations that financial education is not hard or scary. It's actually quite simple, but there are key steps that you need to take to own your financial future, and we're here to help.\n\nI'm Brett Axler. I chased my dreams in entertainment, worked at Disney, ESPN, Google, YouTube, and now Netflix. The financial lessons that changed my life, I learned the hard way. None of them were complicated. The problem was never that money is hard to understand. The problem is that nobody made it feel urgent enough to care about.\nMoney Scale is the tool I wish I'd had at twenty-two. The wealth gap won't close itself, but the tools to understand money shouldn't cost money, and they definitely shouldn't be boring.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:35:19.819Z",
   "createdAt": "2026-05-02T14:35:18.997Z",
   "updatedAt": "2026-05-02T16:54:07.251Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Brett Axler",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIOdwuk-Eg86l1VZiR2zgnBPsrAIEzv_LGwl7pks91FwZTMhdB8=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:35:19.819Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

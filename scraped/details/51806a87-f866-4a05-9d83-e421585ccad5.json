@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "51806a87-f866-4a05-9d83-e421585ccad5",
   "name": "Pura",
   "description": "Over 50% of cancer patients struggle with dietary concerns, and 85% suffer from malnutrition. These concerns can range from simply not knowing what to eat to severe weight loss and malnutrition, even in younger patients. Pura is here to fix that. Using a barcode scanner, Pura is a mobile application that informs patients and health conscious people about the nutritious quality of their food. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T23:05:23.257Z",
   "updatedAt": "2026-04-09T17:50:32.562Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-55806982",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "37451620",
@@ -242,6 +248,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLYOprbXHXMmuaJ98fY1P81e3Idovh0qePalpBiYYjwGm3vPg=s96-c",
       "inviteId": "fc7cc950-9c61-4b18-979e-3efc978c8ef6"
     }
-  ],
-  "awards": []
+  ]
 }

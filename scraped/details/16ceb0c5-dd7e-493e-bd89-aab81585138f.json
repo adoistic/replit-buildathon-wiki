@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "16ceb0c5-dd7e-493e-bd89-aab81585138f",
   "name": "Astravin: AI-Powered Exam Coach.",
   "description": "Hi, I'm Havin, an 11th-grade high school student. I developed Astravin based on my own experiences to solve planning and motivation challenges students face during exam periods. Built with Replit Agent 4, the project features Kozmoz, a personalized AI mentor. Astravin analyzes students' academic levels and the topics they struggle with, uses emotion detection to improve motivation, and proactively reminds them of their daily goals. The app transforms the stressful study process into a rewarding \"Star Observer\" journey through performance tracking. As a high school student, I wanted to show how AI can provide empathetic and practical solutions to real educational problems.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T23:26:24.484Z",
   "updatedAt": "2026-04-10T00:25:00.688Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Havin",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIeNTHLQtcFRHg0bhSdrG6ng8TBhZZwVbK4OFR_vw1mgY4u-A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

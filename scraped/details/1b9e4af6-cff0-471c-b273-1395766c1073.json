@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1b9e4af6-cff0-471c-b273-1395766c1073",
   "name": "C-Construct",
   "description": "C-Construct is a Critical Path Management enterprise platform for residential homebuilders, remodelers, and the trades to efficiently manage the full construction ecosystem. Combining traditional CPM systems with branded storefronts for housing products and a social platform for homebuilders, vendors, and subcontractors to interact, share information, and homeplans, C-Construct ties the full gamut of construction activities. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:20:14.107Z",
   "updatedAt": "2026-03-26T18:38:03.397Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Todd J Sullivan",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

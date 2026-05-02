@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9a2e4938-3bc6-40ee-9a47-db700fe112c7",
   "name": "Coach Daxie (Formerly GYDE)",
   "description": "PRODUCT UPDATES!!!\n\nBefore:\nGyde was an AI-powered endurance coaching marketplace focused on connecting athletes with coaches, delivering structured training plans, and using AI primarily for summaries and support.\n\nNow:\nCoachDaxie is an AI-first coaching product that provides immediate, personalized guidance through a conversational AI coach, delivering daily training decisions, feedback, and adaptation\u2014while the original platform continues to power data, integrations, and optional human coaching.\n\nCoach Daxie is designed to feel like a real coach\u2014supportive, knowledgeable, and always available. From day one, athletes receive clear guidance on what to do, how hard to train, and how to adjust based on their performance, heart rate, and consistency. Whether logging workouts manually or syncing data from devices, Coach Daxie interprets each session and provides actionable feedback that helps athletes train smarter and stay on track toward their goals.\n\nOver time, Coach Daxie becomes a continuous performance partner\u2014learning from an athlete\u2019s behavior, adapting training recommendations, and reinforcing consistency through encouragement and accountability. It removes the guesswork from training, making high-quality coaching accessible at any time, with the option to layer in human expertise when deeper personalization is needed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:25:31.150Z",
   "updatedAt": "2026-03-29T05:30:43.719Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Maner Puyawan",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774487510895_2a194f5a4a367ea42149c62ae9138219.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

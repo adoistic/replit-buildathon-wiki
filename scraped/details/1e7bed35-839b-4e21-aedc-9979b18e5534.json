@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1e7bed35-839b-4e21-aedc-9979b18e5534",
   "name": "AccSim Pro: The 30-Day Virtual Financial Accounting Internship.",
   "description": "AccSim Pro is built to bridge the critical gap between academic qualification and professional employment. This platform isn't a textbook or a quiz\u2014it is a fully functional, simulated finance department.\n\u200bOver a 30-day virtual business cycle, users act as Accounting Associates across four distinct industries: Retail, Manufacturing, Consulting, and Restaurants. Unlike classroom exercises, AccSim Pro focuses on the messy, unorganized reality of professional accounting:\n\u200bSource Document Mastery: Users must interpret real-world invoices, bank statements, and legal provisions rather than solving pre-formatted word problems.\n\u200bThe 'Silent Error' System: Mistakes are not caught by a code compiler; they are discovered during 'Weekend Manager Reviews' or Year-End Audits, teaching students the vital importance of building audit-proof systems.\n\u200bGlobal Standards: The engine is built on rigorous IFRS logic, covering complex scenarios including IAS 16 (PPE), IAS 37 (Provisions), and IFRS 15 (Revenue Recognition).\n\u200bThe Work Experience Report (WER): Upon completion, the app generates a data-backed performance report. This acts as a digital 'Brag Sheet,' providing tangible proof that the user has mastered the 'desk-skills' required for an entry-level role.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T19:00:52.342Z",
   "updatedAt": "2026-04-02T19:49:47.861Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "jackson mbazima",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

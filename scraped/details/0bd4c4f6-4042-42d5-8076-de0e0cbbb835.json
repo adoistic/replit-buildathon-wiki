@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0bd4c4f6-4042-42d5-8076-de0e0cbbb835",
   "name": "Kernel Global Misi\u00f3n Guatemala",
   "description": "The Kernel Global Misi\u00f3n Guatemala System is an academic and institutional web platform that provides students and prospective applicants with access to the institution\u2019s educational offerings and strategic, formative, and ministerial information. Its design responds to the mission of communicating God\u2019s truth with faithfulness, love, and relevance, using technology as a means to equip Christian leaders, streamline processes, and extend the institution\u2019s reach in a clear, organized, and accessible way.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:23:43.633Z",
   "updatedAt": "2026-03-24T22:47:09.987Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Herwing Rodr\u00edguez",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1657770594107_5e58c7179740f15cf27a82fd0a256b9f.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -213,7 +220,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

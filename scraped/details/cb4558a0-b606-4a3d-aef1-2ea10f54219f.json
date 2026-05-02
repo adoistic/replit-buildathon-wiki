@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cb4558a0-b606-4a3d-aef1-2ea10f54219f",
   "name": "EvalPM",
   "description": "A Platform where a PM can Upload test cases, run evaluation, get score and insights, make product decisions.\nA No-code/Low-Code eval platform",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:18:58.799Z",
   "updatedAt": "2026-03-27T00:10:17.864Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Aline manuela",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

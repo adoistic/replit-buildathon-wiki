@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4fc108fa-ccdd-4290-88d6-707651d1455c",
   "name": "Replit Commander",
   "description": "\u200b\ud83d\ude80 Level up your Replit experience: Introducing REPLIT COMMANDER! \ud83d\ude80\n\n\u200bTired of getting lost in a sea of files while building your app? I built Replit Commander\u2014a brand new interface that radically simplifies app creation on Replit! \ud83d\udd25\n\n\u200bHere is what you get:\n\u200b\ud83d\udcc1 Dual-Pane File Browser: A classic, ultra-organized view integrated directly into your workspace.\n\u200b\u270d\ufe0f Total Control: Navigate and edit every single file in your project from one centralized place.\n\u200b\ud83d\udcbb Built-in Shell: Issue terminal commands directly to the virtual machine running your project. Complete control at your fingertips!\n\u200b\ud83e\udd16 Agent4 Integration (The Killer Feature): Prompt Agent4 in plain English right from the Commander interface! Tell it what to build, rewrite, or add, and watch it work its magic on your project.\n\n\u200bIt\u2019s the ultimate developer Swiss Army knife, designed to handle the heavy lifting so you can focus purely on your creative ideas.\n\u200b\ud83d\udc47 If you think this is the future of coding and want to see it on Replit, I need your support!\n\u200b\ud83d\udc49 Please VOTE FOR ME if you love the idea! Every single vote means the world! \ud83c\udfc6",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:38:35.942Z",
   "updatedAt": "2026-04-14T05:33:22.596Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Attila Ambrus",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774572281688_29e4adbea2af73c5d0da3eceb56027e0.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 5220,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

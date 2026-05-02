@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b0640ddd-c7e0-464d-a831-f2a18352be1d",
   "name": "LaunchFlow AI: Parallel GTM Orchestrator",
   "description": "Building a Go-To-Market (GTM) strategy is a massive bottleneck for SMBs and solo founders. It usually takes weeks of bouncing between tools for competitor research, copywriting, and landing page design.[2] Small businesses often lack the resources and specialized talent for this.[3]\n\u200bLaunchFlow AI is an autonomous execution system that compresses weeks of GTM planning into just a few minutes. Leveraging Replit Agent 4's parallel execution capabilities, it orchestrates multiple AI agents simultaneously:\n\u200bA Competitive Intelligence Agent scrapes the web for competitor pricing and market weaknesses.\n\u200bA Marketing Agent drafts email sequences, ad copy, and positioning.\n\u200bA Frontend Agent builds a complete, responsive React landing page.\n\u200bInstead of waiting for tasks sequentially, these agents work concurrently. The result is a fully orchestrated, ready-to-deploy strategy and codebase generated entirely on the Infinite Canvas.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:43:53.257Z",
   "createdAt": "2026-05-02T12:43:52.585Z",
   "updatedAt": "2026-05-02T13:01:43.724Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Moussa ms13",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIY5QOrQrLSCUFUXQFuyysvYJeP4jRu-ugO5jg-CIzIbvkRFw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:43:53.257Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

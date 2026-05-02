@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5e4cd7d4-18e9-4c26-8137-e1d2a07b9891",
   "name": "Goal Harvest: Nurture your ambitions, reap your success.",
   "description": "\ud83d\udcdd Project Description:\n\nGoal Harvest is a high-performance Execution Engine designed for high-achievers who value consistency over volume. Based on the '12 Week Year' methodology, it transforms abstract goals into a visual growth journey.\n\nThe Core Logic:\nUnlike traditional to-do lists, Goal Harvest uses a deterministic 'Nurture Engine.' Users track weekly tactical tasks, and their progress is represented by a reactive SVG Sunflower. As tasks are completed, the sunflower grows, stems lengthen, and at the 85% success threshold\u2014the 'Golden Ratio' of performance\u2014the flower enters a full golden bloom.\n\nTechnical Architecture:\n\nFrontend: Built with React (Vite) and Tailwind CSS for a minimalist, high-speed UI.\n\nPersistence: LocalStorage-based 'Offline-First' approach, ensuring the 'forge' never stops.\n\nVisuals: Custom SVG manipulation for real-time growth feedback.\n\nGoal Harvest isn't just about finishing tasks; it's about architecting a habit of success through visual storytelling.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:11:01.040Z",
   "updatedAt": "2026-04-14T04:04:31.872Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ipek Egmen",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

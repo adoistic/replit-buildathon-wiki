@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ef51f72c-f225-48d0-abec-bc13c9fce410",
   "name": "AlgoTrading App Mentorsworld",
   "description": "The algoapp.mentorsworld.org platform is a proprietary algorithmic trading ecosystem designed to overcome the limitations of standard \"off-the-shelf\" trading tools. The project addresses a critical gap in the market: the inability of existing platforms to process complex custom signals, specifically simultaneous trend reversals where a trade must be exited and a new opposite position opened instantly.\n\n2. Core Philosophy & Problem Solving\n\u2022\tThe Tradetron Limitation: Existing platforms often require binary signals (e.g., Buy as 1, Sell as 0).\n\u2022\tComplex Signal Management: Our platform manages custom indicators where \"Sell + Buy\" actions happen simultaneously to accommodate rapid trend reversals.\n\u2022\tIndicator Independence: Development of custom tools like \"SUN\" and \"3CTL\" ensures unique edge-case management.\n\n3. The Three-Layer Technical Architecture\nTo ensure institutional-grade scalability, the platform utilizes a modular approach:\n1.\tUniversal Layer: Manages the core fields of the algo platform based on the indicator, webhook, and trading strategy.\n2.\tTranslation Layer: Maps the platform\u2019s universal signals into specific Broker API strings. This accounts for the fact that every broker uses unique API formats.\n3.\tExecution Layer: Executes the trade with the broker and generates reports on live/ongoing trades, including entry/exit logs and P&L.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:15:43.736Z",
   "createdAt": "2026-05-02T12:15:43.079Z",
   "updatedAt": "2026-05-02T12:24:50.956Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "MentorsWorld Ventures Pvt. Ltd.",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:43.736Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

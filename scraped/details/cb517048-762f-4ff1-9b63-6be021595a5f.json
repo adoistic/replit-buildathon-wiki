@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cb517048-762f-4ff1-9b63-6be021595a5f",
   "name": "Operiq",
   "description": "Operiq is a modern workforce and operations management platform designed for teams that rely on people, schedules, and real-world execution to get work done. It is built to replace spreadsheets, fragmented communication, and manual tracking with a single system that gives complete visibility into daily operations. It is a daily operations reporting and workforce control system for teams that cannot afford mistakes. \n\nMost management tools focus on reporting after the fact. Operiq focuses on what is happening now. \nIt gives managers the ability to see exactly what is going on across their workforce in real time. From attendance and shift coverage to behavioral patterns and compliance signals, Operiq turns daily operations into something that can be measured, understood, and improved continuously.\n\nIt is not just a system of record. It is a system of control.\n\nAt its core, Operiq helps organizations manage their workforce, monitor performance, and maintain accountability across every shift, every employee, and every operational day. It is designed for environments where execution matters, where teams are distributed, and where missing small details can lead to large operational problems.\n\nOperiq allows teams to build, manage, and publish schedules with clarity and structure. Managers can assign shifts, define roles, and control workforce allocation without confusion. The system ensures that employees only see finalized schedules, reducing errors and miscommunication. Changes can be tracked, controlled, and communicated instantly.\n\nThis eliminates the chaos of last-minute updates, missed assignments, and unclear responsibilities.\nOne of Operiq\u2019s strongest capabilities is its ability to provide a clear picture of daily operations.\n\nManagers can instantly answer critical questions:\n\nWho is currently active\nWho is late or missing\nWhat issues are happening today\nWhich employees are at risk\n\nThis level of visibility removes guesswork.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T00:55:09.418Z",
   "updatedAt": "2026-04-10T23:01:56.049Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Yinks",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

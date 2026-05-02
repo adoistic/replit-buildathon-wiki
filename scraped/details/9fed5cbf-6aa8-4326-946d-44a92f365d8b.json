@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9fed5cbf-6aa8-4326-946d-44a92f365d8b",
   "name": "SwiftLedger",
   "description": "Ready to replace your QuickBooks subscription with an AI Agent?\n\nWith Excel Ledger, managing heavy-duty bookkeeping is as simple as working in a spreadsheet. The best part? Your built-in AI agent does all the heavy lifting for you. Just talk to it like a real assistant to manage your finances on the go:\n\nGet Instant Insights: Just ask, \"What was our profit last month?\" to get immediate answers.\n\nAutomate Tasks: Tell it to credit a customer's account, and it will automatically create and email the credit note.\n\nResolve Discrepancies: Ask it to investigate why a supplier statement doesn't match your records, and let it do the digging.\n\nHands-Free Reconciliation: Tell it to reconcile yesterday's bank transactions. The AI will scan your emails, extract the bills, enter the data, and balance the books.\n\nAll of this, done effortlessly while you are on the move!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:27:37.193Z",
   "updatedAt": "2026-03-27T06:59:53.101Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Yehoshua Fried",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

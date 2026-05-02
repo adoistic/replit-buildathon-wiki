@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7ce15b23-93e0-4796-ae31-78cd8ea69f24",
   "name": "EveOwl",
   "description": "A consumer product comparrison app that allows the user to evaluate side-by-side product models by the attributes that are important to them.  Powered by RAG, the tool will auto fill suggested product models based on a prompt (ie running shoes under $150) and relevant deciding factors (weight, price, etc).  The value prop is that the user can choose which deciding factors are important to compare, weight how important they are, and score each product model to aid in a buying decision.\n\nThe app will collect user data to provide a taylored experience as it learns them better.  Affiliate links will be the immediate revenue source, partnering with brands and retailers will be revenue sources after sufficient adoption.  This could look like sharing consumer shopping behavior for product and marketing teams, or potentially integrating with their shopper's experience on site.  The app will be generally free but may have potential for paid features in the future.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-04T14:00:03.749Z",
   "updatedAt": "2026-04-17T12:34:01.617Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "James Dunnigan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL5Fgp9luaVBOSqHPZiogv4oW5x_C8RUvvskHK3Sg7qrZ_bJw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

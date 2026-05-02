@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "83eec4d8-93c1-4330-8fbd-1c673e6a9af4",
   "name": "CHUNKY MUNSTER APPS AND TOOLS",
   "description": "An ever growing collection of free online developer tools \u2014 all running entirely in your browser, with no signup, no tracking, and no data sent to any server. From encoding & decoding (Base64, URL, HTML, Morse code) to cryptographic hashing (SHA-256, MD5, SHA-512, NTLM), data format conversion (JSON, CSV, XML, YAML, TSV) and text utilities (word count, case converters, diff checker, line tools) \u2014 everything you need in one fast, private tool hub. No ads. No sign-up walls. Just tools.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T22:11:34.394Z",
   "updatedAt": "2026-03-31T22:27:38.393Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Smeee Innit",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKpBoZ6fDYobAZQQFr3eP-kuy63a3eIQSM_P7zLz0e3vG4hEqde=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b10c5e2d-6f7f-43ed-af4e-210bd0c70ee9",
   "name": "Stream/Share",
   "description": "Stream/Share shows you what's new and trending across every major streaming service. You can save the shows and movies you're most interested in, share those picks with friends, and then hangout in a live chatroom with friends and fans during premieres. \n\nTL;DR: Stream/Share is all the latest show and movie premieres, curated and organized for you to save or skip!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 32,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:39:02.172Z",
   "updatedAt": "2026-04-14T03:59:39.638Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nick Pino",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLoKbkg46sHCorHsQ9vTMao6Iuk6_Hkg2ccazYrvKw96S4XHWj1=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 32,
+  "bucksTotal": 14610,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

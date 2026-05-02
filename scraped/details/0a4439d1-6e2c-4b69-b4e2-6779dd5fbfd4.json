@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0a4439d1-6e2c-4b69-b4e2-6779dd5fbfd4",
   "name": "SoulMobile",
   "description": "  SoulMobile is a mobile AI boredom-interception app for the exact moment someone is about to doomscroll, procrastinate, or waste time on their phone. Instead of generic wellness prompts, it asks what is underneath the boredom, then delivers one  instant mystery task, a mood-aware AI companion response, and future-self accountability.\n\n  The experience is built around a \u201cSoul Spark\u201d companion, future-self onboarding, a giant \u201cI\u2019m Bored RIGHT NOW\u201d action, and personalized rescue modes like Quick Win, Brain Boost, and Vibe Shift.\n\n  We\u2019re building it as a React Native app in Replit with Expo Go, and using Replit Connectors like Google Calendar and Spotify to make interventions more context-aware and emotionally intelligent.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:25:44.868Z",
   "updatedAt": "2026-04-16T13:28:55.851Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Stefan Angelov",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKcJ1KXUzKdQzehvTUIaBzVI29sxgm33HX3P8qvM-4hpU3gLw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 10100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "7018725",
@@ -276,6 +282,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJanpM6g77TRr4BxWnKlOWF_BzHuzzQ9b1QgBIiczvtKM6Fmo0C=s96-c",
       "inviteId": "49693649-64f6-410d-9826-1b09a5a04324"
     }
-  ],
-  "awards": []
+  ]
 }

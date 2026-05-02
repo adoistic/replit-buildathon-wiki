@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8702312c-36a0-4aad-ad06-72efeb0c2cf1",
   "name": "Aigent.Direct - teammates for your workplace",
   "description": "\ud83d\udccc The Vision\nAIGENT is a B2B SaaS platform that installs specialized \"AI Teammates\" into service businesses and agencies. We aren't selling generic chatbots; we are selling autonomous, workflow-specific agents (Sales, Voice, Inbox Triage, Chief of Staff, Support, and Content) that replace manual human effort.\n\nThe Business Model: \u00a35,000 one-off implementation fee (30-Day Pilot) + \u00a3500/month per agent for maintenance.\n\n\ud83c\udfa8 Design & Vibe\nTheme: \"Dark Future\" / Cinematic High-Tech\nColors: Deep Black/Navy (#050505), Electric Cyan (#06B6D4), Neon Green accents for \"Live\" status indicators.\nUI Elements: Glassmorphism (frosted glass panels), subtle glows, sharp typography, radial background lighting, and terminal-inspired UI components.\n\ud83d\udee0 Current Tech Stack (Frontend-Only Prototype)\nThe project is currently a Frontend Prototype built for rapid iteration and design feedback.\n\nFramework: React + Vite\nStyling: Tailwind CSS + custom CSS variables for the dark theme\nComponents: shadcn/ui (Radix UI primitives)\nIcons & Animation: Lucide React, Framer Motion\nRouting: wouter\nData Persistence: Currently using browser localStorage to simulate a database (for form submissions and the admin panel).\n\u2705 What's Already Built\nHigh-Converting Landing Page (/):\nAnimated hero background with floating particles.\nInteractive ROI calculator (slider adjusting human vs. AI cost).\n6 Premium Agent Profile cards (Kai, Braidy, Graice, Tailor, Maia, Blaike) with distinct roles and outcomes.\nAnimated \"Live Agent Monitor\" terminal showcasing a simulated real-time data ingestion process.\nContact/Lead Capture System:\n\"Deploy Your AIgent\" modal capturing Work Email and Automation Requests.\nSaves lead data directly to localStorage.\nAdmin Dashboard (/admin):\nPrivate route viewing all captured leads in a data table.\nFeatures to export data to CSV, clear data, and inject simulated \"Historical Mock ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:19:58.489Z",
   "createdAt": "2026-05-02T12:19:57.858Z",
   "updatedAt": "2026-05-02T12:27:17.557Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "LD",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKCz_gWV0e_RU6OO4HDqaufJS7E_RfZH_mVXnREs4t1rSERyg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:19:58.489Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

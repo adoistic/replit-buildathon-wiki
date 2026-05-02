@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a3331487-d7fc-47aa-aea8-ef89477f72b3",
   "name": "Clearly",
   "description": "Not all thinking is linear, but most tools pretend it is.\n\nClearly is a thinking translation tool. You paste messy, non-linear thoughts \u2014 brain dumps, rambling explanations, half-formed ideas \u2014 and it turns them into something another person can actually understand without changing the meaning.\n\nIt doesn\u2019t try to fix how you think. It translates it.\n\nOn one side is your raw thinking, exactly as it came out. On the other is the structured version, the one you\u2019d actually send to someone else. \n\nOne is how you think. The other translates how you think so others can understand.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:04:26.388Z",
   "createdAt": "2026-05-02T12:04:25.507Z",
   "updatedAt": "2026-05-02T12:39:56.100Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Artemis84",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL2U8y3Qm10Sv52L-P_8U7GbJao20uC1EQZeiJF1jbHtwceVfO6pA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:04:26.388Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

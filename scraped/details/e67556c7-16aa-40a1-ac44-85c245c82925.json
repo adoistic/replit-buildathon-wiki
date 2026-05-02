@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e67556c7-16aa-40a1-ac44-85c245c82925",
   "name": "Architecture Walkthrough",
   "description": "I want to create a platform where architecture student and professional could share their projects and portfolios to gain exposure from recruiter / company / or individuals looking for designer or architect. \n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:15:58.669Z",
   "updatedAt": "2026-04-03T12:51:14.135Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ziyang He",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJq1c6V1odYKVElqGv5JisdJlzUuPxrxQ-qTfNkYryAilHFaFz=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

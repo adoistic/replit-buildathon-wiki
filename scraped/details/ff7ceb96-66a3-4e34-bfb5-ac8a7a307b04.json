@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ff7ceb96-66a3-4e34-bfb5-ac8a7a307b04",
   "name": "POOM AI",
   "description": "POOM AI is a private, rules-driven concierge that converts a man\u2019s daily schedule into a precise identity directive. It ingests event, weather, time, and preference, then assigns a Mode, Presence, Wardrobe, Scent, and Directive\u2014consistently, without noise. The system removes decision fatigue and replaces it with controlled presentation. Brands don\u2019t list products; they earn placement inside identity modes. POOM fragrance anchors the memory layer, ensuring each appearance is recognized and remembered. The result is a closed, curated environment where men don\u2019t browse\u2014they execute.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:00:12.632Z",
   "createdAt": "2026-05-02T17:00:11.960Z",
   "updatedAt": "2026-05-02T18:59:37.691Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Darrell Isreal Trust",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLWR8bl11qL17VWo4Sy4Y5kyw1dJ0a-SxdMo38PuvP94jUw7mF29Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:00:12.632Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

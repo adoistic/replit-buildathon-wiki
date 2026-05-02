@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3a5f02ed-597d-4910-bf50-7eab104a630a",
   "name": "YourCard",
   "description": "AI Card is a multi-user platform where anyone can create a personal AI-powered profile card and share it as a link. Anyone who visits that link can ask questions about the person \u2014 by voice or text \u2014 and get instant, accurate, streaming answers powered by a full RAG (Retrieval-Augmented Generation) pipeline.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T11:59:02.950Z",
   "createdAt": "2026-05-02T11:59:02.124Z",
   "updatedAt": "2026-05-02T19:06:39.807Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Zeyad sobhy",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIRHgyK3XJNuoJEf2o2HNGNbDE_K3PX3z-pL_fSQyx_d0GB5xE=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T11:59:02.950Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
   "name": "HI-in-5",
   "description": "HI-in-5 connects you with another person for a focused 5-minute session to get unstuck, make a decision, or think through an idea.\n\nIf both people leave with clarity, both win.\n\nNow with communities!",
@@ -14,8 +15,7 @@
   "legacyTags": null,
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 63,
-  "communityTagSyncedAt": null,
+  "peakFavorites": 64,
   "createdAt": "2026-03-31T15:50:24.408Z",
   "updatedAt": "2026-04-16T20:49:15.676Z",
   "tags": [
@@ -47,6 +47,43 @@
     "displayName": "Hunter | HI-in-5",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCuXA0fQ8IUHrGH9M7loKURZ4mGVMTWcFrL4qRCsfv0po85A=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "4260a138-5b21-4f9a-b4ab-183599009669",
+      "projectId": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
+      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:43:36.654Z",
+      "prize": {
+        "id": "006f4aee-54d3-41e0-9237-33371287715e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 1st Place",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$3,500 Cash",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 11,
+        "createdAt": "2026-03-26T18:56:52.400Z"
+      }
+    }
+  ],
+  "favoriteCount": 63,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,37 +303,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "4260a138-5b21-4f9a-b4ab-183599009669",
-      "projectId": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
-      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
-      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-10T15:43:36.654Z",
-      "prize": {
-        "id": "006f4aee-54d3-41e0-9237-33371287715e",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 1st Place",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$3,500 Cash",
-        "categoryTag": null,
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 11,
-        "createdAt": "2026-03-26T18:56:52.400Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

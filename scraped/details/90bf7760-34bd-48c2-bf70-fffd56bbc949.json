@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "90bf7760-34bd-48c2-bf70-fffd56bbc949",
   "name": "SmartImage",
   "description": "Built using Python, Streamlit for the UI, and Hugging Face Transformers for the AI model.\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:43:02.489Z",
   "createdAt": "2026-05-02T13:43:01.658Z",
   "updatedAt": "2026-05-02T13:54:42.122Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58499191",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKV-07Vv0RarvvxnjMZ-PlbNtBIEjr06K3ousOjSuZhCGnp8K0=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:43:02.489Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

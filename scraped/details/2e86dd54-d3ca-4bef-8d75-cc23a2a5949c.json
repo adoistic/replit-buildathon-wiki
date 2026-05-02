@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2e86dd54-d3ca-4bef-8d75-cc23a2a5949c",
   "name": "NutraOS",
   "description": "NutraOS is an AI-powered operating system for nutrition clinics that streamlines patient intake, generates personalized nutrition plans, tracks progress, predicts patient drop-off, and helps clinics improve outcomes while growing revenue.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:17:23.643Z",
   "createdAt": "2026-05-02T15:17:22.376Z",
   "updatedAt": "2026-05-02T17:20:04.024Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Hamdy",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJZLIU_dcFpozyuAWZ7AYmsqn2Exdr20eEVOKC0YXhR9OM=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:17:23.643Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

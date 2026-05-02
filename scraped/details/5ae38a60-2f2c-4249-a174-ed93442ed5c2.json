@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5ae38a60-2f2c-4249-a174-ed93442ed5c2",
   "name": "powerfull glow",
   "description": "best app to make good lookmaxing",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:30:16.750Z",
   "createdAt": "2026-05-02T12:30:16.092Z",
   "updatedAt": "2026-05-02T12:34:33.852Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58528527",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL_Z-IdmMPzAmhDqDJgHvcnptYrSHdrYY2pqkRSJxUHIrR1AA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:30:16.750Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

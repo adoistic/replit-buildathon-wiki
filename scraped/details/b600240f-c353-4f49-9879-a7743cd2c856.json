@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b600240f-c353-4f49-9879-a7743cd2c856",
   "name": "context",
   "description": "When someone joins a new company, one of the hardest things isn\u2019t learning the codebase\u2014it\u2019s understanding why things are built the way they are.\n\nWhy is this system so complex?\nWhy didn\u2019t they choose a simpler approach?\nWhat happened in the past that led to this decision?\n\nMost of the time, the answers exist\u2026 but they\u2019re scattered across Slack messages, old meetings, Git commits, and half-written documents. So new hires end up asking around, seniors repeat the same explanations, and teams slowly lose the context behind important decisions.\n\nContext solves this.\n\nIt acts like a memory layer for the company\u2014one that doesn\u2019t just store information, but actually explains it.\n\nYou can ask something simple like:\n\n\u201cWhy is our payments system a monolith?\u201d\n\nAnd instead of digging through documents, you get a clear answer:\n\nwhat happened\nwho made the decision\nwhat trade-offs were considered\nand the real reason behind it\n\nWhat makes Context different is that it doesn\u2019t just rely on AI guesses. Important decisions are verified and stored as trusted records, so the answers are reliable\u2014not just smart-sounding.\n\nAnd it goes one step further.\n\nYou can ask:\n\n\u201cWhat if we changed this?\u201d\n\nContext can simulate possible outcomes\u2014helping teams think through decisions before making them.\n\nIn a world where companies move fast and people change often, Context helps teams retain their thinking, not just their data.\n\nIt reduces onboarding time, prevents repeated mistakes, and helps everyone\u2014from new hires to senior engineers\u2014make better decisions with full clarity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:06.577Z",
   "createdAt": "2026-05-02T12:02:05.668Z",
   "updatedAt": "2026-05-02T12:20:53.021Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Sudhanshu Kumar",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:06.577Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

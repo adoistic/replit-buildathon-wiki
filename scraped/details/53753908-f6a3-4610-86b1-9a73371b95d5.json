@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "53753908-f6a3-4610-86b1-9a73371b95d5",
   "name": "Yo decreto",
   "description": "Aplicaci\u00f3n de apoyo para prevenci\u00f3n y tratamiento de rehabilitaci\u00f3n en adicciones y emociones ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:37:44.032Z",
   "updatedAt": "2026-03-26T21:01:42.170Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Amandai",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

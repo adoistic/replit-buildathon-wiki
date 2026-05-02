@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5de71366-5203-4291-8e98-ef98828c1111",
   "name": "Model Canary",
   "description": "Positioning: CI/CD for LLM model upgrades.\nCore idea: local-first SDK config, staged model lifecycle, eval-gated promotion, side-by-side testing, signed config bundles, rollback, and optional paid autonomous evaluator.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:10:27.495Z",
   "createdAt": "2026-05-02T13:10:26.822Z",
   "updatedAt": "2026-05-02T16:35:30.815Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Gordon Olson",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:10:27.495Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4e49ada3-90a7-4578-8727-f9c680b3eb0f",
   "name": "ScamShield",
   "description": "ScamShield est une solution innovante bas\u00e9e sur l'intelligence artificielle qui prot\u00e8ge les utilisateurs contre les arnaques num\u00e9riques. L'application analyse automatiquement les messages, images, liens et contenus suspects afin de d\u00e9tecter les fraudes et le phishing. Elle fournit \u00e9galement des explications simples pour aider les utilisateurs \u00e0 comprendre les menaces et \u00e9viter les pi\u00e8ges en ligne.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:43:30.006Z",
   "updatedAt": "2026-03-27T07:04:36.777Z",
   "tags": [
@@ -33,6 +33,13 @@
     "displayName": "MOHAMAD AMINE ZONGO",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -216,7 +223,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

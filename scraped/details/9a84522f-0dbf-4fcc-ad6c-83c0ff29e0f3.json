@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9a84522f-0dbf-4fcc-ad6c-83c0ff29e0f3",
   "name": "Lookbook",
   "description": "Lookbook is a centralized place where you can find and update connections between people of interest to the companies and products they interact with.\n \nWhether it's Roger Federer and what racquet he used, Anne Hathaway and what dress she wore, or your United States Senator and which lobbyists pay them, this is one place we can see the connections between people of interest, ourselves, the products we use, and the companies we give our money to.\n\nTrack the looks, and get the looks.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T14:01:51.699Z",
   "updatedAt": "2026-04-10T19:37:21.450Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Robert Chung",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 2050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

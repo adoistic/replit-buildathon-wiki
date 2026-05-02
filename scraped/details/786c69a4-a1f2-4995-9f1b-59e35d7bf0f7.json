@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "786c69a4-a1f2-4995-9f1b-59e35d7bf0f7",
   "name": "Ai Mental Health bot by BCRJ",
   "description": "Mental Health & Lifemap Assistant\nBCRJ AI is an all-in-one intelligent companion designed to support your mental well-being while helping you make better life decisions. Combining advanced AI guidance with practical wellness tools, the app empowers you to understand yourself, manage your emotions, and plan your future with clarity and confidence.\n\ud83e\udde0 Mental Health Support\nAccess a built-in AI therapy assistant that provides thoughtful, supportive conversations tailored to your emotional state. Whether you need daily encouragement, stress relief, or guidance through difficult moments,\n\ud83d\udcdd Personal Growth Tools\nTrack your mood, journal your thoughts, and build self-awareness through guided prompts and emotional insights. Stay consistent with gentle reminders and daily motivational quotes designed to keep you grounded and focused.\n\ud83d\udd2e Lifemap AI \u2013 Plan Your Future\nExplore possible life paths using predictive AI. Simulate decisions, understand potential outcomes, and even interact with a future version of yourself. BCRJ AI helps you align your actions today with the life you want tomorrow.\n\ud83d\udcc4 Exclusive Mental Health Content\nUnlock a professionally designed mental health guide that you can download and access offline, offering practical strategies for personal growth and emotional resilience.\n\ud83d\udcb0 Simple Access Model\nEnjoy core features for free, with the option to unlock the full experience through a one-time premium upgrade. Premium access removes ads and unlocks all advanced tools.\n\u2764\ufe0f Support Mental Health Initiatives\nUsers also have the option to contribute to mental health research through an integrated donation system, supporting meaningful causes while using the app.\n\ud83c\udf0d Why Choose BCRJ AI?\nPersonalized mental health support\nIntelligent life planning tools\nClean, easy-to-use interface\nOffline access to key features\nSecure and privately designed ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T13:47:53.272Z",
   "updatedAt": "2026-04-02T17:56:18.155Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-42399835",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI6NWcSK1c8DBu92Je-FWudE2Zf8YQnbg7FTNPjGdYlTLBekA=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

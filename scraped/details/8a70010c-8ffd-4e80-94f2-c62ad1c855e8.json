@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8a70010c-8ffd-4e80-94f2-c62ad1c855e8",
   "name": "PaperTrade Academy",
   "description": "PaperTrade Academy is a beginner-first, professional-style paper trading platform that simulates real financial markets in a TradingView-inspired interface while embedding real-time learning into every action.\n\nUsers start with virtual capital and trade across a live-simulated stock market using candlestick charts, watchlists, and portfolio analytics that mirror real-world trading tools. Instead of traditional tutorials, the app teaches through context, delivering subtle, in-the-moment insights about risk, volatility, diversification, and market behaviour based on the user\u2019s actual decisions.\n\nAs users trade, the system dynamically responds: highlighting overexposure, explaining price movements, and reinforcing good or risky behaviours without interrupting the experience. This creates a natural learning loop where users develop financial intuition by doing, not reading.\n\nBy combining a realistic trading dashboard with embedded education, PaperTrade Academy transforms financial literacy into an interactive, hands-on experience that feels like a real trading terminal, but designed for learners.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:07:13.847Z",
   "createdAt": "2026-05-02T12:07:13.105Z",
   "updatedAt": "2026-05-02T12:16:55.882Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Arav_2812",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL0ht1eDvRT91e30RwiaIhaprVi-p1Gigexq73uH1RHjhNdD74=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:13.847Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

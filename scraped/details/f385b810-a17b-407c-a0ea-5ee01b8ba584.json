@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f385b810-a17b-407c-a0ea-5ee01b8ba584",
   "name": "Foundo",
   "description": "Foundo is an AI command center that turns your startup idea into a complete founder package instantly.\n\nDescribe your idea. Six AI agents get to work simultaneously. In under 90 seconds you have a 10 slide investor pitch deck, a live landing page, a 3 year financial model, a full competitor map, 10 personalised VC cold emails, and a product requirements doc.\n\nEverything a founder spends weeks building. Done before your coffee gets cold.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:10:16.079Z",
   "createdAt": "2026-05-02T12:10:15.292Z",
   "updatedAt": "2026-05-02T12:27:32.314Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Naitik",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIRCmY3HHprYRAgYU5CVTEzDNk2X0p7sUh-XJgKWHoqWxDW9A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:10:16.079Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

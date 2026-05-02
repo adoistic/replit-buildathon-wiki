@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9ef9a177-57c5-4db8-8373-255d41d47a46",
   "name": "Kitchen Kernel",
   "description": "We\u2019ve all been there: staring into the fridge wondering what to do with half a zucchini, a random block of tofu, and some leftover rice before they go bad. Kitchen Kernel is the smart operating system for your pantry, built right into your phone. It bridges the gap between what you have and what you can create, helping you turn forgotten ingredients into amazing meals before they hit the bin.\n\nHow It Works\n- Point & Scan Inventory: Use your phone's camera to quickly scan and log your groceries as you unpack them.\n- Smart Expiration Alerts: Kitchen Kernel tracks the shelf life of your comestibles and sends friendly push notifications when specific ingredients are on the verge of expiring.\n- Global Recipe Generator: Not sure what to make? The app cross-references your available, soon-to-expire ingredients and generates creative, step-by-step recipe suggestions spanning multiple global cuisines.\n- Zero-Waste Cooking: Save money on groceries, reduce your environmental footprint, and make sure your food actually ends up on a plate instead of in the trash.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:43:13.291Z",
   "updatedAt": "2026-03-25T08:13:13.388Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Matteo Ambrosetti",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

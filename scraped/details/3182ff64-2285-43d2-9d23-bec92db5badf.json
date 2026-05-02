@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3182ff64-2285-43d2-9d23-bec92db5badf",
   "name": "Kynetics",
   "description": "Making an application and website for fitness engagement",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T04:33:03.067Z",
   "updatedAt": "2026-03-25T05:16:57.986Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ian",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56575142",
@@ -209,6 +215,5 @@
       "profileImageUrl": null,
       "inviteId": "01dbd28a-0ee3-4e83-ae03-1cff9647c69e"
     }
-  ],
-  "awards": []
+  ]
 }

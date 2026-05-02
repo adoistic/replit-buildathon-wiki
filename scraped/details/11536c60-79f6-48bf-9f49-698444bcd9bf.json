@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "11536c60-79f6-48bf-9f49-698444bcd9bf",
   "name": "Clok",
   "description": "10-second time and cost logging for consultants who context-switch all day. Clok captures billable hours and expenses by client and project with minimal friction \u2013 tap, type, or talk. Daily nudge at 10 PM so nothing gets missed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:35:27.886Z",
   "updatedAt": "2026-03-27T06:55:35.126Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "John_Yin",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

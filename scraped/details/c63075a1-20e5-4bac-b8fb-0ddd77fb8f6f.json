@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c63075a1-20e5-4bac-b8fb-0ddd77fb8f6f",
   "name": "Foundonect (previously FoundersCon)",
   "description": "Where founders meet to exchange, work together and get support on the path to success\n\nI'm a certified founders coach in Germany and already created an in person exchange in Berlin for founders.\nFoundersCon (current working title) is an online network for founders and people interesting in founding a company to exchange, collaborate and work on your company.\nThe functionalities planned\n- personal profile page\n- business profile page\n- general feed\n- topic specific feeds (Marketing, AI, Taxes, etc)\n- Events\n- Virtual coworking (every morning people gather in groups to work together for accountability purposes)\n- Working on your company (business plan, financial planning, marketing planning, etc.)\n- Idea Generation, Idea evaluation, etc with AI\n- you personal AI cofounder based on open claw approach\n- pods creating new businesses\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T10:09:45.206Z",
   "updatedAt": "2026-04-10T16:06:57.339Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Christoph Ranaweera",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJrXoJv91-TI7Sg-waA9fNdgQab9tjt1KPFZ2IK2oY1xa7H8A=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 6840,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

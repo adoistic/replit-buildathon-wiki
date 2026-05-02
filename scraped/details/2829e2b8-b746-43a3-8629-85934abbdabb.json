@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2829e2b8-b746-43a3-8629-85934abbdabb",
   "name": "We Keep Winning",
   "description": "WKW is a sports prediction platform combining ML models, statistical ensembles, and AI-generated narratives. The system ingests live ESPN data, tracks Kalshi moneyline prices, runs daily NBA shadow evaluations against completed games, and powers Money Bots that place rule-based trades. Users get predictions, live scores, odds overlays, and per-game alerts across web and mobile.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T19:05:33.876Z",
   "createdAt": "2026-05-02T19:05:33.192Z",
   "updatedAt": "2026-05-02T19:11:40.141Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Andy Samland",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJr-iTBB8B9hRq8ENKqqGZMep-QLk7GRehaVtfMWAieP4kVTB_u=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T19:05:33.876Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

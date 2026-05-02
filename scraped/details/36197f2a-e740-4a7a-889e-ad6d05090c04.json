@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "36197f2a-e740-4a7a-889e-ad6d05090c04",
   "name": "Nexis",
   "description": "Run your entire business from one intelligent system\u2014Nexis is an AI-powered operating system that automates marketing, sales, finance, and strategy\u2014giving you real-time insights, smart recommendations, and full control through a single dashboard and chat interface.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:36:17.243Z",
   "updatedAt": "2026-03-28T14:27:47.881Z",
   "tags": [
@@ -38,6 +38,13 @@
     "displayName": "Bonaventure Simeon",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1743152112423_bc70f5126a1d5c81e8273771aa16b08d.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 7675,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -239,7 +246,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

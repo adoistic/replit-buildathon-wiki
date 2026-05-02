@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ea53d77a-de06-495a-b5f6-9cb0b0a4d691",
   "name": "Ma\u00dfwerk \u2013 Dein K\u00f6rper, deine Daten, dein Spiegel",
   "description": "Ma\u00dfwerk ist eine stylische K\u00f6rperma\u00df\u2011Tracker\u2011App, die dir hilft, deine k\u00f6rperliche Entwicklung visuell und datenbasiert zu erfassen. Entwickelt mit Replit, verbindet Ma\u00dfwerk intuitive Bedienung mit futuristischem Design und smartem Fortschritts\u2011Tracking.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:29:38.392Z",
   "updatedAt": "2026-03-24T22:38:53.816Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Andre Bode",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

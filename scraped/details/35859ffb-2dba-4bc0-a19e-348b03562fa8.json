@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "35859ffb-2dba-4bc0-a19e-348b03562fa8",
   "name": "InclusiveAI Economy OS (iAEOS)",
   "description": "InclusiveAI Economy OS is a full-stack digital inclusion platform designed to turn persons with disabilities from passive beneficiaries of the AI era into paid builders, testers, auditors, operators, and entrepreneurs of the inclusive AI economy.\n\nThe platform creates a three-layer inclusion economy. First, it provides accessible AI skills-to-income pathways for people with vision impairment, hearing loss, and mobility or dexterity limitations. Learners are trained in practical AI-era work such as accessibility testing, AI chatbot supervision, caption quality assurance, transcription validation, data quality review, no-code automation, remote customer support, digital operations, and inclusive UX research.\n\nSecond, the platform connects trained talent to real income opportunities through an inclusive work marketplace. Corporates, governments, NGOs, schools, healthcare providers, fintech firms, e-commerce platforms, and AI companies can hire disability-led teams for paid services. These include website and app accessibility audits, WCAG compliance testing, AI product testing, screen-reader QA, caption QA, local-language data validation, document digitisation, inclusive customer support, and AI workflow operations.\n\nThird, InclusiveAI Economy OS provides a governance and impact layer for governments, funders, and enterprises. It tracks measurable outcomes such as training-to-income conversion, job placement, 12-month retention, income uplift, accessibility compliance, number of disability-led suppliers, procurement participation, and socio-economic contribution. This ensures the model is financially sustainable, not charity-dependent.\n\nThe mission is simple: build an AI economy where accessibility is not an afterthought, but a paid profession; where persons with disabilities are not excluded from technological progress, but become essential contributors to making AI more usable, fair, safe, and inclusive for everyone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:33:42.536Z",
   "createdAt": "2026-05-02T17:33:41.699Z",
   "updatedAt": "2026-05-02T18:10:52.026Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Citizenpreneur",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:33:42.536Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c8bbae3c-9d0b-4f6d-935b-047d395b8672",
   "name": "DLYTE \u2014 Real Customer Signals for Better Product Decisions",
   "description": "DLYTE helps businesses get clear product answers from real people, without needing to know how to run research properly.\n\nMost founders, marketers and product teams know they need customer feedback, but they often do not know what to test, which method to use, what questions to ask, or how to turn responses into a confident product decision.\n\nDLYTE solves this by turning a business problem into the right test setup. A team can test an idea, website, prototype, product flow, pricing page, trust signal or customer journey \u2014 and receive structured feedback that helps them understand what to build, fix or improve next.\n\nThe platform is built around a simple belief: businesses arrive with a problem, not a research method. DLYTE does the heavy lifting by guiding the test setup, matching participants, collecting responses and turning feedback into clearer decision signals.\n\nFor testers, DLYTE creates a fair way to get paid for testing digital products and sharing thoughtful feedback. Instead of unpaid surveys or vague feedback tasks, testers can participate in structured studies where their perspective helps shape better products.\n\nBuilt during the Replit 10 Year Buildathon, this project focuses on creating a functional MVP that shows how businesses can move from uncertainty to clarity faster \u2014 without subscriptions, lock-in, research jargon or specialist research knowledge.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:12.039Z",
   "createdAt": "2026-05-02T12:13:11.408Z",
   "updatedAt": "2026-05-02T12:37:42.676Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "George  Kordas",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1763256016279_ea21627374e5d0722445d9b45df0be6b.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:12.039Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

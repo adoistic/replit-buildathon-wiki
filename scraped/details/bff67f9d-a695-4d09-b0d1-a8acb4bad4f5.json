@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bff67f9d-a695-4d09-b0d1-a8acb4bad4f5",
   "name": "Scan4Treasure - Crosslister Automation App",
   "description": "A companion desktop app for Scan4Treasure.com Crosslister that automates the crosslisting and delisting process between eBay, Mercari, Poshmark, Vinted and Depop.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:58:03.143Z",
   "createdAt": "2026-05-02T14:58:02.464Z",
   "updatedAt": "2026-05-02T15:12:42.319Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Greg Rose",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJJam5J3yeSkKSLe9yhZPN1z7m-GbUgOcn2kc5Y-afj6u-uGTRJIg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:58:03.143Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "87738ea9-640c-4b8a-be9c-27996d46d0ce",
   "name": "Wonder Vitalis Home",
   "description": "Wonder Vitalis Home is a smart home control interface designed around longevity \u2014 helping you optimize air, sleep, light, and daily living conditions for a healthier, more balanced life.\n\nAt Wonder Smart Home, we\u2019ve spent years building intelligent homes \u2014 connecting lighting, climate, air systems, and automation into seamless living environments. But we realized that true value isn\u2019t in controlling devices, it\u2019s in improving how people live inside their homes every day.\n\nThat\u2019s why we created Wonder Vitalis Home \u2014 to move beyond traditional smart home control and turn the home into a system that actively supports recovery, wellbeing, and long-term quality of life.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:01:19.907Z",
   "createdAt": "2026-05-02T12:01:19.086Z",
   "updatedAt": "2026-05-02T16:04:09.926Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Aleksandr Bogucharskii",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ2th5l2F5m8mP8ih-L_6VuiCXbvXchUFGRlaU4XeYSqZEqDw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:01:19.907Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

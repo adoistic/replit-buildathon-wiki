@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "abbef9d5-977b-430b-8240-32f88c334b19",
   "name": "NexaCRM",
   "description": "NexaCRM is an AI-powered customer relationship management platform designed to help businesses manage leads, clients, communications, follow-ups, and sales workflows in one intelligent system. It works hand in hand with AI to automate repetitive tasks, organize customer data, suggest next actions, personalize client interactions, and help teams convert more leads with less manual work.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:03:32.458Z",
   "createdAt": "2026-05-02T12:03:31.598Z",
   "updatedAt": "2026-05-02T12:20:21.563Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58483173",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFBOpE0ygWXClmNV23slG3ibmrplVNk-NSBs9MV47-RcDjYg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:03:32.458Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

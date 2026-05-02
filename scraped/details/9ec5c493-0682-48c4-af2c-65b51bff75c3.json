@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9ec5c493-0682-48c4-af2c-65b51bff75c3",
   "name": "KeepsakeVault",
   "description": "A digital scrapbook app where parents can capture children\u2019s memorable moments (quotes, photos, videos, mannerisms, funny words) with export capabilities to common formats. The core problem is that parents struggle to preserve fleeting childhood memories systematically, often relying on fragmented solutions like photo albums, social media, or notes apps that lack specialized organization for children\u2019s developmental milestones.\n\nWe're live now @ https://keepsakevault.app!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T16:24:34.923Z",
   "updatedAt": "2026-04-16T20:34:10.223Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Claton Butcher",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 21,
+  "bucksTotal": 5100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

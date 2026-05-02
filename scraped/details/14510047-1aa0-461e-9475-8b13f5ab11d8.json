@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "14510047-1aa0-461e-9475-8b13f5ab11d8",
   "name": "ObjectiveRoutes-BLR",
   "description": "Are the roads any better today than they were six months ago? An objective way to answer such a pertinent question.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:31:50.305Z",
   "createdAt": "2026-05-02T13:31:49.625Z",
   "updatedAt": "2026-05-02T13:41:52.432Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mahesh Shantaram",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:31:50.305Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

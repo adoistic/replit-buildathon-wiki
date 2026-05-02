@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "18467d8b-5ad7-44a1-a36a-2f676517b9f6",
   "name": "Launch Control",
   "description": "In this game you\u2019re a billionaire launching satellites around earth. The player guides and adjusts the paths of their orbit and which gets more intense the more satellites are in the air. Build in little missions to get add some fun - help spy a agency photograph their target country, provide citizens with a global data network - all without crashing and colliding in space! \n\nNot sure about a name yet!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T07:36:53.581Z",
   "updatedAt": "2026-03-27T23:06:33.314Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Tom David",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

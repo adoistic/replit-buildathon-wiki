@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "eb8f4962-9951-4d29-aca0-a2afb3737ea4",
   "name": "Bun Burst",
   "description": "Bun Burst Mobile App:\nThe Bun Burst mobile app is a food ordering app that allows customers to easily browse pizzas, burgers, fries, pasta, drinks, and combo offers, then place orders quickly. It includes useful features such as product categories, combo deals, coupons and offers, cart, checkout, order tracking, profile, and repeat ordering. Its main goal is to give customers a fast and smooth ordering experience, provide app-only offers, and increase direct online orders. The app is typically available for both Android and iOS users.\n\nBun Burst Web App:\nThe Bun Burst web app or online ordering website works on desktop and mobile browsers. Its purpose is to let customers view the menu, add products to the cart, and place orders directly from the browser, even if they do not want to install the mobile app. Ideally, the web app and mobile app stay synced with the same menu, pricing, offers, customer data, and order system. This helps the business reach more customers while giving them the flexibility to order through either the app or the website.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:12:46.481Z",
   "createdAt": "2026-05-02T17:12:45.643Z",
   "updatedAt": "2026-05-02T17:50:06.733Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Saddam Kassim",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ_pXwSLins5we0k-dtneFet60otNHI3NZNJY6RP-4PuWdDVBUc=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:12:46.481Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

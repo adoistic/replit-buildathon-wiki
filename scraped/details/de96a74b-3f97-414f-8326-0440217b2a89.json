@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "de96a74b-3f97-414f-8326-0440217b2a89",
   "name": "webOS.world",
   "description": "A beautiful, interactive \u201cdesktop for the web\u201d where users explore curated tools like apps.  A visual operating system for the internet. \u201cA visual operating system for navigating and building on the internet.\u201d",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:03:01.537Z",
   "createdAt": "2026-05-02T14:03:00.689Z",
   "updatedAt": "2026-05-02T14:43:18.338Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "SylverTyger",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:03:01.537Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

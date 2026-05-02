@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "818652eb-7136-4222-be9c-086db6997610",
   "name": "Disha, your wings for your dreams",
   "description": "Every Indian family has dreams. Very few have a plan. And almost none are prepared for the night those plans are threatened.\nDisha is a family financial life platform built for India's aspirational middle class \u2014 the families earning \u20b910\u201350 lakhs who are building wealth, planning futures, and leaving their loved ones completely unprepared for a crisis.\nAt its heart is a simple but radical idea: your dreams and your protection should live in the same place.\nThe Dream Builder lets you type a feeling \u2014 \"Zara's first trip to the ocean\" \u2014 and turns it into a personalised savings roadmap with real AI-researched costs. As your family hits each milestone, a blurred photograph of your dream slowly comes into focus. Piece by piece. Milestone by milestone. Your family builds it together.\nBeneath the dreams lives a family vault \u2014 a private space where you upload the documents that matter most and choose exactly who in your family can access them, and how. Not a document dump. A trust architecture. Your spouse gets emergency-only access to your health insurance \u2014 she'll never see the policy, but if she ever needs it, Disha will answer every question she has.\nWhich matters because of this: it is 2:07am. Your husband is inside. Your phone is at 11%. You don't know if you have insurance. You don't know where he keeps anything. You tap one button. In three seconds, Disha tells you: \"Yes. Star Health. Fortis Malar is cashless. You don't need to pay anything upfront tonight.\" The policy number goes to your WhatsApp. It never appears in the chat.\n\u20b92,00,000 crore sits unclaimed with Indian financial regulators today \u2014 not because Indians don't save, but because the families they left behind couldn't find what was theirs. Disha was built to make sure that never happens to your family.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:08:24.583Z",
   "updatedAt": "2026-04-10T16:32:57.245Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kamalika Poddar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL5USFFVFk_5n193wYsdUeCjfZmrtB5JlfcrO2MsorkuhHSuYky=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 3713,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

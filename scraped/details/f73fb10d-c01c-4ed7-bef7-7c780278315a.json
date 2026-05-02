@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f73fb10d-c01c-4ed7-bef7-7c780278315a",
   "name": "sunday table",
   "description": "Sunday Table is a family recipe and memory app that helps people save recipes, preserve the stories behind them, and plan the meals that bring everyone together.\n\nA family recipe and memory app that turns meals into shared heritage.\n\nNot just saving recipes, but preserving stories, traditions, family moments, and bringing people together around food.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:40:07.521Z",
   "updatedAt": "2026-03-27T08:41:33.614Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Nic Goodall",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "43fbe568-c6bc-49c8-8d6c-a0cdc8245697",
   "name": "NeuroOS",
   "description": "NeuroOS is a zero-API, fully offline personal operating system that adapts to how your brain actually works.\n\nIt begins with a 42-question cognitive assessment combining personality patterns (MBTI), ADHD traits, OCD tendencies, and behavioral functioning styles. Instead of stopping at insight, it transforms results into a dynamic, personalized dashboard that guides your daily actions.\n\nThe system integrates:\n\nCognitive profiling (how you think)\nBehavioral patterns (how you act)\nHormonal intelligence (how your body affects your brain)\n\nUsers receive a fully tailored interface with adaptive scheduling, habit systems, and decision guidance that changes based on their mental patterns, energy levels, and biological rhythms.\n\nUnlike productivity tools that force one system on everyone, MindMap Life OS builds a system around the user.\n\nKey Differentiators:\n\nNo APIs, no accounts \u2014 fully private and offline\nCognitive + hormonal integration (rare and powerful)\nRule-based intelligence that feels personalized without AI\nDesigned for real human inconsistency, not ideal productivity",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:38:24.403Z",
   "createdAt": "2026-05-02T15:38:23.745Z",
   "updatedAt": "2026-05-02T16:14:27.531Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "ruds g",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI50Aq7IKjTT5wlWWeYo7sklcgAGRhlXbbvCNB9LZJv881snA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:38:24.403Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

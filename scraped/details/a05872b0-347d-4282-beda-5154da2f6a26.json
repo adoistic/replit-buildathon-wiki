@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a05872b0-347d-4282-beda-5154da2f6a26",
   "name": "GuardPost Ai",
   "description": "Building GuardPost AI on \n@Replit\n . An AI cybersecurity platform that protects solo law firms, SMBs from AI-powered phishing, deepfakes & insider threats.\nBecause enterprise security tools cost $100K+/yr. We built it for $99/mo.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:28:45.371Z",
   "createdAt": "2026-05-02T12:28:44.460Z",
   "updatedAt": "2026-05-02T12:42:57.072Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Akram Mohammed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL9Kew-NbzQp3NcK4dcns-_0nElXksDZ1Xa1LibDEivPd04ncPSOw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:28:45.371Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

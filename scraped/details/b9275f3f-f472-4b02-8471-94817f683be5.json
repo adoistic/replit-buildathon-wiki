@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b9275f3f-f472-4b02-8471-94817f683be5",
   "name": "Hireflow ai",
   "description": "**HireFlow AI \u2014 From Job Description to Offer Letter**\n\nStop guessing what recruiters want.\n\nHireFlow AI analyzes any job description and instantly transforms your resume to match it \u2014 then prepares you to confidently clear the interview.\n\n\ud83d\udd0d **What it does:**\n\n* Scans job descriptions and identifies exactly what recruiters are looking for\n* Optimizes your resume with ATS-friendly keywords and strong, quantified bullet points\n* Generates a tailored professional summary\n* Predicts real interview questions for that specific role\n* Gives you clear, concise sample answers to practice\n\n\ud83d\udcca **Why it works:**\nMost candidates apply with generic resumes and fail interviews due to lack of preparation.\n\nHireFlow AI fixes both \u2014 in minutes.\n\n\u26a1 **How it works:**\n\n1. Paste a job description\n2. Upload your resume\n3. Get a personalized optimization + interview prep report\n\n\ud83d\udcbc **Built for:**\n\n* Students & freshers\n* Software engineers\n* Job switchers\n* Anyone actively applying for jobs\n\n\ud83d\ude80 **Result:**\nMore interview calls. Better answers. Higher chances of getting hired.\n\n---\n\n\ud83d\udcb0 **Pricing:**\n\n* \u20b9299 per job optimization\n* \u20b9999/month for unlimited access\n\n---\n\nApply smarter. Interview better. Get hired faster.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:34:26.249Z",
   "updatedAt": "2026-03-26T16:39:12.739Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Harsha",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

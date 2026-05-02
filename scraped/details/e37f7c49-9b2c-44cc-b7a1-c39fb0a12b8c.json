@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e37f7c49-9b2c-44cc-b7a1-c39fb0a12b8c",
   "name": "Mindful search",
   "description": "When you use Mindful Search, you start every session by typing what you are looking for and choosing an intent \u2014 Learning, Work, or Entertainment. This two-second step is more powerful than it seems. It transforms a reflexive, impulse-driven action into a deliberate, purposeful one. Studies in behavioural psychology show that requiring a small act of categorisation before a decision significantly reduces impulsive choices.\n\nBefore redirecting you to the search results, the app shows a gentle confirmation prompt: \"Do you really need to watch a video about this right now?\" It is a single question, not a lecture. But that question creates a moment of genuine reflection. Users who see this prompt regularly report becoming more selective about what they actually watch.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:04:54.286Z",
   "createdAt": "2026-05-02T12:04:53.240Z",
   "updatedAt": "2026-05-02T12:22:20.880Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "khaja vali",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ8Pydgixby4qojeOTeXA6v9-ojayUQ6yhtv4W0_t6Fljta0hZg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:04:54.286Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

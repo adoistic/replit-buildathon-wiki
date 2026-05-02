@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8ca2a109-7ffd-417f-82a3-3011afbc61df",
   "name": "World Invaders",
   "description": "World Invaders: The Retro-Geospatial Planetary Defense Force\nRemember the sheer panic of those descending 8-bit aliens? The relentless thump-thump-thump that sped up as they closed in? Well, they didn\u2019t stay on the arcade cabinet screen. They\u2019ve breached our universe, and they are bringing the arcade to the actual solar system. Welcome to World Invaders, a high-octane, 3D multiplayer dogfighting experience that collides the nostalgia of retro arcade shooters with the breathtaking realism of modern geospatial web tech.\n\nThe World & Lore\nThe invasion has begun, and our first line of defense isn't on Earth\u2014it's on the Moon. In our initial deployment arena, humanity\u2019s elite pilots don't just stare at a flat 2D grid. They strap into agile fighter jets streaking across the actual, topographically accurate craters of the lunar surface\u2014rendered in stunning 3D using real NASA terrain data! As you weave through the Sea of Tranquility, massive, menacing 8-bit voxel aliens descend from the blackness of space, blasting neon lasers and threatening the galaxy.\n\nThe Gameplay\nBut you aren't flying solo. World Invaders is a massively multiplayer cooperative dogfighter. You and your friends can instantly drop into the exact same browser-based server, choosing your custom callsigns and fighter jets from a sleek, animated hangar. Grab your keyboard or plug in a PS4 controller, hit \"Take Off!\", and enter the fray. Team up to flank the invaders, dodging enemy fire and the lunar terrain itself\u2014because if you clip a crater, you explode. Land a perfect shot, and watch the aliens shatter into a satisfying cascade of 8-bit voxel particles, accompanied by classic arcade chiptune sound effects that will make any retro gamer smile. Keep your eyes on the live leaderboard; only the top aces will go down in history.\n\nThe Tech Magic\nFor this buildathon, we aren't just making a game; we are pushing the boundaries of what the web can do. We\u2019ve engineered a custom hybrid architecture: a buttery-smooth, ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:04:37.729Z",
   "updatedAt": "2026-03-27T09:06:20.706Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Merlyn",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

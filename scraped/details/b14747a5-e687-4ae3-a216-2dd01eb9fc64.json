@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b14747a5-e687-4ae3-a216-2dd01eb9fc64",
   "name": "Botswana public transport route adviser",
   "description": "In Botswana, many people struggle to know which combi or bus to take, especially when going to unfamiliar places. Botswana Public Transport Route Adviser is a web app designed to solve that problem by helping users find the best public transport route to their destination. A user simply enters where they are and where they want to go, and the app suggests the most suitable route, including the transport options to take. This makes commuting easier, faster, and less confusing for students, workers, visitors, and everyday passengers. Our goal is to make public transport in Botswana more accessible, convenient, and user-friendly through technology",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T16:10:29.209Z",
   "updatedAt": "2026-04-02T20:00:02.802Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Lyndon Otlogetswe",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

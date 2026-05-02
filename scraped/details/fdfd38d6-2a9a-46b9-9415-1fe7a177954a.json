@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fdfd38d6-2a9a-46b9-9415-1fe7a177954a",
   "name": "LaunchDoctor AI",
   "description": "LaunchDoctor AI analyzes your startup website and instantly gives you positioning, conversion, SEO, and AI-visibility fixes before you launch.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T12:05:12.881Z",
   "updatedAt": "2026-04-08T13:15:45.777Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "bright jame",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLBkiB7hPJ9nl0zYUB3VpM0u03ExPZP7FqASlFG0xlydyeQvA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

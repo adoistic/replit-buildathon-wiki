@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bacacfb7-36a6-4415-8f4b-75df6de8e3de",
   "name": "TowFlow",
   "description": "TowFlow is a smart on-demand logistics platform for towing, wrecker recovery, and furniture transportation. It connects customers, operators, and admins in one system with live tracking, scheduling, in-app payments, dispatch management, and AI-powered features like load estimation, route optimization, and support chat. Built as a mobile-first marketplace, TowFlow is designed to make heavy transport and recovery services as seamless as ride-hailing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:24:32.679Z",
   "updatedAt": "2026-03-25T07:42:47.353Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mohammed Mounir",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

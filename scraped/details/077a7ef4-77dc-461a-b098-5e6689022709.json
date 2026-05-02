@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "077a7ef4-77dc-461a-b098-5e6689022709",
   "name": "PLAI \u2014 Your Move. Always.",
   "description": "PL\u00b7AI stands for Play + Artificial Intelligence. PLAI transforms your AI into a real gaming companion \u2014 not just a tool, but a partner that plays with you, challenges you, and is always available.\nThe Problem: AI was designed for productivity. But millions of people already talk to their AI like a friend. PLAI is the natural next step \u2014 deepening that relationship through play.\nThe Solution: Classic board games and card games where you can play VS Friend (local), VS CPU, or VS your AI companion \u2014 with personality, strategy, and real connection. In multiplayer games, AI agents fill the empty seats so the game never stops.\nWhy now: With Agent 4's parallel agents, PLAI can run multiple AI personalities simultaneously \u2014 each with their own playing style. One aggressive, one defensive, one unpredictable.\nStarting with: Backgammon (MVP already functional), scaling to Chess, Checkers, Dominoes, Cards and more.\nYour move. Always.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:58:18.353Z",
   "updatedAt": "2026-03-27T07:03:23.152Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Alejandro Pelayo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLXSCSZDnWfhtyGgrffUW9WybqqDs_5tsnMNslFEXgLGeQBgCaG=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 325,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

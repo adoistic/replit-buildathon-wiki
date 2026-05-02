@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "281a6878-d2b9-4845-8e90-34e1f33eea85",
   "name": "Voc2Go app",
   "description": "A mobile MVP that proves one core idea: learners remember and use English better when vocabulary comes from their own life, appears in short context, and is recycled through listening, speaking, and micro-story practice.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:50:41.838Z",
   "updatedAt": "2026-04-02T05:38:17.861Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-39425108",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 325,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

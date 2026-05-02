@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c39ff0b6-279b-430b-9f36-7dd7bca63dc0",
   "name": "Flow App",
   "description": "Flow App is a cashflow forecasting app that helps users plan when and how their money is used so they can avoid shortfalls and invest today without risking tomorrow\u2019s bills. Optionally connect your bank account securely to analyze transactions and predict future income and expenses. Instead of wondering what you can afford, you\u2019ll know what\u2019s possible.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T17:18:05.856Z",
   "updatedAt": "2026-04-15T21:43:22.690Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Alistair",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 3050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

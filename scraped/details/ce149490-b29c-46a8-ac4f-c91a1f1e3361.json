@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ce149490-b29c-46a8-ac4f-c91a1f1e3361",
   "name": "Ocean Nomad Survival",
   "description": "I built this game as a browser-based survival experience where you start with almost nothing and have to figure out how to survive and improve over time. The goal was to create something that feels fun to explore while also giving players freedom to experiment with different strategies.\n\nYou can move around a 3D world, collect resources, and build things that help you survive longer. As you play, you\u2019ll discover new ways to use materials, upgrade your setup, and expand what you\u2019ve built. I wanted the gameplay to feel simple to start but still give players room to keep improving and trying new ideas.\n\nOne of the main focuses of this project was making it run directly in the browser with no downloads. You can just open the page and start playing instantly. I also spent time working on smooth movement, interactive environments, and systems that make the world feel more alive.\n\nThis project was built as part of the Replit Buildathon and was a chance to experiment with game mechanics, design systems, and creating a full playable experience on the web. There\u2019s still a lot I want to improve and add, but the current version already shows the core idea: explore, collect resources, build, and see how far you can go.\n\nIf you like sandbox or survival-style games, this project is all about experimenting, exploring, and creating your own way to play.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T10:25:45.080Z",
   "updatedAt": "2026-03-31T10:38:13.940Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Reyan+reaft",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 2050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

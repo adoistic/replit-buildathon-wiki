@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4184f834-98a6-459d-8b32-06d8e90f1bb9",
   "name": "MyBizValue",
   "description": "AI powered business building advisor with Free business valuation tool to help solopreneurs determine their own business valuation and what you should do to scale towards success. ",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:59:34.339Z",
   "updatedAt": "2026-03-27T07:47:35.407Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Sustainability Global EduTech Pte Ltd",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1765783073627_a3cea5504e8c60e8b8f243c070d410a7.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

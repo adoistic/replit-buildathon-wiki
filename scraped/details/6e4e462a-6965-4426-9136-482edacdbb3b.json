@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6e4e462a-6965-4426-9136-482edacdbb3b",
   "name": "Green Edge",
   "description": "GreenEdge is a golf intelligence platform that combines fan-facing analytics and prediction contests with machine learning that gets smarter every week. \n\nUse Green Edge to compare golfers, uncover hidden opportunities, and follow the game with deeper insight. With easy-to-understand player intelligence and crowd-backed signals, Green Edge turns complex golf data into a simpler, more exciting experience for fantasy users and golf lovers alike.\n\nCore features:\n\nAI-powered player insights that analyze strokes gained trends, recent performance, and tournament history to highlight strong picks before each event.\n\nFantasy-focused tournament tools that help users compare golfers, spot value plays, and make sharper roster decisions faster.\n\nCrowd-backed signals that show where community conviction is building, giving users another layer of confidence before they lock in picks.\n\nSimple explanations behind every edge so users understand why a golfer stands out, not just that the app likes the pick.\n\nUser benefits:\n\nMake better picks with less guesswork by turning advanced golf data into clear, easy-to-use insights.\n\nSave time preparing for each tournament with one place to review form, fit, and fantasy value.\n\nEnjoy golf more deeply by following each event with smarter context around players, course fit, and momentum.\n\nBuild more confidence in your lineup decisions with a blend of machine learning, golf analytics, and crowd conviction.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:18.920Z",
   "updatedAt": "2026-04-07T21:23:40.133Z",
   "tags": [
@@ -51,6 +51,13 @@
     "displayName": "Cal bradley",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 360,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -270,7 +277,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

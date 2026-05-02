@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9e6c0d9e-47a8-432d-bb62-8bc2632e3abc",
   "name": "Rentra",
   "description": "A simple rental and property management platform that brings clarity to your finances and operations. From tracking rent payments to managing tenants. It replaces scattered records with a clear, structured system for better control and visibility.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:26.687Z",
   "createdAt": "2026-05-02T12:02:25.771Z",
   "updatedAt": "2026-05-02T12:29:51.612Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Soji Afotan",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:26.687Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

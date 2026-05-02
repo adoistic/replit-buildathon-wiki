@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "60bcac2c-3849-45ec-971e-a972a6621f4d",
   "name": "HomeHub",
   "description": "Stop juggling five different apps to run your household. HomeHub brings shared calendar, shopping, medications, maintenance, and bills into one place \u2014 for families, flatmates, and caregivers alike.\n\n**Enrol in the beta program and get 60 days free access to HomeHub Pro!**",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 39,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:23:34.493Z",
   "updatedAt": "2026-04-16T13:03:13.505Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Bhanu Rao",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 39,
+  "bucksTotal": 4100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

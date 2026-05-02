@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8152f40a-1dd6-4c0e-b182-dd45f188ac30",
   "name": "fast fresh",
   "description": "FastFresh is a modern health and food app that helps users eat smarter and reach their fitness goals. After signing in with Google, users create a profile with age, gender, height, weight, fitness goals, and diet type (vegan, vegetarian, carnivore, and more). The app generates personalized daily and weekly meal programs for breakfast, lunch, snacks, and dinner. Users can customize dishes by swapping ingredients, with calories and nutrition data updated instantly. A simple profile page shows progress and saved meals, while popular dishes and fitness\u2011friendly options are available to explore. In the future, FastFresh will also include social features for sharing posts, stories, and updates with the community.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T13:57:48.195Z",
   "updatedAt": "2026-04-10T09:13:47.923Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "fast fresh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKb0hlA19JKBFKpDuH7ctNACnRXHSi-QPc-elP-10d-UeVILcc=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

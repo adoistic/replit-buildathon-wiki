@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "eed30f0c-f1f1-4978-9ff6-1457eab75d3a",
   "name": "Oasis Nodes",
   "description": "Oasis Nodes \u2014 Europe's sovereign GPU cloud, built on Replit.\nWe're building high-density GPU infrastructure for the regulated industries that can't use US hyperscalers \u2014 banks, insurers, healthcare, public sector, and the Mittelstand champions building proprietary AI on European data. BSI C5 and IT-Grundschutz aligned, EU AI Act ready, fully GDPR-compliant, with no CLOUD Act exposure and no data leaving Europe.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:01:26.649Z",
   "createdAt": "2026-05-02T16:01:25.800Z",
   "updatedAt": "2026-05-02T16:35:41.135Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Marc Schmoeger",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ6HfEHJ5Y6fSpf0eIgeS5vIB2E3ohiH8B7WXGmD4dHiu9qXhyZ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:01:26.649Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

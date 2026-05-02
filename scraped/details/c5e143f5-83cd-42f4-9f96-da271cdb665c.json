@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c5e143f5-83cd-42f4-9f96-da271cdb665c",
   "name": "Writer Craft: The AI Architect for Your Next Book",
   "description": "Stop guessing and start building. Writer Craft is the premier AI-assisted engine designed to help authors architect, structure, and refine their manuscripts. From gripping novels to definitive industry tool-books, our AI ensures your ideas are mapped with logical precision and maximum impact.\n\nThe 5 Pillars of Book Architecture:\n\n1. Structural Integrity: Map your core hierarchy. From high-level themes to granular chapter beats, build a skeleton that supports your entire message or plot.\n\n2. Narrative & Logical Flow: Ensure seamless coherence. Our AI analyses the \"connective tissue\" between sentences and chapters alike, confirming your book flows as a unified, persuasive journey without friction or filler.\n\n3. Thematic Purpose: Verify every section serves the goal. Whether you are building a case in a business book or building tension in a thriller, our AI ensures every chapter reinforces your core message or \"Big Idea.\"\n\n4. Descriptive Precision: Deploy high-impact vocabulary and vivid imagery tailored to your genre\u2014whether you're painting a scene or explaining a complex technical concept.\n\n5. Authorial Voice & Fluency: Master the rhythm of your prose. Our analysis ensures a consistent, intentional \"personality\" and optimised sentence structure to keep readers engaged from page one to the last.\n\nWriter Craft turns the daunting task of book-building into a structured, manageable, and refined skill. Don't just write a draft\u2014architect a masterpiece.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:26:44.853Z",
   "updatedAt": "2026-03-25T16:49:56.414Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Chilled Fish",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

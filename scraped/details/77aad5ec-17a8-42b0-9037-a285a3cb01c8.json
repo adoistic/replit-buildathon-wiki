@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "77aad5ec-17a8-42b0-9037-a285a3cb01c8",
   "name": "Gmail Autopilot",
   "description": "AI Assisted inbox automation!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:34:40.883Z",
   "createdAt": "2026-05-02T13:34:40.027Z",
   "updatedAt": "2026-05-02T13:42:20.947Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "fatbastard69",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLbav8xFKxgJoUr6DpowT4SftlwboEY-34KKoqmUCyRnq-JWIo1=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:34:40.883Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

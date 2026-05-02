@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "126ecf55-ae38-43af-b2a1-43d04541999d",
   "name": "Tailorappuse",
   "description": "ailoringapp is an AI-powered platform that modernizes the traditional tailoring experience by digitizing measurements, design selection, and order management.\n\nUsers can input their body measurements manually or use AI-assisted size estimation, browse custom clothing designs, and place orders directly through the app. On the backend, tailors receive structured order details, including measurements, fabric preferences, and style specifications, reducing errors and improving efficiency.\n\nThe core innovation lies in simplifying custom clothing through AI. Instead of complex measurement processes, Tailoringapp uses intelligent suggestions and past data to recommend accurate sizing and styles. This significantly reduces fitting issues and enhances customer satisfaction.\n\nIn its current version, the platform includes:\n\nA user-friendly interface for submitting measurements and orders\nAI-assisted size recommendations\nOrder tracking for customers\nA basic dashboard for tailors to manage requests\n\nTailoringapp bridges the gap between traditional tailoring businesses and modern digital convenience, making custom clothing more accessible, scalable, and efficient.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T19:12:26.299Z",
   "createdAt": "2026-05-02T19:12:25.263Z",
   "updatedAt": "2026-05-02T19:36:12.246Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "khan pakhanda",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJECXR-5_59mRzx7MH7YzBcMybgYCcfoheEL9mbqbqiS37cnw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T19:12:26.299Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

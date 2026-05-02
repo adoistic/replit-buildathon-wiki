@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a64f13e2-449c-46c3-81fb-5b31035fd884",
   "name": "Book Exchange",
   "description": "a digital platform that enables individuals to sell, exchange, or donate used books, printed study materials, and verified academic summaries across different fields and education levels.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:15:14.758Z",
   "updatedAt": "2026-03-25T09:22:37.574Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Marwa AlSharif",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cb913edc-b9f4-4164-9e09-9ebbf8a040eb",
   "name": "PathFinder",
   "description": "PathFinder is an AI-powered career navigation platform designed to help individuals discover, plan, and pursue the right career path with confidence. By leveraging artificial intelligence, PathFinder acts as a personal career GPS \u2014 analyzing your skills, interests, and goals to chart a clear, personalized roadmap toward your professional destination.\nKey Features:\n\nAI-Driven Career Matching \u2014 Get intelligent recommendations for career paths tailored to your unique profile, skills, and aspirations.\nPersonalized Roadmaps \u2014 Receive step-by-step guidance on the skills to learn, certifications to earn, and milestones to hit on your way to your dream role.\nSkill Gap Analysis \u2014 Identify what you have and what you need, with curated resources to bridge the gap.\nReal-Time Insights \u2014 Stay informed with up-to-date industry trends, job market demand, and salary benchmarks.\nInteractive Chat Interface \u2014 Converse with an AI career advisor that answers your questions and adapts guidance based on your inputs.\n\nWho It's For:Students exploring career options, professionals looking to pivot, or anyone seeking clarity on their next career move.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:50:07.292Z",
   "updatedAt": "2026-04-08T14:34:36.988Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Debanshu Paul",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1363,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

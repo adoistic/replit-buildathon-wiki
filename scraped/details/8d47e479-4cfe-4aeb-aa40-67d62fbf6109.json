@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8d47e479-4cfe-4aeb-aa40-67d62fbf6109",
   "name": "CropMind",
   "description": "CropMind is an AI-powered agricultural assistant built for smallholder farmers across APAC.\nIt helps farmers get instant support for crop diseases, pest issues, weather risks, and farming decisions.\nFarmers can describe their problem or upload a crop image to receive quick, AI-driven guidance.\nThe platform provides crop diagnosis, treatment recommendations, weather insights, market prices, and subsidy information in one place.\nIt uses multimodal AI, multi-agent reasoning, and real-time data integration to generate accurate and contextual recommendations.\nCropMind is designed to be fast, localized, multilingual, and easy to use, even for farmers with limited technical access.\nThe goal is to reduce crop loss, improve decision-making, and increase farmer income through accessible digital agricultural intelligence.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T07:42:44.143Z",
   "updatedAt": "2026-03-27T07:50:44.207Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Albert",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

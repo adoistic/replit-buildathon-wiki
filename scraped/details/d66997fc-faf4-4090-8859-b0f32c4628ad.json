@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d66997fc-faf4-4090-8859-b0f32c4628ad",
   "name": "Resets.AI Resets.ai is the first API-native growth engine built for the AI era.",
   "description": "Resets.ai is the first API-native growth engine built for the AI era. We're launching with two endpoints \u2014 /search and /mentions \u2014 that replace an entire stack of legacy SaaS tools. /search runs a multi-loop research agent that returns enriched lists of companies, people, and verified emails directly from primary sources, at a fraction of the cost of incumbents like ZoomInfo, Apollo, or Clay. /mentions measures GEO/AEO visibility \u2014 how your brand shows up in answers from every frontier LLM. One key, one API, no seats, no subscriptions. Pay-as-you-go, the way AI was designed to be consumed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:38:15.384Z",
   "createdAt": "2026-05-02T17:38:14.714Z",
   "updatedAt": "2026-05-02T19:12:39.278Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Resets AI",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:38:15.384Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

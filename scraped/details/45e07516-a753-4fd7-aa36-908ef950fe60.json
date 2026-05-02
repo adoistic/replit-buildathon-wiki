@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "45e07516-a753-4fd7-aa36-908ef950fe60",
   "name": "Surge",
   "description": "Surge is a Nairobi-first events discovery platform built for people, not ticketing platforms. Today, event discovery is fragmented across Instagram pages, ticketing sites, WhatsApp groups, and word of mouth. Surge brings those scattered sources into one clean, mobile-friendly discovery experience where users can browse by interest, open event details, save events, and follow trusted links back to the original source.\n\nThe MVP focuses on curated discovery, trust labels, and a city-by-city rollout model starting with Nairobi. Long term, Surge becomes the discovery layer for events and going-out culture across emerging and global cities.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T08:21:34.039Z",
   "updatedAt": "2026-04-02T20:50:13.977Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Samuel Mwangi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ3DiLC915_OoLJz8tarJsgfmoXNlfxkgnqQ18Cf2EBQryHUQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

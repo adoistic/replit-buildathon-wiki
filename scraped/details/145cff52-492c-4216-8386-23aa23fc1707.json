@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "145cff52-492c-4216-8386-23aa23fc1707",
   "name": "Social Trend OS",
   "description": "The first AI-powered Social Media Operating System for creators and businesses.\n\nMost tools help you post. We help you run your entire social media system.\n\nSocial Media OS is an AI-powered social media infrastructure platform designed to run the entire content lifecycle\u2014from trend discovery to content creation, publishing, analytics, and audience engagement\u2014in one unified system.\nToday, creators and businesses rely on a fragmented stack of tools to manage social media: one to find trends, another to create content, another to schedule posts, another to track performance, and others to manage engagement. This creates inefficiency, inconsistency, and missed opportunities.\nSocial Media OS replaces that entire stack with a single intelligent system.\nAt its core, the platform continuously analyzes social signals to identify emerging trends and opportunities. It then translates those insights into on-brand content\u2014generating posts aligned with a user\u2019s voice, style, and goals. From there, the system schedules and deploys content across platforms, tracks performance in real time, and monitors audience interactions.\nUnlike traditional tools that operate in isolation, Social Media OS functions as a connected system where each component informs the next:\nTrends drive content\nContent aligns with brand voice\nPublishing is automated and optimized\nAnalytics feed back into future strategy\nEngagement signals refine the entire loop\nThis creates a continuous, self-improving content engine\u2014not just a set of features.\nBy transforming social media from a collection of disconnected tasks into a fully integrated, intelligent workflow, Social Media OS enables users to operate with consistency, speed, and strategic clarity\u2014effectively turning social media into a scalable system rather than a manual process.\n\nSocial Media OS isn\u2019t another tool\u2014it\u2019s the infrastructure that powers modern social media.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:45:49.710Z",
   "updatedAt": "2026-04-10T12:11:25.352Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mary Brown",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsO7xaN0zwfMqZs4S-RCwJRE38Q47CbQ_pTIS96bxaVdFsuoyx5w=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

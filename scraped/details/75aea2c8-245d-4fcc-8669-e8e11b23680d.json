@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "75aea2c8-245d-4fcc-8669-e8e11b23680d",
   "name": "Streamline Press",
   "description": "A web app that fixes bad PDFs. Printing companies receive funky PDFs that do not print well on their commercial printing presses. Their pre-press technicians spend time fixing these PDFs. This app saves them time by fixing the PDF and streamlines the printing process. ",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:07:58.353Z",
   "updatedAt": "2026-04-09T14:38:19.113Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Todd Anderbyrne",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774037610948_c7e75c416d491fe357b16d4b4e0ead02.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

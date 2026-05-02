@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c32f21fb-4be9-412c-9570-6e10748cd8ce",
   "name": "Tractionly",
   "description": "Tractionly is a distribution intelligence tool built for SaaS founders who are done guessing where to promote their product.\n\nMost founders build something great and then spend weeks posting in the wrong communities, getting ignored, or burning goodwill by promoting in the wrong way. Scalable fixes that.\n\nYou answer a few questions about your product, your category, target audience, the problem you solve, and where you are in growth, and Scalable generates a personalized distribution plan in seconds. No login required.\n\nYour plan includes:\n\nThe exact communities and platforms where your product belongs (Reddit, LinkedIn, X, Product Hunt, Indie Hackers, Hacker News, and more)\nWhy each community is relevant to your specific audience\nWhat to say and what angle to take for each platform\nA stage-based growth playbook tailored to whether you have 0, 100, or 1000+ users\nPromotion safety labels so you know where you can post freely vs. where value-first is required\nScalable is free to use and requires no account. It is built for founders at every stage, from pre-launch validation to structured scaling.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 51,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:27:15.565Z",
   "updatedAt": "2026-04-07T21:16:19.322Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Fatah Kahlouche",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKZcH-Us4qglH5S59UZuOQRzDou9kTF2-JEKU_iS1zPwOqkx6hQag=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 51,
+  "bucksTotal": 25885,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "469fd4ae-bb0b-44bb-9562-3fa24e303e19",
   "name": "HopeTails",
   "description": "Rescuing cats in developing countries often means there is limited hope of finding adopters, and the current process is time-consuming, costly, and daunting. \n\nHopeTails makes international cat rehoming achievable, turning a complex, fragmented process into a clear, transparent, and emotionally engaging journey.\n\nStarting with routes like Amman \u2192 New York, the app allows rescuers and volunteers to create shareable cat profiles, find adopters, generate travel checklists, launch crowdfunding, and match with volunteer flight companions. It tracks the full journey with updates, photos, and celebratory milestones, keeping everyone engaged. HopeTails transforms what once felt impossible into a structured and collaborative journey, helping more cats reach loving homes worldwide. \n\nFor those who can\u2019t look the other way.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T17:30:53.814Z",
   "updatedAt": "2026-04-10T15:55:13.667Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Caroline Vikati",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 7050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "44140474",
@@ -240,6 +246,5 @@
       "profileImageUrl": null,
       "inviteId": "1cf2a87e-75c6-4e38-8b02-396007e0d7d4"
     }
-  ],
-  "awards": []
+  ]
 }

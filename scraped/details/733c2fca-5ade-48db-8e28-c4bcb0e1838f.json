@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "733c2fca-5ade-48db-8e28-c4bcb0e1838f",
   "name": "Ayat video India",
   "description": "Most popular app ayat video India",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T11:24:42.518Z",
   "updatedAt": "2026-04-07T11:48:55.891Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Sk Miran",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKD6iyn2uossinYC-mFqa_gnT3bCM5c_n0-kRU5osGHCG-6dA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

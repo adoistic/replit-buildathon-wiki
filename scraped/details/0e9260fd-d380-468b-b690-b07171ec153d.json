@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0e9260fd-d380-468b-b690-b07171ec153d",
   "name": "Lawyer.ai",
   "description": "We are building an AI-powered legal platform for India that gives every citizen access to a personalized legal assistant. Users can describe their case, and our AI\u2014trained on Indian laws and past judgments\u2014provides guidance, suggests legal options, and even estimates the chances of winning.\n\nAt the same time, we help lawyers by giving them powerful AI tools for case research and strategy building.\n\nOur goal is to reduce fake and unnecessary cases, lower legal costs, and help deliver faster justice across India\u2014all at an affordable price.\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:49:28.076Z",
   "updatedAt": "2026-03-27T10:21:05.288Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "RISHU SINGH",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

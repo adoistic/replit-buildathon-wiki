@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b7a20c79-db9d-4b9a-a57e-db23fa641771",
   "name": "Impact News",
   "description": "See exactly how daily news affect your life!\n\nImpact News shows you how a certain article might affect you, the economy, and the world. It generates a timeline of the article that can affect the future. Wonder how the new NVIDIA chip can affect you? Click generate, and you have the complete answer in detail!\n\nSee my post: https://www.linkedin.com/posts/simeon-kamov-2820563ba_hi-yesterday-i-attended-the-replit-buildathon-activity-7442531367839584256-fpkU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGYqnwIB5H2gQ2hdvyIuDxxPyPoy5qLPWdc",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:37.294Z",
   "updatedAt": "2026-04-10T17:03:50.803Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Simeon Kamov",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770645799558_581fd14041239512be7e2a67562e1d1a.webp"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 6495,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "66643a41-f16c-4d25-b85e-0166b70a39ea",
   "name": "GlowSpaces AI",
   "description": "GlowSpaces is an AI-powered real estate analysis that transforms physical properties into institutional-grade financial models in minutes, not months.\n\nGlowSpaces was born from the intersection of deep-tech entrepreneurship and advanced spatial modeling. Built on over 16 years of hands-on experience in PropTech, 3D Digital Twins, and AI-powered real estate intelligence, our foundation delivers institutional-grade analysis. Supported by a strategic network of mentors, industry coaches, and real estate veterans, we operate as a unified collective.\n\nWhile the initial proof-of-concept was developed as a static prototype, this Buildathon entry represents a complete re-architecting of the platform. Using Replit Agent 4, I am transforming GlowSpaces into a full-stack, production-ready application that leverages real-time data persistence and native deployment.\n\nTurn Spaces Into Verified Assets\nReveal the Hidden Capital\n\nAI-powered real estate analysis that transforms physical properties into institutional-grade financial models in minutes, not months.\n\nBridging Physical Reality with Financial Certainty\nGlowSpaces was born from the intersection of deep-tech entrepreneurship and advanced spatial modeling. Built on over 16 years of hands-on experience in PropTech, 3D Digital Twins, and AI-powered real estate intelligence, our foundation delivers institutional-grade analysis. Supported by a strategic network of mentors, industry coaches, and real estate veterans, we operate as a unified collective.\n\nOur Mission\nFor decades, real estate analysis has relied on backward-looking data and intuition. We believe that deploying capital should not be an educated guess.\n\nTogether, we are transforming raw spatial data into predictive, high-yield investment models, providing the infrastructure needed to identify, validate, and execute on opportunities before they materialize in the open market.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:21:26.351Z",
   "updatedAt": "2026-04-08T20:16:21.851Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Emil Indricau",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775348979862_601fceb24cf8493d4c77b633e29a3559.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2615,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

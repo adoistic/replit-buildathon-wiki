@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8e2dfdbf-57ff-4c4f-9421-3448c387512c",
   "name": "Mastery Dojo App",
   "description": "I have a membership site and podcast named Mastery Dojo. I am creating a wrapper app for the site that will also include an initial self-assessment, an app for Mastery Coaching (complete with an AI concierge and Coach Avatar) and Global Go app dedicated to the game I invented, which is supposed to facilitate the coaching process. \n\nMastery Dojo app combines certain innovative elements of community, e-learning, gaming, and AI. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T08:15:03.798Z",
   "updatedAt": "2026-04-08T08:37:18.161Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Lama Tantrapa",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

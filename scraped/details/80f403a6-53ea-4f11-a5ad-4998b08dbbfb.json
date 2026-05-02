@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "80f403a6-53ea-4f11-a5ad-4998b08dbbfb",
   "name": "PreFore Intelligence",
   "description": "PreFore Intelligence is an AI-powered SaaS platform designed to help real estate professionals identify, track, and act on pre-foreclosure opportunities with precision. Instead of relying on outdated mass lead generation, the platform delivers targeted, data-driven insights that allow agents, investors, and brokers to focus on the right opportunities at the right time.\n\nBuilt from over 20 years of real-world experience in distressed real estate, PreFore Intelligence combines opportunity tracking, timeline visibility, and actionable intelligence into one streamlined system. Users can monitor property status, prioritize deals, and take action faster in highly competitive markets.\n\nThe platform is designed to scale nationally, giving users access to opportunities across multiple markets while simplifying decision-making and improving conversion outcomes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:23:11.602Z",
   "updatedAt": "2026-03-26T15:31:01.075Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "J. Whitner",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

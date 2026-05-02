@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "86e90142-7046-47bb-8883-a4304e1e0b8b",
   "name": "Crew Zombie",
   "description": "Crew Zombie is a mobile app for families that keeps everyone in sync. Parents/guardians/adults manage schedules, pickups, and approvals while kids get their own simplified view to make requests, check plans, and track homework, events, and more. One crew. One app. No drama.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 24,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T02:34:29.598Z",
   "updatedAt": "2026-04-09T15:04:16.385Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Karen Bradfield",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 24,
+  "bucksTotal": 2325,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

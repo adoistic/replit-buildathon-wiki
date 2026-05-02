@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5136df2a-8d01-46c1-9091-7f0729844ad4",
   "name": "SOEHA: The Living Home Manager",
   "description": "SOEHA is a living home manager built around a simple idea that the home should support the people that live inside, not just the tech. This project is a working demo of a  system I've designed over 10 years of working as a house/estate manager and lifestyle consultant for people navigating real changes in life.\n\nOur belief is that the home shapes the human, SOEHA shows how a home system can feel intelligent, grounding, and easy to live with\u2014while building toward the physical Tiles Trio and Base hardware system.\n\nI hope that you can see the vision for what I am building. More so, I hope that you will join me in co-creating a new kind of living at home so we can all spend less time managing life, and more time living it.\n\nI am currently building working hardware prototypes, but I am currently building our first working hardware prototype. After testing the logic system, this is now the first online expression of a broader hardware + software system, with an invisible operating layer tying everything together and a longer-term vision for household memory, intelligence, and support.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T19:37:43.894Z",
   "updatedAt": "2026-04-09T17:45:36.712Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "O'Shea Ren\u00e9",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

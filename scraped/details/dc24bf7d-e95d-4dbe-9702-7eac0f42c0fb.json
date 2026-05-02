@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dc24bf7d-e95d-4dbe-9702-7eac0f42c0fb",
   "name": "Comandit",
   "description": "Every speech-to-text tool shares the same blind spot: once the words are on the page, your voice becomes useless. Comandit closes that gap. Comandit is a browser-based document editor controlled entirely by voice commands \u2014 dictate, edit, format, and export, hands-free. No keyboard required.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:56:42.284Z",
   "updatedAt": "2026-03-26T11:43:13.302Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ketshepile Mosothwane",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

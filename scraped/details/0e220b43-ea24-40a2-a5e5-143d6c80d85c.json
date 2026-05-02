@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0e220b43-ea24-40a2-a5e5-143d6c80d85c",
   "name": "chemidot",
   "description": "Chemidot is a digital B2B marketplace designed for the chemical industry, enabling manufacturers, distributors, and buyers to seamlessly connect, trade, and manage supply chains. The platform streamlines sourcing, improves price transparency, and reduces procurement time through a centralized, data-driven solution. Chemidot also offers a collective order service, allowing multiple buyers to combine demand into larger bulk orders to secure better pricing, optimize logistics, and increase purchasing efficiency.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:19:15.257Z",
   "createdAt": "2026-05-02T12:19:14.433Z",
   "updatedAt": "2026-05-02T12:28:15.972Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "moessawe",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJS9kWuosbuvalCgaxUJb-sQHoPCkaPHruB9unct7SrfAjLjA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:19:15.257Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "936bb473-8523-4170-9743-37c06b361677",
   "name": "Stop the Slop",
   "description": "Stop the Slop is an open-source AI research platform for content and communications professionals who care about content quality. \n\nBuilt on 3+ years of Alto Studios' client work (4,000+ pieces of executive content, ~30 million impressions, 50+ execs served), it ships the methodology behind that work as software anyone can use.\n\nWhat we're pushing live: a 5-pillar Content Quality Framework (+ content quality evaluator) and a 21-pattern AI Trope Detector.\n\nWhat's being build during this Buildathon: a Knowledge Bundle pipeline that extracts a writer's voice from their public content, a Brand DNA generator, a rich-text editor wired to framework feedback,public sign-up, Stripe billing, AI image generation, Google and LinkedIn OAuth, per-tier caps, and security hardening\n\nBuildathon attendees can use code BUILDATHON2026 for 90 days of Starter for FREE. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:02:26.889Z",
   "createdAt": "2026-05-02T15:02:26.066Z",
   "updatedAt": "2026-05-02T15:43:34.370Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Starving Capitalist",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:02:26.889Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

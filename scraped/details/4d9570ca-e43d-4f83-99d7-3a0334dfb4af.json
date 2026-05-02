@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4d9570ca-e43d-4f83-99d7-3a0334dfb4af",
   "name": "Smart Conflict Detection Assistant for Student Timetables at the University of Jordan",
   "description": "In the dynamic academic environment of the University of Jordan, students often face challenges when registering for courses due to scheduling conflicts between lectures, labs, and tutorials. These conflicts can lead to delayed graduation, increased stress, and inefficient academic planning.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:37:53.568Z",
   "createdAt": "2026-05-02T12:37:52.906Z",
   "updatedAt": "2026-05-02T12:56:28.009Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "ahmad shehadeh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7M3OyC-14KZk8qH3UYIjPvHTxNYHkK2bkwakoHwG4xt-AZjQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:37:53.568Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

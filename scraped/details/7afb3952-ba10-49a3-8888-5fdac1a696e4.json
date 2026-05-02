@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7afb3952-ba10-49a3-8888-5fdac1a696e4",
   "name": "r5Revenue.com",
   "description": "r5Revenue is an AI-native revenue operating system for service businesses. Instead of juggling 5-7 disconnected marketing tools, businesses get one platform where 5 AI agents orchestrate a closed loop: Content \u2192 Engagement \u2192 Lead \u2192 Conversion \u2192 Revenue \u2192 Insight \u2192 Better Content. Every piece of content is tracked to the revenue it generates.\n\nFunctionality & Features\n\n4 AI providers (Claude, GPT-4o, Gemini, Grok) power 5 autonomous agents \u2014 Scout (market intelligence), Compose (content creation), Track (attribution), Convert (lead management), Grow (revenue analysis). Each task routes to the best model automatically.\n\nAI content generation with brand-voice training publishes to 12 platforms (LinkedIn, Facebook, Instagram, TikTok, X, YouTube, Discord, Slack, WhatsApp, Google Ads, Google Analytics, Meta Ads). Includes batch generation, scheduling, and AI-tagged media library. SEO module with keyword research, SERP gap analysis, and AI content generation.\n\n8-stage Kanban lead pipeline with AI nurture sequences, autonomous follow-up, and email/SMS drip campaigns. Closed-loop attribution links every post to leads and revenue. Revenue Intelligence surfaces content ROI, Content DNA analysis, AI recommendations, and weekly briefings.\n\nGoogle/Microsoft OAuth, optional 2FA, Stripe subscriptions (Pro $59/mo, Team $149/mo), Founding Members ($250/2yr), Agency waitlist ($199-$499/mo). Production-deployed.\n\nMarketing & Distribution\n\nr5Revenue markets itself using itself \u2014 content is created, published, tracked, and attributed through the platform.\n\nPhase 1: Founder-led content on LinkedIn/X, SEO inbound, Founding Member evangelists. Phase 2: Agency tier ($199-$499/mo) turns agencies into distribution \u2014 each brings 10-50 clients. Phase 3: Trade association and franchise partnerships.\n\n\"Everyone is building better AI. We're building better outcomes using AI.\"\n\nhttps://youtu.be/LsH7vCwiW7E founding member offer\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 26,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:29:34.468Z",
   "updatedAt": "2026-04-16T13:13:21.146Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "David Kenny",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 26,
+  "bucksTotal": 4950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

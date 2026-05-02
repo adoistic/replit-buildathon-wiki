@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "65fcf85e-43da-45b9-a599-3945f0029630",
   "name": "StaySwap",
   "description": "StaySwap is a dual-sided marketplace that solves the \"double coincidence of wants\" in the travel barter economy. It allows digital nomads to trade high-value professional skills for boutique hotel stays without exchanging fiat currency, powered by a localized algorithm that pegs skill tiers to property values.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T19:56:54.435Z",
   "updatedAt": "2026-04-09T17:49:17.428Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Broderick",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocITU8JyYJrpQqGGmC-jyrhWdPKV43nuMMab6alv4ixNaRiYcP4=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

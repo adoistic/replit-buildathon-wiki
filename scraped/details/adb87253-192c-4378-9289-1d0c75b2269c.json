@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "adb87253-192c-4378-9289-1d0c75b2269c",
   "name": "Solar Quant Terminal",
   "description": "Solar Quant Terminal is a real-time solar energy trading intelligence platform built for power market analysts and quantitative traders. It combines live atmospheric modeling with electricity market price dynamics to generate actionable trade signals for day-ahead and real-time energy markets.\n\nWhat it does:\n\nThe platform ingests cloud cover and atmospheric data from Open-Meteo and runs it through a PVLib Ineichen clear-sky irradiance model to produce a precise behind-the-meter (BTM) generation forecast for any location on Earth. That solar forecast is then fed into a price spread model that compares Day-Ahead Market (DAM) and Real-Time Market (RTM) prices, quantifies the forecast uncertainty with a 95% confidence interval, and emits a directional trade signal \u2014 Long RTM, Short RTM, or Neutral \u2014 along with a synthetic order book and P&L simulation.\n\nKey capabilities:\n\nInteractive location targeting \u2014 Leaflet map with CartoDB dark tiles; click anywhere to set coordinates or choose from preset grid hubs across North America\nSolar observatory \u2014 48-hour irradiance curves (GHI, DNI, effective cloud-attenuated), stacked cloud layer analysis, and BTM generation estimates for a configurable panel array\nMarket logic engine \u2014 DAM/RTM price spread modeling with confidence bands, cloud-surprise sensitivity controls, and a forecast statistics panel\nTrade execution view \u2014 Signal banner with confidence score, simulated order book with bid/ask levels, and P&L curve under the modeled scenario\nBuilt with: React + Vite (TypeScript), FastAPI (Python), PVLib, Open-Meteo API, Recharts, react-leaflet \u2014 deployed as a single unified artifact with a retro terminal aesthetic (neon green on deep dark, Share Tech Mono + Orbitron typography).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:29:20.308Z",
   "updatedAt": "2026-04-02T20:45:17.326Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Masoud Paydar",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "aa524b06-4f00-4b05-a809-9445d29b8d4a",
   "name": "MedCheck",
   "description": "helps to track daily medications, stay on schedule, and able to share progress with family and/or caregivers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:55:14.406Z",
   "createdAt": "2026-05-02T16:55:13.705Z",
   "updatedAt": "2026-05-02T17:08:02.900Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Engr Fritz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLPJWtsfrE9AG3B-FT0nHNMyBAbcIjBwMNOYwswjyXtwcl5BA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:55:14.406Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

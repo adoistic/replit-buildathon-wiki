@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "01d30b00-3b5a-4fa8-8423-9a941f2534dc",
   "name": "Onwardly",
   "description": "Onwardly is a tool built for people who are out of a job and trying to figure out how to stay afloat while finding their next one.\n\nIt helps you see exactly how long your money will last based on what you actually spend, not guesses. You can adjust things like bills, cutbacks, or side income and instantly see how it changes your situation. No confusing terms, no complicated setup. Just real numbers that make sense.\n\nAt the same time, it helps you stay on track with your job search. Instead of feeling stuck or overwhelmed, it gives you simple, doable steps so you can keep moving forward each day.\n\nOnwardly is not a budgeting app and it is not a job board. It is built for that in-between moment when the paycheck stops but life doesn\u2019t. It helps people stay steady, make better decisions, and keep going until the next opportunity comes through.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T16:16:25.678Z",
   "updatedAt": "2026-04-09T18:14:40.613Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Angie Hamilton",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ0JOF79b6lOTQPFmmYfijC6mrxbMZGkTO2a0wOpVx-SxeUmhYBgQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 3750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

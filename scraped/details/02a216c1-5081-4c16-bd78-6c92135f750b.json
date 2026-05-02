@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "02a216c1-5081-4c16-bd78-6c92135f750b",
   "name": "AutoRoute",
   "description": "AutoRoute turns any link into a smart marketing tool.\nShorten and track links, then route users, split test destinations, and add email gates \u2014 all without touching your website.\nTurn any page into a lead magnet. Optimise campaigns faster, without dev support.\nTrack everything. Change anything. No code required.\nControl the journey at the link level.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 4,
   "peakFavorites": 70,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T12:07:43.443Z",
   "updatedAt": "2026-04-17T17:01:26.715Z",
   "tags": [
@@ -47,6 +47,72 @@
     "displayName": "Sean Thompson",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "9a9779d5-a605-49bc-87ab-a4bd65aaf526",
+      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
+      "prizeId": "8417c7e1-da6f-4b09-a3d6-c08913af8b88",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:30:20.669Z",
+      "prize": {
+        "id": "8417c7e1-da6f-4b09-a3d6-c08913af8b88",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - At Large",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "At Large",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 2,
+        "createdAt": "2026-03-26T18:56:51.535Z"
+      }
+    },
+    {
+      "id": "883b6c28-2b0d-4d65-aed5-e7db9e7417f7",
+      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
+      "prizeId": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
+      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-03-28T18:03:59.686Z",
+      "prize": {
+        "id": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (At Large)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "At Large",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 16,
+        "createdAt": "2026-03-26T18:56:53.099Z"
+      }
+    }
+  ],
+  "favoriteCount": 70,
+  "bucksTotal": 17300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,66 +332,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "9a9779d5-a605-49bc-87ab-a4bd65aaf526",
-      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
-      "prizeId": "8417c7e1-da6f-4b09-a3d6-c08913af8b88",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T17:30:20.669Z",
-      "prize": {
-        "id": "8417c7e1-da6f-4b09-a3d6-c08913af8b88",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - At Large",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "At Large",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 2,
-        "createdAt": "2026-03-26T18:56:51.535Z"
-      }
-    },
-    {
-      "id": "883b6c28-2b0d-4d65-aed5-e7db9e7417f7",
-      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
-      "prizeId": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
-      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-03-28T18:03:59.686Z",
-      "prize": {
-        "id": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (At Large)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "At Large",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 16,
-        "createdAt": "2026-03-26T18:56:53.099Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6d890c26-513d-4ac3-b152-ca0f9b47fd69",
   "name": "Route Weather",
   "description": "Weather forecast for long drives (USA & CAN)\nPlan smarter road trips with live weather forecasts, traffic conditions, and a safety score at every checkpoint along your drive.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:42:47.710Z",
   "updatedAt": "2026-03-26T19:48:04.649Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tovy S",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

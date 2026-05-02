@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8fbb847a-09c1-4a9e-b9cb-d11c550d4045",
   "name": "Pantr\u00e9e",
   "description": "A mobile-first AI cooking companion for people who don't love or don't have time to think about cooking but want to eat real food from what they already have. Tell it what's in your fridge, pantry, and freezer \u2014 it builds you a personalised recipe in seconds using Claude. Local-first, no account needed, works for families including toddlers. New in this build: swipe-to-delete gestures, cooking reminders with warm notifications, drag-and-drop weekly meal planner, recipe ratings, and full localisation in PT, EN, DE, ES, and FR.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:09:15.770Z",
   "updatedAt": "2026-04-10T12:11:52.489Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Liliana Gon\u00e7alves",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCEjoAgtcQi4zoH9Zhfwq3O0r5yzp2HwbJEOZS7cE3eGy9PLs=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 2250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

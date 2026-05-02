@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3e5ca2f5-fab4-46da-9981-0da20bb13e47",
   "name": "WhatsBiz AI \u2013 WhatsApp Business on Autopilot",
   "description": "WhatsBiz AI is an AI-powered WhatsApp automation platform designed for small and medium businesses in India.\n\nIt allows any business owner to set up a smart AI assistant for their WhatsApp in under 5 minutes \u2014 without coding, APIs, or technical knowledge.\n\nUsers simply enter their business details (products, services, FAQs), and the system generates a custom AI that automatically replies to customer messages in real-time on WhatsApp.\n\nKey Features:\n\u2022 Instant AI setup with business knowledge\n\u2022 Real-time WhatsApp auto-replies using AI\n\u2022 Multi-language support (Hindi, English, Hinglish)\n\u2022 QR-based WhatsApp connection (no API required)\n\u2022 Live chat dashboard for monitoring conversations\n\u2022 Smart responses based on business context\n\nProblem Solved:\nMillions of small businesses lose customers due to delayed replies on WhatsApp. WhatsBiz AI ensures instant responses 24/7, improving customer experience and conversions.\n\nHow it works:\n1. Enter business details\n2. AI generates assistant\n3. Connect WhatsApp via QR\n4. AI starts replying automatically\n\nTech Stack:\nReact, Node.js, PostgreSQL, Groq AI (Llama 3), whatsapp-web.js\n\nBusiness Model:\nSubscription-based SaaS (\u20b9499\u2013\u20b93999/month)\n\nImpact:\nBuilt for 50M+ Indian businesses using WhatsApp daily.\n\nThis project demonstrates how AI can empower local businesses with automation, improve response time, and increase revenue without technical complexity.\nLive demo includes real-time WhatsApp messaging where AI responds instantly after QR connection.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": "2026-05-02T12:21:50.011Z",
   "createdAt": "2026-05-02T12:21:49.338Z",
   "updatedAt": "2026-05-02T15:22:21.172Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "krishna gupta",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJsBdTAwyhvBdM6NdJQfh8qDz7Bbqo5H-I5qQa5710lFXADcw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:21:50.011Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

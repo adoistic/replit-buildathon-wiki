@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0661e095-0e7d-490d-9bca-ca38aba18a92",
   "name": "UpRiser - AI Life Optimizer",
   "description": "**UpRiser \u2013 Your AI-Powered Life Upgrade System**\n\nUpRiser is an AI-driven web application designed to help people rise above life\u2019s challenges\u2014financial stress, low motivation, unhealthy habits, and lack of direction.\n\nInstead of using multiple apps for budgeting, meal planning, mental health, and productivity, UpRiser brings everything together into one simple, powerful experience.\n\nUsers describe their current situation in their own words. In seconds, UpRiser generates a complete, personalized life improvement plan across five key areas:\n\n* **Financial Stability:** Smart budgeting and practical money-saving strategies\n* **Mental Wellbeing:** Encouraging messages and mindset shifts to stay motivated\n* **Food & Health:** Simple, affordable weekly meal plans\n* **Social Life:** Realistic suggestions to reconnect and build relationships\n* **Lifestyle & Routine:** Easy-to-follow daily structure and habits\n\nWhat makes UpRiser unique is its focus on **clarity and action**. Instead of overwhelming users, it breaks everything down into small, achievable steps they can start immediately.\n\nUpRiser is built for real life\u2014for people who feel stuck, overwhelmed, or unsure where to begin. With just one input, it transforms confusion into direction and helps users take control of their time, money, and wellbeing.\n\n**Tagline:** Rise above. Start small. Move forward.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T22:01:44.999Z",
   "updatedAt": "2026-04-01T22:59:29.009Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Iulian S. Tuca",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

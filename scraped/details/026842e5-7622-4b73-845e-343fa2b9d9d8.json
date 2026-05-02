@@ -1,9 +1,10 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "026842e5-7622-4b73-845e-343fa2b9d9d8",
   "name": "DISPERT",
   "description": "Your all-in-one planner for peak performance. We empower everyday people to master their productivity and provide the roadmap to turn ambitious dreams into actionable reality",
   "thumbnailUrl": "/objects/uploads/9d34f9d4-0425-4aa2-accd-e933a7aa38b0",
-  "demoUrl": "https://9eecb35a-16dd-4283-90ec-e8a687bb3e6d-00-2gtewkt5ywz28.kirk.replit.dev/",
+  "demoUrl": "https://dispert.replit.app/mobile/",
   "replitProjectUrl": "https://replit.com/@tomazpg22/Smart-Planner-App",
   "videoUrl": null,
   "websiteUrl": null,
@@ -15,9 +16,8 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:57.248Z",
   "createdAt": "2026-05-02T12:25:56.401Z",
-  "updatedAt": "2026-05-02T12:35:15.371Z",
+  "updatedAt": "2026-05-02T19:55:03.605Z",
   "tags": [
     {
       "id": "f2820930-4b99-4295-83c6-5f4da0e6f172",
@@ -34,6 +34,10 @@
     {
       "id": "8a55bedf-e422-4681-abfa-814e493afdb6",
       "name": "dream planner"
+    },
+    {
+      "id": "98e0c53a-4363-43b2-90d8-a5226bd6f777",
+      "name": "high performance"
     }
   ],
   "user": {
@@ -43,6 +47,13 @@
     "displayName": "Tomaz Gon\u00e7alves",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLQc03V2R0UnSEtLAaWY6-q3HTU1-_b4zYs_Qy26FXub4fpJw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:57.248Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

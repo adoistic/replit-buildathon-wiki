@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8a4ac775-2c39-4027-bef8-30ca591e9cf7",
   "name": "SpeakLead",
   "description": "SpeakLead lets sales professionals capture leads by voice. Dictate client details in English or Spanish after a call, and SpeakLead instantly parses the information into structured CRM fields \u2014 no typing, no data entry, no missed details. \"Speak it. Capture it. Close it.\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T04:42:06.942Z",
   "updatedAt": "2026-04-09T18:11:51.105Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ivan Lopez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLp4hCOArxFlB2CtGKrEN6DAZTcl4WTYYvdcDiSZ0D3J_FYDw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

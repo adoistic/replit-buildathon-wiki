@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "97e8534b-b259-4971-9b76-5e198a2bfd38",
   "name": "Riplane",
   "description": "By connecting to tools like GitHub, Jira, and Slack, Riplane passively tracks how tasks move through your workflow\u2014from assignment to completion. It measures how long work spends in each stage, learns patterns across individuals and task types, and continuously builds a real-world model of how your team operates.\n\n----\n\nRiplane is an AI-powered workflow intelligence layer that learns how work actually flows through your team\u2014then uses that data to predict outcomes in real time.\n\nToday, most teams rely on estimates, story points, and intuition to plan work. But in reality, timelines drift, bottlenecks hide in plain sight, and performance is often misunderstood.\n\nRiplane replaces guesswork with observed behavior.\n\nBy connecting to tools like GitHub, Jira, Linear, and Slack, Riplane passively tracks how tasks move through your workflow\u2014from assignment to completion. It measures how long work spends in each stage, learns patterns across individuals and task types, and continuously builds a real-world model of how your team operates.\n\nAfter just a small number of completed tasks, Riplane begins generating predictive insights:\n\nHow long a task is likely to take for a specific person\nWhere delays are most likely to occur\nHow workflow changes impact timelines\n\nInstead of evaluating people in isolation, Riplane highlights how work actually flows\u2014surfacing bottlenecks, improving planning accuracy, and helping teams make better decisions with less friction.\n\nRiplane isn\u2019t another dashboard. It\u2019s a shift from estimating work\u2026 to understanding it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:07:50.605Z",
   "updatedAt": "2026-04-09T16:35:45.897Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kevin Jordan",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

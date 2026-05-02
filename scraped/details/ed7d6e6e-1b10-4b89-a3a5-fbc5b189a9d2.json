@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ed7d6e6e-1b10-4b89-a3a5-fbc5b189a9d2",
   "name": "0docs",
   "description": "0docs is a visual documentation builder ( like Mintlify) that lets you create, design, and publish professional documentation sites \u2014 without writing a single line of code. Whether you're documenting an API, a product, or an internal knowledge base, 0docs gives you complete creative control.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:07:24.268Z",
   "createdAt": "2026-05-02T13:07:23.429Z",
   "updatedAt": "2026-05-02T15:29:13.416Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Arun Raj Kumar",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:07:24.268Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

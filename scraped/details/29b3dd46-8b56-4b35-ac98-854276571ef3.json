@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "29b3dd46-8b56-4b35-ac98-854276571ef3",
   "name": "scrollsmart.info",
   "description": "ScrollSmart is an app that flips the script on screen time: teens have to complete a financial literacy lesson before they unlock their scroll time. No money class, no phone. It turns the thing parents already fight over \u2014 screen time \u2014 into a built-in incentive to learn real money skills like budgeting, saving, and investing. Theres a waitlist now while building. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T20:47:25.730Z",
   "updatedAt": "2026-03-31T18:15:26.050Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-41891745",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIhBF0GtalFdq7L68eb4PXWZDzQsSlA2QrKTnaqJm17-wV3Vw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bae9154f-e5b5-4ea1-9ef3-2f071b88f9ed",
   "name": "ResumeFlow AI",
   "description": "AI-powered resume builder designed to help job seekers create ATS-optimized resumes in minutes.\n\nResumeFlow AI uses advanced AI to generate impactful bullet points, match resumes with job descriptions, and provide a smart resume score to improve hiring chances.\n\nUsers can input their experience and skills, and the system automatically transforms them into professional, results-driven resume content. It also suggests missing keywords based on job descriptions to increase ATS compatibility.\n\nKey Features:\n\nAI Resume Builder\nSmart Bullet Point Generator\nJob Description Keyword Matching\nResume Score (ATS Optimization)\nInstant Resume Export\n\nBuilt for students, job seekers, and professionals who want faster, smarter, and more effective resumes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T08:17:15.576Z",
   "updatedAt": "2026-03-28T04:28:24.179Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shivaji Khandagale",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

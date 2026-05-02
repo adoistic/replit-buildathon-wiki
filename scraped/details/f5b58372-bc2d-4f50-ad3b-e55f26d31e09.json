@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f5b58372-bc2d-4f50-ad3b-e55f26d31e09",
   "name": "Rep Plot",
   "description": "The average renovation goes $15,000 over budget. Not because contractors are bad \u2014 but because somewhere along the way, what you meant and what actually got built weren\u2019t the same thing.\n\nRep Plot is my attempt to fix that.\n\nYou just describe your home the way you naturally would \u2014 and it turns into a real, usable floor plan in seconds.\n\nNo CAD. No learning curve. No back-and-forth trying to explain what you meant. If you can picture it, you can lay it out.\n\nFrom idea \u2192 something real, in about a minute.\n\n//\n\nWe\u2019re honestly grateful to be a Buildathon finalist. If you shared feedback for us, scored us, or invested in us \u2014 thank you. That support matters more than you think.\n\nIf you\u2019ve got a minute, try it. Break it. See what works, what doesn\u2019t.\n\nThe most helpful thing right now is real feedback and honest scoring \u2014 that\u2019s how this gets better.\n\nAnd if you\u2019ve got any Replicash left and think this is worth backing, we\u2019d appreciate it.\n\n//\n\nColor and website name were inspired by Replit. \n\nFeatured comments - \u201cNice work. Good luck in the buildathon\u201d \u2014 Ryammar, Reddit 2026. (Officially the comment that\u2019ll keep me going until I run out of credits)",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 35,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:54:46.238Z",
   "updatedAt": "2026-04-16T17:41:25.112Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Khizer Husain",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 35,
+  "bucksTotal": 23660,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

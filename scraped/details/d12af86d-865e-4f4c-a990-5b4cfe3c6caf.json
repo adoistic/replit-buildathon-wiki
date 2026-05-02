@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d12af86d-865e-4f4c-a990-5b4cfe3c6caf",
   "name": "Trip Mate",
   "description": "  TripMate \u2014 Find Your Travel Companion\n\n  Solo travel is on the rise, but finding the right travel buddy is still broken. TripMate is a mobile app that helps solo travelers\n  discover compatible companions and plan trips together \u2014 powered by AI.\n\n  What it does:\n  - AI-Powered Matching \u2014 Our matching engine analyzes travel styles, preferences, and personality types to calculate compatibility\n  scores between travelers, so you connect with people who actually travel the way you do.\n  - Smart Itinerary Generation \u2014 Once a group is formed, AI generates a collaborative itinerary tailored to everyone's interests,\n  budget, and schedule.\n  - Real-Time Group Chat & Coordination \u2014 Built-in messaging, shared itineraries, cost splitting, and map views keep your trip\n  organized from planning to departure.\n  - Traveler Type Profiling \u2014 A 5-step onboarding flow determines your unique traveler personality type, making matches more\n  meaningful from day one.\n\n  How it's built:\n  - Frontend: React Native (Expo 54) with file-based routing\n  - Backend: Supabase (auth, real-time chat, RLS-secured data) + Express 5 API server for AI endpoints\n  - AI: OpenAI integration for matching scores, itinerary suggestions, and traveler type classification\n  - Infra: TypeScript monorepo (pnpm workspaces), OpenAPI spec-driven development with auto-generated API clients and Zod validation\n\n  Why it matters:\n  67% of millennials and Gen Z want to travel solo but cite safety and loneliness as top concerns. TripMate turns solo travel into a\n  social experience \u2014 without the awkwardness of random hostel meetups.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T06:05:00.407Z",
   "updatedAt": "2026-04-07T12:51:54.388Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-56683710",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIOUw6lZhAq9gIeVM4TbNV5hgIrAnWuSM_gRb9uTur4ZeasGg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

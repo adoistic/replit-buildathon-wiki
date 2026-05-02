@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "89aaf2e6-819d-481d-bbc6-ac45bbe8d632",
   "name": "Parentra",
   "description": "Becoming a parent is one of the most important and overwhelming phases in life. Information is everywhere, but clear guidance is not. People jump between Google searches, forums, doctors, and checklists, trying to figure out what to do and when.\n\nOur app is built to solve exactly that.\n\nIt acts as a personal operating system for future parents, guiding them from the first thought of having a child through pregnancy and into the first years of parenting. Instead of static content, the app provides a dynamic, personalized timeline that answers one simple question every day: what matters now?\n\nUsers receive clear daily guidance, structured tasks, and practical recommendations tailored to their exact stage. From fertility and pregnancy to birth preparation, childcare, and early life decisions, everything is organized in one place.\n\nA core feature is an AI powered assistant that allows users to ask real questions in real time. Whether it is about nutrition, symptoms, appointments, or administrative topics like parental benefits, the app provides fast, relevant answers without the need to search across multiple sources.\n\nUnlike existing solutions, we focus on execution, not just information. We help users stay on top of tasks, make decisions, and navigate local processes such as healthcare systems, paperwork, and childcare planning.\n\nThe goal is simple. Reduce stress, remove uncertainty, and give parents clarity during a complex life transition.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:02:57.204Z",
   "updatedAt": "2026-03-27T03:07:21.656Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nils",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774522246548_8f53f9060e6d5c7ac46233821018b015.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56634858",
@@ -240,6 +246,5 @@
       "profileImageUrl": null,
       "inviteId": "147af605-b8c6-456c-a93a-7d346b4bd785"
     }
-  ],
-  "awards": []
+  ]
 }

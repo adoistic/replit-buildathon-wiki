@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b0c34da5-286e-4ca4-993b-00992834de9c",
   "name": "FlowIQ",
   "description": "FlowIQ detects exactly where your money is leaking \u2014 and quantifies it in dollars per year.\nMost finance apps show you charts. FlowIQ shows you what it costs you to do nothing.\nThe deterministic engine scans your transactions across 9+ leakage patterns: Cash Drag (idle savings missing 4%+ HYSA yields), Silent Subscriptions, Bill Creep, Behavioral Drift, Fee Bleed, Misallocation, and Duplicate Charges.\nEvery finding is ranked by annual dollar impact, backed by real transaction evidence, and paired with a specific action. 100% deterministic \u2014 no hallucinations.\nTry the live demo (no login required) or upload a CSV from any major bank to analyze your own finances.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T04:23:41.810Z",
   "updatedAt": "2026-04-03T11:52:23.891Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Justin Clouse",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 1815,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

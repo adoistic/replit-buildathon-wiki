@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "349f528f-ab23-4083-b318-e65fe8c32d5a",
   "name": "RapportAI",
   "description": "The first AI tool for Moroccan academic reports. Students \ngenerate their full PFE, internship report or thesis in \n30 minutes instead of 3 months. Guided form \u2192 Claude API \n\u2192 Word .docx export ready to submit. Compatible with 80+ \nMoroccan university templates. \nIncludes JuryAI to prepare for oral defense.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T11:01:58.674Z",
   "createdAt": "2026-05-02T11:01:57.824Z",
   "updatedAt": "2026-05-02T15:03:16.190Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Akrammarouane1937",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ2LQzWt7fYgbaibztKH2_2Sb6dFdwgzrV68tmy8wKeJpLT7U4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T11:01:58.674Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

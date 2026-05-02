@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8b869ef7-1622-4e47-bdb3-b116befd585c",
   "name": "ISW Coffee Lounge",
   "description": "ISW Coffee Lounge is a private, members-only community created to support Independent Social Workers through connection, peer support, and shared professional resources. It provides a secure space for discussion and reflection, networking, direct messaging, and recommendations for useful tools, books, and journals.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T16:20:11.312Z",
   "updatedAt": "2026-04-07T16:26:25.159Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "DANIEL WEATHERBY",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL3XqO3V8r05UgAsP8U6Ww__kfJStD1E-2C7l0yCdt_rsYMU6w=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

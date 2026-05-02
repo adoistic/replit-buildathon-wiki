@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "44deaa16-1278-43fd-90b9-eb84ae88f32c",
   "name": "Unsocial",
   "description": "Unsocial is a comprehensive behavioral intervention system designed to treat social media addiction by re-engineering how we interact with technology. It moves beyond passive tracking to active, intelligent filtering of the digital noise that drains our productivity.\n\nKey Features:\n\nNoScroll\u2122 Engine: Integrates specialized detection to intercept and block infinite-scroll loops in Reels, Shorts, and TikTok.\n\nScroll Analytics & Quotas: Tracks physical \"swipes\" in real-time, allowing users to set a daily \"Scroll Budget\" to prevent doomscrolling.\n\nSelective Content Filtering: Enables whitelisting of specific YouTube channels or X accounts, ensuring you only consume meaningful, pre-selected content.\n\nVIP Notification Shield: Filters messaging alerts (WhatsApp, Messenger) to only allow high-priority contacts during deep-work sessions.\n\nPomodoro Synergy: Built-in focus timers that reward users with social media time only after finishing productive work sessions.\n\nBy combining analytics, interception, and reward-based productivity, Unsocial gives users their minds back from the grip of modern algorithms.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": "2026-05-02T11:25:19.111Z",
   "createdAt": "2026-05-02T11:25:18.320Z",
   "updatedAt": "2026-05-02T15:23:15.367Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "AMER",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNsYEQf0JNXpGhbmRL0h8edkhq9pNkJzTZz04aRogtgeC5dA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T11:25:19.111Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

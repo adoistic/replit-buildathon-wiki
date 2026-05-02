@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e69595c8-419c-4e74-96dc-5d02dd341bbc",
   "name": "Fonte Certa Social",
   "description": "Fonte Certa Social ajuda criadores, educadores e profissionais a transformar textos em publica\u00e7\u00f5es para redes sociais com mais cuidado.\n\nO app identifica afirma\u00e7\u00f5es principais, classifica n\u00edveis de confiabilidade, gera alertas sobre falta de fontes, exageros ou opini\u00e3o apresentada como fato, compara duas vers\u00f5es de um texto e exporta relat\u00f3rios em PNG/PDF.\n\nEle tamb\u00e9m gera vers\u00f5es adaptadas para LinkedIn, X, Facebook e Instagram.\n\nA ferramenta n\u00e3o substitui checagem jornal\u00edstica profissional; ela funciona como uma revis\u00e3o factual assistida para apoiar uma comunica\u00e7\u00e3o mais respons\u00e1vel.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:33:00.477Z",
   "createdAt": "2026-05-02T15:32:59.619Z",
   "updatedAt": "2026-05-02T16:02:22.705Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58514525",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJJ6P7MTnJuBtDh7EiU5u_RRTxK71olYTET6mHFDzCeFuf_5Kjq=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:33:00.477Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

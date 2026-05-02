@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a2631ffe-6a9b-4a78-a7f3-5e7fb7d9c77b",
   "name": "Biorbixx",
   "description": "I turned the idea of Biorbixx into a simple AI concept\u2014like a smart assistant for hospitals. It shows how data moves through Biorbixx\u2019s main tools, such as predictive models and advanced AI systems, and reaches the people who need it. This creates a smooth system that helps doctors make better decisions, makes hospital work more efficient, and improves patient care by bringing different pieces of information together into clear, useful insights.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T19:27:35.977Z",
   "updatedAt": "2026-03-27T19:55:31.489Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Bede Nnodi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

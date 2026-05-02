@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b95fdfa3-13ed-49d9-8f83-3219780c39ec",
   "name": "GCal Task Manager",
   "description": "GCal Task Manager uses AI to seamlessly automate your scheduling workflow. With simple natural-language input, it can generate and organize Google Calendar events and tasks\u2014categorizing them by priority, color, deadlines, and more. Over time, the system adapts to your preferences and communication style, continuously refining its scheduling decisions to align with your specific needs and routines.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T19:35:16.423Z",
   "updatedAt": "2026-03-30T19:44:32.805Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mark Lin",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

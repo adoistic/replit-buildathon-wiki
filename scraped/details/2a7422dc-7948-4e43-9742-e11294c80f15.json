@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2a7422dc-7948-4e43-9742-e11294c80f15",
   "name": "KonveyN2AI",
   "description": "This project focuses on solving how AI can safely modernize enterprise legacy systems, especially in COBOL-heavy industries like banking, insurance, healthcare, and government. The project compares Anthropic\u2019s agentic modernization approach with Konveyn2ai\u2019s semantic, ontology-based assessment-first model, and analyzes how these strategies affect technical risk, business value, and market dynamics. It focuses on a key question: can probabilistic AI safely modernize mission-critical legacy systems, or does real transformation require deterministic architectural understanding first?",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T19:59:35.921Z",
   "updatedAt": "2026-04-15T21:40:45.273Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Neeharika Vemulapati",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK7gRMGov1IgUDBgMFjLc1vsMPaD-g6TMSkKcCOr4KN6QFBKegzbA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 6700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "2762033",
@@ -268,6 +274,5 @@
       "profileImageUrl": null,
       "inviteId": "1f675017-11aa-4aae-86cb-8664a6759d92"
     }
-  ],
-  "awards": []
+  ]
 }

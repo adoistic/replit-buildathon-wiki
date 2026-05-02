@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "91c5c4e3-5d4d-4cb4-9761-1d0d50952237",
   "name": "My Branches",
   "description": "Family life is beautiful, but it can also be complicated. Between busy schedules, scattered contact information, and the challenge of keeping everyone in the loop, it's easy to lose touch with the people who matter most. My Branches solves that.\nWe're not just another organization app\u2014we're a platform built specifically for the way families actually work. From your immediate household to your extended family network, My Branches helps you:\n\u2022 Keep Everyone's Info Current \u2013 No more outdated address books or group texts asking \"What's your new address?\" Each family member maintains their own contact information, so everyone always has the latest details.\n\u2022 Plan Events That Bring You Together \u2013 Whether it's a milestone birthday, holiday gathering, or multi-generational reunion, our event planning tools help you coordinate dates, manage RSVPs, assign tasks, and keep everyone on the same page.\n\u2022 Communicate Effortlessly \u2013 Stay connected with real-time group chat designed for families. Share updates, photos, and moments without the noise of social media.\n\u2022 Never Miss a Birthday \u2013 Automatic birthday reminders ensure you never forget to celebrate the people you love.\n\u2022 Print Labels & Envelopes \u2013 Sending holiday cards or invitations? Generate address labels and envelopes directly from your family contacts.\n\u2022 Organize with Confidence \u2013 Create unlimited family groups, manage tasks together, and give admin access to the family members who help keep everything running smoothly.\nBuilt for Real Families\nWe know that families come in all shapes and sizes. That's why My Branches supports both your core household and your extended family network\u2014grandparents, aunts, uncles, cousins, and everyone in between. And because we understand that not everyone is equally tech-savvy, we've designed My Branches to be simple and intuitive for users of all ages.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T17:05:33.038Z",
   "updatedAt": "2026-04-03T17:15:03.647Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Sheila Potter",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLAWHelnUQGKTpVmKHt5Rs6ArptXBAwwBnK46i69I3wUOBos7NV=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1ad7f2f9-5995-49fa-8423-71c3b3331080",
   "name": "Velora \u2014 Beauty & Wellness Booking Platform",
   "description": "Velora is a full-stack beauty and wellness booking platform built for spas, salons, and wellness centers. Customers can browse services across categories like massage, skin care, hair styling, and nails \u2014 then book appointments with their preferred therapist in just a few clicks. The platform features a multi-step booking flow with coupon and gift card support, a loyalty points system, and customer reviews. An admin dashboard gives business owners full visibility into bookings, revenue, staff, and clients. Built with React, Node.js, Express, and PostgreSQL \u2014 deployed and production-ready.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T11:01:49.618Z",
   "updatedAt": "2026-03-27T11:07:47.368Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ddd sssde",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

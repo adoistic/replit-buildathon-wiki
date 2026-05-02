@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8bddd269-e76b-406c-a222-674192a9b05a",
   "name": "WitnessIt",
   "description": "WitnessIt - Real-Time Incident Documentation & Evidence Authentication\nMobile app enabling civilians to capture, authenticate, and organize incident evidence with legal-grade chain of custody. Features include SHA-256 hashing for tamper detection, location-based 2-party consent verification, QR-code witness onboarding for collaborative evidence collection, and automated PDF report generation. Built with React Native/Expo for cross-platform deployment, designed for car accidents, disputes, insurance claims, and legal documentation.\nKey Innovation: Brings professional forensic evidence standards to everyday incidents, making legally admissible documentation accessible to anyone with a smartphone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:51.211Z",
   "createdAt": "2026-05-02T12:25:50.401Z",
   "updatedAt": "2026-05-02T14:03:24.842Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "MythikMayhem",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK122hVo_8-c-SeViwgSf--c5SHjehVp4iPxxXUiSCSe-zRZnUq=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:51.211Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

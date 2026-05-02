@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "283c9bee-a00a-4c0f-89dd-5bc6be1de021",
   "name": "DogMap",
   "description": "Its is a layer for google maps that focuses on telling whether a place is dog friendly. This classification is split into three categories depending on the places attributes. The three categories are unknown, possibly dog friendly, and dog friendly.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:22:31.025Z",
   "updatedAt": "2026-04-03T17:37:50.490Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Shivansh Bhatt",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

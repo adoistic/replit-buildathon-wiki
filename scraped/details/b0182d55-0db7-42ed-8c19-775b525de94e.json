@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b0182d55-0db7-42ed-8c19-775b525de94e",
   "name": "Chunky Munster - The Ultimate Dev Toolset",
   "description": "Chunky Munster is a growing toolbox of super-simple, no-BS, web tools for people who build things.\nNeed to quickly extract emails from messy text? Convert JSON?  Need an invoice generator ? Count words? Decode something? Convert file formats ? Want to test your typing speed ? We got you ! \nWe\u2019re building a clean, dark, neon-powered collection of tools that just work \u2014 no signups, no nonsense.\n\nWe have just 'LAUNCHED' an epic SPACE CALENDAR that give you the latest space news, satellite missions, rocket launches and even the lunar cycles all in one place ! \n\nConsider this the tool sets of tool sets !!\n\nBookmark it - Like it - Love it - Support it ! \n\nEven a share is so much appreciated. \n\nThank you so much for all of your kind words and support.\n\nThis has been a project full of fun, despair, late nights, laughs, frustration, joy and everything else combined. \n\nToo infinity and beyond. \n\nPeace !\n\nwww.chunkymunster.com \n\nWho\u2019s ready? \n\n#ChunkyMunster #WebTools #ProductivityTools #DeveloperTools",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T22:38:28.306Z",
   "updatedAt": "2026-04-10T04:09:38.098Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Chunky Munster",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1Rp5-CNiTBCw_au_FrVj7e1e5TbEf8Dhq8mkIEmemIitB-f4=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 22,
+  "bucksTotal": 15680,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

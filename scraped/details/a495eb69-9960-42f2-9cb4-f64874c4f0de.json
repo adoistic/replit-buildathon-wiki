@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a495eb69-9960-42f2-9cb4-f64874c4f0de",
   "name": "Actual Intelligence (AI)",
   "description": "Stop outsourcing your thinking. Protect your Actual Intelligence.\n\nThe Problem: As AI tools become ubiquitous, users are developing \"AI dependency.\" Instead of using AI as a co-pilot, we are using it as a crutch - outsourcing our critical thinking, suffering from \"blank page panic,\" and experiencing cognitive atrophy. Existing site blockers are too rigid, treating AI like a forbidden site rather than a behavioural dependency.\n\nThe Solution: \"Actual Intelligence\" is a digital wellbeing tracker and cognitive firewall. It monitors your reliance on AI platforms and visualizes your \"brain health\" in real-time, forcing you to earn back your cognitive autonomy through unassisted deep work.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T20:51:41.871Z",
   "updatedAt": "2026-04-10T15:53:29.972Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Monit Gupta",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

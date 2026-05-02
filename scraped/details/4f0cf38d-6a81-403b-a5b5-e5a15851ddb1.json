@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4f0cf38d-6a81-403b-a5b5-e5a15851ddb1",
   "name": "Pallas",
   "description": "Pallas is a geopolitical strategy simulation and model-training framework built in C++ for users who want more than a toy battlefield and more than a black-box AI demo. It is designed as a full operational stack where deterministic simulation, policy learning, live command-and-control visibility, and reproducible evaluation all work together in one codebase.\n\nAt its core, Pallas models a world of AI-governed countries competing, negotiating, escalating, recovering, and adapting over time. Every simulation tick is meaningful: military posture shifts, supply and logistics constraints propagate, diplomatic treaties form and break, strategic pressure changes, and model decisions produce visible consequences in both state trajectories and leaderboard outcomes.\n\nThe project is intentionally engineered for serious iteration loops. You can train models with configurable architecture and optimization controls, deploy those models directly into a live battle runtime, hot-swap uploaded .bin weights per country, inspect world state and diagnostics through REST APIs and the Warroom UI, and then replay outcomes frame by frame to understand exactly what happened and why.\n\nPallas is built around deterministic fixed-point world math so experiments are repeatable and debuggable. This makes it practical for benchmarking, regression validation, tournament-style ranking, and scenario-bank evaluation, rather than relying on unstable one-off runs. In other words, Pallas is not just about generating interesting battles; it is about producing reliable strategic AI workflows you can measure, compare, and improve.\n\nN.B. For the project to work, you have to fetch the code from github som1o/pallas and actually train some models (instructions available in readme, just one thing: first go into the build directory and then run the executable, cd build and then ./pallas ...)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:16:31.509Z",
   "createdAt": "2026-05-02T13:16:30.835Z",
   "updatedAt": "2026-05-02T16:10:50.470Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Muktadirsomio",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:16:31.509Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

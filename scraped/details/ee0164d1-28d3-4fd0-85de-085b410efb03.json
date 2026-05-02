@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ee0164d1-28d3-4fd0-85de-085b410efb03",
   "name": "Can I Plant?",
   "description": "Remove the stress of planting and plant care with Can I Plant. Get a clear answer of yes, no, or wait based on real weather data, not generic planting dates. Can I Plant uses NOAA forecasts and climate trends to take the guesswork out of when to plant and harvest. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:38:32.774Z",
   "createdAt": "2026-05-02T12:38:31.875Z",
   "updatedAt": "2026-05-02T12:50:46.419Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jack Nixon",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ_Wji3NnlT455k-AA6s_T7dgg1AkCG4ooT0jReNllySUE5Rfg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:38:32.774Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

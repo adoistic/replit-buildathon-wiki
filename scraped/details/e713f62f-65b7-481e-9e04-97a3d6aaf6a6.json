@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e713f62f-65b7-481e-9e04-97a3d6aaf6a6",
   "name": "IEP Time Machine",
   "description": "What if IEP teams could see the potential impact of their decisions before finalizing them?\n\nIEP Time Machine is a decision simulation platform designed to support special education teams as they build and revise IEPs. As goals, services, and accommodations are added or adjusted, the system dynamically models how those changes could influence a student over time across areas such as academic growth, independence, and confidence.\n\nEducators begin with a student profile (using mock or anonymized data for the purposes of our demo) and interact with the IEP in a familiar format. As decisions are made, the platform surfaces multiple potential trajectories, each accompanied by clear visualizations and narrative insights that highlight tradeoffs, unintended consequences, and areas that may require deeper discussion.\n\nThe goal is to make thinking visible. Teams are able to explore how different combinations of supports may shape long-term outcomes, strengthening collaboration and bringing greater clarity to complex decisions. The system is grounded in educational best practices and designed to expand professional judgment rather than replace it.\n\nBuilt with a privacy-first architecture, IEP Time Machine is designed to integrate into real educational environments while safeguarding sensitive data.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:36:23.931Z",
   "updatedAt": "2026-04-14T04:03:27.462Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Megan Hsu",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1726367247124_fedd5b3fedec495286210efd20edab92.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

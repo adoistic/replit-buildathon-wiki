@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d9366689-a6cc-45e4-a869-ee6cfc72b782",
   "name": "Frugal Frannie",
   "description": "Frugal Fannie helps everyday people understand and cut their monthly costs across three areas: electricity, water, and groceries. The site is educational and interactive, giving people hands-on tools that show exactly how much they can save by making specific changes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:28:29.350Z",
   "createdAt": "2026-05-02T14:28:28.657Z",
   "updatedAt": "2026-05-02T18:34:59.899Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Christie Trent",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777732337676_4098e8013fee7e9a266aa9292d6e7b9f.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:28:29.350Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

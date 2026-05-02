@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7405a847-6ab1-46b0-affb-df562594a920",
   "name": "CalmShift",
   "description": "CalmShift is a simple operational system that replaces the old notebook and stopwatches with smart automation for nail salon.\n\nWhen a customer sits down and the massage chair is turned on, the timer starts automatically. No more guessing. No more rushing. No more secret timer changes.\n\nThe live dashboard shows every chair in real time \u2014 green when ready, red when running. When a service finishes, the chair automatically joins the fair digital queue.\n\nTechnicians simply tap I'm Ready for manicures or claim their finished chair. Managers get full visibility and one-tap assignment.\n\nEven your customers can check live availability and estimated capacity directly on your salon website.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:54:11.320Z",
   "createdAt": "2026-05-02T18:54:10.457Z",
   "updatedAt": "2026-05-02T19:10:16.882Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Thedan200012",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKT1vntF1c16viORCtZ4g-Euq7mZQ8g_4SoWs5bbOEIamMI8xes=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:54:11.320Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

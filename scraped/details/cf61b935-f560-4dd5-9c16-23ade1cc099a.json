@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cf61b935-f560-4dd5-9c16-23ade1cc099a",
   "name": "DJedi Alliance ~ the game",
   "description": "The DJedi journey is a path of service, responsibility, and conscious leadership. Every player begins as a DJedi, answering the call to protect life, support others, and live with purpose. Through simple, real-world missions, DJedi practice peace daily\u2014guided by elemental wisdom, ethical technology, and care for people and the Earth.\n\nAs they complete missions, DJedi earn Experience Points (XP) that reflect learning, growth, and skill development, and Mana, a daily energy resource that encourages balance, rest, and sustainable engagement. Peace is not rushed or gamed\u2014it is practiced with intention.\n\nDJedi are supported by the DJedi Academy, where teachings, reflections, and trainings deepen understanding of service, ethics, and leadership. Learning is embodied through action, not memorization.\n\nAs trust grows, DJedi join or form a Team, learning collaboration, accountability, and shared stewardship through humanitarian action and community service. Their Leadership becomes visible through reliability, care for others, and the ability to guide action with integrity. Peace shifts from an idea to a lived practice through consistent participation.\n\nThose who demonstrate integrity, consistency, and leadership may be invited to walk the path of the DJedi Knight, leading missions, supporting humanitarian response, facilitating healing, and protecting ecosystems and communities. With years of embodied service and wisdom, some Knights become DJedi Masters, serving as teachers and stewards of long-term vision and ethics.\n\nEach journey leaves a living legacy, recorded in the Peace Passportal. There is no finish line\u2014only deeper responsibility and continued care for life.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T16:14:52.178Z",
   "updatedAt": "2026-04-09T18:09:54.264Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Beth Farmer",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 2000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

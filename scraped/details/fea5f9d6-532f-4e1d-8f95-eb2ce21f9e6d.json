@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fea5f9d6-532f-4e1d-8f95-eb2ce21f9e6d",
   "name": "Fungi.SYS",
   "description": "All in one solution for monitoring and automating tasks in a small urban mushroom farm.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:44:59.522Z",
   "updatedAt": "2026-03-27T17:12:51.793Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "LOL",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzZPvbDpX6bzlAmKdskTD6qXssIfYLPCSJAsC3itFdYCQHwFEI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

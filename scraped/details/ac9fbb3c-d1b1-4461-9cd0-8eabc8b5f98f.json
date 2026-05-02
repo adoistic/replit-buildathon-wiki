@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ac9fbb3c-d1b1-4461-9cd0-8eabc8b5f98f",
   "name": "OutQuest",
   "description": "My daughters are great kids. Smart, funny, full of energy.\n\nAnd they would spend 10 hours a day on a screen if I let them.\n\nI built OutQuest because I kept running into the same wall every parent I know hits: you take the device away and they have nothing to do, or you give it back and they disappear into it. Neither option actually wins.\n\nOutQuest is a third option.\n\nIt's a family challenge platform where the phone is the starting gun, not the destination. Families get a rotating feed of real-world missions -- outdoor adventures, social challenges, creative builds -- and kids snap a photo to prove they actually did it. \n\nThe Anthropic Claude vision API judges every photo submission in seconds. No parent approval required, no arguing about whether it counts. The AI sees what happened and calls it.\n\nEvery approved completion awards XP to three leaderboards at once: the household (who in your family is crushing it this week), the family score (your family vs. connected friends), and the friends list (a social graph built on parent-to-parent connections). Families can Dare each other -- pick a preset challenge from our curated list, send it with a 48-hour clock, and earn 1.5x XP when it's completed.\n\nOver time, every neighborhood where your family completes a challenge warms up on a Mapbox heat map. You can see exactly where your friends' families have been active too.\n\nThe business model is clean: free tier gets families hooked on the core loop, and a $19.99 lifetime unlock removes every limit permanently. No subscription, no monthly guilt. Just pay once and play forever. Business partnerships -- local sponsors, branded challenge packs, community org events -- are the second revenue channel.\n\nI am building this in three weeks on Replit Agent 4, starting from a blank project on March 25th. \n\nThe whole thing started because I wanted something I could actually use with my own kids.\n\nThat's still the best reason to build anything.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 53,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T23:39:00.288Z",
   "updatedAt": "2026-04-16T19:57:59.980Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Warren Schuitema",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKBWB6Iq28bqbc8B7zsAIURaGnh12ScuSD3_B02PXtxP_v1mw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 53,
+  "bucksTotal": 22260,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

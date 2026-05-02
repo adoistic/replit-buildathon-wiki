@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "da4f813b-f8f6-4035-850b-35028ccc03f6",
   "name": "Social Media AI Hub \"Your InfuenceForgeAI\"",
   "description": "Social Media AI Hub \"Your InfuenceForgeAI\" is an autonomous Agentic Social Media OS that lets creators manage every platform from one beautiful dashboard. Five collaborating AI Agents handle content generation & repurposing, predictive trend forecasting, growth coaching, brand protection (Guardian), sentiment analysis, ROI forecasting and fully autonomous campaigns.\n\nBuilt in <24 hours with Replit Agent 4 in Durban, South Africa, for Replit\u2019s 10th Birthday. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:39:14.996Z",
   "createdAt": "2026-05-02T12:39:14.318Z",
   "updatedAt": "2026-05-02T17:50:01.952Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "UbukhosiTech",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:39:14.996Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

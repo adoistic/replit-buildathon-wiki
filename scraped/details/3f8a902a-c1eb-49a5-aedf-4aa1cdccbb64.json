@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3f8a902a-c1eb-49a5-aedf-4aa1cdccbb64",
   "name": "CLAVE GTM",
   "description": "CLAVE has been built to drive execution behaviour across sales and marketing teams and to reduce the time spent gathering information. CLAVE has been built to unlock the 3% or buyers in market at anyone time and to give users access to insights across their internal context mixed with external context to create stories that land them meetings that land them pipeline that then land them revenue.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T07:58:34.077Z",
   "updatedAt": "2026-04-02T17:59:33.906Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-42730309",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

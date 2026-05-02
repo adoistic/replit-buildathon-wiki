@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3d6cc5fc-2e43-41d3-a793-568ebebecefb",
   "name": "Bridge",
   "description": "Relocating to a new country is one of the most complex decisions a person can make. It's not just paperwork \u2014 it's legal navigation, financial planning, emotional uncertainty, and cultural adaptation, all at once.\n\nBridge is an AI-powered relocation platform built specifically for people moving to Mauritius. It guides you from the earliest stage of \"I'm thinking about this\" all the way through to \"I'm ready to apply\" \u2014 with structure, intelligence, and cultural depth at every step.\n\nMost people attempting to relocate face the same painful reality: visa requirements scattered across websites, no clear process to follow, expensive consultants, and almost no preparation for what life actually looks and feels like once they arrive. Bridge was built to eliminate every one of those friction points.\n\nHere's how it works:\nYou start with a conversation. Bridge's AI asks the right questions to understand your situation \u2014 your nationality, your goals, your family setup, your timeline, and your financial position. From there, it builds your personal relocation profile and identifies the visa or permit pathway that fits you best, explaining exactly why and what still needs to be confirmed.\nOnce your pathway is clear, Bridge shifts into execution mode. You get a live readiness dashboard \u2014 a personalised checklist that tracks your document preparation in real time, with guidance on every requirement so nothing gets missed and no application gets delayed.\nBut Bridge goes further than administration. It prepares you for real life in Mauritius \u2014 how business is actually conducted, local communication norms, professional expectations, and the honest lifestyle realities beyond the brochure. This cultural layer is what separates Bridge from every other relocation tool, and it's what turns a technically successful move into a genuinely successful one.\nWhen you're ready, Bridge directs you to the official application platform \u2014 fully prepared, fully confident, with nothing left to chance.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:23:54.739Z",
   "updatedAt": "2026-04-10T16:46:10.957Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-7758867",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

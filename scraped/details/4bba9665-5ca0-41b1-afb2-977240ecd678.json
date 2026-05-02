@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4bba9665-5ca0-41b1-afb2-977240ecd678",
   "name": "TaxResolve Pro",
   "description": "I am a CPA. Every week I sit across from \npeople terrified of the IRS \u2014 who paid \nthousands to companies that did nothing, \nwho didn't know the IRS has legal programs \nthat could save them tens of thousands.\n\nTaxResolve Pro solves two problems at once:\n\nFOR TAX PROFESSIONALS: A complete case \nmanagement platform with RCP calculator, \nCSED tracker, IRS notice management, and \nclient database \u2014 everything needed to \nmanage tax resolution cases professionally.\n\nFOR TAXPAYERS: The exact same calculations \nin plain English. \"You may settle your \n$45,200 debt for $19,560 \u2014 saving you \n$25,640.\" No jargon. No fear. Just clarity.\n\nTHE DUAL MODE: One toggle switches the \nentire app between professional IRS \nterminology and plain English. Same data. \nTwo completely different people. One tool.\n\n20 million Americans owe the IRS. Most \nhave no idea what their options are. This \ntool changes that \u2014 built in 24 hours on \nReplit's 10th birthday. Because everyone \ndeserves to understand their IRS options.\n\nBUILT WITH: React, Replit PostgreSQL, \nReplit Agent throughout the entire build.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:57:05.178Z",
   "createdAt": "2026-05-02T16:57:04.189Z",
   "updatedAt": "2026-05-02T17:25:09.874Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Yacob Tewelde",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL_x0atJBkAckKR8fCJGJXNqqKDWK7kjM2rw_yE1a_Q_E08bg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:57:05.178Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

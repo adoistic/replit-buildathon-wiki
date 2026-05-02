@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "afd15988-a5ef-4af7-ad3e-4b93bd349521",
   "name": "Nag",
   "description": "Nag, accountability that sounds like someone real.\n\nMost habit apps track what you do. Nag brings in a voice \nthat actually moves you.\n\nYou describe someone real from your life, how they talk, \nthe phrases they use, what they say when you're letting \nyourself down. Nag learns their voice and becomes them.\n\nBut not everyone is motivated the same way.\n\nSome people need someone who believes in them. Someone \nwhose pride they don't want to let down. Others run on \nspite...the old boss who passed them over, the person \nwho said they'd never follow through. Nag handles both.\n\nChoose your mode:\n\u25cb Believer \u2014 someone who believes in you\n\u25cf Doubter \u2014 someone who doubted you\n\nBefore it holds you accountable, Nag helps you build the \nright habits. Tell it your goal (lose 30 pounds, do your \nfirst pushup, launch a business) and an AI coach breaks \nit down into 3 small, stackable habits designed around \nyour actual routine. Not generic advice. A real plan \nbuilt around how you already live.\n\nMiss a day? You'll hear about it. In their voice. With \nexactly the pressure you asked for.\n\nHabits unlock progressively \u2014 new ones layer in only \nafter the foundation sticks. Small wins first. Real \nchange second.\n\nLove or receipts. You choose.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T19:20:24.404Z",
   "updatedAt": "2026-04-01T08:31:53.023Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Steve",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7t4NrBV-jtHtkg4zOK88UsPJArUUFsQQMpZeebN7fjuHaSg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

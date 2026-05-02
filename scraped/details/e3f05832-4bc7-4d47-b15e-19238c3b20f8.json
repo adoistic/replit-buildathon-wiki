@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e3f05832-4bc7-4d47-b15e-19238c3b20f8",
   "name": "Ai Short News",
   "description": "This is the Ai news app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:09:36.307Z",
   "createdAt": "2026-05-02T12:09:35.545Z",
   "updatedAt": "2026-05-02T12:16:41.559Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Kiran Thonduru",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKEaAzKtNc3ENflGn7E3LB-vS6JyyJAQzZ8KYW-BI8t-23Dk_XI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:36.307Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

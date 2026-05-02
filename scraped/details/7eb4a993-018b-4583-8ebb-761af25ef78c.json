@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7eb4a993-018b-4583-8ebb-761af25ef78c",
   "name": "Where Should I Live?",
   "description": "Testing developing an app that takes into account multiple factors and data for people find where they want to live",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:11:25.056Z",
   "createdAt": "2026-05-02T15:11:24.354Z",
   "updatedAt": "2026-05-02T15:27:56.168Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Wolve101",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:11:25.056Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

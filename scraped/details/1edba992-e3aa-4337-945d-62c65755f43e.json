@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1edba992-e3aa-4337-945d-62c65755f43e",
   "name": "Rakt Daan",
   "description": "A platform for connecting volunteers for blood donation during emergencies and blood drives to save lives . \" A single donation saves three lives \" We are on a mission to fulfill blood need during the emergency and  critical situations.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:46:58.358Z",
   "createdAt": "2026-05-02T15:46:57.682Z",
   "updatedAt": "2026-05-02T19:16:18.924Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "piyush sahu",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:46:58.358Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

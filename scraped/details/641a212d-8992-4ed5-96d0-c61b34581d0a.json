@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "641a212d-8992-4ed5-96d0-c61b34581d0a",
   "name": "My Dinner Spinner",
   "description": "What's for dinner tonight? Take your chance with our spinning wheel. It'll choose a dinner from your preloaded list and to extend your options a bonus idea generated with AI.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:31:57.960Z",
   "createdAt": "2026-05-02T12:31:57.311Z",
   "updatedAt": "2026-05-02T15:10:11.629Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Fiona Blinco",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:31:57.960Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f8814e0c-8110-4b3f-b56b-424ad97f9d7c",
   "name": "OptiX \u2014 AI-Powered Exposure Therapy for OCD",
   "description": "OptiX is a full-stack AI platform built to modernize Exposure and Response Prevention (ERP), the gold-standard treatment for OCD. ERP works by gradually exposing clients to feared triggers while preventing compulsive responses, helping retrain the brain over time.  \n\nThe problem is not the therapy. It\u2019s delivery.\n\nTherapists still rely on worksheets, imagination, and scattered notes to design exposures. Building personalized scenarios takes time. Tracking progress is inconsistent. Scaling care is nearly impossible.\n\nOptiX solves that with one intelligent workflow.\n\nA therapist inputs a client profile using alias-only data. The system supports both quick intake and a guided clinical flow capturing obsessions, compulsions, triggers, avoidance patterns, and severity. From that, AI generates a structured clinical formulation and builds a graded exposure ladder with clear anxiety targets, response prevention guidance, and coaching notes.\n\nFrom any step, OptiX generates a 30-second immersive exposure experience. This includes a photorealistic environment, multi-scene cinematic video, therapeutic narration, ambient sound, and adaptive music. Each experience is tailored to the client\u2019s exact trigger and intensity level, giving therapists a practical way to run ERP in session or assign it for home practice.\n\nDuring sessions, therapists use a live interface with timers, real-time distress tracking, and structured notes. Afterward, the system captures outcomes, tracks progress across sessions, and provides shareable client links with engagement analytics.\n\nUnder the hood is a multi-agent AI system with strict clinical rule files, safety guardrails, and a fallback chain across leading AI providers. Every output is validated, explainable, and editable before use. No PHI is stored.\n\nBuilt entirely in Replit, OptiX combines modern AI orchestration with real clinical workflows.\n\nERP has always worked.\nOptiX makes it scalable, consistent, and real-time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-05T08:09:22.495Z",
   "updatedAt": "2026-04-09T17:44:12.782Z",
   "tags": [
@@ -63,6 +63,13 @@
     "displayName": "Troy Evans",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIYfSxz032agixnjQs93SBJDrwFF0V-1IvMAZR3LUJ-F3q4HQY=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -246,7 +253,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

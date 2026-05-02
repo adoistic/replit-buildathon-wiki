@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c858dcc3-0541-4a4f-8c91-b74d35f9fbf8",
   "name": "ReturnIQ",
   "description": "Turn Return Chaos\nInto Revenue\nReturnIQ's AI agent processes returns in 30 seconds. Approve, deny, or upsell exchanges \u2014 automatically. No humans needed for 90% of cases.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:30:02.168Z",
   "updatedAt": "2026-03-26T08:23:30.216Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Tahir Rasool",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

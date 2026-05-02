@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bdcce544-c098-4b8e-ad64-056fa225ddaf",
   "name": "Pitch Pro",
   "description": "You are a founder. You have a business idea but no pitch deck, no investor memo, nothing. Normally it takes you a week to make a decent deck. With Pitch, you open the app, record yourself talking about your idea for 90 seconds \u2014 rambling is fine \u2014 and within 4 minutes the app gives you:",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:09:23.366Z",
   "createdAt": "2026-05-02T13:09:22.693Z",
   "updatedAt": "2026-05-02T17:04:22.065Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ahtisham Ul Hassan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLNhn1Q3u4O6IMNdCSb_WNoulLoGSQ-eQOKiZuI07xx2nx0Mx4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:09:23.366Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

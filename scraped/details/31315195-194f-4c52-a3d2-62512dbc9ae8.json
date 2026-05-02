@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "31315195-194f-4c52-a3d2-62512dbc9ae8",
   "name": "FamilyEBoard",
   "description": "FamilyEBoard is a Flutter-based family/household management app that serves as a digital hub for families to organize and manage their shared life.\n\n\ud83c\udfe0 Core Idea\nThe central concept is a shared family dashboard \u2014 a single platform where all family members can collaboratively manage tasks, finances, shopping, and planning in one place, with data synced in real-time via Supabase (cloud backend) and cached locally using Hive.\n\n\u2728 Main Features\nFeature\tDescription\nTask Management\tTrack upcoming tasks and to-dos for the family (e.g., \"Pay electricity bill\", \"Book dentist\")\nShopping List\tShared grocery/shopping list with item tracking\nFinance Management\tA full Core Finance Engine \u2014 tracks income, expenses, budgets, and savings goals\nBudget Tracking\tSet monthly budgets per category and monitor spending progress\nTrip Fund\tDedicated savings goal tracking for family trips (e.g., \"Hawaii Trip Fund\")\nCommittee Module\tManage rotating savings groups (contributions & disbursements)\nCalendar\tFamily calendar for scheduling and events\nFamily Profiles\tMulti-family support with onboarding and profile creation\n\nIn short: it's a family organizer super-app that brings tasks, finances, and household coordination into one shared, real-time experience.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T16:56:30.713Z",
   "updatedAt": "2026-04-09T18:18:38.370Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Muhammad Usman Ali",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLjCvozDmvbav5P84mmbzrXLTXlKdAKbHDtKWARoD3CPMCdcQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 4625,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

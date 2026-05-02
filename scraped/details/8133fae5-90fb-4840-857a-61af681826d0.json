@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8133fae5-90fb-4840-857a-61af681826d0",
   "name": "Hey Grand",
   "description": "HeyGrand is a pioneering SaaS platform that bridges the gap between senior loneliness, living facilities, and families by transforming invisible technology into a warm, intelligent grandkid! (digital companion). By leveraging advanced Wi-Fi sensing and ESP32 integration, the app provides 24/7 safety monitoring and behavioral analysis without invasive cameras or wearables, preserving the dignity and privacy of every resident. More than just a monitoring tool, HeyGrand acts as a \"digital grandchild,\" using AI-driven life-story onboarding to engage seniors in meaningful conversations about their past and memories. This unique blend of proactive health tech and emotional connection offers peace of mind to adult children and reduces the burden on facility staff, ensuring that even when family can't be there, their loved ones are never truly alone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:24:47.067Z",
   "createdAt": "2026-05-02T12:24:46.406Z",
   "updatedAt": "2026-05-02T12:40:36.604Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Masoud Paydar",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:24:47.067Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

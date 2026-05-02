@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d24eb86a-ef3c-4fb1-a2bd-29663c749de9",
   "name": "GetMaids",
   "description": "GetMaids solves the daily chaos of unreliable cleaning help.\nAirbnb and VRBO hosts lose revenue on slow turnovers and no-shows. Hotels battle chronic staffing shortages. Homeowners waste hours chasing flaky maids.\nI built GetMaids as the complete AI-powered on-demand premium cleaning operating system using Agent 4 on Replit in 122 waves.\nCustomers enter any address and get an instant flat-rate quote. They book with zero friction \u2014 no login required to start. The system creates a pending booking and uses Privy for simple phone/email login before payment.\nVetted professional cleaners get a full business dashboard with AI job matching, GPS clock-in with photo proof, weekly Friday payouts, referral bonuses, and real-time Market Intelligence.\nAirbnb/VRBO hosts and property managers build their own trusted pool of maids for recurring cleanings and fast turnovers. Hotels get reliable same-day staffing.\nEverything launches free to drive maximum adoption in New Orleans and the Gulf Coast.\nReal product. Real bookings. Real payouts. Spotless luxury delivered in 60 seconds.\nThis is how we turn cleaning frustration into a scalable empire using Agent 4 on Replit.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T12:27:49.648Z",
   "updatedAt": "2026-04-09T14:37:29.493Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shaun Brasher",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775214404861_37a4bbc5b6412ecdeb7b3f5f6b9dcb33.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

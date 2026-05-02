@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b30034ce-4009-400e-af78-f687302241cf",
   "name": "Print 4 a6 magnets on demand",
   "description": "client chooses 4 images  / crop them to the a6 aspect ratio / check proof / pay / printer receives a4 print ready pdf with the 4 slightly smaller a6 images on and the order details  / print post.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:49:19.541Z",
   "createdAt": "2026-05-02T12:49:18.836Z",
   "updatedAt": "2026-05-02T16:18:19.498Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "graham andrew",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL2OYdr1duNF8jGzHCbRv1E2hIRZImc73xjg7ObKBVW016ByQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:49:19.541Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

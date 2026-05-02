@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8f392d7d-87c8-4dd9-84b0-6427a77c1f8b",
   "name": "BetterGiving",
   "description": "Give to your favorite causes w/ more trust, alignment, and impact",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:54:47.040Z",
   "createdAt": "2026-05-02T12:54:46.198Z",
   "updatedAt": "2026-05-02T13:34:37.553Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Cris Cado",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKzW180NpwDfir1TqFUloIuilSvUI-0ztquOXHSVV_nGJqihQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:54:47.040Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

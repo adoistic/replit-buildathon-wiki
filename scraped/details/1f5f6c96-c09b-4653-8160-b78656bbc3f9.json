@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1f5f6c96-c09b-4653-8160-b78656bbc3f9",
   "name": "API Test Architect",
   "description": "An intelligent code generator that turns Swagger/OpenAPI specs into ready\u2011to\u2011run Playwright API test suites. Instead of writing boilerplate tests by hand, API Test Architect parses your API contract, generates TypeScript \u2009.spec.ts\u2009 files with clean request patterns and status\u2011code checks, and helps you scale coverage across dozens or hundreds of endpoints. Built for QA/SDETs who want to automate more APIs faster, with a structure that fits directly into existing Playwright projects.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:30:40.474Z",
   "createdAt": "2026-05-02T12:30:39.801Z",
   "updatedAt": "2026-05-02T16:36:26.123Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Tetiana Yurchenko",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIMkulBXsci3NWfz5CaNcwlYA7NN4DjOi3J7cj3tuj1_Ax8Ww=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:30:40.474Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

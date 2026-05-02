@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
   "name": "Levelyze",
   "description": "You launched. Now tap 340M+ influencers to get users who actually stick.\n\nI know it sounds too good to be true, but I've tested the influencers.club's api that I built against my app and it's working! It's intelligently matching the apps within the niche markets that I was looking for, and then it sends email invites to the influencers to claim their accounts on levelyze, set there terms, sign your agreements, launch your products together and see the signups start rolling in. \nFor all of you that signs up on the waitlist, I'm going to run targeted pilot programs and slowly roll this app out, so I can catch any bugs that pop up early, make the needed changes per your feedback and make sure everything is buttoned up tight before releasing it on the world. so add your email to the waitlist if you want to be apart of the early stages of this app development! I might even add in some discounts and incentives that make it super cheap for the beta users!!",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 46,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:24:06.210Z",
   "updatedAt": "2026-04-17T17:00:49.505Z",
   "tags": [
@@ -53,6 +53,43 @@
     "displayName": "Shaun Willis",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1776691948311_1bf14b99e37fe7e449ac598b1e208852.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "afc4b256-5235-43c2-bace-598df1e3b9ff",
+      "projectId": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
+      "prizeId": "e9fd9c5a-5aea-4e98-a1c7-77696b9d9d3e",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:01:00.173Z",
+      "prize": {
+        "id": "e9fd9c5a-5aea-4e98-a1c7-77696b9d9d3e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - At Large",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "At Large",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 3,
+        "createdAt": "2026-03-26T18:56:51.600Z"
+      }
+    }
+  ],
+  "favoriteCount": 46,
+  "bucksTotal": 9520,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,37 +309,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "afc4b256-5235-43c2-bace-598df1e3b9ff",
-      "projectId": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
-      "prizeId": "e9fd9c5a-5aea-4e98-a1c7-77696b9d9d3e",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T17:01:00.173Z",
-      "prize": {
-        "id": "e9fd9c5a-5aea-4e98-a1c7-77696b9d9d3e",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - At Large",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "At Large",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 3,
-        "createdAt": "2026-03-26T18:56:51.600Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

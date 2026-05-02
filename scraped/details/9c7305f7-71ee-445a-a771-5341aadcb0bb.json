@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9c7305f7-71ee-445a-a771-5341aadcb0bb",
   "name": "CreatorAI",
   "description": "This web application is designed to help new Instagram and YouTube creators grow their accounts and reach a wider audience. It uses AI to generate optimized hashtags, bios, tweets, video titles, and other content that improves discoverability and engagement.\n\nMany new creators and small YouTube channels struggle with writing attractive titles, choosing the right hashtags, and creating compelling bios that attract viewers. This platform simplifies that process by providing smart AI-powered suggestions tailored for social media growth.\n\nIn addition to content generation, the application helps creators save time, improve their branding, and maintain consistency across platforms. Whether you are starting your first channel or trying to grow a small audience, this tool acts as a creative assistant to help you produce better content ideas and increase your chances of getting discovered online.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-05T04:50:36.272Z",
   "updatedAt": "2026-04-05T05:09:17.810Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Sourin Kar",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

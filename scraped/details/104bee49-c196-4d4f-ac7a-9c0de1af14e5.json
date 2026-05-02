@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "104bee49-c196-4d4f-ac7a-9c0de1af14e5",
   "name": "A Manual for Civil Defense",
   "description": "A turn-based strategy simulation about building resilient communities under pressure. Players coordinate people, resources, information, and public trust across evolving scenarios where choices create lasting consequences.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:58:42.409Z",
   "createdAt": "2026-05-02T16:58:41.717Z",
   "updatedAt": "2026-05-02T19:09:22.196Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ian pollock",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774677784613_4c1bb6193d0a34d90a4e10efcc3e449a.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:58:42.409Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

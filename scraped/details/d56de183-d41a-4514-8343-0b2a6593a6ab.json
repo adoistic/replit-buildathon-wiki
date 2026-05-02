@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d56de183-d41a-4514-8343-0b2a6593a6ab",
   "name": "Talk to History",
   "description": "Have a real conversation with history's greatest minds. Ask Einstein about the universe, debate with Aristotle, or hear Jinnah's vision for Pakistan. 30 historical figures. Real personalities. Your language.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:51:03.106Z",
   "createdAt": "2026-05-02T13:51:02.256Z",
   "updatedAt": "2026-05-02T15:30:36.829Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ahmad Nasir",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLzsRpNQVeXO4kMsKmPXb6K8NmI6ARLhe4AOBbk5pxc_eDt=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:51:03.106Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

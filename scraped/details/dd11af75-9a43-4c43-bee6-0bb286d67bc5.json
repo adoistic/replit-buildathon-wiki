@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dd11af75-9a43-4c43-bee6-0bb286d67bc5",
   "name": "Furnify",
   "description": "For this Buildathon, I'm tackling the challenge of AI Virtual Staging for real estate - specifically focusing on keeping generated furniture and styles consistent across multiple camera angles. Excited to build and ship with the Replit community!\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:11:39.265Z",
   "updatedAt": "2026-04-10T17:00:34.489Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Oleg Ruban",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5bc3942f-af85-40de-9b91-8eb4e1c07c3c",
   "name": "RoomForge",
   "description": "RoomForge is a collaborative environment for building live, stateful applications together inside shared rooms. Instead of passing control between teammates, everyone participates at once: the room defines a shared schema, a shared state machine, and a shared live state, while each person builds their own widgets to observe, control, and shape that system in real time.\n\nAt its core, RoomForge turns application logic into a multiplayer medium. A room is not just a document or a whiteboard \u2014 it is a living app-in-progress. As collaborators join, they can watch state change, trigger events, add new interfaces, and evolve the behavior of the room together. The result feels closer to co-building a software instrument than editing a static prototype.\n\nRoomForge combines three ideas into one product:\n\nA shared runtime where one live application state exists for everyone in the room\n\nA collaborative logic layer where the schema and state machine define what the app is allowed to do\n\nA personal interface layer where each participant assembles their own widget-based control panel for interacting with that shared system\n\nThis makes RoomForge feel like a hybrid of a collaborative prototyping tool, a visual state-machine playground, and a modular app-building kit. Teams are not just sketching an idea, they are standing inside the same live system, modifying its controls and watching its behavior unfold together.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:05:13.928Z",
   "updatedAt": "2026-03-27T10:35:09.848Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Joe Hsu",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773809679535_5a78de0b488910a66e4e3ca28f235453.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 5110,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

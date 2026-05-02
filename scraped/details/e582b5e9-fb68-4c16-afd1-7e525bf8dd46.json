@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e582b5e9-fb68-4c16-afd1-7e525bf8dd46",
   "name": "LaunchKit",
   "description": "Most creators don\u2019t struggle with talent. They struggle with launching.\n\nDefining a name, positioning, visuals, and overall identity is fragmented and time-consuming. As a result, many artists and creators never make it past the idea stage.\n\nLaunchKit is a conversational AI agent that helps creators go from idea to launch-ready identity in minutes.\n\nInstead of filling forms or using multiple tools, users interact with an agent that understands their style, influences, and intent through conversation.\n\nOnce enough context is gathered, the system generates everything needed to show up publicly, including:\n\nName suggestions with real domain availability checks\nInstagram handle variations for manual verification\nArtist bio and positioning\nVisual direction and basic assets\n\nBy combining discovery and generation into a single guided experience, LaunchKit removes the friction between having an idea and being visible as a creator.\n\nThe initial focus is music artists and DJs, where identity is critical, with the vision to expand to creators, brands, and founders launching anything online.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T08:14:39.405Z",
   "updatedAt": "2026-04-02T23:21:38.438Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Daniel Sierra",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

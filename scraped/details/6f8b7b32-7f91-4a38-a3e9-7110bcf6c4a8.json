@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6f8b7b32-7f91-4a38-a3e9-7110bcf6c4a8",
   "name": "OperantHub - Your Businesses SOP's Platform for life",
   "description": "The Problem: The Invisible Ceiling. Every business runs on knowledge that lives in someone's head. When that key person leaves\u2014or when a crisis hits\u2014the business doesn't just slow down; it stops. Today, 60% of small businesses have no documented processes. Why? Because manually creating Standard Operating Procedures (SOPs) takes weeks of interviews and drafting. It's a luxury only enterprises can afford. Until now.\nWhat is OperantHub?\nOperantHub is the ultimate Business Operating System that turns operational chaos into clear SOPs in minutes. We bridge the gap between complex enterprise frameworks and the agility of small teams, giving founders a living compliance and operations playbook.\nThe Magic: AI-Powered Authoring\nWe eliminated the \"blank page problem.\" Founders simply tell OperantHub what they do\u2014via voice memo, raw text, or screen recording. Our AI Co-Pilot instantly transforms that unstructured \"brain dump\" into a professional, step-by-step procedure that any new hire can follow.\nWhy We Win (Unique Value Proposition):\n\u2022 3 Weeks to 3 Minutes: We\u2019ve reduced the time it takes to document a business\u2019s operational DNA by 99%.\n\u2022 Universal Risk Guard: We don't just store documents. We link critical business hazards (from cyberattacks to key-person dependency) directly to the SOPs that mitigate them, using an institutional-grade risk matrix.\n\u2022 Accessible Scale: Unlike enterprise competitors that gate documentation behind expensive per-user tiers, OperantHub is purpose-built and priced for teams of 1\u201320 to scale without chaos.\nThe Replit Advantage\nOperantHub was conceived, designed, and deployed entirely within the Replit ecosystem. Replit gave us the velocity to go from an idea to a live, full-stack web application with real paying customers in mere weeks.\nWe aren't just building a document editor. We are building the operating system for every small business on earth.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:42:01.213Z",
   "updatedAt": "2026-04-15T22:01:08.175Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Max Pistone",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1771509022647_52a8bf40b32575f53ad28e19b0e5848b.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 23,
+  "bucksTotal": 10270,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

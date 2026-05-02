@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9a4c4707-0389-4488-b47d-d19966be9de1",
   "name": "DAN & FLO - Download Now From Apple Or Android App Stores",
   "description": "Get more customers without ads or social media.\n\nEach business shares another local business's great offer with their own customers by email or text. No algorithms. No guessing. Just a direct message people actually see.\n\nSocial posts often get buried. Cold calls get ignored. But email and text still work. They are simple, reliable, and proven to bring in real customers.\n\nThis works best when you think about real life.\n\nPeople don\u2019t just buy one thing...\n\nThe person grabbing a coffee at a drive-through will need an oil change.\n\nThe person buying a car will need a haircut soon.\n\nThat\u2019s where smart cross-promotion comes in. Not obvious pairings. Real-world ones.\n\nHere are examples that make sense:\n\nCoffee shop \u2194 Oil change shop\nCar dealership \u2194 Hair salon\nGym \u2194 Meal prep service\nDentist \u2194 Teeth whitening or cosmetic spa\nHVAC company \u2194 Home cleaning service\nRealtor \u2194 Moving company\nMoving company \u2194 Storage unit facility\nStorage facility \u2194 Insurance agent\nInsurance agent \u2194 Auto repair shop\nAuto repair shop \u2194 Tire shop\nTire shop \u2194 Car wash\nCar wash \u2194 Detail shop\nDetail shop \u2194 Window tinting service\nWindow tint shop \u2194 Car audio installer\n\nMore everyday lifestyle pairings:\n\nNail salon \u2194 Boutique clothing store\nBoutique \u2194 Photography studio\nPhotographer \u2194 Wedding planner\nWedding planner \u2194 Florist\nFlorist \u2194 Gift shop\nGift shop \u2194 Coffee shop\nCoffee shop \u2194 Bookstore\nBookstore \u2194 Tutoring center\n\nFamily and home life:\n\nDaycare \u2194 Pediatric dentist\nPediatric dentist \u2194 Kids activity center\nKids activity center \u2194 Birthday party venue\nBirthday venue \u2194 Bakery\nBakery \u2194 Party supply store\n\nLocal service connections:\n\nPlumber \u2194 Water damage restoration\nElectrician \u2194 Smart home installer\nLandscaper \u2194 Lawn care or sprinkler service\nLawn care \u2194 Pest control\nPest control \u2194 Home inspection service\n\nHealth and wellness:\n\nChiropractor \u2194 Massage therapist\nMassage therapist \u2194 Yoga studio\nYoga studio \u2194 Health food store\nHealth food store \u2194 Personal trainer\n\nLearn more at DanAndFlo.com!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 51,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:00:11.601Z",
   "updatedAt": "2026-04-16T23:36:05.126Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "James Zolman",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1776046711620_2ef1d0face0a0c6f3b97d674373c1644.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 51,
+  "bucksTotal": 2540,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

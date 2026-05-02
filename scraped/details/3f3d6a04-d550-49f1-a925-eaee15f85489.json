@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3f3d6a04-d550-49f1-a925-eaee15f85489",
   "name": "DragonScribble: Family RPG for Kids",
   "description": "DragonScribble is a hybrid \"Paper & Pixel\" RPG system designed to bring the human factor back to the family table. \n\nWhile modern gaming often isolates children behind individual screens, DragonScribble uses technology as a bridge, not a barrier. \n\nIt empowers parents (hi, Dads!) to lead children aged 5+ (and spouses) through epic adventures without the burden of complex rulebooks or prep time (no prior RPG experience required).\n\nThe Experience:\n\u270f\ufe0fTactile Creativity: Kids stay grounded in the physical world with \"Scribble Hero Sheets\"\u2014hand-drawn hero creation, lives tracking and inventory.\n\nShared Adventure: A single tablet or phone sits in the middle of the table, serving as a dynamic \"Map\" that reveals mobs, loot, and environments in real-time.\n\nThe GameMaster Console: The GM (parent) directs the adventure from a laptop dashboard, using AI to improvise story beats, trigger NPC and Mob encounters, and manage hidden game logic.\n\nTechnical Innovation (Agent 4 & Multi-Artifacts):\nI will be leveraging the full power of Replit Agent 4 to build a unified ecosystem within a single project:\n\nGM Console (Web Artifact): A specialized dashboard for real-time orchestration and AI-assisted storytelling by the Game Master on a laptop.\n\nAdventure Hub (Mobile Artifact): A cross-platform player view for the central table display (phone or tablet).\n\nUtilising Agent 4\u2019s Parallel Task Execution, I will build a synchronised multi-artefact system that bridges physical play and digital magic. While the GM leads the narration, the engine triggers ElevenLabs to give monsters their own unique voices in real-time. Finally, our Google Drive Connector automatically transforms each session\u2019s adventure into a personalized, age-appropriate bedtime story for the family to read together at a later time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 29,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T04:18:03.964Z",
   "updatedAt": "2026-04-01T06:45:28.797Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Christoph Agten",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774411787399_ea71fcdef10aa0475b7b789e8c1ed42d.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 29,
+  "bucksTotal": 16140,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

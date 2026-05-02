@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a14f636b-b140-4887-9ca1-5fc2062320bb",
   "name": "TURNO \u2014 AI-Powered Freelance Staffing Marketplace for Hospitality",
   "description": "In Ecuador, hotels solve staffing shortages via WhatsApp \u2014 no verification, no ratings, no guarantees. We surveyed hospitality companies and found: 0% use agencies, 100% demand identity verification, and 3 already said \"When do we start?\"\nTURNO is an AI-powered marketplace connecting verified freelance hospitality workers with hotels and restaurants. \nThree AI features: profile generation from natural language, smart shift descriptions, and fraud detection. Plus algorithmic matching and dynamic urgency pricing.\nFirst-of-its-kind for Latin America. Built with real market validation, real pilot customers, and real data.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:06:52.990Z",
   "updatedAt": "2026-03-27T10:40:40.093Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "MrGeorge Enriquez",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

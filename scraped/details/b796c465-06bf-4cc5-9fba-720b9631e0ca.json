@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b796c465-06bf-4cc5-9fba-720b9631e0ca",
   "name": "InboxShield",
   "description": "InboxShield is a customer sentiment triage agent for owner-led businesses. It catches emotionally negative or high-risk customer emails, routes them to support, drafts a calm reply for human review, and gives the owner a business-level digest instead of raw complaint text. \"It does not hide angry customers. It turns angry emails into a calm workflow.\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:41.193Z",
   "createdAt": "2026-05-02T12:14:40.519Z",
   "updatedAt": "2026-05-02T15:36:30.617Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Jack Palasota",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:41.193Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "16a13b60-18da-41c8-ae4c-f5b348e2f6e9",
   "name": "TrnsndWellness Mobile App",
   "description": "Create a premium oral care app that 1) promotes and selling Talk Toothpaste, 2) delivers daily affirmations tied to a brushing ritual, 3) host a wellness blog, 4) build a user community, and 5)showcase our company oral care equity mission.\n\nTarget audience: Ages 18\u201347, health-conscious, values-driven, wellness-oriented. Skews toward users who care about clean ingredients, mental wellness, and social impact with their purchases. A portion of the audience includes neurodivergent individuals (ADHD, autism) for whom sensory-friendly oral care is a priority.\n\nBrand personality: Premium, warm, purpose-driven, radically transparent. We are thinking the aesthetic intersection of a boutique wellness brand and a community-first tech product. NOT clinical. NOT cold. NOT generic.\n\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T17:07:10.527Z",
   "updatedAt": "2026-03-29T14:01:10.463Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nicole S",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLZX6CNz9GN80o2QPaD9VfyHT-5y4SazDsnkmK3xvNrbWXuuA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

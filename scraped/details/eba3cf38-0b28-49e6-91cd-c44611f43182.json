@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "eba3cf38-0b28-49e6-91cd-c44611f43182",
   "name": "Test Your Bible Knowledge",
   "description": "This appis design to take the Lover of Christian Scripture to the next level and allows everyone to play against each other and have fun growing in the word of God. Bringing back the tradition of the Bible bowl.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T01:49:48.253Z",
   "updatedAt": "2026-04-10T20:27:48.368Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "CRYSTAL HALE",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIMueivNtuGol3CL8RRVw4clSFACpCmUlvbezZcudfyAk9UWh6h=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

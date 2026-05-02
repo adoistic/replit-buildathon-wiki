@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1280a7d1-3a26-404a-8dfe-564f0b595855",
   "name": "Project Aioria",
   "description": "Bridging the gap between legacy legal/corporate data and the future of Intelligence. Aioria empowers firms to transform fragmented databases and client records into an AI-ready ecosystem\u2014making every asset accessible, searchable, and optimized for high-level performance.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:20:20.788Z",
   "updatedAt": "2026-03-24T23:40:11.360Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Yuri",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "994c4ddf-36a1-42b1-8af3-10355767c63f",
   "name": "vybesync",
   "description": "vybesync is a venue ops platform built by someone who's worked the door.\n\nLive music and performing arts run on the labor of people whose job is to be invisible. Security. Door staff. Production crews. Ushers. The GM running on three hours of sleep. They are the lifeblood of every room you've ever loved, and they have been quietly paying the cost of bad operations software for forty years.\n\nvybesync is the first ops platform built for them, by one of them. I run security at The Concourse Project in Austin, where Innerbloom hits 5:46 and the floor goes silent. Before Concourse, fifteen years in learning and development including time at Apple. The product reflects that.\n\nWhat's already real at hour zero: a multi-screen staff app on Cloudflare Workers, backed by Supabase with full Row-Level Security. Pre-shift flow with brief notes, radio assignment, checklist signoffs, readiness gating. Live Mode for in-shift action handling. Lead Dashboard for the GM's view. 3D card-flip artist dossiers tied to Spotify catalog data. vybecount as a real-time multi-area capacity counter on Supabase. A management web app for shift setup. A locked design system and brand voice.\n\nWhat goes public in the 24: vybecount and vybesync wired into one connected backend. Shift management and incident logs shipped as MVP v1. The buildathon page, the soul of the company, and the structural commitments going public for the first time.\n\nThe structural commitments matter: 5:1 compensation ratio per team \u2014 no one earns more than five times the lowest-paid full-time member. As we grow, we don't grow one team larger. We seed more 5:1 teams. 4% of gross revenue reinvested in the communities we serve. Profit beyond a sustainability threshold goes back to culture: pop-up shows, production classes, showcases for the talent inside every venue we serve.\n\nReplit democratized who gets to build software. vybesync is what democratized creation looks like when it lands inside a venue.\n\nIn sync. Present.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:10:50.043Z",
   "createdAt": "2026-05-02T12:10:49.077Z",
   "updatedAt": "2026-05-02T12:43:53.821Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "vybesync",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJg10A4vr_tlBIVkC2p1xKjG_lLcUkxc8Txhzw8l4Epjm68v6QLzg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:10:50.043Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

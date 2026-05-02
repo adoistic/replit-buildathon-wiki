@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ff90d449-3c9b-4226-91d1-748db79f85f1",
   "name": "Quant Commander: Battle Simulator",
   "description": "\ud83d\ude80 A gamified trading simulator and a 10-level interactive learning curriculum.\n\nThe year is 2087. Markets have evolved into battlefields. You are the Quant Commander. But every Commander must first complete training.\n\n\ud83c\udf93 THE QUANT ACADEMY \u2014 10 LEVELS OF MASTERY:\nBefore you face the chaos of live markets, you'll progress through our interactive training program:\n\nLevel 1: The Candlestick (OHLC)\n\u2192 Click parts of an animated candle to reveal Open/High/Low/Close\n\nLevel 2: Bulls vs Bears\n\u2192 Identify 5 candles as bullish or bearish (quiz)\n\nLevel 3: Reading a Price Chart\n\u2192 Spot uptrends and downtrends on a mini live chart\n\nLevel 4: Your War Chest (Capital & P&L)\n\u2192 Calculate profit/loss from given prices\n\nLevel 5: Stop Loss \u2014 Your Escape Pod\n\u2192 Drag a stop loss line, watch potential loss update live\n\nLevel 6: Position Sizing\n\u2192 Slider shows how much equity is at risk per trade\n\nLevel 7: Enter the Trade (BUY & SELL)\n\u2192 Practice clicking BUY and SELL on a mini static chart\n\nLevel 8: Moving Averages (SMA)\n\u2192 Identify crossover points on a chart with SMA lines\n\nLevel 9: Market Waves & Defense\n\u2192 Watch a wave damage a portfolio, deploy a tower to mitigate\n\nLevel 10: The Commander's Playbook\n\u2192 Full mini-simulation tying all concepts together\n\n\ud83c\udfae THE BATTLE SIMULATOR:\nGraduate from the Academy and enter the real battlefield:\n\u2022 Trade historical chaos: SPY (2020 Pandemic), NVDA (AI Rally), BTC-USD (2021 Crash)\n\u2022 Real-time candlestick simulation with 0.5s intervals\n\u2022 Tower Defense mechanics: Deploy Volatility Dampener, Automated Trend Follower\n\u2022 Commander Abilities: Market Scan reveals future sentiment\n\u2022 Dynamic risk management: Stop-loss and position sizing controls\n\u2022 Survive the Market Waves or face HULL BREACH\n\nLearn. Trade. Defend. Command.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T16:20:57.044Z",
   "updatedAt": "2026-04-09T18:25:44.198Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "km fong",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 5600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

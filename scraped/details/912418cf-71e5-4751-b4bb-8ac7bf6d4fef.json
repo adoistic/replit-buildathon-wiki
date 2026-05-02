@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "912418cf-71e5-4751-b4bb-8ac7bf6d4fef",
   "name": "Mockify",
   "description": "Mockify AI is an intelligent product mockup generator that allows merchants to create professional product visuals in seconds. Instead of relying on expensive photoshoots or manually writing complex AI prompts, users simply upload their product, choose a category and style, and the system automatically generates high-quality images. By embedding a smart prompt engine, Mockify AI removes the technical barrier and saves time, effort, and cost\u2014making studio-quality content accessible to everyone",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:46:48.362Z",
   "createdAt": "2026-05-02T12:46:47.683Z",
   "updatedAt": "2026-05-02T18:21:20.287Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "queenHB",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJdo1_ORe74Ge1S3o25l-1iXEd1UZPlCCHCrjYMJrlaukfGg1A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:46:48.362Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f84178c9-9c52-4efd-959c-7a3961c86465",
   "name": "Pin to Plate",
   "description": "Pin to Plate is an integrated recipe planning app. You save recipes from Pinterest, build your week's meals, and your grocery list generates itself.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T05:52:45.129Z",
   "updatedAt": "2026-03-26T15:58:22.577Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Patrick Moses Jr",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

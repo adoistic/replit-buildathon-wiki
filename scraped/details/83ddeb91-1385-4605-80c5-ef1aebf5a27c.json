@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "83ddeb91-1385-4605-80c5-ef1aebf5a27c",
   "name": "Suits and Soul",
   "description": "Hair bias on a Global level ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:00:05.001Z",
   "createdAt": "2026-05-02T13:00:04.327Z",
   "updatedAt": "2026-05-02T13:07:16.410Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Thevoiceofus857",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJAX3WV6ORaqAZZw7DfrPmtcIjf1p8AzNRCm9mV6zxT4ZuMWO4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:00:05.001Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

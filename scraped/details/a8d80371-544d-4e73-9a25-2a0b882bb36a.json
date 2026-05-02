@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a8d80371-544d-4e73-9a25-2a0b882bb36a",
   "name": "Wantit",
   "description": "Most marketplaces are built around what sellers list. Wantit is built around what buyers actually want. By letting users post their needs and receive offers, it transforms a passive browsing experience into an active, efficient exchange.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:00:00.760Z",
   "updatedAt": "2026-03-27T03:44:49.050Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "luna mok",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56630192",
@@ -236,6 +242,5 @@
       "profileImageUrl": null,
       "inviteId": "1f65d753-64bd-4423-b9d9-38e0fb1991cd"
     }
-  ],
-  "awards": []
+  ]
 }

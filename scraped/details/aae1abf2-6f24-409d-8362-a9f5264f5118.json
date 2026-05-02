@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "aae1abf2-6f24-409d-8362-a9f5264f5118",
   "name": "Tee Time Matches",
   "description": "Fill your foursome. Fast.\n\nTeeTimeMatches is a proactive matching platform that connects golfers to fill open tee times based on location, availability, and playing style\u2014eliminating cancellations, awkward pairings, and wasted bookings.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T16:08:03.741Z",
   "updatedAt": "2026-04-10T15:57:15.763Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michael Wilhoyt",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774363350343_d6bcbb7da6c3a05dd4902aaa8b06da7a.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

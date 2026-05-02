@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9ff6171f-1c9b-4cfd-b382-6c9a84d585c3",
   "name": "Peterie",
   "description": "\"Peterie connects pet parents with trusted local pet care providers \u2014 all in one app. Browse grooming, boarding, walking, training, veterinary, and daycare services nearby. Book appointments, purchase pet products, and message providers directly. Keep your pets' health records and vaccinations organized with automated reminders. For pet businesses, Peterie offers a full management suite: appointment scheduling, staff coordination, customer messaging, and integrated payments. Pet care, simplified.\"\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:21:57.128Z",
   "updatedAt": "2026-03-26T22:46:47.373Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-30264495",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

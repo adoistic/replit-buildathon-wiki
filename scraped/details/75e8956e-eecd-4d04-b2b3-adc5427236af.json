@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "75e8956e-eecd-4d04-b2b3-adc5427236af",
   "name": "CS-HUB AI",
   "description": "\ud83d\ude80 CS-HUB IA: Engineering the Future of Tech Education\nThe Problem: In the age of AI, \"instant answers\" are creating a generation of \"copy-paste\" developers. Traditional tutorials focus on the what, but rarely on the why. This gap prevents talented students from reaching senior-level architectural thinking.\n\nThe Solution: CS-HUB IA is not just another learning platform; it\u2019s a high-level cognitive ecosystem designed for developers who crave technical depth. Our core engine, Rebeca, is a Socratic AI Tutor powered by Replit\u2019s Agent 4, designed to transform the way we absorb complex knowledge.\n\n\ud83e\udde0 The Socratic Engine: Our Core Differentiator\nUnlike standard LLM interfaces that provide immediate code snippets, Rebeca utilizes the Socratic Method. She acts as a mentor who challenges the student\u2019s logical reasoning through reflective questioning.\n\nCognitive Mastery: We don't hand out answers; we build neural pathways.\n\nActive Learning: By forcing students to explain their logic, we ensure knowledge retention that lasts beyond the next \"Ctrl+C\".\n\n\ud83d\udc8e Technical Pillars & Architecture\nVanilla JS Performance: Built with pure JavaScript and clean architecture. No unnecessary bloat\u2014just raw performance and a seamless user experience.\n\nDeep Tech Library: Integrated with Amazon & Open Library APIs, providing a curated stream of elite technical documentation and essential books.\n\nAgent 4 Orchestration: Leveraging Replit\u2019s latest AI capabilities to create a tutor that understands context, identifies learning gaps, and suggests real-world challenges.\n\nElite Networking: A bridge between academic theory and the high-performance demands of the global tech market.\n\n\ud83c\udde7\ud83c\uddf7 Representing Brazil at the Replit Buildathon\nAs a Senior Software Engineer with 15+ years of experience, I am building CS-HUB IA to represent the resilience and creativity of the Brazilian tech community.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:17:29.133Z",
   "updatedAt": "2026-04-10T16:31:38.162Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "JESSICA MOREIRA",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKDpjqoB8RlPhO-X0hUIuMlEYM5po_2AXbkqqQXKO8v0wDUqgE=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 23,
+  "bucksTotal": 4110,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

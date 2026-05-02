@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1eb99d05-ddcb-48fc-a791-871df016aa15",
   "name": "Get the W",
   "description": "The first fantasy sports app built for WNBA fans, by one. This platform offers in-depth stats, live news updates, and a place for WNBA fans to compete all season long.\n\nMy Why: \nI want to build this platform to give fans new and old a place to engage and compete with the community. This is a true passion project that I've wanted for a long time, and who better to create that but one of the WNBA's biggest fans?",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:12:11.193Z",
   "updatedAt": "2026-04-10T15:39:47.973Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jennie Littleton",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777724048626_ee67532a529ffb62ca276f5dbd2615ee.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 10850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

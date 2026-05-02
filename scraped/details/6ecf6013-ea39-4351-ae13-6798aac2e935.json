@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6ecf6013-ea39-4351-ae13-6798aac2e935",
   "name": "TenantVoice",
   "description": "\ud83c\udfe1 TenantVoice \u2013 Trusted Rental Property Reviews\n\nTenantVoice is a modern platform designed to bring transparency and trust to the  rental market. It allows verified tenants to share real experiences about rental properties, helping future renters make informed decisions before signing a lease.\n\n\ud83d\udd0d What TenantVoice Does\n\nTenantVoice bridges the gap between advertised listings and real-life experiences by providing honest, data-driven reviews from people who have actually lived in the property.\n\n\u2b50 Key Features\n\n\u2714 Verified Tenant Reviews\nUsers can submit reviews backed by proof (like lease agreements), ensuring authenticity and trust.\n\n\u2714 Ad vs Reality Score\nSee how closely a property matches its advertised listing \u2014 from photos to actual condition.\n\n\u2714 Landlord & Agent Ratings\nEvaluate responsiveness, maintenance quality, and communication.\n\n\u2714 Detailed Property Insights\nGet real feedback on rent value, living conditions, and overall experience.\n\n\u2714 Smart Search & Map View\nFind properties by suburb or postcode and explore reviews visually.\n\n\ud83d\udee1\ufe0f Built on Trust & Safety\n\nTenantVoice prioritises:\n\nVerified user contributions\nContent moderation\nLegal compliance and fair review practices\n\ud83c\udfaf Why It Matters\n\nFinding a rental property can be risky due to misleading listings or lack of transparency. TenantVoice empowers renters by providing:\n\nReal insights\nHonest reviews\nBetter decision-making\n\ud83c\udf0f Vision\n\nTo become world's most trusted rental review platform, helping create a fairer, more transparent housing market for everyone.\n\n\ud83d\ude80 Tagline\n\n\u201cKnow the truth before you rent.\u201d",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T00:53:26.502Z",
   "updatedAt": "2026-04-09T17:23:36.088Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "MENAKA PRABU",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLrZ1fMBPxxbKFbbowye3R5ptwF8sNenVdulAY78PDex7xqpSQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

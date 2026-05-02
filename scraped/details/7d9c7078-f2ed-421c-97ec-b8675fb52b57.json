@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7d9c7078-f2ed-421c-97ec-b8675fb52b57",
   "name": "One Click Parish",
   "description": "A free lightweight tool that lets a parish admin fill out one form and instantly publish a fast, mobile-friendly, single-page parish website built for low income countries and low-bandwidth environments.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:01:38.922Z",
   "updatedAt": "2026-04-10T16:59:10.289Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Adrian Barres",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIDcc_WHs7d6h88qNIL5eRT2hceg2c5e5aFuEPrjH1LD6I1tA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

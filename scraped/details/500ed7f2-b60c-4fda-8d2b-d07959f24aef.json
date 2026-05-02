@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "500ed7f2-b60c-4fda-8d2b-d07959f24aef",
   "name": "Momentum - Energy-aware planning",
   "description": "Most planning tools help you optimise your schedule. Momentum helps you understand it. Built around a simple insight: energy is the missing variable in every planning tool people actually use. Not time. Not priority. Energy. It fluctuates daily, affects everything, and no existing tool accounts for it.\n\nPlan your week around realistic energy capacity, adapt as things change, reflect on how it actually felt, and bring those learnings into the following week.\n\n- The Why: Energy. Visibility. Reflection.\n- The What: Most planners capture your week. Momentum helps you complete it.\n- The How: Plan, adapt, reflect, learn.\n\nShaped by my own experience of burnout and overcommitment, and influenced by three disciplines that already apply this thinking: burnout recovery practices, athletic training load management, and product sprint planning.\n\n\n**User**\nPeople navigating full modern lives who keep wondering why their weeks collapse despite good intentions. Whether that's balancing work, workouts, social commitments, or all three.\n\n**Goal**\nA weekly rhythm that's realistic and repeatable. Not a perfect plan, but one that can absorb change without collapsing. And one that gets smarter the longer you use it.\n\n**What's broken**\nPlanning tools optimise for output. More done, fewer skipped, better streaks. They rarely surface:\n\nEnergy misalignment, Patterns of avoidance, The role of recovery\nWhy the same things keep getting skipped\n\nFailure mode: \nOver-planning. one disruption. cascading reschedules. overwhelm. abandonment.\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 40,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:06:55.783Z",
   "updatedAt": "2026-04-16T20:47:57.849Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Billie Gray",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIrVfRINVhDpYYfGGY8lWrGDzS436S94AoQGp_faLrzcWUecg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 40,
+  "bucksTotal": 17450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

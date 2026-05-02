@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e42e83ed-1e7d-467b-ac35-6213bd3a7082",
   "name": "Vital Mind Club",
   "description": "Vital Mind Club is a senior-friendly daily puzzle app designed to make short, consistent puzzle practice feel simple, calm, and approachable.\n\nI built it with my 80-year-old stepdad in mind. As memory has become harder lately, I wanted to create something simple, low-pressure, and easy to use without extra menus, accounts, or distractions. Because he spent his career teaching math, I included a small 4x4 number puzzle alongside memory-based games.\n\nInstead of creating another busy brain-training platform, I focused on a low-friction daily routine: open the app, see a recommended puzzle, choose a difficulty level, and play at your own pace.\n\nThe app includes three simple games: Memory Match, Pattern Recall, and a 4x4 Number Puzzle. It tracks streaks locally in the browser, saves recent play history, and recommends a puzzle and difficulty based on past sessions. It also includes a soft early-access waitlist for future features like personalized plans, progress insights, and caregiver tools.\n\nI intentionally avoided login, medical claims, complex menus, and high-pressure timers so the experience stays accessible for older users. Replit Agent helped me move from idea to working app quickly by scaffolding the game logic, improving the senior-friendly UI, implementing local streak and history tracking, and refining the recommendation flow within the buildathon window.\n\nBuilt from scratch in under 24 hours for the Replit Buildathon.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:00:34.373Z",
   "createdAt": "2026-05-02T17:00:33.520Z",
   "updatedAt": "2026-05-02T18:15:29.954Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Amy Frank",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ7bFW6naaxVqzCtvOAEw_tf_Z7Tr8JZysZ7nR0tHKl6uBjWuNX=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:00:34.373Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

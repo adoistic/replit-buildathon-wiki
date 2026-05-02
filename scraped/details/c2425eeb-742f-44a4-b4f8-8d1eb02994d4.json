@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c2425eeb-742f-44a4-b4f8-8d1eb02994d4",
   "name": "GreyCyber AI",
   "description": "GreyCyber AI is an advanced cybersecurity intelligence platform designed to detect, analyze, and prevent digital threats in real time using artificial intelligence.\n\nIt combines machine learning, automation, and threat intelligence to help individuals, businesses, and organizations stay protected in an increasingly complex cyber environment.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T15:37:46.110Z",
   "createdAt": "2026-05-02T15:37:45.281Z",
   "updatedAt": "2026-05-02T15:48:59.724Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "SAMNANG KEO",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIxY085gPXPOcUVh3GLxmYlhMX94IyQeohw8kx0fBaT5e7Akg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:37:46.110Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

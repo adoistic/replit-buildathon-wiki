@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ec117d0e-0431-46ca-b069-8aadef387999",
   "name": "Course Manage",
   "description": "I am trying to make my life easy by building a course management ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:17:17.874Z",
   "createdAt": "2026-05-02T12:17:17.226Z",
   "updatedAt": "2026-05-02T12:23:48.454Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Hexdex400",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJbM5lesbO8HI7ZOPK8cLdxpj5tkrE2fTTaSSYhaunTu_C2NQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:17:17.874Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7ef74536-d317-4a13-9c68-a995dd8f3901",
   "name": "BACK Online",
   "description": "No credit score. No guarantor. No network. BACK is the social infrastructure platform for millions of citizens moving between the UK, Canada, Australia, and New Zealand. Built with Next.js 14, Supabase, and Tailwind CSS on Replit Agent 4. Features: premium landing page with interactive CANZUK map, settlement guides across 14 categories (real UK content for banking, healthcare, housing, transport, employment), community feed with posts/comments/upvotes, civic tools with UK Parliament API postcode lookup for finding your MP, member directory with search, buddy matching gated at 1000 members per country, and premium membership tiers. 55 source files, 18 pages, 13000+ lines of production code. No one moves alone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T13:36:03.105Z",
   "updatedAt": "2026-04-01T07:57:12.839Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-38241808",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJLrcBuZ3MijdCdBHYXvoBM3B77Z6vKNyNqOcuEXSVjWUWWig=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

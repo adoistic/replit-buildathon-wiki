@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "83e05fb6-20e3-4c4e-b959-9b0e0e4d3bef",
   "name": "Thankabout - Daily gratitude app",
   "description": "What you think about and thank about you bring about.\nThe daily gratitude app companion that helps you track your mood and capture what matters, in under 60 seconds. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:44:58.123Z",
   "createdAt": "2026-05-02T12:44:57.446Z",
   "updatedAt": "2026-05-02T14:40:05.085Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "F B",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIYeFAYetFWkAp0yDa5gu3XeDeyS7mkTRKrPRClAa8SNVNkLeci=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:44:58.123Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

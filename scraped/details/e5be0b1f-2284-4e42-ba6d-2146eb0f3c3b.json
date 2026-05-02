@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e5be0b1f-2284-4e42-ba6d-2146eb0f3c3b",
   "name": "FounderTable",
   "description": "FounderTable is an AI-powered startup validation platform where founders pitch ideas to a simulated panel of world-class experts who engage in a heated debate to stress-test the concept",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 24,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:01.823Z",
   "updatedAt": "2026-04-15T21:48:15.037Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ismail AlKamal",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 24,
+  "bucksTotal": 4500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

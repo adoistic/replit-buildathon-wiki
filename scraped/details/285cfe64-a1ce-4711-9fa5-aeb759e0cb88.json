@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "285cfe64-a1ce-4711-9fa5-aeb759e0cb88",
   "name": "HIPAA Dictate",
   "description": "HIPAA-compliant dictation tool for busy doctors. Physician dictates clinical notes after encounters. The app creates a structured note with gap detection, ICD-10 codes, CPT codes, and formatted exam sections ready to paste into any EHR. On-device transcription means patient audio never leaves the phone.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T18:20:24.188Z",
   "updatedAt": "2026-04-06T18:33:11.522Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Ryan Harwood",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJyCOVtO6gA1Vd8rKECFRYL7h-iAIRQCe0U03vU2FTMkA0yUA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

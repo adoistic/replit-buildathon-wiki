@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "773e7b81-73cb-48b0-92db-f3bc6196e6af",
   "name": "ChemEngAI",
   "description": "Chemical engineers lose countless hours reading papers, manually extracting data, and rebuilding experiments from scattered scientific text. ChemEngAI turns research articles into structured engineering knowledge: operating conditions, materials, measured outputs, equations, assumptions, limitations, and modelling insights. The goal is to help researchers and industry teams move faster from literature to models, decisions, and innovation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:17:48.356Z",
   "createdAt": "2026-05-02T12:17:47.678Z",
   "updatedAt": "2026-05-02T12:27:05.428Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Mehrzaad",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJOaMNaXFeSJdh5aG8bidqEnfaFv8LML8T9iZ0Ob5M4-p-74ZQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:17:48.356Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

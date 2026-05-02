@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "589dc7ca-7b61-4337-9fb7-6d20e06c69c1",
   "name": "Sycamore Companion",
   "description": "Sycamore is a UK-based companionship agency that provides non-medical social support to elderly people.\n\nThe core idea is simple: matching vetted, paid companions with seniors to address loneliness \u2014 through conversation, light assistance, and community engagement. It's essentially \"friendship as a service.\"\n\nA few things set it apart from traditional care agencies:\n\n- It deliberately avoids personal care tasks (bathing, dressing, medication), which means it doesn't need to register with the Care Quality Commission (CQC) \u2014 keeping overheads low and allowing faster scaling.\n- Companions are paid \u00a314/hr, above the standard care sector rate, to attract higher quality staff.\n- Families get a digital-first experience \u2014 real-time visit reports and photos \u2014 giving them peace of mind even if they live far from their parent.\n\nThe target customers are adult children (aged 45\u201365) who live away from their aging parents and want reliable, trustworthy companionship for them, as well as local councils looking to fulfil social isolation mandates.\n\nThe Sycamore Companion App is the proprietary platform for planning, automating scheduling, visit logging, payments, and companion-client matching.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:42:05.744Z",
   "createdAt": "2026-05-02T12:42:05.108Z",
   "updatedAt": "2026-05-02T13:12:05.953Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ifeanyichukwu Ngere",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK0z7C7Csd19bjsPE0Vr7bTQdDMmo-I8yX1vnSHncY3nbOLM40V=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:42:05.744Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

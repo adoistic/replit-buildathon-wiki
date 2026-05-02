@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "58452f7d-5429-4812-b770-a850450915a0",
   "name": "Opi\u00f0 H\u00fas \ud83c\udfe0",
   "description": "Real estate agents in Iceland operate without modern infrastructure for managing open houses and property showings. Instead, they rely on a fragmented mix of phone calls, emails, and text messages to coordinate schedules between sellers and potential buyers.\n\nThis manual process creates unnecessary friction. Appointments are scattered across channels, availability is unclear, and agents often spend hours going back and forth just to confirm a single viewing. The result is confusion, limited oversight, missed opportunities, and a constant operational headache.\n\nAt the center of this complexity are the agents themselves\u2014acting as intermediaries between sellers who need structure and buyers who expect convenience. Rather than focusing on closing deals, agents are forced into time-consuming coordination work.\n\nWe believe this problem shouldn\u2019t exist in 2026.\n\nOur solution is to build a dedicated booking and scheduling platform for real estate agents. A system that brings all showings and open houses into one place\u2014where availability is clear, bookings happen instantly, and both buyers and sellers have a seamless experience.\n\nInstead of juggling conversations, agents can manage their entire pipeline through a single interface. Buyers can book viewings in seconds. Sellers gain visibility into demand. And agents regain their time to focus on what actually matters: selling properties.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T12:48:22.801Z",
   "updatedAt": "2026-04-02T17:26:55.310Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Viktor Margeirsson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770050308715_83ba861cb5ea4950dab60d796f38fe21.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

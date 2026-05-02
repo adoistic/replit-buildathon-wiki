@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5bd800d3-b7f3-4b60-ba7c-91b13027b754",
   "name": "MangkalPintar",
   "description": "MangkalPintar helps Indonesian mobile street vendors find the best spots to set up, identify peak selling hours, and understand local buyer profiles \u2014 using real location data and smart recommendations. Enter your location and product type, and get a full analysis: top 3 strategic spots, daily route planning, peak hour schedule, buyer demographics, and competitor estimates. Built for the millions of street vendors across Indonesia who rely on guesswork every day. \ud83d\uded2\ud83d\udccd",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T14:36:03.596Z",
   "updatedAt": "2026-04-02T14:22:29.528Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "esti",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJd1oGlzapdc56TUg0IsnuISNRS0rIrL8Z0bBrB3HQ7tl8EyA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

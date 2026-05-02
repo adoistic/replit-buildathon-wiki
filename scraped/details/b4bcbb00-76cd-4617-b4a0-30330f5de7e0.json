@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b4bcbb00-76cd-4617-b4a0-30330f5de7e0",
   "name": "Dbf Gateway",
   "description": "DBF Bridge is a web application that helps secure and modernize legacy DBF data. \n\nIt allows users to upload DBF files, analyze their structure, detect inconsistencies, map fields to PostgreSQL, and generate SQL scripts. \n\nThe app also enables secure backup of DBF data into PostgreSQL, preparing systems for modernization.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T12:09:22.287Z",
   "updatedAt": "2026-03-27T02:43:50.809Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-40985258",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

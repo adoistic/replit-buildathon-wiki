@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b30c8ed3-1fad-4cf7-9d26-1fef922bf7ab",
   "name": "Email Candidate Connector",
   "description": "This AI-powered agent streamlines the hiring loop by managing candidate follow-ups and interview coordination via email, ensuring a seamless connection and reducing manual recruiter work.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:44:43.569Z",
   "createdAt": "2026-05-02T17:44:42.600Z",
   "updatedAt": "2026-05-02T18:11:09.561Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rocio Calle",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJhHCcQtMYkr4tvYWoJz52p-LguiGk1Qd-CirV90eeDmDItqIOr=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:44:43.569Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

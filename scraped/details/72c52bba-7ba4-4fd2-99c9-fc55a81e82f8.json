@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "72c52bba-7ba4-4fd2-99c9-fc55a81e82f8",
   "name": "Smart Checkout Middleware SaaS (Stripe + GHL Automation)",
   "description": "This project is a full-stack SaaS middleware platform designed to simplify and centralize checkout, payment processing, and automation for multiple online stores.\n\nThe system allows any website (like noxxbio.com) to collect customer data via a checkout form, send it to a central middleware, and securely process payments using Stripe (via a configured merchant account such as Noxx Beauty Co.).\n\nKey Features:\n\n\u2022 Multi-store architecture (SaaS-ready)\n\u2022 Centralized order database using PostgreSQL & Prisma\n\u2022 Dynamic Stripe PaymentIntent creation per store\n\u2022 Embedded Stripe payment popup (no redirect checkout)\n\u2022 Webhook-based payment status tracking\n\u2022 Automated fulfillment trigger system\n\u2022 GoHighLevel integration (auto contact + pipeline opportunity)\n\u2022 Admin dashboard for managing stores, orders, payments, and automation\n\nFlow:\n\nCustomer \u2192 Store Website (form) \u2192 Middleware API \u2192 Database \u2192 Stripe Payment \u2192 Webhook \u2192 Fulfillment \u2192 GHL CRM\n\nThis system is designed to be scalable into a SaaS product where agencies and businesses can connect their own stores, Stripe accounts, and CRMs.\n\nUse Cases:\n\n\u2022 Agencies managing multiple client funnels\n\u2022 E-commerce automation systems\n\u2022 CRM-integrated checkout flows\n\u2022 AI-powered order processing platforms (future expansion)\n\nTech Stack:\n\n\u2022 Next.js (App Router)\n\u2022 TypeScript\n\u2022 Prisma ORM + PostgreSQL\n\u2022 Stripe Payment Intents API\n\u2022 Tailwind CSS\n\u2022 GoHighLevel API\n\nThis project demonstrates real-world SaaS architecture, payment system design, and automation workflows.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:35:06.954Z",
   "createdAt": "2026-05-02T13:35:05.972Z",
   "updatedAt": "2026-05-02T13:58:59.181Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Khuram Shahzad",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773843234886_d7b0cb2fbe6729feca3c91858ca5ac17.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:35:06.954Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

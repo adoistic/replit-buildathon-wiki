@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ae3ba198-294d-41d1-97bc-c0b7693a19b7",
   "name": "RetroFocus",
   "description": "Build a Chrome Extension named \"RetroFocus\" that monitors user browsing activity, provides real-time \"time wasted\" notifications for distracting sites (e.g., social media reels), allows setting time limits to block access to specific websites, and generates daily usage reports. The extension will feature a unique retro design reminiscent of Windows XP-era user interfaces and pre-internet aesthetics, blending productivity with a nostalgic user experience.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:39:41.820Z",
   "createdAt": "2026-05-02T12:39:40.968Z",
   "updatedAt": "2026-05-02T12:53:07.004Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "User-58529103",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLD7zuOG6X1j9Espu-yo3lWC_lFPHOPjp9LkBruZ1tGpthR3F0=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:39:41.820Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

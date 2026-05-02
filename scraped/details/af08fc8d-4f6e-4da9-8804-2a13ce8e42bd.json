@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "af08fc8d-4f6e-4da9-8804-2a13ce8e42bd",
   "name": "WiseAwake",
   "description": "To be Wide Awake you must be Wise and Intentional with your movement in the midst of chaos. Don't just surrender to lack of sleep, gain some consistency with personalized \"Intentional nudges for optimizing your rhythm\". Let your Owl watch the clock and track your patterns behind the scenes to give you precise advice as you maneuver through shift changes and personal life on the fly.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:32:09.159Z",
   "updatedAt": "2026-04-09T18:53:18.967Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "JD",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ec8c6b35-b64c-4d95-beb7-7d6cd58ce529",
   "name": "MindWeave AI",
   "description": "MindWeave is an AI-powered knowledge agent that transforms scattered information into a connected, evolving system of understanding. It acts as a personal second brain\u2014capturing, organizing, and linking everything you learn over time.\nUsers can upload notes, PDFs, and links, which are automatically processed into structured knowledge using AI. MindWeave enables contextual question answering across all stored content, generates concise summaries and flashcards for active learning, and visualizes a timeline of knowledge growth.\nWhat sets MindWeave apart is its ability to identify patterns and connections across different inputs. Instead of simply retrieving information, it surfaces insights\u2014helping users revisit key concepts, link related ideas, and reinforce learning.\nWith long-term memory, intelligent retrieval, and proactive suggestions, MindWeave turns passive information into meaningful knowledge\u2014helping users think deeper, learn faster, and remember longer.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:10:28.827Z",
   "updatedAt": "2026-03-27T12:19:33.437Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Joseph Kappala",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ6R1JrrXzt1qvHs3Ku4x2fwFRjU1uaH2u2mxCtpQsi=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

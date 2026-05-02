@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0d8c7d54-5da1-4737-9665-1284f8c319fe",
   "name": "SoloAgency",
   "description": "Built an AI Lead Qualifier SaaS from scratch in 1 day using Replit Agent 4.\nThe problem: Solo consultants and agency owners lose potential clients because they have no automated way to qualify leads 24/7.\nThe solution: SoloAgency lets any business owner sign up, configure their AI agent in 2 minutes, and get either an embeddable widget OR a hosted public page \u2014 no website needed.\nHow it works:\n\u2192 Visitor describes their business problem\n\u2192 AI instantly analyses and identifies the automation opportunity\n\u2192 Shows estimated hours saved per week\n\u2192 Books a strategy call automatically\n\u2192 Lead saved to dashboard in real time\nStack: Replit Agent 4 + React + Node.js + Supabase + Gemini API",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T17:32:14.998Z",
   "updatedAt": "2026-03-27T02:19:59.676Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Narayan S",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ_pQ8heO3-La00Y8h0k4Jz6UdDBIC4K9oDfhXF9sQOgrKN9Q=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

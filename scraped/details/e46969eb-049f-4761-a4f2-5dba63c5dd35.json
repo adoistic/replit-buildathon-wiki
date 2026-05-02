@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e46969eb-049f-4761-a4f2-5dba63c5dd35",
   "name": "NASR TLEB - Empowering men who are done with shortcuts.",
   "description": "The Nassar Taleb Platform is a tech-driven ecosystem built on a radical premise: most men aren't failing because of women \u2014 they're failing because of addiction, intellectual laziness, and the cheap shortcuts sold to them as solutions.\nThe project combines original psychological frameworks \u2014 Seligman's Explanatory Style, Hawkins' consciousness scale, Schafer's four pillars \u2014 into daily-use apps that don't just diagnose where a man stands, but track how he evolves. No other platform in this space has built that.\n\nIt deliberately dismantles two broken extremes: naive romanticism and the toxic echo chambers of the red pill movement. No anger. No victimhood. No recycled dogma. Just frameworks, self-diagnosis, and measurable progress.\nThe mission isn't to teach men how to \"get\" women. It's to build men who no longer need to be taught.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:01:02.920Z",
   "createdAt": "2026-05-02T16:01:02.137Z",
   "updatedAt": "2026-05-02T18:43:27.157Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "NASR TLEB",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:01:02.920Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

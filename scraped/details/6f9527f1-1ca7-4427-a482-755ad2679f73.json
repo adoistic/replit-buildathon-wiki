@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6f9527f1-1ca7-4427-a482-755ad2679f73",
   "name": "\u2728MiCare: MindCare\u2728",
   "description": "\u2728\ud83c\udf3f MiCare: Your All-in-One Mental Wellness Companion! \ud83c\udf3f\u2728\nHey everyone! I\u2019m so excited to introduce MiCare the app I built to help you take care of your mind, body, and soul, all in one place. No more jumping between apps for mood tracking, nutrition, or finding support. MiCare\u2019s got your back, literally!\n\n\ud83c\udf31 Why MiCare? \ud83c\udf31\nBecause mental health isn\u2019t just about \"feeling okay\" it\u2019s about thriving. Whether you\u2019re dealing with stress, anxiety, or just want to build healthier habits, MiCare (MindCare) is here to make it easier, smarter, and way more fun!\nWhat\u2019s Inside?\n\n\ud83c\udfe0 Home Dashboard \u2013 Your daily mental health HQ!\nQuick mood check-ins with emojis (because sometimes words are hard, right?)\nRoutine trackers for water, meals, meditation, and meds with progress bars so you can flex on yourself.\nWarning alerts when you\u2019re slacking (we see you, procrastinator \ud83d\ude09).\n\n\ud83e\udd1d Community Feed \u2013 You\u2019re never alone.\nPost anonymously as \"Anonymous Leaf\" (or whatever cool avatar name you pick).\nFilter by topics like Anxiety, Depression, Self-Care, and more.\nLike, comment, and share safely. Our AI moderator keeps things positive!\n\n\ud83c\udf33 Activity / Go Outside \u2013 Because fresh air = free therapy.\nSnap a pic to log outdoor time and earn badges (yes, you get rewarded for taking care of yourself!).\n7-day streaks to keep you motivated.\nActivity suggestions like walking, yoga, or just existing outside.\n\n\ud83e\udd57 Nutrition Tracker \u2013 Fuel your mind and body.\nCalorie rings, water trackers, and sleep breakdowns all visual, all easy.\nLog meals like a boss (breakfast, lunch, dinner no judgment here).\n\n\ud83d\udc68\u200d\u2695\ufe0f Professional Help \u2013 Real support, real doctors.\nBrowse licensed pros, read reviews, and book appointments in-app.\nEmergency crisis button for when things get heavy.\n\n\ud83d\udd14 Alarm System \u2013 Because sometimes you need a virtual shake.\nTap \"Demo Alarm\" to see how it Works screen freezes + doctor gets alerted if needed.\n\nWhat\u2019s Next?\ud83d\udc4b\n\u2705 Real backend, React Native app IOS/ Android, Doctor Dashboard (professionals",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:14:17.532Z",
   "updatedAt": "2026-04-15T21:52:02.858Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Talitha Syifa Al Fath",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJmRXiSSMaFZQ_hKRh8r6e0F-7i8ZpYb8aTVhXrjiySLFMbQpA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 2700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

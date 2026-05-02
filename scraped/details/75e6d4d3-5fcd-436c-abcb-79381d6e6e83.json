@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "75e6d4d3-5fcd-436c-abcb-79381d6e6e83",
   "name": "PitchMeRoulette",
   "description": "PitchMeRoulette is a real-time, high-frequency deal flow engine that compresses the traditional fundraising funnel into a rapid, decision-oriented interface. Instead of months of outreach, cold emails, and scheduled calls, startups are algorithmically matched with relevant investors and given a live 60-second pitch window\u2014a forcing function that prioritizes clarity, traction, and signal over storytelling. For investors, this acts as a deal discovery layer, similar to a \u201cTinder for venture,\u201d but with real-time interaction instead of static decks. The key value proposition is time compression + qualified matching: investors only see startups within their thesis (fintech, AI, consumer, etc.), and startups get immediate feedback loops\u2014interest signals, follow-up requests, or pass decisions\u2014within minutes instead of weeks. This transforms early-stage fundraising from a relationship-driven bottleneck into a scalable, data-driven marketplace.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T02:11:16.310Z",
   "updatedAt": "2026-03-30T08:55:37.287Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Yuri Moreira",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

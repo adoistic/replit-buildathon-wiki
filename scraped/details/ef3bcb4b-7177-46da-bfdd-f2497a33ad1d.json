@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ef3bcb4b-7177-46da-bfdd-f2497a33ad1d",
   "name": "Free AI Coding Assistant",
   "description": "Overview\nThis project is a full-stack, AI-driven web application developed and deployed using the Replit Agent. It serves as a streamlined interface for interactive AI sessions, allowing users to engage in persistent, threaded conversations powered by state-of-the-art Large Language Models (LLMs).\n\nKey Features\nSession-Based Persistence: Unlike simple chat scripts, this app utilizes a structured backend to manage unique sessions (e.g., /sessions/15), ensuring user context and history are preserved across interactions.\n\nDynamic Response Generation: Leverages advanced AI models to provide high-context, real-time responses tailored to the specific session's goals.\n\nCloud-Native Deployment: Hosted on Replit\u2019s \"Janeway\" infrastructure, providing a scalable, low-latency environment that is accessible from any device.\n\nSeamless UI/UX: A clean, minimalist interface designed for high readability and \"Vibe Coding\" efficiency.\n\nTechnical Stack\nFramework: Built using a modern web framework (likely Flask, FastAPI, or Express) orchestrated by the Replit Agent.\n\nAI Integration: Connected via API to high-performance LLMs (e.g., GPT-4o or Claude 3.5 Sonnet).\n\nInfrastructure: Deployed via Replit Deployments, utilizing automated environment configuration for immediate availability.\n\nBuildathon Pitch\n\"Built at the intersection of speed and functionality, this application demonstrates the power of Agentic Development. By leveraging the Replit Agent to handle the boilerplate and infrastructure, I focused on fine-tuning the session logic and user experience, resulting in a production-ready AI tool created in a fraction of the traditional development time.\"\n\n\nIf the preview shows the projects but the buttons don't work then it crashed and you need to run the code through this website: onecompiler.com/html",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T14:03:31.757Z",
   "updatedAt": "2026-04-01T09:41:21.064Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "James33",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

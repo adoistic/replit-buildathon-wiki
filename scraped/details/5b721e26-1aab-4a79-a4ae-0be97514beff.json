@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5b721e26-1aab-4a79-a4ae-0be97514beff",
   "name": "Medmove - Move medicine to the people who need it.",
   "description": "MedMove connects pharmacies, clinics, hospitals, NGOs and distributors so surplus, in-date medicine reaches patients \u2014 instead of being destroyed.\n\nMedicine waste is a serious problem for small clinics and pharmacies. Many medicines expire on shelves even though nearby hospitals, NGOs, or other pharmacies could use them in time. Our platform solves this by creating a verified B2B medicine redistribution system where licensed healthcare organizations can list safe near-expiry stock and request available medicine before it expires.\n\nThe platform includes organization verification, medicine batch tracking, expiry validation, admin approval workflows, request management, delivery tracking, and audit logs. It is not a public medicine marketplace; only verified healthcare organizations can participate. Our goal is to reduce healthcare waste, lower financial loss for clinics, and improve access to usable medicines for organizations that need them.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:22:34.223Z",
   "createdAt": "2026-05-02T12:22:33.550Z",
   "updatedAt": "2026-05-02T18:47:38.899Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "AlmoS",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI3gPEGmGMjooTEueBrF-gJaD316uEbsyn4G0p-fQw4T0t6qA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:22:34.223Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

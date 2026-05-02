@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2ae87916-216c-40b7-abe4-450ef5d17fcd",
   "name": "PaperTrail | Smart Contract Intelligence",
   "description": "Watch PaperTrail LIVE @ https://www.youtube.com/watch?v=ZON3Nv1JyZA\n\nEvery company is sitting on a pile of signed agreements \u2014 vendor MSAs, customer deals, NDAs, employment contracts, term sheets \u2014 and almost nobody knows what's actually in them until something goes wrong.\n\nPaperTrail is an AI-powered contract intelligence platform that reads every agreement you've ever signed, extracts what matters, and proactively alerts you before deadlines, renewal traps, or hidden obligations cost you. Upload a contract and within seconds you know the parties, the key dates, the liability exposure, and every clause that could bite you.\n\nBut PaperTrail isn't just storage \u2014 it's memory with a conscience. Its negotiation coach compares every new contract you're about to sign against your own historical baseline, flagging where you're being asked to accept terms worse than what you've signed before. It's the institutional knowledge that used to live only in your lawyer's head, now available the moment you need it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 20,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:21:31.056Z",
   "updatedAt": "2026-04-03T11:34:23.865Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Soumojit Ghosh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLuBWhlJ9DCiLribGjERjlGsjynxDbp-Sft3nFiNzNfPyEjlw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 5000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

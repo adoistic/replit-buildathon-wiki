@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c73e358e-a2c7-422e-bbd6-25ca7b5b619e",
   "name": "Project Lyra",
   "description": "Lyra is a sleek, modern web application conceptualized and built entirely within a 24-hour development sprint. Leveraging the power of Replit Agent, this project serves as an exploration of rapid software architecture and AI-assisted development, resulting in a clean, highly responsive application with a premium user interface.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:11:57.766Z",
   "createdAt": "2026-05-02T13:11:57.090Z",
   "updatedAt": "2026-05-02T13:24:24.794Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Houssem Eddine Eddine",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:11:57.766Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

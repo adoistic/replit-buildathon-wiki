@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e24dd3f3-f463-4f5b-b547-333f88854bd2",
   "name": "OptionSense",
   "description": "OptionSense started as a pure-play options analysis platform and has evolved into a comprehensive trading intelligence system for retail traders seeking institutional-grade insights\u2014without the complexity of building them.\n\nIt delivers ranked stock and options setups, trade ideas, and directional signals through a proprietary multi-factor scoring engine. Dive deep into any ticker with integrated technicals, fundamentals, options data, news, and sentiment.\n\nDiscover opportunities based on volatility regimes, technical signals, or market segments, then move from idea to execution with strategy insights, interactive payoff diagrams, and what-if scenario modeling for multi-leg trades. Stay on top of the market with personalized tracking and real-time alerts for breakouts and outlook changes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:22:17.913Z",
   "createdAt": "2026-05-02T15:22:17.242Z",
   "updatedAt": "2026-05-02T16:16:40.836Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Venkat Kasthala",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIARpoqYtWj0M1WspWE7IY8Irfcrh73NWGLXe6cHAiI3lhriw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:22:17.913Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

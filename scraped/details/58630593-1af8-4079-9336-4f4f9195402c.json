@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "58630593-1af8-4079-9336-4f4f9195402c",
   "name": "MedVoyage",
   "description": "A full-stack healthcare platform combining patient health management, AI-powered clinical documentation, and medical tourism into a single unified interface. Built with Express 5, Drizzle ORM, PostgreSQL, and React + Vite, styled with a custom Neo-Brutalist design system.                                                   Patient Portal\nHealth Dashboard \u2014 health score, quick-action tiles, upcoming appointments summary, recent vitals snapshot, active medications list\nVitals Tracker \u2014 log blood pressure, heart rate, glucose, weight, temperature, oxygen saturation; interactive area/line charts (Recharts) with normal-range reference lines; trend summary cards with status badges (normal / elevated / low / critical)\nMedications \u2014 add/stop active prescriptions with dosage, frequency, route, and instructions; color-coded medication cards; past medications history\nAppointments \u2014 book in-person, video call, follow-up, pre/post-surgery visits; date/time column layout; confirm or cancel via dropdown; past appointments archive\nMedical Records \u2014 upload and browse health documents (lab results, imaging, discharge summaries, prescriptions)\nMedKit AI \u2014 conversational health assistant powered by the configured LLM\nPhysician Portal\nDoctor Dashboard \u2014 weekly consultation stats, pending signatures, AI time-saved counter, recent consultation list\nAI Scribe Session \u2014 live voice recording (Web Speech API), real-time transcript display, one-click SOAP note generation, ICD-10 and CPT code extraction\nScribe Detail View \u2014 structured SOAP notes (Subjective / Objective / Assessment / Plan), code tables, prior authorization letter generation, consultation export\nMedical Tourism\nHospital Search \u2014 AI-assisted hospital matching by procedure, location, and budget\nInquiry Management \u2014 create and track treatment inquiries with status workflow\nTourism Detail \u2014 procedure cost comparisons, hospital profiles, travel logistics\nSettings\nLLM Provider Switcher \u2014 Anthropic (built-in, no key needed), OpenAI, Groq",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:53:13.106Z",
   "createdAt": "2026-05-02T13:53:12.311Z",
   "updatedAt": "2026-05-02T14:02:27.768Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "MUTHUKUMARAN ki",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKC6Ib1tkUm8umKtklvd97K3NB73Y_UAghevU_e3k4lxLpkmg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:53:13.106Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b39b1454-ee4a-48b9-a25c-0891ed988c17",
   "name": "Scenario Trainer",
   "description": "Scenario Trainer helps people practice real workplace conversations before they have them in real life.\n\nInstead of only learning through slides, videos, or lectures, users step into realistic roleplay scenarios where they can practice handling situations such as customer complaints, sales negotiations, difficult conversations, leadership feedback, onboarding, or service interactions.\n\nThe goal is simple: help people build confidence faster by doing, not just reading or listening.\n\nEach scenario feels like a real conversation. The user responds in their own words, the situation develops naturally, and when the scenario is complete, they receive a clear evaluation of what they did well and where they can improve. This makes training more active, practical, and repeatable without needing a human trainer to run every session.\n\nFor organisations, Scenario Trainer makes it easier to offer realistic practice at scale. New scenarios can be created for different roles, industries, languages, and internal procedures, especially when based on existing guidelines, manuals, or common workplace situations. A simple user feedback loop also helps improve scenarios over time.\n\nScenario Trainer is not meant to replace human training, coaching, or expert judgement. It is a practical training partner that fills an important gap: giving people frequent, low-pressure practice in situations where confidence, communication, and good judgement matter.\n\nIt stays focused on one thing: realistic roleplay training that is easy to use, quick to set up, and valuable for everyday work.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:09:57.033Z",
   "createdAt": "2026-05-02T12:09:56.278Z",
   "updatedAt": "2026-05-02T12:33:11.213Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gunnleygur Clementsen",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLcWBQcUt8BSiQlWhYHbck55xHCpz7mKFg-QKgyv2BDgJfGdA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:57.033Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

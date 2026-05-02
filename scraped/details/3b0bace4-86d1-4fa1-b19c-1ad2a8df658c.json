@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3b0bace4-86d1-4fa1-b19c-1ad2a8df658c",
   "name": "CargonIQ",
   "description": "Welcome to CargonIQ \u2014 the autonomous freight intelligence platform built to make global logistics smarter, faster, and more profitable.\n\nCargonIQ brings your freight data, landed costs, supplier intelligence, customs visibility, and treasury exposure into one powerful operating system.\nInstead of working across disconnected spreadsheets, emails, and portals, your team gets one intelligent platform for better freight decisions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T16:21:41.966Z",
   "updatedAt": "2026-04-09T17:22:41.811Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Robin Schofield",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

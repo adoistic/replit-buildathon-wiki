@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "86cc4105-3f2c-4353-83b2-a0030638c562",
   "name": "Lume",
   "description": "Discipline and connection tool",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:54:25.574Z",
   "createdAt": "2026-05-02T17:54:24.760Z",
   "updatedAt": "2026-05-02T18:01:12.898Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Kaimar Kukk",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL5ZlnNLTlqL1xfLPQm9qG0OQYmo-1afdKcx5nTvzONEPN0OQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:54:25.574Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

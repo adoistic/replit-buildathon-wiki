@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1559e0ca-bfa1-4afc-af2c-c2054accc0d7",
   "name": "FLARE",
   "description": "FLARE is a scalable edtech platform combining curriculum, gamification, and real-world learning to teach children financial literacy and entrepreneurship.\n\nBy connecting students, parents, and educators in one ecosystem, FLARE transforms how essential life skills are taught \u2014 making learning engaging, measurable, and globally accessible.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:20:24.021Z",
   "updatedAt": "2026-03-26T14:34:49.417Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Elliott Hateley",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5e13dca0-61af-4ce9-8376-9be893d29c6f",
   "name": "REPLICITY X",
   "description": "RepliCity X celebrates Replit 10th Anniversary: It transforms hackathons into an evolving, multiplayer 3D world:\nLog your progress: Type quick, messy updates into a simple widget pinned right next to your code.\nGet your heroic story: Our AI instantly turns those everyday struggles and wins into an epic story about your journey.\nWatch your city grow: Every update levels up your spot on a massive, shared 3D map, growing your project from a tiny campfire into a glowing city for the whole crowd to see.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:22:33.301Z",
   "createdAt": "2026-05-02T12:22:32.638Z",
   "updatedAt": "2026-05-02T17:39:06.459Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Malek Barkallah",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLR8BeaEnDGRrW5vAozg61-Hauzc73BcZY03GTzZedKy_IwpJ4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:22:33.301Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

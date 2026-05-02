@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "218ac8d8-d1fa-46dd-b0a0-50a4365f8459",
   "name": "ClearHeart Jr.",
   "description": "Little steps, lighter heart.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:09:05.604Z",
   "updatedAt": "2026-04-08T00:15:32.951Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Cathy N",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIPGUfBUDaVEeLvy7GRxMfrMd79EsrNvqCcibu1YvbTsE4YKQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 6150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

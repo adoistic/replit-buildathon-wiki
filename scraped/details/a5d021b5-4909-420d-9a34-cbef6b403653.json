@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a5d021b5-4909-420d-9a34-cbef6b403653",
   "name": "Bond",
   "description": "An AI-powered family story interviewer that turns voice conversations with elderly relatives into a beautiful, shareable digital memoir.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:57:39.354Z",
   "createdAt": "2026-05-02T12:57:38.665Z",
   "updatedAt": "2026-05-02T13:53:48.872Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58529844",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI4NFbjYXzZnMv5ctxiaSt-JG8D-Y39LnHHUgQl97gl6PrH-4tg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:57:39.354Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

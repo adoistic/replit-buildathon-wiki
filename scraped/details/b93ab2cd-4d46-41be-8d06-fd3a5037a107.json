@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b93ab2cd-4d46-41be-8d06-fd3a5037a107",
   "name": "YATS: Yet Another T Shirt",
   "description": "YATS is a project with one goal in mind: make custom t-shirts utilizing image generation techniques. Leveraging API's to print and create high quality shirts and generating unique and custom styles for those shirts blends the convenience of modern clothing shopping, with the artistic minds of users, and the editability of modern image generation. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:40:19.786Z",
   "updatedAt": "2026-04-03T04:57:38.030Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Safwan Rashid",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIt3_xwKBR0s2MaD2rO2VUNlThzjwztrpek86efhk88_BWY9OB-=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "37965106",
@@ -217,6 +223,5 @@
       "profileImageUrl": null,
       "inviteId": "b2cacccc-b6c5-4cd4-8a1e-63db57473b9e"
     }
-  ],
-  "awards": []
+  ]
 }

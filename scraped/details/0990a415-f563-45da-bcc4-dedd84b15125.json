@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0990a415-f563-45da-bcc4-dedd84b15125",
   "name": "Mortgage Program Education & Directory",
   "description": "UtahMortgagePrograms.com was built to simplify one of the most confusing parts of buying a home\u2014understanding your financing options. Instead of overwhelming you with sales pitches, it clearly lays out 44+ Utah-specific mortgage programs, including low down payment and 100% financing options. Buyers can quickly see what they may qualify for\u2014even with credit in the 500s or 600s\u2014without the guesswork. The platform focuses on clarity, education, and real next steps, not lead capture or pressure. It delivers a more transparent, informed, and confident home-buying experience.   ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T17:29:54.892Z",
   "updatedAt": "2026-04-17T20:47:38.304Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kyle Stringham",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJgo_gYPTXmORsnp5rmGhixFDuB1C_FEWK4FjoVdZXMgUiwYVM=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

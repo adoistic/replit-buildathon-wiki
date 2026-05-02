@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "42bad563-d248-4416-a79d-79475f929b2d",
   "name": "The AppApp",
   "description": "Build an app of your own to reduce apps and subscriptions!\n\n-In app chat\n-Texting/calls\n-Build a scheduler, timer, etc\n-New tool updates\n-Share builds with other users",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:02:32.627Z",
   "updatedAt": "2026-04-14T05:49:22.854Z",
   "tags": [
@@ -46,6 +46,13 @@
     "displayName": "jox",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 178,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -265,7 +272,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

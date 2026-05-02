@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0b093db2-1ad5-4672-9f02-e44c153643a8",
   "name": "Inventarium",
   "description": "You have a collection... but do you know its worth? Snap it. Identify it. Price it. Catalog it.\nThe shoebox of cards from high school. Your grandfather's coins he left you. The many books lining your bookshelves. Whether you love them or need to make space, Inventarium turns mystery into knowledge. \n\nCatalog your collection and track its value over time. A mobile app designed to be fun for collectors of all kinds. Simply take a photo of your item and let Inventarium identify, value, and store it in your vault.\n\nPerfect for beginning hobbyists, long time collectors, or those who have inherited an estate. Launching with Magic: The Gathering cards, coins, and books, with more collection types on the way. No more spreadsheets, no more guessing, no more digging through auction sites. Just a living catalog that grows with your collection and keeps valuations current. Know what you have. Know what it's worth. Inventarium.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:39:49.515Z",
   "updatedAt": "2026-04-16T13:05:23.710Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Brandon Marra",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774503043888_bcf9b38f5b8dc3381219eb27371b6c2f.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 3950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

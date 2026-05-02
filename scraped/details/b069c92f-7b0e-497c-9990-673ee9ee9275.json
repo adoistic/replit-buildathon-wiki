@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b069c92f-7b0e-497c-9990-673ee9ee9275",
   "name": "TripTailor",
   "description": "TripTailor helps people build their ideal vacation based on budget, preferences, travel style, and real options. Instead of spending hours comparing destinations, prices, and activities across different sites, users can describe the kind of trip they want and get personalized travel suggestions that balance cost, experience, and practicality. The goal is to make vacation planning simpler, smarter, and more tailored to each person.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:44:56.748Z",
   "updatedAt": "2026-03-27T17:35:00.244Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "carl marquina",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 4170,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

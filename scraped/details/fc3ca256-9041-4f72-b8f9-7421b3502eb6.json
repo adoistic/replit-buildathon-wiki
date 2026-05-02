@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fc3ca256-9041-4f72-b8f9-7421b3502eb6",
   "name": "work.usplus.ai",
   "description": "work.usplus.ai is the Services as Software portal into the usplus.ai platform that allows Small businesses to harness the full power of AI in their daily operations with ease.  worklusplus.ai allows users to connect their databases describe their operations in natural language and then let the platform do the heavy lifting.  work.usplus.ai also allows builders, such as Replit users, create custom services tailored to industries and then sell them on our marketplace.  This is the catalyst that allows power users of platforms like Replit to partner with SMBs to earn real income in a symbiotic relationship.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:26:44.520Z",
   "createdAt": "2026-05-02T13:26:43.574Z",
   "updatedAt": "2026-05-02T13:56:43.958Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "jim underwood",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:26:44.520Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

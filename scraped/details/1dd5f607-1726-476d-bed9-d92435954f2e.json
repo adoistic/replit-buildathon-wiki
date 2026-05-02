@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1dd5f607-1726-476d-bed9-d92435954f2e",
   "name": "Pixly tools",
   "description": "Pixly Tools is an ultra-fast, all-in-one web toolkit designed for creators and developers. Built entirely using Replit Agent, it features 7 essential tools including a Pro Image Converter with bulk ZIP downloading, a smart Image Compressor, and a live Code Playground. Pixly focuses on speed and privacy, processing everything locally in the browser. It solves the friction of jumping between multiple sites by providing a unified, elegant workspace for daily digital tasks.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:00:15.423Z",
   "createdAt": "2026-05-02T13:00:14.738Z",
   "updatedAt": "2026-05-02T13:16:07.643Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Contact Tourbook",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLwchn-LLdcOfFExrs0BBP0i-s-mwxwMVZah4pDh0FOS7IOSA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:00:15.423Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

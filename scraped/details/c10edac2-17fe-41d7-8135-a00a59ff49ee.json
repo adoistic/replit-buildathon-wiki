@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c10edac2-17fe-41d7-8135-a00a59ff49ee",
   "name": "x247 Rewards",
   "description": "X247 Rewards is an ultra-premium platform designed to gamify giveaways and referrals. Users can participate by registering through links provided by partner organizations, which earns them entries into daily prize draws. Every successful registration with a partner equals one entry. The more partners a user registers with, the more entries they gain, increasing their chances of winning these daily draws.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T07:50:49.765Z",
   "updatedAt": "2026-04-16T18:47:55.146Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Prashant Maurya",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

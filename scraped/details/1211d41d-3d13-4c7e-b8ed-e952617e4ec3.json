@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1211d41d-3d13-4c7e-b8ed-e952617e4ec3",
   "name": "Where Was I?",
   "description": "\"Where Was I?\" is a spoiler-free reverse-lookup engine for TV shows, movies, books, and podcasts.\n\nThe Problem: Google is a chaos cannon. Fan wikis are spoiler grenades. If you take a six-month break from a show, trying to find your place is an absolute nightmare. You type \"Who died in...\" to find your episode, and the internet ruins the entire story for you.\n\nThe Solution: People don't remember episode numbers; they remember moments (\"Beth's office blew up,\" or \"Elaine did that weird dance\"). \"Where Was I?\" acts as your spoiler insurance. You drop your foggy, messy memory into a single text box, and our AI engine pins exactly what episode or chapter you are on.\n\nThe Secret Weapon: We use a 2-Step AI Firewall to guarantee zero spoiler bleed. Once you find your spot, you can hit the \"\ud83d\udd34 RECAP UP TO THIS MOMENT\" button to get a clean summary that hard-stops right where your memory left off.\n\nIt's not just a search tool. It's spoiler-safe relief.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T03:13:15.247Z",
   "updatedAt": "2026-04-02T22:58:26.819Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dave Machado",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

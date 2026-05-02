@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6442522e-a1ea-4468-975a-db3447072220",
   "name": "Vernon Beekeeping Community",
   "description": "Vernon Beekeeping Community (VBC) is a web app connecting beekeepers worldwide. Sign in with Google or Replit Auth and stay logged in for 30 days.\n\nLive AI Translation \u2014 The standout feature. All user content \u2014 chat messages, articles, posts \u2014 is translated in real time by AI. A beekeeper in Japan reads tips posted in Spanish. A user in Germany follows chat in Arabic seamlessly. The interface supports 16 languages: English, Spanish, French, German, Portuguese, Italian, Chinese, Japanese, Korean, Arabic, Hindi, Russian, Dutch, Turkish, Polish, and Ukrainian.\n\nCommunication \u2014 Real-time community chat with replies, mentions, image sharing, and region filtering. AI moderation screens messages on your device before encryption. Private direct messages and group chats between friends. Peer-to-peer video calling. All messaging is end-to-end encrypted with AES-256-GCM and daily key rotation.\n\nLearning and Gear \u2014 AI-verified knowledge base articles for all skill levels. Equipment guide ranking products by price and performance with trusted shop names. AI-curated deals and value picks refresh daily with regional currency conversion.\n\nMap and Tasks \u2014 Interactive map to share your location with chosen friends, mark beehive positions, and save personal waypoints. Task scheduler with due dates, priorities, images, and in-app reminders.\n\nCommunity \u2014 Share posts with category filters. Friends system to build your network. Verified beekeeper status after seven days or admin review. Three-strike moderation with AI screening, community reporting, muting, and a built-in appeals process.\n\nPersonalization \u2014 Four color themes with dark mode, seven scenery backdrops, customizable profile pictures with crop, zoom, and filters.\n\nAccess is $3.99/month (free for everyone for/during this contest) with a seven-day free trial via Stripe. All features unlocked from day one. Installable as a Progressive Web App on any device.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T14:12:39.264Z",
   "updatedAt": "2026-04-09T14:40:41.885Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ryan Didham",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

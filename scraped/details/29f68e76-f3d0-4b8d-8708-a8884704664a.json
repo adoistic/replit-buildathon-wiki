@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "29f68e76-f3d0-4b8d-8708-a8884704664a",
   "name": "MindSpark",
   "description": "Children learn all day.\nBut they forget most of it by evening.\nKnowledge is scattered across school, worksheets, and tutoring.\nParents cannot see what their child truly understands or struggles with.\n\nMindSpark turns a child\u2019s own words into learning.\nIn seconds, it builds a personalized curriculum.\nThe child speaks or types what they learned.\nAI detects the topic.\nIt finds gaps.\nIt generates activities.\nReading. Vocabulary. Cause and effect. Math. Writing.\nAll connected to the same topic.\n\nThis turns recall into real understanding.\nChildren go deeper into what they learned.\nThey expand their knowledge.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 36,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T08:15:53.099Z",
   "updatedAt": "2026-04-16T17:48:49.886Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Gyuree",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIUaFOoWeEKf7bvVv32NxPMUQmoWgTj3Ho7vjgmBSDA_9pvNg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 36,
+  "bucksTotal": 18600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

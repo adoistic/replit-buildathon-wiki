@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "697d0434-9c4b-4ec1-834a-871cc83fb4ef",
   "name": "Groundwork",
   "description": "GroundWork is a smart farm operations assistant built for personal/hobby farms, small family businesses, and mid-size commercial operations. It supports all farm types \u2014 crops, cattle, poultry, and mixed.\nIt acts as a knowledgeable guide in your pocket \u2014 telling you what needs to happen next based on your farm type, season, and location. It tracks tasks, surfaces compliance awareness, pulls live weather, and connects you to other farmers in your area.\nCore features:\n\nProactive \"What's Next\" dashboard with weather-aware nudges\nFarm-type task templates loaded automatically on setup\nBuilt-in AI advisor (powered by Claude) personalized to your farm profile\nQuick-log for fast field notes, photos, and timestamps\nContacts directory for vets, inspectors, feed stores, and more\nCommunity bulletin board for local buying, selling, and events\nFarmer profiles as the foundation for a future marketplace and community layer\n\nThe tone: A knowledgeable guide \u2014 compliance-aware but always clear that GroundWork is a tool to assist, not a legal authority.\nComing in Phase 2: Farm map/zones, seasonal calendar, and a full marketplace.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:17:18.761Z",
   "updatedAt": "2026-04-07T08:12:14.290Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ashley Sow",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJbC0I6HHIqCUA1HV4PacsamK-aTarNVFIShzlNLomYO4UDHg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

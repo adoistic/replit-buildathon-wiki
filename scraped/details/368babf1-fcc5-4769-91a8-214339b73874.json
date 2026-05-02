@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "368babf1-fcc5-4769-91a8-214339b73874",
   "name": "Eatalyft-The Future of Transportation",
   "description": "EataLyft is a next-generation all-in-one mobility and lifestyle platform based in Cameroon, designed to simplify everyday living through a unified digital ecosystem. It integrates multiple services\u2014including ride-hailing, food and grocery delivery, parcel logistics, car rentals, bus ticketing, and real estate solutions\u2014into a single, seamless platform.  \ufffc\n\nBuilt with a vision of \u201cthe future of transportation,\u201d EataLyft focuses on convenience, speed, and accessibility by offering real-time service tracking, secure cashless payments, and on-demand access to essential services. The platform connects users, drivers, couriers, and businesses, creating new economic opportunities while improving how people move, shop, and live daily.  \ufffc\n\nAt its core, EataLyft aims to revolutionize transportation and service delivery across African cities by combining innovation, technology, and a user-centric experience into one powerful ecosystem. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T05:49:50.759Z",
   "updatedAt": "2026-04-07T06:03:04.645Z",
   "tags": [
@@ -51,6 +51,13 @@
     "displayName": "Ndangawilton21",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -234,7 +241,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

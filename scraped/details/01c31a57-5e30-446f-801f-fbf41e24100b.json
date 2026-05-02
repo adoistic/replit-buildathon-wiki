@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "01c31a57-5e30-446f-801f-fbf41e24100b",
   "name": "Drag Race Nation",
   "description": "Drag Race Nation is a high-stakes racing app built to connect you with other drivers and push competition to the limit. Call out racers in your community, race for cash, put your car on the line for pink slips, or battle it out for ultimate bragging rights. Powered by AI-driven design and intelligent logic, the app delivers a fast, competitive, and fully immersive experience centered around your ride. Every race is a challenge, and every win earns you money, respect, and recognition. Message racers directly, sync the app with your car\u2019s ECM for real-time performance mapping and tuning, and connect your GoPro dash cams to capture every race as it happens.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T20:40:06.396Z",
   "updatedAt": "2026-04-02T16:20:26.851Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Lambo Slum",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJe4SnsX5HPXn9OvuNcGsFJntOcWxg_23lStsI1qodBpwlghvIX=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

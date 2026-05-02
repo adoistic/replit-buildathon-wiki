@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3a45a8f9-ecb8-4ff5-9bbd-6563d4aed810",
   "name": "RealityOS \u2014 Build Your Reality with AI",
   "description": "Most AI tools help you generate ideas. Some help you build apps.\n\nBut none help you actually execute in the real world.\n\nRealityOS changes that.\n\nIt takes a single goal \u2014 like starting a business, learning a skill, or launching a project \u2014 and instantly turns it into a complete execution system.\n\nYou get:\n\u2022 A clear strategy tailored to your country\n\u2022 Step-by-step tasks and milestones\n\u2022 Built-in tools like landing pages and outreach systems\n\u2022 A progress system to track real-world results\n\nThis isn\u2019t just another AI tool.\n\nIt\u2019s an operating system for turning ideas into reality \u2014 anywhere in the world.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 24,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:54:56.638Z",
   "updatedAt": "2026-04-14T05:49:34.669Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Clint Smith",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777738059826_420c1af286be9eebfec9e8261a48a9c6.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 24,
+  "bucksTotal": 4628,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

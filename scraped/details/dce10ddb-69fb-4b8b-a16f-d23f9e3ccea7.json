@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dce10ddb-69fb-4b8b-a16f-d23f9e3ccea7",
   "name": "PrintForge",
   "description": "PrintForge is a app that uses AI to bring your dream objects to life. By letting AI design your object with a description and clicking a button when the design is complete, you can create anything.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:37:37.712Z",
   "createdAt": "2026-05-02T14:37:36.797Z",
   "updatedAt": "2026-05-02T16:08:36.732Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Idrees S",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:37:37.712Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

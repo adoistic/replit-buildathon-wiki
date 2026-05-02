@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e57e883c-39b0-4d46-b5b5-09c809f7f638",
   "name": "The Move",
   "description": "The Move is a multiplayer social strategy game where real-life choices become playable, debatable outcomes. Players build a response to messy situations by choosing their tone, attitude, strategy, and goal, then watch the consequences unfold, react to each other\u2019s choices, and vote on what was actually the move.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:16:17.441Z",
   "updatedAt": "2026-03-27T08:35:25.765Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Daniel Stein",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

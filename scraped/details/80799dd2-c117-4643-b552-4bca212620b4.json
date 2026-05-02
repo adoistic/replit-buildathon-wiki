@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "80799dd2-c117-4643-b552-4bca212620b4",
   "name": "Foodpad",
   "description": "Foodpad",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:49:20.432Z",
   "createdAt": "2026-05-02T14:49:19.125Z",
   "updatedAt": "2026-05-02T14:53:39.960Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "jakesup",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLOHQy0NKOr7LfWdVerjPLgLRt2Sr0xv9BnxTZ8w1HFs2IvZfs=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:49:20.432Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

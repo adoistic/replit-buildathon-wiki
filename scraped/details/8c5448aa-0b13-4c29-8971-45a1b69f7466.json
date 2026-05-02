@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8c5448aa-0b13-4c29-8971-45a1b69f7466",
   "name": "Spontaneo",
   "description": "The ultimate digital assistant for improv coaches and theater teachers.\n\nSpontaneo is a full-stack web application designed to take the heavy mental load off of improv coaches, teachers, and directors. Instead of constantly burning mental energy trying to invent fresh setups, characters, and scenarios mid-rehearsal, Spontaneo acts as a brilliant, instant co-director.\n\nBuilt specifically for the high-energy, fast-paced environment of a black box theater or rehearsal studio, it provides the perfect blend of classic game mechanics and highly creative, non-clich\u00e9 prompts at the push of a button.\n\nKey Features\nThe Game Encyclopedia & Quick-Launcher: Access a vast database of classic improv games (like Party Quirks, Late to Work, and Freeze Tag). Selecting a game instantly shows the coach the rules and auto-generates the exact, specialized audience suggestions required to start the scene.\n\nThe OPERA Prompt Generator: Instantly generate incredibly rich scene starters based on the core pillars of improv: Objective, Places, Emotions, Relationships, and Actions.\n\nSmart AI Engine: Powered by advanced AI, the app is calibrated to avoid stale, overused tropes (like \"doctor and patient\"). It delivers active, high-stakes, and wildly imaginative prompts that spark immediate chemistry on stage.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T21:20:23.413Z",
   "updatedAt": "2026-04-09T17:48:32.770Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Beckett Zittlau-Johnson",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ93gtvNpO9PSR9tf50_DH53Vry_HKDgrH22BH9l98rn-G-6w=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

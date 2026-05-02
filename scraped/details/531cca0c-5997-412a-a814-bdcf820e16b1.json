@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "531cca0c-5997-412a-a814-bdcf820e16b1",
   "name": "Voice Persona AI",
   "description": "Voice Persona AI transforms any text into speech that sounds like you \u2014 your tone, your style, your voice, if Eleven Labs API key given, otherwise Voice Persona AI transforms text into speech using built in speech engine.\n\nRecord a short voice sample, pick a persona mode, and generate broadcast-quality audio in seconds. Powered by ElevenLabs voice cloning and an AI script engine with a 6-model OpenRouter fallback chain, it works even without an API key using the built-in system voice.\n\nKey features:\n\n\ud83c\udf99 Voice Cloning \u2014 Record 15s of your voice; ElevenLabs clones it instantly\n\ud83c\udfad 3 Persona Modes \u2014 Natural, News Anchor, and Storytelling styles\n\ud83c\udf9b Emotion Engine \u2014 Calm, Energetic, Serious, or Happy delivery\n\u26a1 Creator Mode \u2014 Enter any topic, choose a content type (Reel, News, Speech, Podcast) and tone, and get an AI-written script converted to your cloned voice in 3 steps\n\ud83e\udd16 AI Script Refiner \u2014 Enhance your own writing or generate ready-to-speak content via AI\n\ud83d\udcdc History \u2014 Every generation saved locally, filterable by Studio, Creator, or audio clips\n\ud83d\udcf1 PWA-first \u2014 Installable on any device, works fully in the browser\n\nTravel Talk:\n\nTranslation engine \u2014 A new /ai/translate endpoint on the API server uses the same OpenRouter free-model chain to do professional-quality translation between any two languages.\n\n\ud83c\udf0d 18 language pairs with flags \u2014 English, Spanish, French, German, Japanese, Chinese, Korean, Arabic, Hindi, and more\nSwap button \u2014 instantly flip source and target languages\nSpeak Out / Listen Back mode toggle \u2014 clearly separates your voice from theirs\nPulsing mic button \u2014 push-to-talk using the browser's built-in Speech Recognition API (works in Chrome on Android and Safari on iOS)\nReal-time status feedback: Listening \u2192 Translating \u2192 Tap to speak\nOriginal + Translation displayed side by side with a \"Speak Translation\" button (uses system TTS in the correct language voice)\nQuick Travel Phrases panel \u2014 8 common phrases that auto-translate in one tap.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 29,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:10:40.507Z",
   "updatedAt": "2026-04-15T21:44:49.584Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Krishnamurthy Kandregula V S S V P",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9Yxbeh0-TlCnw-gjWdcKzDFK6BIqSUAci1STSXeRNW3BNRAg8RA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 29,
+  "bucksTotal": 7250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

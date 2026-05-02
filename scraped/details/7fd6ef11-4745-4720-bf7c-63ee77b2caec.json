@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7fd6ef11-4745-4720-bf7c-63ee77b2caec",
   "name": "Scanbag",
   "description": "Scanbag is a comprehensive research platform designed for students, doctors, and academic professionals to share, discover, and promote their research work. It combines social networking with structured academic tools, enabling users to build a professional digital identity, showcase their portfolio, and collaborate across disciplines. With features like research validation, journal assistance, conference discovery, and AI-powered guidance, Scanbag enhances research visibility and helps users increase the reach and impact of their work.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T16:53:05.342Z",
   "updatedAt": "2026-04-02T22:57:51.875Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-46957520",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -209,7 +216,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

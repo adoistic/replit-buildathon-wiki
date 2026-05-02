@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6a447e2f-d3d6-43bc-ab4a-042fe814a8e6",
   "name": "Bharat BAAS",
   "description": "Bharat BaaS: Institutional Memory for AI Systems\n\nEvery AI system forgets. Each conversation starts from zero. Critical context is lost. Decisions are made on incomplete information.\n\nBharat BaaS gives AI systems a permanent memory and transparent decision logs.\n\nWhat it does:\n- Institutional Memory: AI agents remember every fact, decision, and relationship. Ask about past events and the system recalls what happened and why.\n- Transparent Decisions: Every AI decision is logged with complete reasoning. See what data it considered, how it reasoned, and what it concluded. No black boxes.\n- Multi-Agent Coordination: Multiple AI agents work together on the same task through shared memory without direct calls.\n- Decision Replay: Go back in time. Re-run past decisions with the same facts the AI had then. Compare original reasoning to today's reasoning.\n- Knowledge Mapping: Every entity and relationship appears in a living knowledge graph. See how customers relate to deals, deals relate to products, products relate to teams.\n\nWho benefits:\n- Enterprises with complex operations (customer support, sales, operations, legal teams)\n- AI product teams needing memory infrastructure\n- Regulated industries (healthcare, finance, legal) requiring explainable AI and audit trails\n- Companies with thousands of daily conversations needing AI that learns from experience\n\nBenefits:\n1. Better decisions from AI that understands context\n2. Full accountability \u2014 prove why the AI decided anything\n3. Team trust through visible reasoning\n4. Faster operations with agents coordinating through shared memory\n5. Reduced costs with one memory layer for all agents\n\nThis is a working demo. Ask questions. Watch the AI think over persistent memory. Click decisions to see full audit trails. Watch the knowledge graph evolve.\n\nBuilt in 24 hours with production-grade backend and complete frontend showing chat, memory, audit trails, and knowledge visualization.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:56:30.609Z",
   "createdAt": "2026-05-02T12:56:29.946Z",
   "updatedAt": "2026-05-02T13:25:45.551Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Deepak Chauhan",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:56:30.609Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

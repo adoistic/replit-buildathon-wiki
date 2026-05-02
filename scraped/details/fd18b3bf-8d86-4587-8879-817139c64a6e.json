@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fd18b3bf-8d86-4587-8879-817139c64a6e",
   "name": "tesnoma",
   "description": "Menudirect , Menu digital ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:05:51.170Z",
   "createdAt": "2026-05-02T13:05:50.326Z",
   "updatedAt": "2026-05-02T13:32:31.575Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Elodie Besnard35",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLJsinXmGm8Rf3v9zstrJEW7NVhEZbIyf0co6i1s6_dzXGzmg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:05:51.170Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

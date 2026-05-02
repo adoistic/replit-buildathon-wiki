@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a6b44427-763a-4daa-9a8e-73e1e72ff8f3",
   "name": "TAB Dossier",
   "description": "The app is for HVAC Testing, Adjusting, and Balancing (TAB) documentation. It helps technicians and engineers document fan performance/pump curves, create reports, manage sites/projects, and export clean customizable reports.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:52:09.199Z",
   "updatedAt": "2026-04-16T20:34:48.955Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Daniel Pusateri",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJGlxQskggpyebAtSEjeIMMLfA7T7XP8x_IRujZXkhEw3fW4w=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 6650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

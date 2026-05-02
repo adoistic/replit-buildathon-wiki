@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "14042f75-b7d9-42e9-a6ac-43e44018a965",
   "name": "Millionaire Game",
   "description": "Adventure financial life simulator. You play from age 16 to 70 \u2014 one tile per year \u2014 making the same money decisions real life throws at you: buy a home or keep renting, splurge on a dream wedding or go budget, start a business or play it safe, invest in crypto or stick to index funds.\n\nEvery turn you spin a colour wheel that lands on good fortune (green), setbacks (red), big life choices (blue), rare wildcards (gold), or life milestones (grey). Your Cash ISA, Stocks & Shares ISA, and workplace pension compound in real time while car breakdowns, boiler repairs, and parental leave drain your accounts.\n\nAn AI narrator (powered by Gemini) tells your story in Gen Z voice, referencing every past decision you've made \u2014 so no two playthroughs sound alike. At 70, you see whether compound interest made you a millionaire or whether lifestyle creep and bad luck kept you short.\n\nAt retirement, you get a legacy score and a blow-by-blow playthrough on a chart that shows exactly what would have happened if you'd made the opposite choices. Every fork in the road, mapped out. Bragging rights or a brutal reality check.\n\nIt's a board game that teaches personal finance by making you live it. Companion game to the book How to Be a Millionaire: Teenage Edition.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 36,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:45:25.166Z",
   "updatedAt": "2026-04-02T22:43:58.502Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ruth Heasman",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 36,
+  "bucksTotal": 14000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

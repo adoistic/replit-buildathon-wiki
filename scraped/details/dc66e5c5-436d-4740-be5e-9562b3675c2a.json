@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dc66e5c5-436d-4740-be5e-9562b3675c2a",
   "name": "Fractal Yggdrasil",
   "description": "A collaborative writing project where you can add story blobs (e.g., an action, an idea, a quote) as a node to our \"great tree of narrative\", with AI filling in the prose details. You can build upon the most recent node, or you can suggest an alternative by attaching your story blob to an upstream node.\n\nOver time, people can vote on the story blobs they like the best, and these will in turn \"harden\" and become the canonical branch.\n\nOur story begins as follows:\n\n\"An ash I know, Yggdrasil its name,\nWith water white is the great tree wet;\nThence come the dews that fall in the dales,\nGreen by Urth\u2019s well does it ever grow.\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:29:50.226Z",
   "updatedAt": "2026-04-07T16:16:05.971Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Juney Ham",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

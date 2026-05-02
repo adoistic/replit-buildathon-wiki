@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "90f4c88a-ab8b-4191-b289-ee349eec332e",
   "name": "MyHealth - Monitor your lab results",
   "description": "Most people only realize something\u2019s wrong with their health when it\u2019s already too late, even though their lab results showed early warning signs for years. MyHealth changes that by turning your old lab reports into a simple, visual timeline that reveals trends before they become problems. With secure uploads and AI-powered analysis, it highlights subtle shifts and gives you personalized, science-based advice early on. Instead of waiting for your doctor to react, you can act first with confidence and clarity. MyHealth puts you in control of your health story, every step of the way.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:21:20.439Z",
   "updatedAt": "2026-03-24T19:34:03.858Z",
   "tags": [
@@ -38,6 +38,13 @@
     "displayName": "C.B. B.",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJcg92Y4NbZhWH_hW8e01vgcxSK3jhNtZTrqJA2GSYpNbUxTQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -221,7 +228,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

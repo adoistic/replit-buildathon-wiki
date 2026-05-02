@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "56923652-ff5d-4d23-aa19-d88c8f4a50d1",
   "name": "Rebase.world",
   "description": "If you're thinking about living abroad, your options today are Googling scattered blog posts, paying thousands for a tax attorney, or asking AI and hoping it doesn't hallucinate. Rebase is built for this problem. It captures your full situation through a smart intake (citizenship, income sources, family, lifestyle priorities) and generates a personalized, interactive dashboard with real intelligence: which countries fit your tax situation, which visas you actually qualify for, what residency thresholds to watch out for, and what you'd really spend month to month. Three modes for three types of people: Relocator, Nomad Optimizer, and Explorer. Plus vetted tax advisor connections when you're ready to take action.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 36,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:25:04.510Z",
   "updatedAt": "2026-03-27T10:09:48.150Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Jayde Desprez",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJE-Ne5Yy5r8dzWBQ5d9WlSA1fzc12eHt6GTfghcxSALw0Mwh4BHQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 36,
+  "bucksTotal": 10316,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

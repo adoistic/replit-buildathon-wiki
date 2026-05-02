@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c9cb28f5-e88f-4fcd-9dac-7d9698557d5d",
   "name": "Resilium",
   "description": "A full-stack personal resilience platform dedicated to giving you peace of mind and of life.\n\nThe Problem\nMost people have no idea how resilient they actually are \u2014 until a crisis hits. Job loss, health emergencies, financial shocks, displacement: these events expose gaps people never saw coming. There's no accessible, structured tool to help ordinary people understand and strengthen their resilience before disaster strikes.\n\nWhat I Built\nResilium is a full-stack resilience planning platform \u2014 live in production at resilium-platform.com \u2014 with a 14-step indepth assessment across six life dimensions, personalized action plans, scenario stress-testing, and full web and mobile app. Built with React, Expo, Express, PostgreSQL, Clerk auth, Paddle payments, and Sentry monitoring. Bilingual. GDPR compliant. Real users, real data, no demo smoke and mirrors.\n\nWhy It Matters\nResilience is a skill, not a personality trait \u2014 and it can be measured, planned for, and improved. Resilium turns that insight into a product people can actually use. The  SaaS model scales from individual users to B2B wellness programs, HR platforms, and financial advisory services. \n\nI built a product that can't be found anywhere else and that everyone can resonate with if they ever feel lost in the chaos of rebuilding.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 32,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:58:06.613Z",
   "updatedAt": "2026-04-14T05:37:26.304Z",
   "tags": [
@@ -52,6 +52,13 @@
     "displayName": "Miruna Cristiana Paun",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773326929414_36352b42d18f2c83b77486ef51a582df.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 32,
+  "bucksTotal": 11310,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -271,7 +278,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

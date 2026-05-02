@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8a646a98-d523-4510-8266-4a87b6926f57",
   "name": "NeWo",
   "description": "Net Worth tracker app to combine your net worth across all your accounts. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T19:20:48.924Z",
   "updatedAt": "2026-04-09T17:38:35.899Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Leo Albert",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJyU9qIamP809CvvLostf158-f9fXnxK7LgVKJp6dJ1VBt1L3th=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

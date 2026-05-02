@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3f6ff94b-5330-4446-b4bc-bbfa41fed17c",
   "name": "repostfy",
   "description": "Repostfy helps creators and founders multiply their content without multiplying their work. Just paste a YouTube link, and our AI extracts the best moments, writes platform-native posts for LinkedIn and Twitter, and pinpoints exact timestamps for viral short clips. Save 10+ hours a week\u2014and grow your audience everywhere.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:43:26.087Z",
   "updatedAt": "2026-03-27T05:46:41.471Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-33628388",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

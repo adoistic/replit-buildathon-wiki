@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "99c3b448-53bf-4d8c-a4b6-757908ed3048",
   "name": "Carbon Credit For Indian Farmers",
   "description": "A mobile based solution which provides easy access for the farmers to share their carbon credit with all the required details, and which can be listed on marketplace for the organisations to buy. This will not only help the farmers by improving their earnings in India but also help organisations to improve their sustainable growth.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:52:08.226Z",
   "updatedAt": "2026-03-26T13:45:13.254Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-56553462",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

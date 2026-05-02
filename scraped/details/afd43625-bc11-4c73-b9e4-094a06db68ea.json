@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "afd43625-bc11-4c73-b9e4-094a06db68ea",
   "name": "The People's Postman",
   "description": "The People's Postman lets anyone find their elected representatives and send them real, handwritten letters \u2014 delivered USPS First-Class for $4.99. \n\nEnter your address, find your federal, state and local reps, and use an AI letter-writing assistant powered by Claude to craft a compelling, personal message. \n\nThe platform walks you through the entire process: \n\n1) find your reps and select who you want to send a letter to\n\n2) write your letter with Claude-powered guidance (if needed)\n\n3) virtual preview of the letter on paper and envelope\n\n4) pay $4.99 to send it and we handle the rest \n\n5) tracking and delivery confirmation through our dashboard and post-mailing platform\n\nI previously co-founded a venture-backed 3PL (ecomm fulfillment), so managing the actual operation is a key strength that enables us to do this. \n\nMy expectation is this turns into a very fun, modest business that's personal and mission-driven, but I do think there's interesting upside with product expansion. \n\nMore than anything, I pray this project has an outsized impact in moving our elected officials to act with greater sincerity and alignment with the people they represent by helping them weigh their words in the literal palms of their hands.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 20,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:23:06.632Z",
   "updatedAt": "2026-04-09T18:56:14.412Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Starving Capitalist",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 3910,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

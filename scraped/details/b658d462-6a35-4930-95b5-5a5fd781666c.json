@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b658d462-6a35-4930-95b5-5a5fd781666c",
   "name": "GamePLZ",
   "description": "\u201cAn all-in-one smart teaching system that transforms traditional classrooms into engaging, trackable learning experiences.\u201d\n\nDifferentiation\nCombines content + assessment + engagement\nFocus on Arabic learning + storytelling + interactive tracking\nBuilt specifically for teacher workflow efficiency",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:03:04.236Z",
   "updatedAt": "2026-04-16T13:00:37.434Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Samah Besht",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJcZtvwaqjUOkNquprbUZBJVIz7Ebn20_5DOx5bqFjeU3VPpmg2=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 15080,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

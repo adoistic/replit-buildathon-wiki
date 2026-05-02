@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "65307476-03c1-4c64-b360-c9038a24903e",
   "name": "Spark Creator Flow",
   "description": "Spark Creator Flow is the ultimate daily companion for content creators \u2014 where AI meets genuine emotional support and real growth.\nSay hello to Spark, your adorable animated sidekick who\u2019s always by your side. Spark smiles when your ideas hit high viral scores, cheers with happy tears during streak milestones, gently encourages you on slower days, and chats with you in warm, playful speech bubbles like a supportive best friend.\nUnlike generic chat tools that forget you the moment you close the tab, Spark Creator Flow remembers everything. It learns your unique voice, niche, and style (Creator DNA), tracks your full content journey, connects to your Instagram, YouTube, Facebook, and WhatsApp channels, and delivers smart, personalized growth insights that actually make your content better over time.\nEvery session feels rewarding:\nA vibrant TikTok-style idea feed with complete ready-to-post pipelines (hooks, scripts, captions, CTAs + viral predictions)\nOne-tap generation guided by Spark\u2019s playful commentary\nHistory of your ideas with mock performance analytics\nStreaks, XP levels, confetti explosions, and motivational messages that make consistency addictive\nBuilt mobile-first with Replit Agent 4, Spark Creator Flow transforms the daily grind of content creation into a fun, evolving game you\u2019ll actually look forward to. No more blank-page anxiety \u2014 just consistent growth, real insights, and a cheerful friend who believes in your next viral moment.\nThis isn\u2019t just another idea generator.\nIt\u2019s your personal creator journey, powered by Spark.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:18:16.196Z",
   "updatedAt": "2026-04-01T03:15:26.053Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "udayrajpal",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

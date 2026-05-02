@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "39460096-f6d1-49f5-97ad-1a8eed232cbc",
   "name": "Explain My Bill",
   "description": "https://explainmybill--mosesy2007.replit.app\n\nMost people pay their bills without understanding what they're actually being charged for. Explain My Bill changes that.\n\nWhat it does:\nUpload any medical, utility, phone, or insurance bill as a PDF or image, and the app uses GPT-4 vision to instantly break down every single charge in plain English \u2014 no jargon, no guesswork. It flags suspicious or duplicate charges, highlights items you can realistically dispute, and generates a ready-to-send professional dispute letter addressed to the billing department.\n\nKey features:\n\nAI bill analysis \u2014 every charge explained clearly with a suspicious/normal/disputable status\n\nRed flag detection \u2014 automatically surfaces inflated, vague, or erroneous charges\n\nDispute letter generation \u2014 one click produces a formal, personalized letter you can copy, print, or email directly from the app\n\nBill comparison \u2014 upload two bills from the same provider and see exactly what changed between them, with increase/decrease/new/removed badges on every line item\n\nProvider tracking \u2014 tag bills by provider name to organize and compare over time\n\nSample hospital bill \u2014 try it instantly without uploading anything\n\nWhy it matters:\n\nMedical billing errors affect an estimated 80% of hospital bills. Most people overpay simply because they don't know how to read or challenge their bills. Explain My Bill gives everyone the same tools a billing advocate would use \u2014 in seconds, for free.\n\nTech stack: React + Vite, Express 5, PostgreSQL + Drizzle ORM, OpenAI GPT-5.4 (vision + text), PDF parsing, deployed on Replit.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:05:32.669Z",
   "createdAt": "2026-05-02T12:05:31.739Z",
   "updatedAt": "2026-05-02T18:39:44.392Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mosesy2007",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLQuK6o3OQfwKEl5YzMRjoQ5Rkawx7_mZ6iG2gpCIso_ujAS8oufg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:05:32.669Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

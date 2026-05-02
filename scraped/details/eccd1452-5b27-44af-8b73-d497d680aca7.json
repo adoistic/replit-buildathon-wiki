@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "eccd1452-5b27-44af-8b73-d497d680aca7",
   "name": "Wardo",
   "description": "Personalized fashion wardrobe \u2014 Create an AI likeness, try on real products, explore new looks and share your favorites.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:38:04.340Z",
   "createdAt": "2026-05-02T12:38:03.649Z",
   "updatedAt": "2026-05-02T12:44:22.488Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Arjan Sahni",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocInatjD4xztiSC8Z360ABsDqq5h2TVNkYDnGGNrDd1D2M-SKE5h=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:38:04.340Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

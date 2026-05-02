@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7f16153f-339c-47e3-8a9a-7cab8c16d00f",
   "name": "StationeryHQ Shopify Transfer App",
   "description": "StationeryHQ.com is a wholesale website for graphic designers and wedding planners. It runs on Shopify Plus. It was launched in 2011 and is great for customers who place 10 orders a month. I need to build a public shopify app that my clients can install which allows them to transfer their shopify orders to their account on StationeryHQ.com and split the revenue based on a preconfigured part number and cost. An example is if the client sells an order for a placemat for $20 + $4 shipping and we charge $8.00 + $6.00 shipping on Stationeryhq.com it will automatically place the order and transfer the $14 to StationeryHQ while leaving the other $10 with the client. The PDF file and the XML or JSON with the order data need to be transferred to Stationeryhq.com I have another shopify store PrintHQ.com which can be used to build a test integration before we send this to any clients.\n\nOur goal is to all customer doing more than 5 order per day automated thei process for submitting orders to StationeryHQ.com \n\nThis should be a public app that can be launched in the Shopify App store after all processes are validated.\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:06:21.011Z",
   "updatedAt": "2026-03-24T20:58:57.189Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Mark Sarpa",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

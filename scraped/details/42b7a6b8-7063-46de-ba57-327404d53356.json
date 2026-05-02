@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "42b7a6b8-7063-46de-ba57-327404d53356",
   "name": "AI-Powered Job Search Engine",
   "description": "The AI-Powered Job Search Engine is designed to revolutionise how people find jobs by leveraging AI to provide personalised, intelligent career guidance and with some cool features.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T09:18:16.552Z",
   "updatedAt": "2026-04-09T18:51:39.366Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ahamed Kaleemullah",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLd1er3tYv2nMByHH9Ghw4tE4_GibUOkzPCeJbj9r3ycFGaWRiz=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

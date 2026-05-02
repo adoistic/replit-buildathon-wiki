@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "12585118-a03d-4ce9-ba45-a045b5e77981",
   "name": "Caddio",
   "description": "Caddio turns your earbuds into a hands-free golf caddie. Tap once for yardage, twice to log a shot, three times for your score \u2014 all without touching your phone.\nNot only that practice mode and more...",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:47:40.233Z",
   "createdAt": "2026-05-02T12:47:39.558Z",
   "updatedAt": "2026-05-02T15:27:40.344Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Pearse Fitzpatrick",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1767398496183_3f105b4f1d7c421e6c4363783dca8777.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:47:40.233Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

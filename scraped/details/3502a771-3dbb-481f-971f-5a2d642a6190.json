@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3502a771-3dbb-481f-971f-5a2d642a6190",
   "name": "Thread Fundraising Toolkit - free expert fundraising tools for the small charities that need them most",
   "description": "Thread Toolkit is a free suite of AI-powered fundraising tools built by fundraisers, for fundraisers. Have built 6 Modules so far:\n\n1. Fundraising copywriter - to help write appeals across mail, email and social media. Built using proven frameworks and copywriting techniques from the charity and commercial world.\n\n2. Fundraising strategist - guiding smaller charities through a 6-step strategic process from impact and external environment through strategic choices and portfolio analysis. Uses Socratic prompting techniques to gather the information needed.\n\n3. Donor wow designer. Based on Chip and Dan Heath's book \"Power of Moments\", and how charities can create memorable experiences using the EPIC framework. \n\n4. Legacy fundraising -  helping fundraisers generate a compelling legacy proposition, audit a web page, plan a stewardship programme, all grounded in the latest neuroscience and evidence from across the sector.\n\n5. Supporter journey designer - plan the structure, timing, and strategy of a supporter journey, the touchpoints, the channels, the logic etc. All grounded in my own experience and training.\n\n6. Case for support builder - helps talk people through how to create a compelling, evidence-led case for support for a project or a campaign, built with the AI Socratic coaching included.\n\nThe aim is to give sole fundraisers access to the same quality of strategic thinking and creative output that larger charities get from agencies and consultants.\n\nThis is not a generic AI writing tool with a charity skin. Every app is powered by deep fundraising expertise: proven frameworks, behavioural science, sector benchmarks, and twenty years of practitioner knowledge codified into specialist systems.\n\nThread Toolkit is Thread Fundraising\u2019s gift to the sector. It is completely free for small charities, who've seen free support resources close and need help based on proven results more than ever.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:59:36.724Z",
   "updatedAt": "2026-04-10T15:14:36.182Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Craig Linton",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 4650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

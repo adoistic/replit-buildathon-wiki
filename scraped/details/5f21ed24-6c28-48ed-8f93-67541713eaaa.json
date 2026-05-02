@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5f21ed24-6c28-48ed-8f93-67541713eaaa",
   "name": "TripFoto",
   "description": "TripFoto is a group photo sharing and photobook app for iOS and Android. It lets a group admin create an event or recurring series \u2014 a golf trip, a holiday, a weekly sports group \u2014 and invite members via a simple code or link. Everyone in the group uploads and captions their best shots into a shared gallery, and members can favourite the photos they love most. When the experience is over the admin curates the group's favourite photos into a collection and orders a professionally printed softcover photobook through the app. The book is mailed directly to the admin who distributes copies to the group. TripFoto turns scattered phone photos into a single beautiful keepsake that everyone can hold in their hands.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:16:12.405Z",
   "updatedAt": "2026-03-27T08:30:04.807Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "M B",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

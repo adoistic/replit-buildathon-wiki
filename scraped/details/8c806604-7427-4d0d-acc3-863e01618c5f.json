@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8c806604-7427-4d0d-acc3-863e01618c5f",
   "name": "Poet PDE",
   "description": "The AI Poet PDE \n\nTheoretical Engine represents a monumental paradigm shift in the computational analysis and creative generation of classical Arabic poetry. Far beyond a simple text generator, this professional Poetic Development Environment (PDE) serves as a specialized digital laboratory for the 'Computational Theory of Meaning Dynamics.' At its core lies the Semantic Rhythm Transformer (SRT), which conceptualizes language not as a sequence of discrete tokens, but as an oscillatory flow of semantic transformations heavily constrained by rigid prosodic boundaries.\nThe environment grants poets and researchers unprecedented precision through three primary theoretical metrics: Semantic Distance (D_sem), quantifying rhetorical shifts; Semantic Tension (T_tens), measuring divergence from clich\u00e9 baselines to identify profound imagery; and Pattern Consistency (P_pat), ensuring mathematical alignment with classical Arudi meters. The integrated Arudi Engine performs real-time scansion, breaking down verses into binary representations of stressed and unstressed syllables with extreme accuracy, even when diacritics are sparse.\nUsers compose on a specialized Canvas that supports full vocalization and historical era filtering (1st to 14th Century Hijri), ensuring that vocabulary remains authentic to the chosen period. An Adversarial Refinement loop utilizes multiple AI agents to audit verses for metric slips and stylistic 'sagging,' while a Canon Explorer allows students to study the Mu'allaqat and other canonical masterpieces. For learners, a spaced-repetition quiz system facilitates the mastery of complex meters like Al-Tawil and Al-Basit. The PDE is built for those who seek to bridge the gap between structuralist poetics and modern neural architectures, transforming the act of poetry from a manual struggle into a fluid, high-velocity process where meaning and rhythm dance in a mathematically grounded, systemic harmony. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:34.210Z",
   "createdAt": "2026-05-02T12:25:33.474Z",
   "updatedAt": "2026-05-02T12:41:10.409Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Amjad Daoud",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJocd_Q28rf9zBMjTU_eUu9eS_6p11cpx-kgv9_Qbn4k_HKCrRz=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:34.210Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

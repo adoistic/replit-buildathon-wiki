@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "768212f4-8d16-4bd7-af65-c58e701c6d7c",
   "name": "Kazi*",
   "description": "A mobile-first B2B procurement app for professional services. It connects buyer organizations (hotels, NGOs, construction firms, corporate offices, embassies, factories, schools) with vetted **provider companies** (cleaning firms, electrical contractors, plumbing companies, catering, security, IT services, logistics, etc.).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:48.097Z",
   "createdAt": "2026-05-02T12:02:47.312Z",
   "updatedAt": "2026-05-02T15:16:52.884Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Dieudonn\u00e9 MUNGANGA",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocILr3W-iZDA3X5dGNIHcMUAdS1M0Sy7KJrxBJ6LBaWK68OZUI3K=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:48.097Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

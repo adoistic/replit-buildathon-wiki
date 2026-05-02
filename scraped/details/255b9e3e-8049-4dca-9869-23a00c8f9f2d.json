@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "255b9e3e-8049-4dca-9869-23a00c8f9f2d",
   "name": "Leer (Save it. Find it. Read it)",
   "description": "Every link you save, summarised and searchable. Nothing lost again.\n\nYou save links like articles, threads, newsletters  across WhatsApp, email, Slack, and bookmarks. Then they disappear into the noise, never read, never found again.\n\nLeer fixes that. \n\nPaste any link and AI instantly reads it, extracts a summary and key points, and adds it to a searchable archive. Ask it \"what did I save about pricing last month?\" and get a real answer across everything you've ever saved.\n\nBuilt for individuals and want to actually retain it.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 40,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:19:19.872Z",
   "updatedAt": "2026-04-16T20:15:17.415Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Shaun Pereira",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 40,
+  "bucksTotal": 14160,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -267,7 +274,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

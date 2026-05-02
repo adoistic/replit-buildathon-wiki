@@ -1,10 +1,11 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e4487c7f-4109-4196-808a-ab1769ac4d25",
-  "name": "The Right Doctor Right Now",
-  "description": "Connecting Patients and doctors",
-  "thumbnailUrl": "/objects/uploads/bea9ece5-03a2-476b-a868-0606c0e9273c",
+  "name": "Water First",
+  "description": "Water First \u2014 Sovereign OS\nFree. Open Source. Sovereign. Built for Communities, Not Corporations.\n\nWater First is a free water quality monitoring platform that gives communities complete sovereignty over their water data. No accounts. No cloud. No tracking. Just clean, verifiable information.\n\nTrack pH, chlorine, and temperature across multiple sources in real time. Each source gets its own dashboard with live readings, historical trends, and status indicators.\n\nEvery reading is secured by a SHA-256 cryptographic hash chain \u2014 the same technology behind blockchain, applied here for environmental accountability. Change any record and every hash that follows becomes mathematically invalid. One-click verification proves the chain is intact. Data tampering is impossible to hide.\n\nCommunities can generate official Free, Prior, and Informed Consent (FPIC) certificates under UNDRIP Article 32. Each certificate includes a unique reference number, live consent status, full consent lifecycle with timestamps and hash excerpts, audit chain verification, and signature blocks. Printable and savable as PDF. Legally ready.\n\nBuilt in English, French, and Plains Cree syllabics. Full re-render on language switch \u2014 every label, every header, every certificate. Deliberate, respectful inclusion of the languages spoken by the communities most affected by water decisions.\n\nAutomated alerts trigger when readings fall outside safe parameters. Communities can issue, update, and lift advisories with full audit trail tracking. An interactive map with color-coded source pins shows the status of every monitored source at a glance.\n\nComplete audit log \u2014 every consent decision, reading, advisory, and alert recorded automatically with timestamps and hashes. Filter by event type. Export to CSV in one click. A portable paper trail communities own, store offline, and share with independent verifiers.\n\nBuilt on free-tier platforms with zero compute credits. Open source. Free forever. No premium tier. No ",
+  "thumbnailUrl": "/objects/uploads/aea72647-eb53-4722-aa55-2812e882d8dc",
   "demoUrl": null,
-  "replitProjectUrl": "https://replit.com/@57713207/The-right-doctor-right-now",
+  "replitProjectUrl": "https://replit.com/@57713207/Water-first-sovereign-OS",
   "videoUrl": null,
   "websiteUrl": null,
   "teamName": null,
@@ -15,9 +16,8 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:34:58.808Z",
   "createdAt": "2026-05-02T15:34:57.977Z",
-  "updatedAt": "2026-05-02T15:58:36.983Z",
+  "updatedAt": "2026-05-02T19:56:58.970Z",
   "tags": [],
   "user": {
     "id": "57713207",
@@ -26,6 +26,13 @@
     "displayName": "Chris Shepherd",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK3TaLpiAW8V9KuTueFwalNn1aB0Pu7MJ-sy3OXdr9aBqVCKb1u=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:34:58.808Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

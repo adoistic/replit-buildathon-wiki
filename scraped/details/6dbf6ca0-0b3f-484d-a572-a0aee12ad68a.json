@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6dbf6ca0-0b3f-484d-a572-a0aee12ad68a",
   "name": "Jordan EXPO",
   "description": "Jordan EXPO is a curated online showcase platform that puts Jordanian companies in front of a global audience, using Jordan's historic 2026 FIFA World Cup debut as the launchpad. Companies get a branded profile page, organized by sector, discoverable by international buyers, investors, and fans \u2014 with the platform amplified via physical billboard contracts in the US, Mexico, and Canada.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T14:57:35.920Z",
   "updatedAt": "2026-03-27T21:43:34.282Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "omar aleses",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

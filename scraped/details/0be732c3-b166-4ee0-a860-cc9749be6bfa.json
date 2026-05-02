@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0be732c3-b166-4ee0-a860-cc9749be6bfa",
   "name": "Hammered",
   "description": "You spent three weeks vibe-coding your app on Replit. It works. It looks great. You ship it.\n\nThen someone posts it on Product Hunt. Or Hacker News picks it up. Or that one tweet lands and suddenly 500 people are hitting your app at the same time.\nAnd it dies.\n\nNot gracefully. Not with a friendly \"we're experiencing high traffic\" page. A raw 502. A blank screen. A spinning loader that never stops. The worst possible moment \u2014 the moment everyone is watching \u2014 and your app folds.\nThis isn't a hypothetical. The average vibe-coded app breaks at 12 concurrent users. Twelve. Your local coffee shop has more simultaneous customers than your app can handle.\n\nHammered exists so that moment never happens to you.\nHere's how it works: just choose how many users you want to test with and ask Replit to monitor your production server logs and resources. Replit sees what's breaking and fixes it for you.\n\nWhen your app buckles (and it will), our AI reads the full server telemetry \u2014 CPU spikes, memory leaks, database pool saturation, slow queries \u2014 pinpoints the exact bottleneck, patches the config, and redeploys. Then it hammers again. And again. Three to six cycles, about 30 minutes, zero human involvement.\nWhen your app hits your target \u2014 50 users, 500, 5,000+ \u2014 you get a Hammer Certificate. A verified, public URL you can paste into your pitch deck, your landing page, your investor email. Proof that your app doesn't just work. It survives.\n\nYour app deserves to survive the moment it goes viral. Test it before the world does.\n\nHammered \u2014 deploy once, the loop does the rest.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:52:23.193Z",
   "updatedAt": "2026-03-27T12:53:30.594Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Lauri Kasti",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 2150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

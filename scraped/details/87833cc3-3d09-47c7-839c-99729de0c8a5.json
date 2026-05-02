@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "87833cc3-3d09-47c7-839c-99729de0c8a5",
   "name": "UniAmico",
   "description": "UniAmico is a platform designed to help high school students and their families discover, compare, and apply to the world\u2019s top art and design colleges. It brings together curated insights, personalized guidance, and accessible resources to simplify what is often an overwhelming and confusing process, turning a student\u2019s creative passion into a clear path toward the right college fit.\n\nUniAmico was created from a real and personal need. The founder is an artist, animator, and designer who is currently navigating the journey of finding the right art and design college to pursue her passion. During this process, she experienced the same challenges many students face, including scattered information, difficulty comparing schools, and a lack of clear guidance tailored to creative careers. This experience led to the creation of UniAmico as a solution for students and parents going through the same journey.\n\nThe name UniAmico reflects the purpose of the platform. \u201cUni\u201d comes from university, representing education and higher learning. \u201cAmico\u201d means friend in Italian. Together, UniAmico represents a \u201cuniversity friend\u201d or a guiding friend for students as they navigate their journey toward art and design education.\n\nThe platform centralizes trusted information about art and design colleges across the world. Students can explore different programs, understand each school\u2019s unique offerings, and compare options in a clear and structured way. Parents also benefit from transparent and reliable insights that make it easier to support their child\u2019s goals with confidence.\n\nUniAmico goes beyond being just a search tool. It acts as a guide throughout the entire journey, helping students discover opportunities they may not have considered and empowering them to make informed decisions about their future. By combining personal experience with a global perspective, the platform makes art education more accessible, transparent, and inspiring.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:34:19.962Z",
   "createdAt": "2026-05-02T12:34:19.292Z",
   "updatedAt": "2026-05-02T12:57:47.549Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Teresa",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777727062978_07fa3d583131f444d24f9dd108223e91.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:34:19.962Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

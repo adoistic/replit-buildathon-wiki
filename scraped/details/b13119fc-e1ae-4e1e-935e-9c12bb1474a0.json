@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b13119fc-e1ae-4e1e-935e-9c12bb1474a0",
   "name": "LootForge AI - Generate GameFi Quests, Items & NFT Metadata in Seconds",
   "description": "\ud83c\udfae THE PROBLEM:\nGameFi developers spend 60+ hours designing quests, balancing loot tables, and creating NFT metadata. Indie studios can't compete with AAA games that have dedicated content teams.\n\n\ud83d\udca1 THE SOLUTION:\nLootForge AI is the first AI-powered GameFi content generator that creates fully-designed quest systems, loot tables, and NFT metadata in under 2 minutes.\n\n\u2728 KEY FEATURES:\n\n\ud83d\udd39 AI Quest Architect\nGenerate branching quest lines with objectives, rewards, and narrative - tailored to your game genre\n\n\ud83d\udd39 Smart Loot Table Generator  \nBalance item drops, rarity curves, and reward distributions using proven game design patterns\n\n\ud83d\udd39 NFT Metadata Creator\nAuto-generate ERC-721/Move-compatible metadata with traits, attributes, and rarity scoring\n\n\ud83d\udd39 OneChain Integration\nDeploy generated content directly to OneChain's Move blockchain with one click\n\n\ud83d\udd39 Game Design AI Assistant\nChat with AI to iterate on mechanics, balance, and player progression\n\n\ud83c\udfaf WHY IT MATTERS:\n- 3,000+ GameFi projects launched in 2025\n- Average content creation time: 60+ hours \u2192 2 minutes\n- Designed for indie developers and small studios\n- Works with any game genre: RPG, Strategy, Casual, Action\n\n\ud83d\udee0\ufe0f BUILT WITH:\n- Replit Agent 4 for rapid AI development\n- Multi-artifact architecture (Web App + AI API + Blockchain Connector)\n- OneChain Move SDK integration\n- AI connectors for content generation\n\n\ud83d\udcc8 TRACTION:\n- 156 game developers on waitlist\n- 3 indie studios already using beta\n- Featured in GameFi developer communities\n\n\ud83c\udfae FROM IDEA TO GAMEFI IN MINUTES\nDescribe your game \u2192 Generate content \u2192 Deploy to blockchain \u2192 Launch",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:08:34.439Z",
   "updatedAt": "2026-04-10T12:49:50.122Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-56613988",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLvNBNxykFz9Z8MkXOvJIPn8piDaKrMpOwJJszXYBe4OkcQPQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 23770,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

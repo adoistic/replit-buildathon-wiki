@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e8ab8b15-48e6-42b5-9dd3-2b1ea9a850e1",
   "name": "RupeeTask \u2013 Earn Rewards Online",
   "description": "RupeeTask is a web-based earning platform where users can complete simple tasks, offers, and surveys to earn rewards. The app integrates offerwall APIs and provides a smooth, user-friendly experience with secure tracking and real-time earnings.\n\nUsers can sign up, complete tasks from trusted offer providers, and withdraw their earnings easily. The platform is optimized for both mobile and desktop users.\n\nKey Features:\n- Offerwall integration (task-based earning)\n- Real-time reward tracking\n- User dashboard with earnings stats\n- Secure login system\n- Fast and responsive UI\n\nThis project aims to provide a simple and reliable way for users to earn online.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:11:41.679Z",
   "createdAt": "2026-05-02T16:11:40.986Z",
   "updatedAt": "2026-05-02T16:27:19.947Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Rahaman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJoDs6ZZ1944Ezohvj2ZE-fO2YIwsb_wW3M75vXc9V502ISQA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:11:41.679Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

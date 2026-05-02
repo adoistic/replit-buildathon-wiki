@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "76b5b543-e1c0-4191-aaa4-4b181bf65eed",
   "name": "Intelaugmentor",
   "description": "The idea of this app is based on my PhD research topic \"Augmentation of Financial and Creative Intelligences of Student Entrepreneurs of Public Universities in France\".\n\nPROBLEM: Students and parents are increasingly worried about artificial intelligence replacing jobs, skills, and even entire career paths. Traditional education focuses on knowledge acquisition, but it does almost nothing to prepare learners for a world where AI handles routine tasks, data analysis, and even parts of creative work. As a result, students feel unprepared, disempowered, and worried that their future is being taken away by machines.\nSOLUTION: Intelaugmentor is an augmented intelligence (AI\u00b2) app which gamifies and augments student`s financial intelligence. Intelaugmentor prepares students to be financially and creatively smart.  Intelaugmentor will be a curriculum layer for schools, universities and educational institutions. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:02:14.028Z",
   "createdAt": "2026-05-02T12:02:13.297Z",
   "updatedAt": "2026-05-02T12:57:59.776Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Toubie",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLvGpkHlT6vwAdeP1dleasmHMgMHqR5yypEC9F3UmRlR8dmog4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:02:14.028Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

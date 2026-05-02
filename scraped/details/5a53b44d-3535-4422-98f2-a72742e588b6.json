@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5a53b44d-3535-4422-98f2-a72742e588b6",
   "name": "HI-in-5 | Events",
   "description": "\ud83d\udea8 Replit 10-Year Buildathon: 5-Minute Founder Exchange\n\nLaunching later today during the buildathon.\n\nPitch your idea. Get real feedback. Meet other builders in 5 minutes.\n\n\ud83d\udc49 Event goes live later tonight. Watch for the drop in Discord  \nDiscord: Hunter - hi-in-5\n\n\u2014\n\nMost people don\u2019t need answers, they need another person.\n\nI\u2019m building HI-in-5 \u2014 a real-time platform for 5-minute conversations that help people get unstuck, make decisions, and connect instantly.\n\nToday I\u2019m testing live builder events where you:\n\u2022 Get matched with other founders\n\u2022 Share what you\u2019re building\n\u2022 Get fast, real feedback\n\u2022 Meet multiple people in minutes",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:42:26.325Z",
   "createdAt": "2026-05-02T12:42:25.689Z",
   "updatedAt": "2026-05-02T13:31:16.691Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hunter | HI-in-5",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCuXA0fQ8IUHrGH9M7loKURZ4mGVMTWcFrL4qRCsfv0po85A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:42:26.325Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

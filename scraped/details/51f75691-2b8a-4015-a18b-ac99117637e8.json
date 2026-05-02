@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "51f75691-2b8a-4015-a18b-ac99117637e8",
   "name": "NightLog",
   "description": "NightLog is an AI-powered dream journaling platform \u2014 Spotify Wrapped for your subconscious. Record dreams by voice or text, and Claude performs Jungian analysis to identify your archetypes, symbols, and emotional patterns. GPT-Image-1 generates surreal artwork for each dream. Every week, a \"Mind Report\" synthesizes your dream data into a shareable wrapped-style card revealing your dominant archetype, recurring symbols, and mood journey. A public Dream Repository lets you explore what the collective unconscious is dreaming about. Available as a web app and native mobile app (iOS/Android via Expo).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T06:36:05.973Z",
   "updatedAt": "2026-04-09T17:34:58.859Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-57249587",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI56L3L1_2uTHdyY-OJh5tnrHRzIdbjlCXvFm6ZSo7Wvw0YdQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

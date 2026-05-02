@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "cafc74b7-ae33-4d14-9376-2383887c8684",
   "name": "Scam Shield AI",
   "description": "In 2026, AI-driven phishing is a global crisis. Scam Shield AI is a high-end cybersecurity platform designed to restore digital trust. It goes beyond basic filters by analyzing the intent, visuals, and metadata of digital interactions to stop scams before they hit your wallet.\n\nCore Innovation: Tri-Vector Intelligence\nLinguistic Analysis: Detects \"Emotional Manipulation\" and \"Artificial Urgency\" in messages\u2014even if the grammar is perfect.\n\nVisual Mimicry Detection: Uses Computer Vision to spot fake login pages that look 99% like real banks but are hosted on fraud domains.\n\nMetadata Profiling: Exposes \"Ghost Senders\" by analyzing domain age and redirect chains.\n\nKey Features\nDynamic Risk Rating (1-10): Gives every threat a score (e.g., 9.5/10 Critical) for instant decision-making.\n\nMulti-Platform Guard: A full web dashboard for PC, a mobile-optimized PWA for on-the-go scanning, and a Chrome Extension for real-time browsing protection.\n\nSecure User Hub: Personalized dashboard to track scan history and manage security alerts via Supabase.",
@@ -15,17 +16,12 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:55:14.238Z",
   "createdAt": "2026-05-02T17:55:13.412Z",
-  "updatedAt": "2026-05-02T18:49:19.717Z",
+  "updatedAt": "2026-05-02T20:00:23.543Z",
   "tags": [
     {
       "id": "b51e1c3a-0f2d-48b3-9852-7e176e4af465",
       "name": "10 yr buildathon"
-    },
-    {
-      "id": "f2820930-4b99-4295-83c6-5f4da0e6f172",
-      "name": "1 day build"
     },
     {
       "id": "37979bbb-3fca-42ad-97e5-722963b6357f",
@@ -38,6 +34,10 @@
     {
       "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
       "name": "ai"
+    },
+    {
+      "id": "66103b69-d790-4455-bc4f-374bc553b10e",
+      "name": "cyber security"
     }
   ],
   "user": {
@@ -47,6 +47,13 @@
     "displayName": "Muhammad Roheen",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIYbKSQpUxufWy3FanIYpfB3r9rIMopW24FWb2JewKTOz79ug=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:55:14.238Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -87,7 +94,26 @@
     "createdBy": "49930869",
     "createdAt": "2026-04-28T20:46:54.980Z"
   },
-  "submissions": [],
+  "submissions": [
+    {
+      "id": "1eb47ff6-36a2-4a76-8b61-388c8f5f6ffd",
+      "title": "Muhammad Roheen",
+      "description": "I built Scam Shield AI, a high-fidelity cybersecurity engine designed to combat the 2026 surge in AI-generated phishing and social engineering.\n\nWhile traditional security tools rely on outdated blacklists, Scam Shield AI uses a Tri-Vector Intelligence approach. It doesn't just scan URLs; it performs Linguistic Intent Analysis to detect emotional manipulation (fear/urgency), uses Computer Vision to identify visual mimicry of premium brands (fake login pages), and probes Deep-Link Metadata to expose \"Ghost Senders.\"\n\nI\u2019ve integrated a Dynamic Risk Scoring system that provides users with an instant, actionable threat level. The project is architected as a cross-platform solution, featuring a cinematic Web Dashboard and a real-time Chrome Extension, ensuring that users stay protected whether they are on a smartphone or a PC.\n\nIt\u2019s not just a scanner; it\u2019s a mission to restore digital trust in an AI-driven world.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@51777085/Scam-Shield-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "userId": "51777085",
+      "projectId": "cafc74b7-ae33-4d14-9376-2383887c8684",
+      "formId": "3d1c68f8-0438-478e-b687-eaaaad5a903d",
+      "submittedAt": "2026-05-02T19:57:27.353Z",
+      "isLate": false,
+      "createdAt": "2026-05-02T19:57:26.110Z",
+      "updatedAt": "2026-05-02T19:57:27.353Z"
+    }
+  ],
   "criteria": [
     {
       "id": "b7ffadbe-f8d0-408e-9607-be1466e676b5",
@@ -166,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

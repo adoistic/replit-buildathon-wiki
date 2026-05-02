@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d9a25155-398c-4455-a4f9-5ab3ad8bbfd2",
   "name": "LuxuryIQ",
   "description": "LuxuryIQ is an AI-powered pricing intelligence and research platform that seeks to help luxury products resellers to define their pricing strategy. Resellers can search by product brand, model, or style and our platform will assess active listings and past sales across industry sources to give you a synthesized view into buy price, sell price, and margin estimate. No more hours of research or gut-feel decisions when sourcing and selling products, real-time intelligence to profitable grow your business. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:50:02.866Z",
   "createdAt": "2026-05-02T12:50:02.014Z",
   "updatedAt": "2026-05-02T13:46:34.315Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Alexander L",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKLfHmxTWTqwXZg-e7zDE9d8mI8FW3lOnA3A-9mKS_1ciiNXQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:50:02.866Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

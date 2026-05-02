@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "174ff4ae-ecb4-4bf2-8678-a99f407c6628",
   "name": "ForestAI Scanner",
   "description": "A free, bilingual (EN/FR) AI Readiness Assessment tool built exclusively for Canadian small businesses. Answer 10 questions and get a personalized AI score out of 100, priority actions, tool recommendations, and Canadian resources \u2014 all powered by Claude AI.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:22:43.440Z",
   "updatedAt": "2026-04-14T04:04:11.724Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Yannick Kwakedi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLruW7vOmS5l2LLXUcfJLSMZEuY-EVOAlbTgHYrGdhWimtNjQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 4250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

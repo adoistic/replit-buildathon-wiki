@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "26afbaae-0e2a-4863-9b01-277fd4bc8948",
   "name": "ARGUS \u2014 Global Intelligence Platform",
   "description": "ARGUS \u2014 Global Intelligence Platform is an open-source geopolitical intelligence platform that tracks active global conflicts, wars, crises, news signals, and systemic world events. It aggregates data into a dark military-intelligence aesthetic interface with AI-generated predictions and quarterly news timelines.\n\nBut ARGUS is more than a crisis tracker. It's a platform designed to make people smarter about how the world actually works \u2014 in an age where technology is being engineered to do the opposite.\n\nThe thesis: Social media algorithms optimize for outrage and simplification. News feeds are 30-second clips stripped of context. People have more information access than any generation in history, yet understand the world less. ARGUS is the antidote \u2014 a platform that builds systems thinking by showing users the interconnections between conflicts, economics, climate, demographics, technology, and governance. Not just what is happening, but why it's happening, what caused it, and what it connects to.\n\nMission: To raise the collective intelligence of anyone who engages with global events \u2014 replacing algorithmic outrage with structured understanding, and fragmented headlines with interconnected insight. Powered entirely by publicly available data, across every domain that influences human civilization.\n\nVision: A system that doesn't just predict crises \u2014 it makes every user a better thinker. By showing that a drought in the Sahel connects to European migration politics, that a semiconductor embargo reshapes military power balances, that youth unemployment predicts insurgency \u2014 ARGUS turns passive news consumers into systems thinkers who understand cause, effect, and consequence across domains.\n\nCore principles:\n\nDepth over dopamine\nNuance over narrative\nTransparency over authority\nConnection over isolation\n\nCurrent state: MVP with manually seeded conflict data. Next phase: live OSINT ingestion pipelines across all knowledge domains.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:16:57.484Z",
   "updatedAt": "2026-03-27T11:08:36.632Z",
   "tags": [
@@ -50,6 +50,13 @@
     "displayName": "Saailverse",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -233,7 +240,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

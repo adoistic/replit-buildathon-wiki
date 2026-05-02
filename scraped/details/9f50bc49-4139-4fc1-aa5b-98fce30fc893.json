@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9f50bc49-4139-4fc1-aa5b-98fce30fc893",
   "name": "SkillShift",
   "description": "The practice of law is being fundamentally restructured by artificial intelligence. Document review that once took teams of associates weeks can now be completed in hours. Legal research that required deep expertise can be surfaced by AI in seconds.\n\nBeing at the leading edge of this change is not about replacing lawyers with technology. It is about ensuring your firm and your team have the understanding, the leadership, and the support to make AI work for you, not against you.\n\nThe firms that will lead the market in five years are the ones taking this seriously today. The question is where your firm, and where you, sit on that journey right now.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T08:53:35.317Z",
   "updatedAt": "2026-04-09T12:19:53.661Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Nick  Morton",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7vj0geowXbqrTwP0hOe7H-RrwDk8v7dy42T3Sz9wBnrmBErdN9Q=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

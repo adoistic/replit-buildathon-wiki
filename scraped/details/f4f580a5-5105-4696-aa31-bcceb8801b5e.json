@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f4f580a5-5105-4696-aa31-bcceb8801b5e",
   "name": "Machine Talks  Daily Brief",
   "description": "AI, Art & Tech Intelligence - For humans and beyond.\n\nAI-powered feed that goes beyond standard news aggregation \u2014 instead of returning flat, keyword-matched headlines, it processes a curated selection of AI, art, and tech sources through a multi-agent pipeline that extracts entities, tracks relationships over time, and stores everything in a temporal knowledge graph, so each daily brief carries not just what happened but how it connects to everything that came before. Built for AI/ML practitioners, technologists, digital artists, and the growing class of autonomous agents that need structured, contextual intelligence rather than raw noise, it treats the knowledge graph itself as the product \u2014 a living, queryable layer of tech and culture memory that gets sharper every day.\n\nAgents can pull current prices but have no memory of narrative. A query endpoint where agents pay per lookup.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T04:07:18.824Z",
   "updatedAt": "2026-04-10T06:06:00.369Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Blase",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775281489033_3a168a6ecc51f11b081611df6234fe1c.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

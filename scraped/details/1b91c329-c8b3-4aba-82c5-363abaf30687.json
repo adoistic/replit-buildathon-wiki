@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1b91c329-c8b3-4aba-82c5-363abaf30687",
   "name": "QuestFit\u2122",
   "description": "A gamified workout experience in your local gym. Play a ridiculously addictive interactive game, don't just work out.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:11:21.268Z",
   "createdAt": "2026-05-02T15:11:20.580Z",
   "updatedAt": "2026-05-02T15:18:33.530Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Wappsy Apps",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKnG33CyEKKfqi8yfCv97tg8YzU5fjYAYqZ3oz6BVxE69LEhVp6SQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:11:21.268Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

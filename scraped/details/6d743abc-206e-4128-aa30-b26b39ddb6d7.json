@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6d743abc-206e-4128-aa30-b26b39ddb6d7",
   "name": "The Merlin Project",
   "description": "The Merlin Project was created after a real cat named Merlin\u2014an indoor-outdoor cat who was loved, cared for, and known in his neighborhood\u2014was taken and never returned home.\n\nThat experience exposed a gap: there is no clear, structured way for neighbors to know which cats belong in their area, which are cared for, and which may actually be missing.\n\nThe Merlin Project solves this by creating a neighborhood-based system where residents can register their cats to the block they live on, making it easy to identify which cats are part of the community. At the center of the platform is a live Cat Map, where users can see registered cats, active reports, and recent sightings in their immediate area.\n\nOnce a cat is registered, it can be quickly reported as lost, automatically notifying nearby neighbors and appearing on the map in real time. This allows the community to instantly understand what\u2019s happening around them and respond quickly.\n\nThe platform also includes a real-time status board where users can report missing cats, post sightings of roaming cats, ask if a cat is known, and report injured or deceased cats. Residents can also identify cats as indoor-outdoor or community-cared, helping neighbors better understand which cats belong in the area.\n\nBy combining registration, the live Cat Map, and real-time reporting, the system allows neighbors to cross-reference sightings with missing cats and communicate directly with each other.\n\nThe goal is simple: to give communities a clear, reliable way to understand the cats around them\u2014and respond immediately when something is wrong.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T17:15:17.894Z",
   "updatedAt": "2026-04-09T09:11:35.312Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ASHLEY WARNER",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

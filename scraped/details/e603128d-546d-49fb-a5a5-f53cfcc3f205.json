@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e603128d-546d-49fb-a5a5-f53cfcc3f205",
   "name": "NurseBridge: The Clinical Compass",
   "description": "An AI-powered super-app designed to bridge the gap between nursing theory, clinical practice, and licensing exams.\nThe problem: \nThe transition from nursing textbooks to fast-paced hospital floors is overwhelming. Nursing students spend hours formatting complex NANDA-I care plans, while interns and new graduates often lack immediate, practical guidance for unexpected real-world clinical scenarios.\nThe Solution (Features):\nNurseBridge is a comprehensive toolkit featuring 4 smart modules:\n\nDynamic Care Plan Generator: Creates precise NANDA-I care plans, uniquely separating \"Physical\" and \"Psychiatric\" assessments based on the selected condition to ensure clinical accuracy.\n\nInteractive Study Buddy: Allows users to upload their own study materials (PDFs/TXTs) and generates AI-powered summaries, translations, and self-correcting quizzes with scientific rationales.\n\nWard Survival Guide: Offers immediate, actionable, and step-by-step advice for handling stressful hospital floor scenarios.\n\nLicensing Exam Prep: Generates challenging NCLEX-style questions with detailed explanations to build critical thinking.\nWhy It Matters:\nCreated by a senior nursing student, NurseBridge directly addresses the daily pain points of nursing education and practice. It saves time, reduces burnout, and ultimately supports better clinical decision-making.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:23:37.600Z",
   "updatedAt": "2026-03-27T01:53:48.477Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "\u062f\u0639\u0627\u0621 \u0645\u062d\u0645\u062f",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

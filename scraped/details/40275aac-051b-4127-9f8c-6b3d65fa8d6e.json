@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "40275aac-051b-4127-9f8c-6b3d65fa8d6e",
   "name": "Whocandoit",
   "description": "AI-mediated value exchange network\nWhocandoit is an AI-powered assistant that matches jobs-to-be-done with people who can do them, using non-monetary or flexible compensation models (barter, time, credits, or money).\nThe MVP runs entirely through WhatsApp, reducing friction and leveraging an existing user habit.\nCore idea:\n\u201cYou don\u2019t need money to get things done\u2014you need access to people who can do them.\u201d\nCheck the demo: https://www.loom.com/share/811e1c663e9448f8ae3b205a486ea456\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:44:17.905Z",
   "updatedAt": "2026-04-07T18:40:14.157Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Rafael Morelli",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJzq79DNWuvBf8w7dWcebUAIeRzryJ4Mj9eaGj1eWDLwWrt8SJd=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 2950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

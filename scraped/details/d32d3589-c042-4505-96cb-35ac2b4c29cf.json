@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d32d3589-c042-4505-96cb-35ac2b4c29cf",
   "name": "Wander - Explore together. Remember forever",
   "description": "Wander is the app for friend groups who want to get out and actually do something \u2014 without the endless back-and-forth of figuring out where, when, and who's in. Tell Wander who you're with and what you're feeling, and it suggests hand-picked restaurants, bars, and experiences matched to your group's collective taste. Vote on a plan, lock in a time, and go.\nEvery outing builds your story. Save the dishes you loved, log the memories you made, and leave honest reviews for others to discover. The more your group wanders together, the better it gets at knowing where to send you next.\nNo noise. No fake reviews. Just great local picks, your people, and somewhere new waiting to be found.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:11:10.452Z",
   "createdAt": "2026-05-02T12:11:09.491Z",
   "updatedAt": "2026-05-02T12:37:44.262Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Jerryngm312",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJOyjy6rCzcWYOKv0_krjK1KtHCJvO012LT9iyRi0_rw5gcmA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:11:10.452Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

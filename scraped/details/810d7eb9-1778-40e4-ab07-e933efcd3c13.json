@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "810d7eb9-1778-40e4-ab07-e933efcd3c13",
   "name": "CIO Buddy",
   "description": "CIO Buddy is an AI-powered chief of staff built specifically for Australian financial services technology leaders \u2014 the CIOs, deputy CIOs, and heads of technology running complex programs, managing vendor relationships, and reporting to boards who don't speak technology. \n\nIt provides 18 specialist AI modules across six domains \u2014 governance, incident response, negotiation, translation, live intelligence, and personal resilience \u2014 each pre-loaded with the user's organisational context so outputs are calibrated to their sector, size, and regulatory obligations from the first use. \n\nUnlike general-purpose AI tools, CIO Buddy is built around the specific moments that define the role: a board meeting in 48 hours, a critical vendor renewal, an incident at 11pm, a regulator query that needs a careful answer. \n\nBuilt entirely on Replit by a sitting CIO of an Australian P&C insurer who last wrote working code in 1994 \u2014 and returned to it in 2026.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:37.000Z",
   "createdAt": "2026-05-02T12:14:36.359Z",
   "updatedAt": "2026-05-02T13:08:40.216Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "AB",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIXrxUp0gauFKn7sCOHYURx_hm7VLdQTBJlf4-Q4Ph1kqZvbAhS=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:37.000Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

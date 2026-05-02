@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5c14f7f2-a1b2-4c77-ba1b-24a5cc09cf61",
   "name": "Argus",
   "description": "A browser-based autonomous QA agent. The short version:\n\nYou give it a URL (a deployed site, a localhost preview, anything reachable). It then:\n\nScouts the site - visits the page, takes a screenshot, and uses AI to figure out what the site is, what routes exist, what forms and buttons are there.\nGenerates synthetic users (\"personas\") - e.g. \"Cautious Chris on mobile,\" \"Productive Pat in a hurry\"- each with their own goal, behavior, and risk profile.\nDrives a real browser (via Playwright) as each persona, clicking, typing, and trying to complete their goal.\nCaptures everything - screenshots before/after every action, console errors, network failures, broken flows.\nFiles bugs with severity levels, repro steps, and evidence screenshots.\nStreams it all live to the dashboard you've been redesigning - the runner stream you saw, the live evidence panel, the stat cards, etc.\n\nTwo run modes:\nStandard - a focused realistic QA pass with a handful of personas\nChaos - 20 personas trying to break things in unusual ways\nIt's local-first (your own browser, your own data, no SaaS) and integrates with MCP so AI coding assistants like Claude or the Replit Agent can read findings and propose fixes - that's what \"Verify fixes\" and \"Send to Replit Agent\" do.\n\nThe GitHub piece would close the loop: bug found \u2192 one click \u2192 tracked issue on GitHub for your team. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:01:25.171Z",
   "createdAt": "2026-05-02T17:01:23.887Z",
   "updatedAt": "2026-05-02T17:44:56.403Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "rob in",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLzdewUySkb8hoTcNYz-BjAzOc_oZ_H_j2jQS4ycI1fA3KtAg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:01:25.171Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

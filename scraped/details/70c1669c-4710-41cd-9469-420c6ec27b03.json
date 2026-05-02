@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "70c1669c-4710-41cd-9469-420c6ec27b03",
   "name": "Aithlete",
   "description": "About this project\nAiThlete \u2014 Your AI-Powered Fitness Companion\nAiThlete is a full-featured, multilingual fitness platform. It combines AI-driven coaching with social fitness features to create a comprehensive workout experience.\n\nCore Features\nAI Trainer Chat \u2014 A conversational AI coach  that provides personalized workout advice, exercise guidance, and motivation in real-time.\nWorkout Logging \u2014 Track strength and cardio workouts with detailed exercise entries (sets, reps, weight, distance), organized by muscle group with full history and analytics.\nAI Food Scanner \u2014 Snap a photo of your meal and get instant calorie and macro breakdowns (protein, carbs, fat) using AI image analysis.\nCalorie Tracker \u2014 Set daily calorie goals, log meals manually or via the AI scanner, and monitor your nutrition with visual progress tracking.\nAI Gym Environment Scanner \u2014 Photograph gym equipment and receive AI-generated exercise suggestions tailored to available machines.\nAI Diet Plan Generator \u2014 Get personalized meal plans with shopping lists based on your fitness goals.\nSocial Wallboard (Tips & Tricks) \u2014 A community feed where users share fitness tips, with reactions, comments, and post privacy controls.\nFriends & Messaging \u2014 Add friends, view their workout activity, and communicate via a real-time private messaging system with read receipts and notifications.\nTraining Events \u2014 Create and join group training sessions with location, date, and participant limits.\nMultilingual Support \u2014 Full localization in English, Swedish, Persian with RTL support.\nAdmin Dashboard \u2014 User management, content moderation, report handling, and broadcast notifications.\nProfile Management \u2014 Customizable profiles with avatars, usernames, birth dates, password changes, and account deletion.\n\n\nStats\n40 registered users\n18+ database tables with full Row-Level Security\n6 backend functions for AI features and data processing\nFully responsive design (mobile, tablet, desktop)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T09:51:17.442Z",
   "updatedAt": "2026-04-07T09:08:17.960Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Milad Papoli",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIASKt5jkixeFDvZTKKcemSwaAZcEvrtlPXmvnSZW-qg21yOg=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

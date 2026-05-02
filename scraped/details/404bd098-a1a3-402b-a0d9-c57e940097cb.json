@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "404bd098-a1a3-402b-a0d9-c57e940097cb",
   "name": "Thumbz",
   "description": "Thumbz is Tinder for YouTube thumbnails.\n\nTwo thumbnails appear side by side. You vote which one you'd rather click. The winner climbs the championship rankings, the loser drops. ELO ratings update in real-time, win rates show under each thumbnail, and a leaderboard tracks the reigning champions.\n\nBuilt solo in 24 hours with Replit Agent. This is my first vibe-coded project. The site features swipe gestures on mobile, a championship rankings system with tiered medals (gold, silver, bronze), live battle counters, and a custom dark theme with purple and magenta gradients.\n\nThe idea came from spending 2 to 3 hours per day designing thumbnails for my own YouTube channels. I wanted a fast, fun way to validate which thumbnail concepts actually grab attention. Turns out it works as a game too.\n\nTry it: https://thumbzapp.replit.app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:07:38.571Z",
   "createdAt": "2026-05-02T13:07:37.727Z",
   "updatedAt": "2026-05-02T14:44:22.187Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Maarten",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL1N44zP8Bn8QcFbVAv8gTM7TeGhoSH6eBbXUz3rCQKzFIjQQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:07:38.571Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

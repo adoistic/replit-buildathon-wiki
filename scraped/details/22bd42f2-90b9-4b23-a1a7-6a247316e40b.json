@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "22bd42f2-90b9-4b23-a1a7-6a247316e40b",
   "name": "YumPlanner.org",
   "description": "Simplify weekly meal plans for friends and family.  No more worry about what to eat tonight or food wastage from over buying.\nA family & friends meal planner with AI to scan recipes into your private collection or publish for others to use too.  Add recipes to your meal plan or let the AI handle this.  Get nutritional content for your meals, shopping list emailed to you each week and YumPlanner generates a calendar you can add into your mobile phone calendar with a click so you always have access to what's on the menu each day and the recipe to cook it if needed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T17:29:08.184Z",
   "updatedAt": "2026-04-02T19:50:49.045Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "stuart radforth",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1751647631032_c28c8685a7f41d2761601d35f995cdc0.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

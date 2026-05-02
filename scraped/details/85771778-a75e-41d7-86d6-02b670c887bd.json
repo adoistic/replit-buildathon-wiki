@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "85771778-a75e-41d7-86d6-02b670c887bd",
   "name": "TraceMap",
   "description": "Codebases don\u2019t explain themselves. Diagrams are manual, docs go stale, and repo graphs show structure \u2014 not behaviour.\nFlowLens ingests a codebase and reconstructs how the system actually works. It detects real feature flows (like login, checkout, onboarding) and visualises the full path across UI, APIs, services, data, and tests.\nInstead of showing files and dependencies, FlowLens answers: \u201cWhat does this system do, and how does it do it?\u201d\nPaste a repo \u2192 FlowLens analyses routes, services, API calls, database access, and tests \u2192 builds a unified system graph \u2192 detects key workflows \u2192 and presents them as clean, step-by-step flows.\nEach flow is evidence-backed. You can click through every step, see the exact files and code involved, and understand how data moves through the system. It also highlights related tests and flags gaps where coverage is missing.\nFlowLens is feature-first, not file-first. It focuses on behaviour, not structure.\nIt also works in reverse.\nYou can prompt FlowLens with a new idea or feature, and it will generate a scaffolded flow: a structured pathway showing where routes, services, data models, and tests should live. For existing codebases, it can extend the current system by inserting a new feature flow into the map, showing exactly where new files and logic would go.\nThis turns FlowLens into both:\na system understanding tool\nand a system design/scaffolding engine\nUnderstand any codebase in minutes \u2014 or design the next feature with clarity before writing code.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:25:00.462Z",
   "createdAt": "2026-05-02T12:24:59.811Z",
   "updatedAt": "2026-05-02T16:53:07.028Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Januka Peiris",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:25:00.462Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

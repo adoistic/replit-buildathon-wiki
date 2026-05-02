@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6b67df1d-76cf-41e4-a9b5-19ae10fe32b9",
   "name": "DevArchitect AI",
   "description": "DevArchitect AI is an intelligent platform that transforms simple app ideas into production-ready technical blueprints.\n\nBy collecting minimal inputs such as app type, features, and expected scale, the platform generates optimized technology stacks, database schemas, backend architecture, and deployment strategies following industry best practices.\n\nThe goal is to bridge the gap between idea and execution, enabling developers\u2014especially beginners\u2014to think and build like senior engineers.\n\nDevArchitect AI reduces decision fatigue, accelerates development planning, and ensures scalability from day one.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:17:57.506Z",
   "updatedAt": "2026-03-25T15:34:29.774Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mark Chizoba",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6decab7a-8b58-4c22-aa02-a47fcbc9a1b4",
   "name": "ClaimCheck",
   "description": "ClaimCheck is a web app that helps users assess PCOS and fertility-related health claims from social media, supplements, and wellness content. Users can paste a claim and get a clear verdict, red flags, an evidence snapshot, creator trust signals, and a safer next step \u2014 making it easier to spot exaggerated, misleading, or commercially driven advice online.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:53:14.201Z",
   "updatedAt": "2026-04-15T21:58:59.916Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Maria Carbajal",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKue43IdD8TBDhxbPDD_svyPIE9xCeb4UAI6EXEz86u8RDk1npo=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 4900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "48746461",
@@ -276,6 +282,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJU7FS0WO8_FgFO5Ghm_S1ghLTFdXnbZl8SIHr7W7LfXClxjq0dXQ=s96-c",
       "inviteId": "a179aba5-af40-4bf2-b556-ce42c2a6d4b8"
     }
-  ],
-  "awards": []
+  ]
 }

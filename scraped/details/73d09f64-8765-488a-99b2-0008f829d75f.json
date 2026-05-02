@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "73d09f64-8765-488a-99b2-0008f829d75f",
   "name": "App a Day",
   "description": "Introducing App a Day, a one-of-a-kind marketing campaign where a developer will \u201cvibe code\u201d in a moving truck, building 30 apps in 30 days live on Replit. Fans can follow along as the truck travels, watching each day\u2019s app come to life, seeing what\u2019s already been built, and even submitting their own app ideas for the developer to tackle. To make this experience seamless, we\u2019re creating an app that tracks the truck\u2019s real-time location, the developer\u2019s progress on each app, and allows users to interact and suggest new ideas, making the entire journey transparent, engaging, and interactive. It\u2019s more than a campaign\u2014it\u2019s a live, collaborative tech adventure.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T22:36:20.869Z",
   "updatedAt": "2026-04-09T17:28:56.134Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Isabelle Buncab",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

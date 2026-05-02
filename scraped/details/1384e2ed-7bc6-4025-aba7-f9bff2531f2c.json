@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1384e2ed-7bc6-4025-aba7-f9bff2531f2c",
   "name": "Dial: Audio Guestbook",
   "description": "Dial lets anyone at your event leave a voice message \u2014 heard in their own voice, saved forever.\n\nCreate an event, share a link or QR code, and your guests record a message from any phone. No app download. No sign-up. Just their voice.\n\nPerfect for weddings, birthdays, anniversaries, and any moment worth remembering.\n\n\u2014\n\nHOW IT WORKS\n\n1. Create your event and add a cover photo\n2. Share your unique link or QR code with guests\n3. Guests tap, record, and send \u2014 from any phone\n4. You play back every voice message, in order, anytime\n\nMADE FOR EVERY OCCASION\nWeddings \u00b7 Birthdays \u00b7 Retirements \u00b7 Graduations \u00b7 Anniversaries \u00b7 Baby Showers\n\nYour guests don't need the app. They just scan and speak.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:58:21.021Z",
   "createdAt": "2026-05-02T14:58:20.346Z",
   "updatedAt": "2026-05-02T15:12:18.099Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Elias Reyes",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:58:21.021Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

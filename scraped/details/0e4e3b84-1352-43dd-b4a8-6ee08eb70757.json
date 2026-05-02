@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0e4e3b84-1352-43dd-b4a8-6ee08eb70757",
   "name": "Zone Messsager",
   "description": "Problem: No communication during disasters\nIdea:\n\nPhones connect via Bluetooth/WiFi Direct\nSend messages without internet\n\nUnique twist:\n\nAuto SOS broadcast with location\nWorks like mini offline WhatsApp",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:52:09.767Z",
   "createdAt": "2026-05-02T14:52:09.104Z",
   "updatedAt": "2026-05-02T15:22:22.078Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "sa ns",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK3YiW4ie3pmI_CitWM6j9HyPPvFfGiUo0FL6lIMxNLb8Le=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:52:09.767Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

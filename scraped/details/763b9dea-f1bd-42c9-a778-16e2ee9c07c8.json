@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "763b9dea-f1bd-42c9-a778-16e2ee9c07c8",
   "name": "POP: The Question",
   "description": "Pop: The Question is redefining trivia for the group chat generation. We're building the ultimate pop culture trivia platform\u2014part daily brain game, part party game show, all wrapped in a design that feels like entering an arcade, not filling out a newspaper.\n\nDaily Solo Games: Play on the train. Play on the toilet. Play during your coffee break.\n\nThree Strikes: Name all Taylor Swift albums, Marvel movies, or Grammy winners before three wrong guesses. Hints keep you in the game. Streaks keep you coming back.\n\nMini Pop Crossword: A 5\u00d75 pop culture puzzle that takes 2 minutes and rewards your useless knowledge.\n\nHosted Party Games: Host a full bar trivia night from your living room. Screen share on Discord. Project on your TV. Works in-person or across time zones.\n\nPop the Question: Vote on who's \"most likely to become a reality TV star.\" Watch the burns pile up in real-time.\n\nRoast Roulette: Write anonymous roasts about your friends, guess who wrote them, rack up points.\n\nJeopardy, Wheel of Fortune, Pub Quiz: Classic formats, rebuilt for phones and screens. Buzz in from your couch or different zip codes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:06:02.140Z",
   "createdAt": "2026-05-02T13:06:01.090Z",
   "updatedAt": "2026-05-02T16:38:06.118Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hannah B",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775226729747_679addca538aa2bc69e08f99bf6231c1.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:06:02.140Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c04e372a-a724-4633-92fd-338e89f530fe",
   "name": "LexiQuest \u2013 Gamified English Learning Experience",
   "description": "LexiQuest is a gamified learning platform that transforms vocabulary acquisition into an engaging and interactive experience.\n\nInstead of traditional memorization, users learn English through dynamic word search challenges designed to reinforce retention, focus, and pattern recognition.\n\nThe project leverages game mechanics such as progression, increasing difficulty, and reward-based feedback to keep users motivated and consistently improving.\n\nBuilt with scalability in mind, LexiQuest is designed to evolve into a full learning ecosystem, including sound integration, adaptive difficulty, and personalized challenges based on user performance.\n\nThe long-term vision is to create a product that is not only educational but also highly engaging and monetizable, with potential applications in language learning, cognitive training, and casual gaming markets.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:18:02.164Z",
   "createdAt": "2026-05-02T12:18:01.480Z",
   "updatedAt": "2026-05-02T18:22:38.999Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ivan Riksney",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIPpbzrtJAvP-M8J6TDI_sFbUINPFzAzqRV8Pphhyq19WWCHQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:02.164Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

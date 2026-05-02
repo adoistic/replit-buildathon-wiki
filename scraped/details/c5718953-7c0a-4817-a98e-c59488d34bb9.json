@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c5718953-7c0a-4817-a98e-c59488d34bb9",
   "name": "\"Golden\" Wellness Companion",
   "description": "Project Proposal: \"Golden\" Wellness Companion App\n1. Overview\nThe \"Golden\" app is a mobile wellness application designed to address health concerns associated with prolonged screen time. Inspired by the memory of a goldfish named Golden and its ecosystem, the app transforms smartphone features into interactive tools that promote physical and mental well-being. It combines clinical insights with engaging gamification to encourage healthy habits for users worldwide.\n2. Core Principle\nThe app is built on principles of clarity in concept, aesthetic design, functionality, and effective marketing. It leverages existing smartphone capabilities to create a seamless, non-intrusive experience that integrates wellness routines into daily screen use.\n3. Key Functions\nBreak Reminders: Timely prompts for screen breaks to reduce eye strain, mental fatigue, and physical discomfort.\nHydration Alerts: Regular reminders to drink water.\nPhysical Exercises: Guided stretches for neck (tech neck), wrists (carpal tunnel prevention), and finger joints via touch interactions.\nVision Recovery: Eye muscle training through dynamic visual exercises (e.g., shifting focus on a shrinking goldfish graphic).\nBreathing & Cardio: Guided breathing exercises using visual cues (e.g., aquarium-themed breathing lights) and heart/lung capacity activities.\nPet Simulation: A virtual goldfish tank game that teaches pet care skills while offering stress relief. Users prepare fresh water every three days (memory challenge) or earn XP through wellness activities to maintain the tank.\nHealth Monitoring: Uses camera/flashlight for heart rate and blood oxygen estimation; logs activity data locally for privacy.\nJournal & Analytics: Tracks break compliance, water intake, exercise completion, and vital signs, generating personalized health insights.\n4. Target Audience\nGlobal screen users (adults and children) concerned with digital wellness.\nIndividuals with health issues related to sedentary behavior (e.g., dehydration, stress, poor posture).\nPet lovers and users seeking engaging, gamified health solutions.\nSupported by clinical expertise and telemedicine partnerships (e.g., Drherbs.ca).\n5. Core Technology\nUtilizes built-in smartphone features:\nScreen time controls for intermittent reminders.\nAccelerometer/gyroscope for motion-based exercises (neck/wrist movements).\nHaptic feedback (vibration) for acupressure stimulation (e.g., Lieque, Yangchi points).\nTouch screen for interactive games (feeding fish, cleaning algae).\nCamera and flash for vital sign detection.\nDynamic visual/audio elements (color temperature shifts, relaxing music) for breathing and focus training.\n6. UI/UX Design\nCentered around a virtual goldfish tank interface.\nA draggable goldfish floater sits on-screen, allowing access to functions via pop-up \"bubble\" buttons without disrupting primary tasks.\nScheduled reminders display an enlarged goldfish graphic; ignore actions are logged to reflect user busyness.\nCustomizable break schedules and frequency settings, similar to child screen-time managers but with a playful, friendly design.\nKid-friendly aesthetics to encourage early adoption of healthy screen habits.\n7. Market Potential\nAddresses growing demand for digital wellness solutions among remote workers, students, and rehabilitation patients.\nAppeals to a broad demographic through combined health utility and entertainment value.\n8. Next Steps\nFurther design drafts and prototyping.\nDevelopment of gamification mechanics and health tracking algorithms.\nIntegration with telemedicine platforms for expanded care support.\nThis proposal outlines a holistic, clinically-informed approach to mitigating screen-time-related health issues through an engaging, smartphone-native experience.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:18:01.271Z",
   "updatedAt": "2026-04-10T16:47:29.493Z",
   "tags": [
@@ -36,6 +36,13 @@
     "displayName": "Wen Chen",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -237,7 +244,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

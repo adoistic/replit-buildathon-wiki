@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "adf2d09d-8d4d-4604-86ef-225d47812858",
   "name": "Web23 Connect",
   "description": "This is an ambitious project that I have been mulling over in my head for months now.\n\nThere is a problem bringing every day people to web3 because web3 wallets are technical and not user friendly, and are a significant ask of people to understand and learn.\n\nThis project aims to use major SSO such as Google and Facebook to trustlessly and securely generate and use Hedera wallets. Hedera is just a start - it will act as a wrapper to WalletConnect (walletconnect.com) giving maintained, trusted access to most of web3.\n\nSuccessfully creating this will enable ordinary people to simply and securely explore the world of web3.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:50:30.381Z",
   "updatedAt": "2026-04-10T17:16:32.547Z",
   "tags": [
@@ -33,6 +33,13 @@
     "displayName": "Tyler Donaldson",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1653,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -234,7 +241,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

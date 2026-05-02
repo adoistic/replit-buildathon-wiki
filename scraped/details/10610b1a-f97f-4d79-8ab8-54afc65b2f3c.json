@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "10610b1a-f97f-4d79-8ab8-54afc65b2f3c",
   "name": "KITCH",
   "description": "KITCH: Smart Cooking, Simplified. \ud83c\udf73\nTired of \"What\u2019s for dinner?\" KITCH is your kitchen\u2019s command center. A minimalist, bilingual experience designed to turn meal planning and grocery runs into a breeze.\n\nWhy you\u2019ll love KITCH: \u2728\n\ud83d\udcc5 Smart Planning: Drag, drop, and build your weekly menu in seconds. Your plan automatically syncs with your shopping list.\n\n\ud83d\uded2 One-Tap Grocery List: Ingredients jump from recipe to basket. Check them off in real-time as you walk the aisles.\n\n\ud83d\udccf Precise Portions: Cook for 1 or 10. KITCH recalculates everything instantly. Toggle between Grams & Ounces with one click.\n\n\ud83c\udf0d English & Spanish: Seamlessly switch languages anytime. Perfect for bilingual homes.\n\n\ud83c\udf71 Gourmet Design: Beautiful categories (Classic, Healthy, Asian) in a clutter-free interface.\n\nChoose Your Experience \u2728\nKITCH Free: Essential recipes & basic list. Always free.\n\nKITCH Premium ($0.99/mo): Full Smart Planner & seamless syncing.\n\nKITCH Lifetime ($9.99): All current & future features. One-time payment.\n\nPlan your week. Shop smarter. Enjoy the flavor. \ud83d\udc69\u200d\ud83c\udf73",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:40:52.791Z",
   "updatedAt": "2026-04-16T13:27:37.879Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "RiverSong",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKzteYAHJjuT0xShe0ayyFHO3fRL2u8jkIiikym_ovaAtLn3nk=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 21,
+  "bucksTotal": 12150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -272,7 +279,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "29f6782a-ee3b-43ce-8f98-2830005a0c5c",
   "name": "Refind",
   "description": "Refind is an AI-powered project workspace that turns scattered conversations, notes, and ideas into structured, usable intelligence. Instead of losing valuable thinking across ChatGPT, Notion, and other tools, Refind organizes everything into living \u201cProject Brains\u201d that show what you\u2019ve already explored, decided, and left unfinished. It surfaces your best ideas, connects related thoughts across time, and lets you search and build on your own history. Refind doesn\u2019t just store information\u2014it helps you actually use it, so you stop repeating yourself and start compounding your thinking.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 39,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:43:15.371Z",
   "updatedAt": "2026-04-17T16:26:53.599Z",
   "tags": [
@@ -31,6 +31,43 @@
     "displayName": "auston",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLuQwNRjCfyup7iKpvAxpHdKaYIVA6Co-MhdOu-E6P1z43XHw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "9251d308-2ef3-4443-9e27-71ad5b451ebe",
+      "projectId": "29f6782a-ee3b-43ce-8f98-2830005a0c5c",
+      "prizeId": "6cf1d059-c650-44ca-921c-353380d75315",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:26:43.762Z",
+      "prize": {
+        "id": "6cf1d059-c650-44ca-921c-353380d75315",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Most Creative",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Most Creative",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 9,
+        "createdAt": "2026-03-26T18:56:52.020Z"
+      }
+    }
+  ],
+  "favoriteCount": 39,
+  "bucksTotal": 19400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,37 +287,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "9251d308-2ef3-4443-9e27-71ad5b451ebe",
-      "projectId": "29f6782a-ee3b-43ce-8f98-2830005a0c5c",
-      "prizeId": "6cf1d059-c650-44ca-921c-353380d75315",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T16:26:43.762Z",
-      "prize": {
-        "id": "6cf1d059-c650-44ca-921c-353380d75315",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Most Creative",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Most Creative",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 9,
-        "createdAt": "2026-03-26T18:56:52.020Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "67dd8ae2-629d-4562-bdbc-b3d4707603a6",
   "name": "ThesisMate",
   "description": "ThesisMate is a mobile-first academic writing platform that empowers students, researchers, and professionals to create high-quality theses, projects, and journal articles. The app combines guided writing, AI-powered suggestions, research integration, citation management, and formatting automation into a single, user-friendly workspace\u2014helping users write smarter, faster, and with academic integrity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:28:27.274Z",
   "updatedAt": "2026-03-25T23:31:26.419Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Dennis Nwanevu",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

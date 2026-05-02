@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "45d702c6-bdd9-4359-9fda-5f9b7b044576",
   "name": "asil parla",
   "description": "AI destekli e-ticaret otomasyon platformu. Sat\u0131c\u0131lar\u0131n \u00fcr\u00fcn, fiyat, stok ve i\u00e7erik s\u00fcre\u00e7lerini tek panelden y\u00f6netmesini, optimize etmesini ve \u00f6l\u00e7eklemesini sa\u011flar.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:40:33.357Z",
   "updatedAt": "2026-03-27T04:37:25.022Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "https://ttnet.speedtestcustom.com/result/4b117780-2732-11f1-b7dd-c310ae38e5d8",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d13df4a7-9a03-4bba-9c5d-3936cd9acd41",
   "name": "ToastyHumans",
   "description": "ToastyHumans is a warm, witty daily companion app for the hundreds of millions of people living with Raynaud's phenomenon worldwide. In one cozy place, it brings together the latest research and treatment news, a curated shop of community-tested warming gear, gentle meditations and breathwork for flare relief, and the kind of survival humor that makes you feel seen rather than sorry for yourself. Built on the belief that self-love and self-care are medicine, ToastyHumans meets its users every morning with lightness, hope, and the practical tools to make cold days more manageable. And every time someone shops or subscribes, a portion of the proceeds goes directly toward funding a way to the cure.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:59:52.664Z",
   "updatedAt": "2026-04-02T20:50:47.009Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Cristal Feliciano",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

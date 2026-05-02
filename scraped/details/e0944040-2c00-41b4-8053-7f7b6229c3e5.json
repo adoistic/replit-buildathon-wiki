@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e0944040-2c00-41b4-8053-7f7b6229c3e5",
   "name": "PricePilot",
   "description": "PricePilot \u2014 Project Overview\n\nPricePilot is a web-based pricing platform built for small and mid-sized businesses that sell physical goods across borders. It replaces the tangle of spreadsheets that most SMBs use to figure out what to charge once you account for landed cost, freight, customs duties, taxes, financial guarantees (bonds, LCs), and channel-specific margins.\n\nWhat it does\n\nQuick Calculator \u2014 fast pricing for a single product or scenario, with a structured cost picker covering ~50 common cost types across 6 categories (materials, logistics, taxes, financial, overhead, margin).\nProjects \u2014 saved, multi-scenario pricing models that combine full cost stacks with channel-by-channel margin targets, so a user can model the same product sold direct, through distributors, and via marketplace in one place.\nGuarantees & bonds \u2014 a feature no SMB-focused competitor offers, important for importers/exporters dealing with letters of credit, bank guarantees, and standby LCs.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:23:41.356Z",
   "createdAt": "2026-05-02T13:23:40.498Z",
   "updatedAt": "2026-05-02T16:56:14.711Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "James Mwangi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIcY34l0Cgr666uWLVp0LY5SjOOAJQRPnFnmaxXbaVNQirCkyzA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:23:41.356Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

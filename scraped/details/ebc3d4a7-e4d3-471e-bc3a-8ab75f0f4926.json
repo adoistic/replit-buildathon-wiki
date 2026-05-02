@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ebc3d4a7-e4d3-471e-bc3a-8ab75f0f4926",
   "name": "FaithConnect\u2122 By United Solidarity\u2122",
   "description": "Our Mission\nTo connect Christians across America in meaningful fellowship, encouraging spiritual growth and Kingdom impact through faith-based community.\n\nCopyright 2026 FaithConnect\u2122. All rights reserved. Created by United Solidarity\u2122 CEO Henock Afework. Built on Biblical principles from the King James Bible.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:28:19.593Z",
   "updatedAt": "2026-03-28T22:24:42.422Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Henock Afework",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770648697820_1822742ab04b6441a8534f0bef12db94.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

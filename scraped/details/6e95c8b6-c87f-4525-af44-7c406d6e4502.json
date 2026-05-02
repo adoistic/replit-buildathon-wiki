@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6e95c8b6-c87f-4525-af44-7c406d6e4502",
   "name": "Elsewhere Atlas",
   "description": "The Elsewhere Atlas is an interactive web app where users first build a fantasy location\u2014defining its biome, landmarks, inhabitants, and unique details\u2014and then explore it as a living travel guide. Once complete, the world can be explored into an immersive guidebook, where users can visit locations, view lightly animated scenes, and discover narrated histories and lore, experiencing their own creation as if they were traveling through it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:45:46.116Z",
   "updatedAt": "2026-03-27T01:57:18.636Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Nob Lighthizer",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKBt2sseA9HtuJIOD5rzrpsQHKgrmg4fhiY-KA6VMhoF9yxcg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 2060,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

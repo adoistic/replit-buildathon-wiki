@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f88c0872-07a0-4683-99eb-a878c319ad04",
   "name": "SNAP",
   "description": "SNAP is a calming, ADHD-friendly productivity app built for people who struggle with traditional to-do lists. Instead of overwhelming you with tasks, SNAP asks how you're feeling first, then surfaces only the tasks that match your energy. Quick wins when you're drained. Deep work when you're on fire.\n\nSNAP includes a guided 5-step onboarding, Focus Mode with haptic feedback and voice check-ins, a Brain Dump for offloading thoughts, streak tracking, confetti on completion, and a post-task distraction reflection powered by AI. Over time, it learns your patterns, your peak hours, your best task types by energy level, and your daily habits, surfacing personalized insights without you ever having to track anything manually.\n\nSNAP doesn't ask you to change how you work. It shapes itself around you.",
@@ -14,8 +15,7 @@
   "legacyTags": null,
   "legacyAdminTags": null,
   "displayOrder": 0,
-  "peakFavorites": 42,
-  "communityTagSyncedAt": null,
+  "peakFavorites": 43,
   "createdAt": "2026-03-25T16:31:59.615Z",
   "updatedAt": "2026-04-17T16:48:02.038Z",
   "tags": [
@@ -47,6 +47,43 @@
     "displayName": "Jonathan Iraheta",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "2abf4df4-9cca-418f-ab60-0c9fc1b7d922",
+      "projectId": "f88c0872-07a0-4683-99eb-a878c319ad04",
+      "prizeId": "8def8d55-6fc4-4205-9b1b-7fa7e759b56d",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:48:12.964Z",
+      "prize": {
+        "id": "8def8d55-6fc4-4205-9b1b-7fa7e759b56d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Most Improved",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Most Improved",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 5,
+        "createdAt": "2026-03-26T18:56:51.731Z"
+      }
+    }
+  ],
+  "favoriteCount": 42,
+  "bucksTotal": 2550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,37 +303,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "2abf4df4-9cca-418f-ab60-0c9fc1b7d922",
-      "projectId": "f88c0872-07a0-4683-99eb-a878c319ad04",
-      "prizeId": "8def8d55-6fc4-4205-9b1b-7fa7e759b56d",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T16:48:12.964Z",
-      "prize": {
-        "id": "8def8d55-6fc4-4205-9b1b-7fa7e759b56d",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Most Improved",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Most Improved",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 5,
-        "createdAt": "2026-03-26T18:56:51.731Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

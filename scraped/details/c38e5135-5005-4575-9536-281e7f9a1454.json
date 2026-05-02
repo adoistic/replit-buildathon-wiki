@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c38e5135-5005-4575-9536-281e7f9a1454",
   "name": "Compliance Guardian AI",
   "description": "Compliance Guardian OS \u2014 Real-time regulatory compliance intelligence for deep tech industries. Monitor risk across AI/ML, post-quantum cryptography, carbon reporting, genomics, and synthetic biology verticals. Features a live executive command center with risk scoring, regulatory alerts, deadline tracking, and 30-day trend analytics. Built with React + Vite, Express, PostgreSQL, and Drizzle ORM.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:22:58.375Z",
   "updatedAt": "2026-04-09T18:56:29.023Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Michelle Davis",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI_Uvzm8SZdT6nAGlDnxpAT8iysSgVnP-8xQBRIJFlO0SSHUQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

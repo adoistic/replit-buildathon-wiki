@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5f65d06e-94cb-4a72-bce0-5ace9355f078",
   "name": "Squeaky - Mouse/Computer Mice Controller",
   "description": "THE MOUSE IS NOT A CONTROL DEVICE.\nBut rather it is a sensory organ.\n\nSqueaky gives AI agents tactile awareness of any digital environment \u2014 mapping constraints, sensing boundaries, navigating the unseen.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:32:28.215Z",
   "createdAt": "2026-05-02T15:32:27.451Z",
   "updatedAt": "2026-05-02T15:52:12.705Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-38241808",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJLrcBuZ3MijdCdBHYXvoBM3B77Z6vKNyNqOcuEXSVjWUWWig=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:32:28.215Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

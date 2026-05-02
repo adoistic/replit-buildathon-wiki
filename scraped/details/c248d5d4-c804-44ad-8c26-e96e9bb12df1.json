@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c248d5d4-c804-44ad-8c26-e96e9bb12df1",
   "name": "App Concilia",
   "description": "A personal finance app capable of uploading all my financial transactions from the last 11 years and my wife's from the last 5 years. The idea is to stop paying for subscriptions to the apps we use and analyze separately and start having our own app where we can reconcile our financial operations and have a better analysis of our finances and investments. I created the Concilia App.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:31:32.715Z",
   "createdAt": "2026-05-02T12:31:31.893Z",
   "updatedAt": "2026-05-02T15:20:17.647Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "L\u00e9o Monteiro",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:31:32.715Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

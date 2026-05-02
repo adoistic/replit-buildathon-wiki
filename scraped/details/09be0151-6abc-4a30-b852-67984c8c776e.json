@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "09be0151-6abc-4a30-b852-67984c8c776e",
   "name": "Vridhin - Emotional Intelligence for Kids | Scenario-based Learning",
   "description": "Vridhin is a child-focused learning app that uses interactive stories and real-life scenarios to help kids build confidence, make better decisions, and develop essential life skills in a safe, engaging environment.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 30,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T14:37:00.550Z",
   "updatedAt": "2026-04-16T13:39:54.240Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Soumyajit Dasgupta",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLXDBf9dheno6HJ93U7xOzBKIsuKscH-Ggp5uI1ubMPENOwyGU=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 30,
+  "bucksTotal": 25650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a8526e32-88b1-47d9-bf6e-8c3aaaf0f5b9",
   "name": "RoastMyStartup: Brutal AI Feedback",
   "description": "RoastMyStartup is an AI-powered startup evaluator that gives brutally honest feedback on any startup website.\n\nJust enter a URL and the AI agent:\n\u2022 Scrapes the website copy, pricing, UX, and messaging\n\u2022 Finds top competitors automatically\n\u2022 Analyzes positioning and product clarity\n\u2022 Scores the startup across Clarity, Pricing, UX, Positioning, and Survival %\n\u2022 Generates a hilarious but actionable roast in real time\n\nBuilt for founders who want truth before investors give it to them.\n\nFeatures:\n\ud83d\udd25 Roast intensity modes (Warm / Brutal / Nuclear)\n\u2694\ufe0f Startup battle mode (compare 2 startups)\n\ud83d\udcca Smart scoring dashboard\n\ud83d\udcf8 Shareable roast cards\n\ud83e\udd16 AI agent competitor research\n\nThink of it as ChatGPT + Product Hunt + Simon Cowell for startups.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:18:44.862Z",
   "createdAt": "2026-05-02T12:18:44.161Z",
   "updatedAt": "2026-05-02T12:55:05.448Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "DWIVEDULA SAMRUDH",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIgYjwJYByoZGuuQO7h3Ynal5-dqz9Q6MLionkV6eT8uizO6A=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:44.862Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

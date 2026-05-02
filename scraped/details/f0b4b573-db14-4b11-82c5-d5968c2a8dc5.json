@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
   "name": "RevTracky Mobile App",
   "description": "The hardest part of studying isn\u2019t knowing what to do \u2014 it\u2019s actually doing it.\nDistractions win. Motivation fades. Consistency breaks. \n\n\ud83d\udcf2 Live now on the App Stores:\n\ud83c\udf4f iOS:\nhttps://apps.apple.com/us/app/revtracky/id6761134342\n\n\ud83e\udd16 Google Play:\nhttps://play.google.com/store/apps/details?id=co.median.android.rdzrxaa&hl=en_GB\n\nRevTracky fixes that by turning revision for young ones into a system you can stick to \u2014 with rewards, structure, and real accountability.\n\nRevTracky turns revision into a game.\n\nStay consistent, track your progress, and level up your study habits with a companion that reflects how well you\u2019re doing.\n\n\ud83c\udfaf Set targets for your subjects\n\u23f1\ufe0f Track your revision time\n\ud83d\udcc5 Plan your study timetable\n\ud83e\ude99 Earn coins and unlock rewards\n\ud83c\udfc6 Compete with friends\n\ud83e\udde0 Build real study habits\n\nYour progress isn\u2019t just tracked \u2014 it\u2019s lived.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 34,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T08:49:02.030Z",
   "updatedAt": "2026-04-17T16:52:14.626Z",
   "tags": [
@@ -47,6 +47,43 @@
     "displayName": "RevTracky",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775938833765_417ab3b7a29685919ce4e4b52097362b.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "e86c77d7-571a-49d1-9c17-66bd0ecd014d",
+      "projectId": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
+      "prizeId": "094dcec5-2d2b-46c8-af85-b2124e52de54",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:26:12.151Z",
+      "prize": {
+        "id": "094dcec5-2d2b-46c8-af85-b2124e52de54",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Best Mobile App",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Best Mobile App",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 8,
+        "createdAt": "2026-03-26T18:56:51.929Z"
+      }
+    }
+  ],
+  "favoriteCount": 34,
+  "bucksTotal": 11700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,37 +303,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "e86c77d7-571a-49d1-9c17-66bd0ecd014d",
-      "projectId": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
-      "prizeId": "094dcec5-2d2b-46c8-af85-b2124e52de54",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T16:26:12.151Z",
-      "prize": {
-        "id": "094dcec5-2d2b-46c8-af85-b2124e52de54",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Best Mobile App",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Best Mobile App",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 8,
-        "createdAt": "2026-03-26T18:56:51.929Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

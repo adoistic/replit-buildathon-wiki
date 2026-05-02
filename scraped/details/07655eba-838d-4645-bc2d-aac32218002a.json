@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "07655eba-838d-4645-bc2d-aac32218002a",
   "name": "Kelora",
   "description": "AI tools platform to generate scenes, generate texts and other tools for free at the moment",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T16:43:27.081Z",
   "updatedAt": "2026-04-06T16:58:07.695Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Kelora966",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1YXOAu-4gtN720AeAgVG4OZJlMhupjrqjWgs2izfyW40jXA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

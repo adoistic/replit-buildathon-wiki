@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0449bda3-5911-44df-810b-034dcb9376d8",
   "name": "SPLARO",
   "description": "Dirty Hands is the industry-leading provider of contracted field sales, brokerage, and merchandising in the natural food industry. Our mission is to support the efficient growth of values-driven organizations through an \u201cOf Service\u201d approach to our Brand and Retail Partners, Our Employees, and Our Communities.\n\nWe're your expert in brand building! Our brand partners get more store visits than anyone else in the industry and they get all of this at a national scale. No more worrying about out of stocks, promotions, or even getting on a shelf in the first place.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:40:23.873Z",
   "createdAt": "2026-05-02T17:40:23.188Z",
   "updatedAt": "2026-05-02T17:42:34.190Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Sourove Me",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKcGlLBCUoIX5ZGh8DzPHXwcFUGmabJEUdofo9aWQk7MoDEug=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:40:23.873Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "997c0316-5b11-4b6d-a9e8-167ad04d1b2a",
   "name": "DiamondAI Roto",
   "description": "DiamondAI Roto is an AI-integrated dashboard designed for high-stakes NFBC fantasy baseball players. It transforms complex league data into actionable insights, providing real-time category tracking alongside AI-driven lineup optimization and free-agent recommendations. Giving you an edge in both individual leagues and overall national contests.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:22:52.470Z",
   "updatedAt": "2026-03-26T19:33:43.112Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Frederick Moseley",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

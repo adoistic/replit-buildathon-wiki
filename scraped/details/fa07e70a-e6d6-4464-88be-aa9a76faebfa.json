@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fa07e70a-e6d6-4464-88be-aa9a76faebfa",
   "name": "FleetFi",
   "description": "FleetFi is a Solana-native real-world asset (RWA) lending protocol that bridges decentralized finance capital to emerging market fleet financing.\n\nIt enables DeFi users to earn sustainable yield from real economic activity \u2014 specifically, loans to established corporate mobility operators in Africa, rather than from financial derivatives or crypto lending.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:23:46.277Z",
   "updatedAt": "2026-03-26T20:11:18.404Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Emmanuel",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1772559919097_3c7dee452fdd8cf465a5f1b79e430450.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

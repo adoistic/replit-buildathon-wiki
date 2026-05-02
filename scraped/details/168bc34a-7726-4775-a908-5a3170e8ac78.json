@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "168bc34a-7726-4775-a908-5a3170e8ac78",
   "name": "AI Playground",
   "description": "A playground for kids to play with AI where they can collaborate with their friends, build cool things for free.  Intended to be funded by Philanthropic corporations and individuals.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:55:10.086Z",
   "createdAt": "2026-05-02T12:55:09.417Z",
   "updatedAt": "2026-05-02T13:18:15.729Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-58397151",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:55:10.086Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

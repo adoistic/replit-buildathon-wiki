@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "aaf095f6-18f7-42fa-94e8-6f32968abb58",
   "name": "South Africa Says",
   "description": "A polling platform with a twist. You can have countrywide polls or location based polls which place your vote trough geolocation into a province, municipality or voting ward. This gives feedback and research results for detailed research. \nThis app will be used to trend voter choices, government satisfaction surveys etc. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T06:39:05.119Z",
   "updatedAt": "2026-04-09T06:46:39.341Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Gerald Yapp",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKqlNLI4nnW5Tz1pUp_fHcPjLURrawXX_IKrMotZxEMmeSliPEr=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

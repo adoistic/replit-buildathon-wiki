@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a94c8d3a-ccf3-432b-9187-057a1d293ed4",
   "name": "Symbio",
   "description": "Symbio is a multi-agent collaboration platform designed to help leadership in educational institutions\u2014universities, vocational training centers, and schools\u2014intentionally structure how humans and artificial intelligence work together. Rather than treating AI as a standalone tool or simple automation layer, Symbio functions as a system that analyzes academic and administrative tasks, workflows, and roles to determine where human judgment, pedagogy, and oversight are most valuable, and where AI can enhance efficiency, consistency, and scale. Through a network of specialized agents, the platform maps institutional processes, identifies inefficiencies and overlaps, and designs optimized interaction models that define not only who does what, but also how educators, administrators, and AI systems communicate, coordinate, and support each other across teaching, learning, and operations. In addition, Symbio provides a collaborative environment where leaders and practitioners can share best practices, exchange proven use cases, and network around effective implementations of human\u2013AI collaboration, enabling institutions to learn from one another and accelerate adoption in meaningful, context-driven ways.\n",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:01:42.043Z",
   "updatedAt": "2026-04-10T17:10:01.289Z",
   "tags": [
@@ -44,6 +44,13 @@
     "displayName": "Nora M",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ6bPI_tohTguctm3waT6HdSL0Zv7tIbgkDMwe566xcPlFUWPYN=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -227,7 +234,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

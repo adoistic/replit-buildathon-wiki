@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6c0ff802-2978-4643-ad97-16613a04cfaa",
   "name": "Beat Haven",
   "description": "Beat Haven: Engineering the Third Tone \ud83e\udde0\u26a1\nMost apps use compressed audio that loses the math. Beat Haven delivers mathematical purity through Python, where every track is generated using raw math for absolute precision. By generating two perfectly offset sine waves, I\u2019m forcing the brain to mathematically compute a third, internal frequency. This isn't just sound; it's a biological hack to induce immediate altered states.\n\nThe app also includes a multi-layer ambient mixer, allowing you to isolate or stack 13 different noise profiles over your active track for a fully customized neuro-acoustic environment. \n\nInvest in precision-tuned neuro-entrainment \ud83d\udcb5",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T17:36:36.845Z",
   "updatedAt": "2026-04-10T15:09:17.430Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Samuel  Knight",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 7390,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "73a17bac-6d82-4bbf-b675-ea7a8f316f41",
   "name": "Legacy of Love",
   "description": "Legacy of Love is a private, invitation-only digital memory vault created to help families hold on to what matters most\u2014their love, their stories, and the moments that shape a life. It offers grandparents, parents, and loved ones a warm, secure space to upload photos, short videos, and deeply personal notes for the people they love. Whether it is a message of encouragement, a favorite family memory, or simply a reminder of how deeply someone is cherished, Legacy of Love turns those precious moments into a lasting gift that can comfort, inspire, and be remembered for generations.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T08:09:43.812Z",
   "updatedAt": "2026-04-14T03:59:33.938Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-42722385",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI4iq42opWo3mZImst8FWdzzDS9Ts68UePgcsmVw_2-ypH3CuJPVg=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 2850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

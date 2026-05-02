@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0a4180cb-b34a-4102-82d7-80aebed3f010",
   "name": "RTP - Replit Technology Platform",
   "description": "RTP: The blueprint for the Vibe Coding era. Master the mindset, rules, and workflows of building world-class software using Replit and AI Agents.\nBeyond syntax. Beyond boilerplate. RTP (Replit Technology Platform) is a curated resource hub designed for the intent-driven developer. We provide the frameworks and philosophical shift needed to orchestrate AI Agents into building complex, scalable applications at the speed of thought",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:16:42.688Z",
   "createdAt": "2026-05-02T12:16:42.049Z",
   "updatedAt": "2026-05-02T15:11:54.923Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Abdulillah  Faruqi",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1743196302982_34a3e8aa69d17daa2cebc67345b00c1d.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:42.688Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

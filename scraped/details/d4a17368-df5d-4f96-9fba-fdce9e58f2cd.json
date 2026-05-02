@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d4a17368-df5d-4f96-9fba-fdce9e58f2cd",
   "name": "CyberSearch AI",
   "description": "What It Is?\nCyberSearch AI is a full-stack cybersecurity intelligence platform that lets users search the live web and have in-depth AI conversations about cybersecurity topics \u2014 all from one unified interface.\n\nThe Problem It Solves :\nSecurity professionals, students, and researchers often have to juggle multiple browser tabs, AI chat tools, and documentation sites just to understand a single topic like a CVE, a penetration testing technique, or an incident response playbook. CyberSearch AI brings all of that into one tool.\n\nHow It Works \u2014 Step by Step :\n1. You type a query \u2014 for example: \"latest critical CVEs in 2025\" or \"how to set up a Nmap scan\"\n2. The app searches the live web \u2014 using DuckDuckGo as the primary source and Serper.dev as a backup. The query is also intelligently optimized.\n3. Results appear instantly \u2014 as clickable cards with title, site domain, and a brief snippet, shown in a 2-column grid on wider screens.\nThe AI agent uses those results as context \u2014 when you ask a follow-up question in the chat panel, the AI doesn't make things up from memory; it reads the actual live search results and synthesizes an accurate, sourced answer. This technique is called RAG \u2014 Retrieval-Augmented Generation.\n4. You choose your AI provider \u2014 the app supports OpenAI (GPT-4o), Anthropic (Claude), Google Gemini, Groq, OpenRouter, and GLM-4. You bring your own API key; it's stored only in your browser and expires after 3 hours for security.\n5. Sessions are saved \u2014 each conversation is stored in a PostgreSQL database and appears in the sidebar so you can pick up where you left off.\n6. Category filters \u2014 clicking \"Red Team\", \"Blue Team\", \"Exploits/CVEs\", etc. adds focused context to both the search and the AI conversation, so you get relevant results without having to craft detailed prompts.\n7. Guided tour \u2014 first-time users are walked through all key features automatically, with optional voice narration powered by the browser's built-in Text-to-Speech engine.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T06:27:08.507Z",
   "updatedAt": "2026-04-09T17:38:28.500Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Jayesh Pandit",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJC-y7hchan1PmaAXtRvkD2hRzx8AK8qoyw9XPqZhGqPPxoUA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

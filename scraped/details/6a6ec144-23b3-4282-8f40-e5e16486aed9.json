@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6a6ec144-23b3-4282-8f40-e5e16486aed9",
   "name": "Fambull Call AI",
   "description": "Fambull Call AI builds an emotional AI companion for elders that can be called by family or triggered automatically to initiate meaningful conversations. The AI talks about wellness, sweet memories, relays family messages, and mimics voices (if permitted) for a realistic emotional experience. It works via regular phone calls and supports multiple languages, with tools for families and caregivers to manage, customize, and monitor interactions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:11:20.519Z",
   "updatedAt": "2026-03-27T10:57:00.859Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Mohamed Bangura",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

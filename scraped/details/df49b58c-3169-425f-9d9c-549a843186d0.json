@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "df49b58c-3169-425f-9d9c-549a843186d0",
   "name": "Voc2Go",
   "description": "Voc2Go is an AI English learning app that helps adults finally speak English by turning passive vocabulary into active speaking through personal words and real-life practice.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T12:57:37.046Z",
   "updatedAt": "2026-04-02T20:02:47.314Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Kata Marjai",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJQw2wTdZly5i4f5RN2tUXiJ36vRHk-rbAqvDyKwY9Kkvdl-zQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

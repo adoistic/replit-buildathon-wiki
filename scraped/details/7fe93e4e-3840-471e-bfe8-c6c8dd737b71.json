@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7fe93e4e-3840-471e-bfe8-c6c8dd737b71",
   "name": "home grocery list",
   "description": "This project is useful for effectively maintain  and save money by advising not buy same repeated items again  and this will provide which are expires soon and recommendations what we can prepare with those .",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:41:05.717Z",
   "createdAt": "2026-05-02T14:41:04.853Z",
   "updatedAt": "2026-05-02T14:49:23.490Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Mohan Dadi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:41:05.717Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "53d284cc-da05-4a19-b906-abab03c88c09",
   "name": "Interosense",
   "description": "InteroSense\nI kept noticing that people with anxiety would describe the same thing: I knew something was wrong in my body way before I could name it. A racing heart. Tight stomach. Shallow breath. But nothing in their hands, no app, no tool, was actually helping them work with those signals.\nInteroception is the nervous system\u2019s ability to sense what\u2019s happening inside the body. When it\u2019s distorted, which research shows happens in most people with anxiety, the body and brain stop talking properly. The good news is you can train it. Quietly, in five minutes a day.\nThat\u2019s what InteroSense does.\nYou start with a short intake and we tell you immediately what your answers suggest, in plain language, not clinical scores. Then you get a plan: specific exercises, a light check-in rhythm, and realistic expectations.\nEvery week we reflect back what we\u2019re seeing. Not a wall of graphs, just three or four honest sentences about what changed and what that means.\nNo journaling walls. No judgment. No \u201cyou had a bad week\u201d in red.\nJust a quiet, consistent way to understand your body better and feel the difference.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T15:45:02.463Z",
   "updatedAt": "2026-03-30T17:09:21.524Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Rangadham Pydimarri",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

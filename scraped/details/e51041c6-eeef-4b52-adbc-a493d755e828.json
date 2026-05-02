@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e51041c6-eeef-4b52-adbc-a493d755e828",
   "name": "Chaos Calendar",
   "description": "The Anti-Boring Plans App\nOne-liner: An AI that generates one perfectly unhinged-but-actually-doable hangout idea per day, builds the itinerary, designs a hype flyer, and rallies your crew \u2014 all in one tap.\nThe core problem it solves: you and your friends say \u201clet\u2019s hang out\u201d and then spend 45 minutes deciding nothing and doing nothing. Chaos Calendar ends that. You input your city, vibe (chill / wild / artsy / competitive), budget, and group size, and the AI generates one bold, specific, executable plan \u2014 not a list, just the plan.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 27,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T04:44:32.867Z",
   "updatedAt": "2026-04-09T17:37:40.368Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "paco",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPX_tvlJjwIQ2drS2lXTrWdQKhoSyj4LUPk4TxfBy5TVwYWA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 26,
+  "bucksTotal": 8778,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

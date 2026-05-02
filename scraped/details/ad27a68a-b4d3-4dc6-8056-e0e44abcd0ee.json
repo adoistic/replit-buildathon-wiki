@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ad27a68a-b4d3-4dc6-8056-e0e44abcd0ee",
   "name": "Alzheimer Pro",
   "description": "Alzheimer Pro a full-featured caregiver management app for Alzheimer patients, grounded in the clinical guide for caregivers. The app covers all daily care logging needs, stage-aware guidance, wellness scoring, a caregiver wellbeing section with AI support, and report sharing via PDF or WhatsApp.\n\n",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:13:15.071Z",
   "updatedAt": "2026-03-24T18:40:08.985Z",
   "tags": [
@@ -44,6 +44,13 @@
     "displayName": "Pablo Meier",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -208,7 +215,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

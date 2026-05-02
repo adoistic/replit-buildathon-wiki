@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a3ed5b09-33df-41bb-82b0-f2df77168f29",
   "name": "nocta",
   "description": "Nocta is the after-hours booking line for solo cleaners. It helps convert existing demand from Instagram, Marketplace, referrals, and direct texts into quote-ready, deposit-ready bookings by morning. When a new inquiry comes in, Nocta parses the lead, drafts a polished reply, suggests slots, prepares a quote, and tees up a Stripe deposit link for owner approval.\n\nWhat makes Nocta different is its focus. It is not a generic AI assistant, inbox copilot, or bloated CRM. It is one tight workflow built for one missed-revenue moment: when a solo cleaner is offline and a customer is ready to book. Built in Replit as a multi-artifact product, Nocta includes a premium owner app, real SMS/API workflow, onboarding flow, demo mode, parser harness, and public landing page.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:06:22.598Z",
   "updatedAt": "2026-04-10T17:00:13.000Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-48810945",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

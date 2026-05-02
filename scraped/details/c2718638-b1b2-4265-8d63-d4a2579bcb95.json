@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c2718638-b1b2-4265-8d63-d4a2579bcb95",
   "name": "Reeleat",
   "description": "ReelEat: Order What You're Already Watching\n\nWe scroll through food reels every day beautifully shot dishes, sizzling close-ups, steaming bowls and every time it ends the same: you watch, you drool, you close the app. That gap bothered me.\n\nSo I asked: what if the scroll was the menu?\"\n\nreeleat is a mobile app where food is presented like a reel full-screen, immersive, and impossible to ignore and the moment something catches your eye, you order it right there. No switching apps, no searching, no friction. You see it, you want it, you tap Order Now.\n\nWhat's built:\n\nFull-screen vertical food feed with smooth swipe navigation\n16 dishes across Japanese, Italian, Korean, Middle Eastern, and more cuisines\nIngredients, prep time, calories, chef info on every reel\nSpecial instructions at checkout (\"extra cheese, no onions\")\nCart with quantity control, delivery fee breakdown, and order placement\nOrder history, saved reels, and delivery address management\nSearch with live filtering and category chips\nWhat it needs to go real\n\nRestaurant sign-ups they post reels of dishes they're making that day\nUser accounts with personalised feeds\nReal payment gateway and live order tracking\nKitchen-side order management and delivery integration\nI can build most of the technical side a lot of it is doable right here on Replit. But some things need real-world testing, restaurant partnerships, and a team. That's the part you can't solo.\n\nThis is my entry for the Replit 10-Year Buildathon built entirely on Replit, from concept to working prototype, by one person. The idea is real. The rest just needs the right team.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:10:58.151Z",
   "createdAt": "2026-05-02T12:10:57.145Z",
   "updatedAt": "2026-05-02T18:21:13.469Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "vinay soni",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:10:58.151Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "49ecc217-4097-459f-9e9a-00e99cc7fb41",
   "name": "CaseMate",
   "description": "Pro Se Copilot is an AI-powered legal support platform that helps self-represented litigants understand court documents, organize evidence, track deadlines, and prepare for hearings \u2014 turning complex legal processes into clear, actionable steps.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:14:53.822Z",
   "createdAt": "2026-05-02T13:14:53.136Z",
   "updatedAt": "2026-05-02T15:14:15.841Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Venkat Manavarthi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:14:53.822Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

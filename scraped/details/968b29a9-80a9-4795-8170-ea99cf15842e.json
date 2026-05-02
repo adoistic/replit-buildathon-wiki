@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "968b29a9-80a9-4795-8170-ea99cf15842e",
   "name": "Gainz: Gym Trading Card & Tracker",
   "description": "Pokemon for Workout. \nThe more you lift, the more cards you unpack. \nUnlock all 802 cards & 120 holo cards & 54 awards.\nEvery workout counts. What card will you unpack?\nAvailable on iOS TestFlight.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:21:01.350Z",
   "createdAt": "2026-05-02T12:21:00.673Z",
   "updatedAt": "2026-05-02T15:56:41.919Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Alex",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1726308382975_9761cf8419c38908579a0397cdc2d9e0.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:21:01.350Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

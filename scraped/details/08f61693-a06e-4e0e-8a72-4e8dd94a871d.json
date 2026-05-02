@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "08f61693-a06e-4e0e-8a72-4e8dd94a871d",
   "name": "GrowthOS AI",
   "description": "GrowthOS AI is an AI-powered growth agent that helps founders get their first users.\n\nMost early-stage builders struggle with one critical problem: they don\u2019t know how to get users or what to do next. Existing tools give generic advice, but not execution.\n\nGrowthOS solves this by acting like a growth operator.\n\nUsers input their product and target audience, and the system generates:\n- A clear growth strategy (best channels + reasoning)\n- Ready-to-use content (Reddit posts, LinkedIn posts, outreach messages)\n- A step-by-step 7-day execution plan\n\nInstead of just telling you what to do, GrowthOS gives you exactly what to execute.\n\nThis turns growth from a guessing game into a clear, actionable system.\n\nBuilt using Replit Agent to rapidly generate and deploy a full-stack AI application, showcasing how founders can go from idea to execution in minutes.\n\nThe goal is simple:\nHelp founders go from 0 \u2192 first users, faster.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:34:03.785Z",
   "updatedAt": "2026-04-10T15:21:19.535Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Harsh Siroya",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJr0oUqcUyzbSNKNLLNXTaiRUAznpnns2iZ-Z9e3kVUrVSoyQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 6500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

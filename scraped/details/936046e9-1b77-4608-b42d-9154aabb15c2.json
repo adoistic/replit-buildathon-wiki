@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "936046e9-1b77-4608-b42d-9154aabb15c2",
   "name": "Altabrain",
   "description": "Altabrain is a full-stack enterprise business management and automation platform built entirely solo on Replit over the past 6+ months. It started as a personal challenge to build a serious, production-grade platform from scratch \u2014 and has grown into something I'm genuinely proud of.\nAt its core, Altabrain is a command centre for business operations. It connects to external databases, REST APIs, websites, and email inboxes \u2014 then lets teams automate workflows, query data in plain English via AI, and produce structured reports. The platform integrates both OpenAI and Anthropic as AI providers, uses PostgreSQL (Neon) with pgvector for document intelligence and vector search, and runs Playwright via Browserless.io for full browser automation on JavaScript-heavy sites.\nThe architecture is built for extensibility. A set of platform-level capabilities \u2014 AI Chat, Automation Pipelines, Web Scraping, PDF Extraction, CSV Imports, Email Automation, Scheduling, Multi-tenant Admin, Webhooks, and Theming \u2014 form the foundation. On top of that sits a detachable module system: self-contained domain modules that plug into the platform without touching the core. Four modules are live: Investment Reports, Sales, Manufacturing, and Sports Management (including PlayHQ sync and live game tracking).\nThe platform ships with 7 languages, role-based permissions across multi-tenant company structures, and a full admin layer covering users, secrets, lookup values, email accounts, and more.\nBuilt with React, Node.js/Express, Drizzle ORM, and PostgreSQL \u2014 entirely on Replit.\nI built Altabrain because I kept running into the same problem across different industries: too many disconnected tools, too much manual work in between. The goal was one platform that could adapt to any business domain without starting from scratch every time. The hackathon feels like the right moment to show what it can do.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T13:09:32.163Z",
   "createdAt": "2026-05-02T13:09:31.481Z",
   "updatedAt": "2026-05-02T14:32:11.934Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Manuel Alvarez",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1764282599950_78bea2fe9f6469edabdc382fde78e71a.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:09:32.163Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

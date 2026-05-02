@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "520b4c8a-fe15-426d-93e2-133f76af7132",
   "name": "Warrior two",
   "description": "I would like to make Android app that is automatically correcting people form for Warrior two yoga poses. Please make it accurate, real-time form correction that people trust.\nIt should be an AI coach that:\n1.\tUses the camera to track body movement\n2.\tDetects joint positions (shoulders, knees, hips, etc.)\n3.\tCompares movement to \u201ccorrect form\u201d\n4.\tGives feedback like:\no\t\u201cYour knees are caving in\u201d\no\t\u201cLift your hand more\u201d\no\t\u201cGo lower\u201d\nFor body tracking you can use tools like, MediaPipe or OpenPose. \nWhat you\u2019ll do:\n\u2022\tAccess phone camera\n\u2022\tRun pose detection\n\u2022\tDraw key points:\no\thips\no\tknees\no\tankles\no\tshoulders\no\thands\nProbably the best platform to use is Kotlin or TensorFlow Lite\nFinally make it:\nFeedback feels specific\nExplains why something is wrong\nFeatures:\n\u2022\tCamera tracking\n\u2022\tBasic feedback:\no\t\u201cGo lower\u201d\no\t\u201cKeep knees out\u201d\n\u2022\tReplay with overlay skeleton\nWrap your app into something usable, choose - Flutter or React Native\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:30.386Z",
   "createdAt": "2026-05-02T12:14:29.745Z",
   "updatedAt": "2026-05-02T12:18:34.301Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Mike Sunnybrook",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL2WkZ3K2YMsfAhcWPP6os2fptwRRglPhWI__fzjw9_U4IRGw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:30.386Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

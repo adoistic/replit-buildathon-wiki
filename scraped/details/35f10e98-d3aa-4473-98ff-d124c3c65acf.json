@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "35f10e98-d3aa-4473-98ff-d124c3c65acf",
   "name": "co-lock",
   "description": "Co-Locked lets people create time-locked digital capsules filled with photos, videos, and messages. The capsules unlock only after every participant submits their own capsule and the set reveal time arrives, creating a shared reveal moment.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:55:42.835Z",
   "updatedAt": "2026-03-25T20:36:52.555Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "charles o.",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

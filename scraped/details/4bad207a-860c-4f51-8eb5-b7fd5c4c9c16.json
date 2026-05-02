@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4bad207a-860c-4f51-8eb5-b7fd5c4c9c16",
   "name": "Storage Monster - Microsoft 365 Clean Up",
   "description": "Enterprises worldwide are paying thousands every month for storage they don't need. Stale files, duplicate content, and version bloat quietly drain your budget \u2014 our scanner finds every byte of waste and tells you exactly what to cut.\n\nMicrosoft 365 provides a pooled quota of 1 TB base + 10 GB per licensed user. Once exceeded, extra storage costs $0.20 per GB per month \u2014 roughly $2,400 per TB per year. Many companies end up paying tens or hundreds of thousands of dollars annually for space they don\u2019t need.\n\nThe real culprit isn\u2019t new data \u2014 it\u2019s hidden bloat:\n\nExcessive versioning: Default settings keep up to 500 versions per file. A single 50 MB PowerPoint with 200 versions can silently consume 10 GB.\n\nDuplicates and ROT data: 20\u201330% of enterprise files are often duplicates; up to 50% of data in large tenants is stale or unused.\n\nInvisible storage hogs: Recycle bins count toward quota for 93 days, while lift-and-shift migrations and unchecked Teams/SharePoint sprawl add terabytes of forgotten content.\n\nResult?\n\nMany enterprises waste significant budgets on redundant data. Without proactive cleanup, costs keep rising, performance slows, and compliance risks grow.\nScan your Microsoft SharePoint and OneDrive for old files, duplicates, excessive versions, and hidden storage bloat.\n\nThis intelligent scanner analyzes your entire Microsoft 365 tenant in minutes \u2014 surfacing stale files untouched for years, duplicate documents scattered across sites and libraries, version history bloat (one 25 MB file with 200 versions can consume 5\u201310 GB), and hidden culprits like recycle bin remnants and forgotten Teams storage. Get a clear, actionable dashboard with exact insights and one-click recommendations to clean, archive, or delete \u2014 without disrupting daily work.\n\nHuge market opportunity\n\nMicrosoft 365 powers over 450 million commercial seats worldwide. Nearly every enterprise relies on SharePoint and OneDrive, yet most lack automated governance for storage optimization.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:16:30.609Z",
   "updatedAt": "2026-04-08T10:42:42.812Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Marcel Haas",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775828678883_b842486ae5f9c097e4a73610d0f03203.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 2200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "48625608",
@@ -272,6 +278,5 @@
       "profileImageUrl": "https://storage.googleapis.com/replit/images/1777452130188_cda826b9f45af945580835f73b700794.jpeg",
       "inviteId": "99dfa302-cb9a-475e-8244-f2c222e32078"
     }
-  ],
-  "awards": []
+  ]
 }

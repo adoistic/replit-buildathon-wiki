@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "993a75e7-579f-4e3e-ac76-934b199180f8",
   "name": "Remote.io",
   "description": "Remote.io started as a job board. Now it's becoming the platform for remote workers to work, live, and travel.\n\nThe remote job market is broken. You apply into the void, get ghosted by ATS systems, bombarded by recruiter spam, and waste hours on listings that were filled weeks ago. We got tired of it too.\n\nSo we are building something bigger. A home base for remote workers where AI connects you to the right opportunities, like minded people find each other, and everything you need to live and work from anywhere is in one place.\n\nJobs, remote friendly accommodation, visa assistance, a marketplace for digital products. Everything you need for the remote working lifestyle.\n\nYou can already create an account today, post your public profile and get discovered by recruiters, and browse real remote job listings. The rest, accommodation, visa assistance, AI matching, and the community layer, is what we are building right now.\n\nRemote workers deserve infrastructure actually built for them. That is what we are here for.\n\nEvery vote helps us keep building. We are a small team, shipping fast, genuinely obsessed with getting this right.\n\nVote for Remote.io and don't forget to sign up. Let's build this together!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:04:12.195Z",
   "createdAt": "2026-05-02T15:04:11.325Z",
   "updatedAt": "2026-05-02T19:24:12.252Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Niels Vugteveen",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:04:12.195Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

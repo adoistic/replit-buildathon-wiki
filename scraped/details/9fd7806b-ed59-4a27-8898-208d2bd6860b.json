@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9fd7806b-ed59-4a27-8898-208d2bd6860b",
   "name": "Expat Relocation Finder",
   "description": "We built Expat Relocation Finder, an AI-first, bilingual (EN/AR with full RTL) relocation copilot purpose-built for the Gulf \u2014 the world's third-largest migration corridor, home to ~35 million expats and a $4.9B \u2192 $11.6B services market. Today that journey is fragmented across Bayut for housing, Numbeo for costs, InterNations for community, and high-touch agencies for paperwork. Nobody owns it end-to-end, and nothing speaks Arabic natively.\n\nOur platform compresses the chaotic 4\u20136-month onboarding cycle \u2014 visa, housing, schooling, banking, licence, healthcare, culture \u2014 into one personalised, document-aware, conversational workflow. Upload an offer letter or tenancy contract; our copilot extracts it, flags the risks, computes your real net take-home in Dubai vs Riyadh, generates a 0\u201390-day plan with deep links to TAMM, Absher, GDRFA, and KHDA, and matches you to verified movers, schools, banks, and insurers.\n\nWe deserve a top prize because we paired rigorous regional research (PDPL-compliant by design, sourced from primary GCC data) with a 2026-grade technical blueprint (Next.js 15, tRPC, Drizzle + pgvector, Vercel AI SDK, Mapbox, Tap Payments) and a paste-ready build prompt that turns the spec into a runnable monorepo. It's a real market, a real wedge, and a real product \u2014 not a demo.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:28:43.518Z",
   "createdAt": "2026-05-02T12:28:42.694Z",
   "updatedAt": "2026-05-02T12:48:01.742Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Abdelrahman Ahmed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIyx_NKHqN5LlmPu8P2EakK9GVA6bQvJJ8lUSzg_o0ZXVAkyA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:28:43.518Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "98351647-ce76-4e0b-9dfc-fd0e820761c9",
   "name": "VisibilityIQ Snapshot",
   "description": "A 5-minute AI selection visibility diagnostic that shows whether AI systems can recognize, compare, and choose your business.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:12:24.704Z",
   "createdAt": "2026-05-02T13:12:23.979Z",
   "updatedAt": "2026-05-02T15:19:50.986Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58531139",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIBjta0MIvM9lvNSr_5xOfL3lh27nMmct_g9Dh2dHnzC-7SsA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:12:24.704Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

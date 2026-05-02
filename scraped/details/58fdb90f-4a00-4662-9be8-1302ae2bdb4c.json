@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "58fdb90f-4a00-4662-9be8-1302ae2bdb4c",
   "name": "Habit Hero",
   "description": "Habit Hero \u2014 Gamified Habit Tracker with AI NPC Coaching\n\nHabit Hero is a gamified habit-building app that turns daily routines into XP, streaks, levels, medals, and visible progress.\n\nInstead of being just another checklist, Habit Hero works like a personal discipline system. Users create habits, track daily execution, protect their streaks, earn rewards, monitor their Hero Score, and face a \u201cSecret Zone\u201d for bad habits that can impact their progress.\n\nThe app combines behavior tracking, gamification, and AI-powered guidance through an in-app NPC that gives contextual feedback based on the user\u2019s routine, progress, consistency, risks, and weekly patterns.\n\nDuring the Buildathon, the goal is to evolve Habit Hero from a functional PWA into a more polished cross-platform product, improving the mobile experience, landing page, onboarding, reward system, NPC intelligence, and overall product readiness.\n\nCore features include:\n\nhabit tracking with XP and daily validation;\nstreaks, levels, medals, and Hero Score;\nSecret Zone for tracking bad habits and consequences;\ndaily and weekly NPC feedback;\nonboarding and habit setup;\nPWA and mobile app experience;\ndark tech/premium visual identity;\nfuture-ready monetization and AI coaching layer.\n\nHabit Hero is designed for people who do not just want reminders \u2014 they want a system that helps them commit, execute, and actually change their routine.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:10:36.429Z",
   "createdAt": "2026-05-02T12:10:35.687Z",
   "updatedAt": "2026-05-02T15:09:27.830Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Samuel Soares",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:10:36.429Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

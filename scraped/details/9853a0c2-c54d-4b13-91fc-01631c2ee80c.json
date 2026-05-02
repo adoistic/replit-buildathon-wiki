@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9853a0c2-c54d-4b13-91fc-01631c2ee80c",
   "name": "RawStock",
   "description": "Your favorite underground artist is playing live right now \u2014\nsomewhere across the world, in a basement you'll never visit.\nRawStock brings you there.\nFrom your bed, discover and support raw underground music lives worldwide.\nArtists keep up to 90%. No middlemen. Direct connection.\nWhat You Can Do on RawStock\n\n\ud83c\udfb5 Watch underground music lives from around the world \u2014 anytime, from your bed\n\ud83c\udfd8\ufe0f Join genre-based communities (Pop, Rock, HipHop, EDM, AI Music, and more)\n\ud83c\udf9f\ufe0f Send Tickets directly to artists during live shows \u2014 Artists keep up to 90%\n\ud83d\udcc5 Book private 1-on-1 sessions with artists (lessons, fan meetings, etc.)\n\ud83c\udfac AI automatically turns the hottest live moments into video highlights\n\ud83c\udfa7 Community Jukebox \u2014 Request and vote on what plays next\n\ud83d\uddf3\ufe0f Community governance \u2014 Members elect admins and run the space together\n\nWhat RawStock Realizes\n\nUnderground artists finally get paid what they deserve and can keep creating.\nCreators keep up to 90% of revenue directly. Zero middlemen.\nFans don\u2019t just watch \u2014 they participate, support, and truly belong.\nThe \ud83c\udf9f\ufe0f Ticket becomes the universal currency powering the entire underground scene.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:25:54.663Z",
   "updatedAt": "2026-04-16T13:28:46.267Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "HIROMI KANOU",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocINsMjY296kG33lh_wUo4HDfWc3MK78s9J-AJs8Qak94bm8KSA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

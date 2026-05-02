@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a64f6fbd-489d-4a39-8627-3c3c6c131a84",
   "name": "1000 Ways To Become A Better Human",
   "description": "1000 Ways To Become A Better Human is a personal development platform that delivers 1000 curated daily insights over 1000 days, guiding users on a structured journey of self-improvement.\n\nBuilt as a full-stack product with a React + Vite website and an Expo React Native mobile app, the platform offers a progressive daily experience where users unlock one insight per day across 9 categories including Mindset, Health, Relationships, and more. Each insight includes a guiding principle, practical example, actionable step, and a personal reflection prompt.\n\nKey features include:\n\nPersonal timeline and streaks that track daily progress and keep users motivated\nPrivate notes and reflections on every insight for deeper self-engagement\nFavorites system to bookmark meaningful insights for quick access\nDaily email reminders powered by Brevo, delivered each morning with the user's current insight\nBuilt-in admin analytics with page views, unique visitors, referrer tracking, and daily traffic charts\nSelf-service refund flow with a 30-day money-back guarantee handled entirely in-app\nCross-platform sync so users can pick up right where they left off on web or mobile\nMonetization is handled through Stripe (web) and RevenueCat (mobile) with monthly ($9.99) and yearly ($79.99) subscription plans, both starting with a 7-day free trial. The backend runs on Node.js with Express, PostgreSQL, and JWT authentication.\n\nThe project also includes a series of branded TikTok promotional videos built as animated React components for social media marketing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T16:53:17.370Z",
   "updatedAt": "2026-04-09T17:47:12.843Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Lucru Inc.",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-aa3edfZQiCXyQq_GTP5mSCnZCY2WEhpIoHIZCfZmxtkbanI=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

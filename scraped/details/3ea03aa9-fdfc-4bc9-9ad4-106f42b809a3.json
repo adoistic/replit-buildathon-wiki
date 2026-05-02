@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3ea03aa9-fdfc-4bc9-9ad4-106f42b809a3",
   "name": "Tenant Screen",
   "description": "A dedicated screening portal specifically for co-living. Applicants complete an AI-driven 'Scenario Interview' where they react to common roommate disputes (e.g., 'A roommate leaves dishes in the sink'). AI uses Predictive Analytics to match applicants to existing household 'cultures' and predicts the likelihood of 'cascading vacancies'.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T18:25:49.380Z",
   "updatedAt": "2026-04-09T17:30:32.954Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sdu Kunene",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

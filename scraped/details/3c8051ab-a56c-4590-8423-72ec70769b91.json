@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3c8051ab-a56c-4590-8423-72ec70769b91",
   "name": "Instant Rollout",
   "description": "InstantRollout is an AI-powered SaaS platform that generates complete marketing campaign assets\u2014including music prompts, video prompts, scripts, and social rollout plans\u2014from a single user input.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T00:41:08.380Z",
   "updatedAt": "2026-03-26T00:48:54.003Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Joe Sumpter",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1729265230233_b822c37a2ddb1b77bd5bbbca771de30c.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e647c29a-b809-4336-ad27-5c24a16e5bf2",
   "name": "Nexfuel",
   "description": "\ud83d\ude9b\ud83d\udd25 NexFuel\n\nSmart Fuel Intelligence & Route Optimization System\n\n\n---\n\n\ud83d\udccc Overview\n\nNexFuel is a smart fuel intelligence platform designed for truck drivers, fleet operators, and logistics companies.\n\nIt goes beyond basic fuel tracking by introducing decision intelligence, helping users make smarter, data-driven refueling and routing decisions.\n\n> \ud83d\udca1 NexFuel transforms fuel from a cost variable into an intelligent decision system.\n\n\n\n\n---\n\n\u2753 Problem Statement\n\n> Logistics fuel usage is inefficient and unpredictable, leading to increased costs, delays, and operational uncertainty.\n\n\n\n\ud83d\udea8 Key Challenges:\n\nLack of fuel availability awareness\n\nNo structured refueling guidance\n\nFuel wastage due to poor routing\n\nUndetected fuel theft or leakage\n\nIncreased operational costs and delays\n\n\n\n---\n\n\ud83d\udca1 Solution\n\nNexFuel provides an integrated system that combines:\n\nRoute planning\n\nFuel estimation\n\nAvailability prediction\n\nSmart decision alerts\n\n\n\ud83d\udc49 Result: Reduced fuel waste, optimized routes, and better operational efficiency\n\n\n---\n\n\u2699\ufe0f Core Features\n\n\ud83d\uddfa\ufe0f Smart Route Planning\n\nInput source and destination\n\nCalculates optimized route, distance, and time\n\n\n\n---\n\n\u26fd Fuel Requirement Calculator\n\nMileage-based fuel estimation\n\nCost prediction for trips\n\n\n\n---\n\n\ud83e\udde0 Fuel Availability Prediction (Core Feature)\n\nSimulates fuel availability across routes\n\nDisplays:\n\n\ud83d\udfe2 High\n\n\ud83d\udfe1 Medium\n\n\ud83d\udd34 Low\n\n\n\n\n---\n\n\ud83d\udea8 Smart Refueling Alerts\n\nReal-time decision suggestions\n\nExample:\n\n> \u201c\u26a0\ufe0f Low fuel availability ahead. Refuel within 40km.\u201d\n\n\n\n\n\n---\n\n\ud83d\udcca Fuel Monitoring Dashboard\n\nFuel usage per trip\n\nCost breakdown\n\nEfficiency insights\n\n\n\n---\n\n\ud83d\udd10 Fuel Risk Detection\n\nDetects abnormal fuel consumption\n\nFlags potential theft or leakage\n\n\n\n---\n\n\ud83d\udd25 What Makes NexFuel Unique\n\nUnlike traditional systems, NexFuel focuses on:\n\n\u2705 Fuel availability prediction\n\n\u2705 Decision intelligence (not just tracking)\n\n\u2705 Smart alert system\n\n\u2705 Integrated route + fuel optimization\n\n\n> \ud83d\ude80 This is the core innovation of NexFuel.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T18:12:58.066Z",
   "updatedAt": "2026-04-09T17:42:11.102Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-57249643",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKVkKU74W_e9g2mqVLhIUfsSx5zhrP74Iy-5z-uKWLr9g2akg=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

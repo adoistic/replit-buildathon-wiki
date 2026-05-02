@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "000dcb20-1a00-4aa3-8f16-4c2079d9ac2a",
   "name": "TriSync",
   "description": "TriSync is a website and PWA mobile app that helps you manually track and improve three core pillars of health: exercise (cardio and strength), fasting, and sleep. It gamifies your progress with daily and weekly quests, achievements, XP, and a friends leaderboard you can join using usernames to stay competitive and accountable. Along the way, TriSync educates you with stage-by-stage timelines\u2014like what happens in your body during a fast\u2014so you don\u2019t just log habits, you understand them.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:34:09.104Z",
   "updatedAt": "2026-04-14T04:03:50.281Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ben",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLrG5EFsUDUhH5oiBaGoZYK_Tnqtk2cuTqrwFiZuRDT3U3H_BE=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

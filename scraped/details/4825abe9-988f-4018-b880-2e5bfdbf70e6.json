@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4825abe9-988f-4018-b880-2e5bfdbf70e6",
   "name": "MindSaathi",
   "description": "MindSaathi is a mental wellness companion designed for people of all ages, from children to working professionals to the elderly, helping them navigate stress, emotions, and everyday life challenges.\n\nIt provides simple daily check-ins, calming tools, and personalized guidance to create a safe and supportive space for improving mental well-being in today\u2019s fast-paced world.\n\nBy making mental health support accessible and easy to use, MindSaathi aims to bring clarity, balance, and emotional strength into people\u2019s daily lives.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T14:12:22.745Z",
   "updatedAt": "2026-03-27T14:36:58.893Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "NIRMAL SHARMA",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJscdbKVSQ8Fwx1oy-umb0otCGGV6AjuT2_eem816rVjxyThMEq=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

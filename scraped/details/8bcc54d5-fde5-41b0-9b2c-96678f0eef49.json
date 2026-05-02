@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8bcc54d5-fde5-41b0-9b2c-96678f0eef49",
   "name": "Architectural AI Collective",
   "description": "ArchAgents is an AI-powered residential design platform that deploys a team of five specialized AI agents to collaborate on building projects. Each agent \u2014 Project Manager, Surveyor, Building Designer, Librarian, and Visual Designer \u2014 contributes expert analysis to a shared Project Bible, working in sequence through an automated pipeline to produce site analysis, setback calculations, floor plan concepts, Revit family selections, and materials palettes.\n\nThe platform generates a complete Vision Board for every project, including AI-created site plans, floor plans, and photorealistic 3D exterior renders \u2014 all derived directly from the agents' design work. A standalone Render Studio lets users transform photos and sketches into architectural visualizations using AI image-to-image technology, with style presets ranging from Modern Contemporary to Heritage Restoration.\n\nBuilt for efficiency, ArchAgents uses retrieval-augmented generation (RAG) so each agent only reads the Bible sections relevant to its role, keeping token costs to around 20 cents per complete project. The dashboard provides real-time visibility across all projects with aggregate stats, render thumbnails, and an activity feed tracking every agent action.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T00:17:24.570Z",
   "updatedAt": "2026-04-01T14:03:19.499Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Daniel Battams",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ2-nzH-ZZ0SoQ44qULUdEIDcVQ1SgFYbyqx34PtmZ5H23vCw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

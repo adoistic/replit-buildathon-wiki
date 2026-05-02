@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b4d1b1ef-9512-43b7-a691-a0af79836651",
   "name": "World's Most Famous Taco Bell",
   "description": "The world's most famous Taco Bell location is on the beach in Pacifica California. We have tourists come down from San Francisco and from as far away as Paris, France. It blew up on Instagram a couple of years ago and now it is a required stop for anyone visiting the Bay Area. I am a fan and have decided to build a whole data science app around its location, weather, surf conditions, and the impact climate change will have on its location over the next 25-30 years (ie when it will be swept out to sea). The app also provides surf reports up and down the San Mateo county coasts and tries to analyze the mercurial micro-climates in the area which can vary wildly even within a few miles. And of course, the app let's you order something from Taco Bell to pick up. Note: Taco Bell Inc. is not involved in this project, it is purely a passion project I am doing as a resident and fan of the best fast food on the planet. The project image below represents my first attempt to create a page header using Replit since the build-a-thon started a few minutes ago. The visual design was entirely created by Replit based on my instructions. The weather data and link to Taco Bell's ordering system are all publicly available. Now for the hard part ie the data science...",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:01:35.156Z",
   "updatedAt": "2026-03-24T16:12:53.797Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "User-50033677",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

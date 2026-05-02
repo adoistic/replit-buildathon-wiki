@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6e68e06a-fac2-4f09-9892-0df33ffc2873",
   "name": "Home Exchange",
   "description": "A platform where people can share their homes, find what they need, connect with others, communicate easily, and exchange goods, services, or ideas within a supportive and flexible community. for all!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:28:36.497Z",
   "createdAt": "2026-05-02T15:28:35.808Z",
   "updatedAt": "2026-05-02T17:37:18.793Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Amin Eid",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLEJoFjr84kiDVmChUxLgQh60biFaSLCUSBvDb6I7CSQ8i4Dw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:28:36.497Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

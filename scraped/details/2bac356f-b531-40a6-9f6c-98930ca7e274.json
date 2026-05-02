@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2bac356f-b531-40a6-9f6c-98930ca7e274",
   "name": "SnapTagSync",
   "description": "After over a decade in the printing and manufacturing industry, I decided to build SnapTagSync. A mobile command center for production floors \u2014 a \"Capture, Tag, Sync\" platform that replaces paper logs, group texts, and \"I told someone it was broken\" with a permanent, searchable visual record of what's actually happening on the line.\n\nAn operator on the floor opens the app, snaps up to 5 photos of a damaged label, a worn roller, or a quality defect, scans the work order QR code, picks a department and a tag, and hits sync. It works offline and queues captures for when signal returns. Within seconds, the issue lands on a Kanban-style Tag Status Board where managers drag it through New \u2192 In Progress \u2192 Resolved, assign multiple teammates, and watch cycle time, weekly trends, and recurring issues update in real time.\n\nThe piece I'm most proud of is Snapy, the built-in AI copilot. Instead of forcing managers to hunt through analytics pages, they just ask: \"which department had the slowest resolution this week?\", \"what changed since Monday?\", \"create a Setup Sheet tag for the Press department\", \"mark capture #4821 resolved and assign Maria.\" Snapy answers, navigates, and \u2014 for admins \u2014 actually performs the action, with confirmations on anything destructive.\n\nBuilt for printing plants, manufacturing lines, logistics yards, and field crews \u2014 anywhere the people closest to the problem are wearing gloves and don't have time to file a ticket. Industrial-grade UX: large touch targets, high-contrast, glove-friendly, fast.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:11:39.550Z",
   "createdAt": "2026-05-02T12:11:38.880Z",
   "updatedAt": "2026-05-02T12:30:36.671Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Carlos A. Baquero",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1767383922199_bcd45bb90616a95dcd8d86da4ac365d8.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:11:39.550Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

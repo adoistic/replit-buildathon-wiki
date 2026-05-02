@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1b960bda-3806-4ac7-9d96-443a66247e51",
   "name": "AutoPilot Ops",
   "description": "AutoPilot Ops is an AI-powered Release Intelligence Copilot for engineering teams and startups. Paste any GitHub repository URL and get an instant, AI-generated deployment readiness report \u2014 no setup, no integrations, no guesswork.\n\nIn couple of minutes, AutoPilot Ops tells you:\n1. Whether your code is safe to deploy\n2. Which files carry the highest risk\n3. Where bugs are likely to surface\n4. What your release notes should say\n5. What to fix before you ship\n\nBuilt for PMs, CTOs, and dev leads who need answers fast \u2014 not another dashboard to maintain.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T12:26:12.389Z",
   "updatedAt": "2026-04-09T12:02:52.328Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nihar Bhatt",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLrENnv9VQP3qFa1pkZA7GMLczZRC8f9AFcan3EcAsmIwL3EFuI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "18946074",
@@ -269,6 +275,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJBxrUoMBXANYZT-HYFUhOr9AVH0XQAAP_WBew7DTAwt_L1-w=s96-c",
       "inviteId": "931c9fac-820b-47a8-b9da-d254770c5f15"
     }
-  ],
-  "awards": []
+  ]
 }

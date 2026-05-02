@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "76f0ee4e-f26f-473e-9479-657bf00044a9",
   "name": "NIST 800-171 Compliance Dashboar",
   "description": "Abstract\nThe protection of Controlled Unclassified Information (CUI) is of paramount importance to federal agencies and can directly impact the ability of the Federal Government to successfully conduct its essential missions and functions. This publication provides federal agencies with recommended security requirements for protecting the confidentiality of CUI when the information is resident in nonfederal systems and organizations. The requirements apply to components of nonfederal systems that process, store, or transmit CUI or that provide protection for such components. The security requirements are intended for use by federal agencies in contractual vehicles or other agreements established between those agencies and nonfederal organizations. This publication can be used in conjunction with its companion publication, NIST Special Publication 800-171A, which provides a comprehensive set of procedures to assess the security requirements.\n\nProject Goal \n\nThis project will create a GRC Dashboard that allows an organization to track all of their NIST 800-171 Rev 3 documentation, policies, procedures, and standards associated with demonstrating that the organization is meeting the compliance requirements. \n\nNeed: \n\nThe US Gov has made the US DoD/DoW CMMC law as of November 10, 2025. All organizations that are going to Store, Process, or Transmit Controlled Unclassified Information (CUI) are now mandated by law to meet all NIST 800-171 Security Control Practices. While the current CMMC law relies on NIST 800-171 Rev 2, it will soon upgrade to NIST 800-171 Rev 3. Our goal is to create a Compliance Dashboard wherein an organization can manage the requirements to demonstrate their compliance level. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:27:31.709Z",
   "updatedAt": "2026-03-27T02:16:04.311Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Arnold Villeneuve",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

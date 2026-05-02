@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c4920961-c6b4-43d4-9d99-0d6f4239664d",
   "name": "pdfsizefix",
   "description": "**PDF Size Fix \u2013 Compress, Merge & Manage PDF Files**\n\nEasily manage your PDF files with a fast, secure, and privacy-first toolkit. **PDF Size Fix** helps you reduce file size, merge documents, split pages, and convert files \u2014 all directly on your device.\n\n\ud83d\udd12 **100% Private & Secure**\nYour files never leave your device. All processing happens locally in your browser/app \u2014 no uploads, no data tracking.\n\n---\n\n## \ud83d\udcc4 PDF TOOLS\n\n\u2022 **Compress PDF** \u2013 Reduce PDF size to a target (KB/MB) with smart optimization\n\u2022 **Merge PDF** \u2013 Combine multiple PDFs into one file\n\u2022 **Split PDF** \u2013 Separate pages into individual files\n\u2022 **Extract Pages** \u2013 Select and export specific pages\n\u2022 **Rotate PDF** \u2013 Rotate pages (90\u00b0, 180\u00b0, 270\u00b0)\n\u2022 **Lock PDF** \u2013 Add password protection\n\u2022 **Unlock PDF** \u2013 Remove PDF passwords\n\u2022 **Add Watermark** \u2013 Add custom text watermark\n\u2022 **Remove Watermark** \u2013 Clean text-based watermarks\n\n---\n\n## \ud83d\udd04 FILE CONVERSIONS\n\n\u2022 PDF to JPG / PNG\n\u2022 PDF to Word\n\u2022 JPG to PDF\n\u2022 Word to PDF\n\n---\n\n## \ud83e\uddf0 USEFUL TOOLS\n\n\u2022 Resume Builder (multiple templates + live preview)\n\u2022 QR Code Generator\n\u2022 Word Counter\n\u2022 Typing Speed Test\n\n---\n\n## \ud83e\uddee CALCULATORS\n\n\u2022 Age Calculator\n\u2022 EMI Calculator\n\u2022 SIP Calculator\n\u2022 GST Calculator\n\u2022 Percentage Calculator\n\n---\n\n## \u26a1 KEY FEATURES\n\n\u2714 Fast performance & smooth UI\n\u2714 Works completely offline after loading\n\u2714 Batch processing with ZIP download\n\u2714 Simple, clean, easy-to-use interface\n\u2714 No login required\n\n---\n\n## \ud83d\udcf1 WHY CHOOSE PDF SIZE FIX?\n\nUnlike other apps, PDF Size Fix is designed for **speed, privacy, and simplicity**. No unnecessary features, no data collection \u2014 just powerful tools that work instantly.\n\n---\n\n## \ud83d\udce2 PERFECT FOR\n\n\u2022 Students\n\u2022 Professionals\n\u2022 Office work\n\u2022 Daily PDF tasks\n\n---\n\nDownload **PDF Size Fix** now and simplify your PDF workflow!\n\n---\n\n\ud83d\udd10 Privacy-first. Fast. Reliable.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:44:24.569Z",
   "createdAt": "2026-05-02T12:44:23.742Z",
   "updatedAt": "2026-05-02T12:49:06.223Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ashveth",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJPArwmgHz7b8W4Q8aThtM7eX5niQlBAVmVT1az17ifHS_kNyN8=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:44:24.569Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

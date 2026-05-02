@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "19ed6f65-d4b6-452f-bd17-e7862116d70e",
   "name": "ProofPal",
   "description": "ProofPal is an AI-powered proof-of-work generator for builders. Users can enter details about a project they built, including the idea, features, tech stack, screenshots, and links. ProofPal then turns that information into a polished public project page, a demo script, and social posts for sharing their work.\n\nThe goal is to help developers, students, and hackathon participants present their projects clearly and professionally without spending hours writing descriptions. ProofPal makes it easier to show what you built, why it matters, and how it works.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:48:55.723Z",
   "createdAt": "2026-05-02T12:48:54.840Z",
   "updatedAt": "2026-05-02T13:03:40.131Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "jay pathade",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJq8p7TPvlvVdeniaPx3jZ5WZnRGXECtL7aAHLN9e1cOLaiiUWj=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:48:55.723Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ed186e29-611c-443b-9ca3-150c4b86d1ac",
   "name": "ffffffffffffffffffffsssssssssssssssssd",
   "description": "dssssssssssssssssssssssssssssssssssssssfffffffffffffffffffffffffffffffffffsssssssssssssssssssvvvvvvvvvvvvvvvvvvvvvvvvvvvvssssssssssssssssssssssss",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:35:13.761Z",
   "createdAt": "2026-05-02T18:35:13.086Z",
   "updatedAt": "2026-05-02T18:44:42.931Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ubaid Rehman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKaKHNt_7vAdABwwLlDOGDWeKT305wTtx8lc-z1Q4iTydWzct4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:35:13.761Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

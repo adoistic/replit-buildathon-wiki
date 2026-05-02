@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "557e4027-423b-4994-8db8-a3218576c7e8",
   "name": "Business Audit",
   "description": "AI-powered \"Business X-Ray\" that diagnoses the health of an entire company in under three minutes. By analyzing 10 critical modules\u2014from tech-stack efficiency to reputation layers\u2014ARGUS identifies \"Critical Gaps,\" scores system health, and provides a prioritized roadmap for repair. It is the first decision-support engine designed to turn raw data into high-intent service opportunities",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T21:14:11.377Z",
   "updatedAt": "2026-04-09T09:02:36.940Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Broderick",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIjkR1OtXRoMABJzOfLOmbDjEPjz9ksNquQJRQ2I_6UnyVJKjk=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

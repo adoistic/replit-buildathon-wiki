@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ac9e3f8a-5cc8-4824-9d16-07b3c3a0c400",
   "name": "Danimagine",
   "description": "My son Daniel is 7. He lives far away in another country. Before he left, he gave me his paintings as a gift \u2014 a skull monster, a lion, a UFO scene, cacti characters, a pumpkin, ladybugs.\nI carried those paintings with me.\nOn Replit's 10th birthday, with 24 hours of free Agent 4, I built Danimagine.\nUpload any child's drawing. Choose a style \u2014 Fine Art, Toy, or Illustration. Watch their imagination become real art in seconds.\nThat skull my son drew? It became a dark oil painting masterpiece. His lion? A plush toy. His UFO scene? A cinematic fantasy illustration.\nEvery child deserves to see their imagination taken seriously.\nDanimagine is for every parent who has their child's drawings on the fridge, on their desk, in their bag. Your child's creativity deserves to live beyond paper.\nBuilt in 24 hours. For Daniel. For every child everywhere.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:36.148Z",
   "createdAt": "2026-05-02T12:23:35.475Z",
   "updatedAt": "2026-05-02T15:31:49.414Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Araz Mamet",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwalRCBS_9HkZ73lRjFaAroXgNeeP2NNIlndrJGfSy9lkUHBM=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:36.148Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "57653555-a8ab-4e41-b59d-046055cedf2d",
   "name": "bihob",
   "description": "bihob is art shop",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:19:56.644Z",
   "createdAt": "2026-05-02T12:19:55.613Z",
   "updatedAt": "2026-05-02T12:24:19.525Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "reem",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKkGi2GdJohh7UZNfgi6LGlGOViKZ8EzIvTBM0nJJm4Juqwohm1=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:19:56.644Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

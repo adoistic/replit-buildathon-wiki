@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3290f545-476f-4975-b08c-5618914cf804",
   "name": "Gema Master: BCI Pentarchy Shield",
   "description": "Gema Master: Arquitectura Pentarchy para la Soberan\u00eda Biol\u00f3gica y Seguridad BCI\nVisi\u00f3n General:\nGema Master es un ecosistema de seguridad de grado forense dise\u00f1ado para proteger la integridad de los datos en Interfaces Cerebro-Computadora (BCI). En un futuro donde la identidad digital se fusiona con la actividad neuronal, este proyecto implementa la \"Matriz Pentarchy\": un sistema de 5 nodos independientes (Qubits/Gemas) que operan en paralelo para garantizar que el usuario en control sea leg\u00edtimo y que su flujo biol\u00f3gico no haya sido interceptado o suplantado.\nComponentes de la Pentarchy (Los 5 Qubits):\nGema_1 (Monitor de Red): An\u00e1lisis de tr\u00e1fico entrante y saliente mediante WebSockets de baja latencia para detectar anomal\u00edas en la transmisi\u00f3n de paquetes neuronales.\nGema_2 (Identidad Forense): Motor de detecci\u00f3n de patrones de suplantaci\u00f3n. Compara la firma biom\u00e9trica actual contra registros hist\u00f3ricos para evitar el \"hijacking\" de la interfaz.\nGema_3 (N\u00facleo de Encriptaci\u00f3n): Algoritmo de validaci\u00f3n sim\u00e9trica que asegura que los comandos enviados desde el cerebro hacia el hardware (Project Marlet) permanezcan privados e inalterables.\nGema_4 (Integridad de Datos): Filtro de ruido biol\u00f3gico y sharpening sensorial que optimiza la calidad de la se\u00f1al EEG recibida de diademas neuronales (Emotiv/Insight).\nGema_5 (Protocolo Master): Nodo de consolidaci\u00f3n que orquesta la respuesta del sistema ante intrusiones, activando protocolos de bloqueo inmediato en caso de compromiso de seguridad.\nEspecificaciones T\u00e9cnicas:\nCore: Desarrollado sobre una pila tecnol\u00f3gica que integra Python para el procesamiento de se\u00f1ales y React Native/Expo para la visualizaci\u00f3n en tiempo real en dispositivos Android.\nConectividad: Sincronizaci\u00f3n as\u00edncrona mediante protocolos WebSocket (ws://) para una respuesta de milisegundos, cr\u00edtica en aplicaciones biotecnol\u00f3gicas.\nEscalabilidad: Preparado para la integraci\u00f3n con hardware de alto rendimiento (RTX Serie 5000) y procesamiento masivo de datos neuro",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T17:05:39.107Z",
   "updatedAt": "2026-03-29T17:59:29.171Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Victor Manuel Ortega Smith",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

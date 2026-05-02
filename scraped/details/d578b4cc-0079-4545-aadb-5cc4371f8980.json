@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d578b4cc-0079-4545-aadb-5cc4371f8980",
   "name": "Cognitio",
   "description": "Cognitio is an autonomous \"Company Brain.\" It continuously ingests unstructured data across an organization's entire tech stack to build a live, dynamic knowledge graph. It doesn't just search text; it models how the company actually operates. When an engineer asks why a specific database was chosen, Cognitio doesn't just link a Notion PRD\u2014it synthesizes the formal spec with the Slack debate that influenced it and the GitHub PR that deployed it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:56:50.736Z",
   "createdAt": "2026-05-02T15:56:49.310Z",
   "updatedAt": "2026-05-02T16:02:47.580Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Amit Kumar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK0ziC4niWRikx2KZ1H4hvhaUGnmND7roZq-d5ryiJ0mchjlHqS=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:56:50.736Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

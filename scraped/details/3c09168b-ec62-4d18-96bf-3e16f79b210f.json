@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3c09168b-ec62-4d18-96bf-3e16f79b210f",
   "name": "Sophia",
   "description": "When life gets hard, humanity's greatest thinkers have something to say, but their wisdom is scattered across centuries, traditions, and dense texts that are hard to reach in the moment you need them. Sophia lets you describe how you're feeling in plain language and instantly surfaces relevant wisdom from Stoicism, Buddhism, the Bhagavad Gita, and Taoism side by side, with each tradition explaining how its teaching applies to your specific situation. You can save quotes to a personal journal, generate more from different voices within each tradition, share on social media, and follow book recommendations to go deeper \u2014 all in one place.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:17:47.103Z",
   "updatedAt": "2026-03-27T07:59:23.288Z",
   "tags": [
@@ -45,6 +45,13 @@
     "displayName": "Rajat Chakraborty",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 2253,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -228,7 +235,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

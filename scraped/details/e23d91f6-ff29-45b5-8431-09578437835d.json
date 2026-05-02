@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e23d91f6-ff29-45b5-8431-09578437835d",
   "name": "VEA - Travel Smart",
   "description": "VEA is a smart travel planner that helps you make the most of every moment.\nInstead of static itineraries, VEA adapts in real-time \u2014 taking into account weather, crowds, local conditions, and your personal preferences.\n\nPlan your trip, set your vibe (relax, culture, food, with kids, etc.), and VEA suggests the optimal day-by-day flow \u2014 including the best times for activities, hidden gems, and even perfect photo moments.\n\nLess stress. Better decisions. A travel experience that actually flows.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:57:01.768Z",
   "createdAt": "2026-05-02T12:57:00.928Z",
   "updatedAt": "2026-05-02T13:09:01.637Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Anna Smit",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1745476767930_3f11500d51fed7913a9c9e499b22aced.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:57:01.768Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -164,7 +171,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

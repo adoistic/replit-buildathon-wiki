@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b1f83727-7fbb-4553-901b-217955fa71f4",
   "name": "Financial advisor",
   "description": "This App helps the user to get the financial advises from the registered financial advisors ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:01:49.443Z",
   "createdAt": "2026-05-02T12:01:48.642Z",
   "updatedAt": "2026-05-02T12:22:19.672Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Chaitu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIbmRe-lnt7cbB1TRmgOIBrHGuFHop7WZVEClfTpxhz3ggUow=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:01:49.443Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

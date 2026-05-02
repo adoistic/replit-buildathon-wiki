@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "efa8db06-3acd-4aa3-9ca7-0766d1a01352",
   "name": "Heater",
   "description": "Heater is a climate archive for any city on Earth. Search a place, explore up to 80 years of historical temperature, precipitation, wind, and solar data powered by ERA5/ECMWF via Open-Meteo. Free analysis of any city, the objective of the project is to shine a light on global warming and provide easy data for anyone. Built for the Replit Agent 4 Buildathon.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:02:49.456Z",
   "updatedAt": "2026-03-25T01:01:21.875Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Gabriel Santos",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f8dcbc8e-878d-4fe8-bb1f-9683c6ae4dea",
   "name": "motonita maroc",
   "description": "p2p rentals",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:21:38.065Z",
   "createdAt": "2026-05-02T13:21:37.375Z",
   "updatedAt": "2026-05-02T13:22:41.283Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Abdrahim Bamouh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIpqoqmOW68eLE4bp4gP2QhAnZugTswOpoCkwB00ne-mdZsNA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:21:38.065Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

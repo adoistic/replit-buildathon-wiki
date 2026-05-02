@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a0dcce5c-7083-412a-9c48-702f588b210e",
   "name": "BuildStory",
   "description": "BuildStory is a story-first launch platform for builders, hackathon teams, indie hackers, and makers.\n\nIt helps users turn a 24-hour build into a polished public story page, judge-friendly submission page, share kit, waitlist page, and founder portfolio. Instead of only showing what was built, BuildStory highlights the full journey: the original idea, the problem, the before-and-after transformation, the timeline, the challenges, what was shipped, and what comes next.\n\nIn simple terms:\n\nBuildStory helps builders turn progress into a launch story people can understand, support, and share.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:16:00.540Z",
   "createdAt": "2026-05-02T12:15:59.888Z",
   "updatedAt": "2026-05-02T12:22:36.687Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "GJ",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:00.540Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

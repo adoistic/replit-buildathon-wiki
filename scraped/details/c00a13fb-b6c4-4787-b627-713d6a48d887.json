@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c00a13fb-b6c4-4787-b627-713d6a48d887",
   "name": "saluraCare",
   "description": "SaluraCare is a healthcare technology platform focused on delivering quality medical services directly to patients\u2019 homes. It connects users with verified healthcare professionals such as nurses, physiotherapists, caregivers, and diagnostic services through a seamless digital interface.\n\nThe platform enables users to book services like home nursing, physiotherapy, blood tests, and ambulance support within minutes\u2014eliminating the need for hospital visits and long waiting times. With features like real-time tracking, digital health records, and smart reminders, SaluraCare ensures a smooth and reliable healthcare experience.\n\nBuilt with a mission to make healthcare more accessible and patient-centric, SaluraCare combines technology, verified professionals, and compassionate care to bring hospital-quality treatment to the comfort of home.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:30:46.143Z",
   "createdAt": "2026-05-02T13:30:45.404Z",
   "updatedAt": "2026-05-02T13:36:34.404Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hataf  Rakshi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocISYVIhgLHE6BrZs3TT_FCESKkSUkihStPf98gsprmXZNwuTto=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:30:46.143Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

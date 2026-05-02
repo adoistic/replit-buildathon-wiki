@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0e995ea8-c9a4-434d-bac2-41c3349b923c",
   "name": "VideoForge Sprint",
   "description": "An AI launch room that turns one topic into a complete faceless-video content pack.\nProject description\nVideoForge Sprint helps creators, founders, and small businesses turn a single idea into a structured faceless-video production pack.\n\nThe user enters a topic, goal, audience, tone, and target platform. The app generates a complete content package: title, hook, short-form script, scene breakdown, voiceover notes, stock footage search terms, captions, thumbnail prompt, hashtags, and platform-specific post copy.\n\nInstead of stopping at a generic AI response, VideoForge Sprint organizes the output into a production workflow with statuses, reusable assets, and a shareable result page. The goal is to make content creation feel like an operating system, not a blank text box.\nProblem\nCreators and small businesses know they need to post more video content, but the process is fragmented: brainstorming, scripting, scene planning, stock footage, captions, thumbnails, and publishing all happen in separate tools.\n\nThis slows people down and creates decision fatigue.\nSolution\nVideoForge Sprint compresses the early video production process into one guided workflow. A user can go from raw idea to production-ready video plan in minutes, with all outputs structured and ready for reuse.\nTarget users\nSolo creators, faceless YouTube operators, small business owners, agencies, course sellers, newsletter creators, and founders who need fast content production without hiring a full creative team.\nKey features\n- Guided video brief form\n- AI-generated title, hook, script, CTA, and hashtags\n- Scene-by-scene video breakdown\n- Stock footage search term generation\n- Thumbnail prompt generation\n- Platform-specific caption packs\n- Mock render pipeline status\n- Saved project dashboard\n- Shareable output page",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:30:16.876Z",
   "createdAt": "2026-05-02T12:30:16.199Z",
   "updatedAt": "2026-05-02T12:43:39.136Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "TDog",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJ-Zgt7p1V47cEqMKnDcmHQg_gJPxjf56j80nIg8uifd5AEQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:30:16.876Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

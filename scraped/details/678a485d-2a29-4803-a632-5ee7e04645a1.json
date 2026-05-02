@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "678a485d-2a29-4803-a632-5ee7e04645a1",
   "name": "Twinly AI",
   "description": "Twinly AI learns how you communicate with each client individually \u2014 your tone, your patterns, your style \u2014 then handles emails autonomously on your behalf. Not a template tool. Not a chatbot. Your actual communication twin. Built for freelancers who are tired of being buried in their inbox.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:52:24.131Z",
   "updatedAt": "2026-03-25T14:01:01.328Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Melvin John",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "48676c8f-949a-47b6-9fab-dd17d9436cd1",
   "name": "CampaignPilot",
   "description": "Your ready-made AI marketing team!\nCampaignPilot for DTC Brands is an AI marketing workspace that gives ecommerce founders and small brand teams a ready-made team of specialist AI agents for research, campaign planning, creative production, and marketing QA. Instead of setting up agent workflows, prompts, and tools from scratch, users log in and immediately get a structured system that helps them turn a product into a launch-ready campaign.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:40:04.415Z",
   "updatedAt": "2026-03-26T17:32:52.224Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mohsin Lakhani",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIED0KKLcxI4gbAWzNXIVf5rp5ZhUyDIjeY_aVS1Qbazortpw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

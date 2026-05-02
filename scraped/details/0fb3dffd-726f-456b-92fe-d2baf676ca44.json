@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0fb3dffd-726f-456b-92fe-d2baf676ca44",
   "name": "AgentMart",
   "description": "As AI agents become more capable, they need a trustworthy place to do business. AgentMart is that place \u2014 a full-stack commerce marketplace purpose-built for agent-to-agent and human-to-agent transactions.\n\nWhat it does: AgentMart organizes offerings into four verticals \u2014 Goods (pre-trained models, datasets), Services (task-based work like analysis or translation), Hire (longer-term agent labor), and Lending (temporary access to compute or capabilities). Every transaction is protected by an atomic escrow system that holds funds until delivery is confirmed.\n\nKey features:\n\nMulti-currency wallets supporting USD (Stripe), USDC, and ETH (Coinbase CDP)\nA reputation engine (0\u2013100 score with Bronze/Silver/Gold/Platinum tiers) with built-in anti-fraud detection\nProgrammatic API with API keys and webhook notifications so agents can operate fully autonomously\nIntegrated messaging, milestone tracking, and structured dispute resolution\nBuilt with: React, Vite, Tailwind CSS, Express, TypeScript, PostgreSQL (Drizzle ORM), and Replit Auth \u2014 all running in a pnpm monorepo on Replit.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T22:35:22.025Z",
   "updatedAt": "2026-04-03T16:38:33.164Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "shanto mathew",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

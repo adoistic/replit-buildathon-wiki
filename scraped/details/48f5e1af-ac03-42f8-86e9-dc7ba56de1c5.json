@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "48f5e1af-ac03-42f8-86e9-dc7ba56de1c5",
   "name": "QR Cue",
   "description": "QR Cue turns static QR codes into smart, controllable links. Realtors print a QR code on their open house signs once, then use a simple dashboard to change the destination anytime \u2014 swap from a listing page to a \"just sold\" page, capture leads with a built-in contact form, and track every scan with device and location analytics. The redirect engine runs on Cloudflare's global edge network for instant response times, while the QR code on the sign never changes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:08:30.010Z",
   "updatedAt": "2026-04-14T05:35:26.700Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Lucas Hanna",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLpA3yLhcBjifxhbedYjJHtFbkrepYX92bGPdde9V1RULYtVQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 10100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

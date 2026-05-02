@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f62a3351-8f8e-4206-aaab-e579fef0f6e1",
   "name": "Student OS",
   "description": "We turn your college course work into small daily tasks that you can do in your free time so that you get a great GPA without sacrificing your life.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:04:05.449Z",
   "updatedAt": "2026-03-30T05:37:38.195Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Javier Rosario",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI5m4fBYGrYdVwXjCs1KkK92y00H5JfWtsIH95Gv4TlSFcS6w=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 4440,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

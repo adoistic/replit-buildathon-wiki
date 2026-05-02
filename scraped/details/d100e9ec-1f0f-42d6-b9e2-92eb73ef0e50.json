@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d100e9ec-1f0f-42d6-b9e2-92eb73ef0e50",
   "name": "Savr",
   "description": "When cost of living is so high, Savr helps famlies plan, manage and most importantly compare the cost of their weekly shop against supermarkets.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:03:10.569Z",
   "createdAt": "2026-05-02T12:03:09.878Z",
   "updatedAt": "2026-05-02T12:57:31.976Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ollie Bain",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:03:10.569Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

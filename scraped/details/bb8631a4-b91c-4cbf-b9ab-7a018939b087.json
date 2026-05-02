@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bb8631a4-b91c-4cbf-b9ab-7a018939b087",
   "name": "Market Pulse",
   "description": "An all in one Trading Automation Platform built by traders, for traders. offering Voice to Voice AI assistance in the Chart, and in the visual strategy builder we offer. Combining Popular platforms like trading view and Alpaca , we are the first of our kind!",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:29:31.876Z",
   "updatedAt": "2026-03-27T09:30:12.132Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Beck Mullen",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1745909800628_3749ab19afe2dc44f753f30dfeab3b0f.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

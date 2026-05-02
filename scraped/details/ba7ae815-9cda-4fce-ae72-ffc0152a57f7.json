@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ba7ae815-9cda-4fce-ae72-ffc0152a57f7",
   "name": "Kitchen CFO",
   "description": "Kitchen CFO is a personalized food intelligence platform built on the belief that food is medicine. Photograph anything in your kitchen, enter your bloodwork, and get food recommendations tailored to your specific biology \u2014 your lab values, your symptoms, your kitchen inventory.\nMost apps track what you ate. Kitchen CFO tells you what to eat next \u2014 and exactly why your body needs it.\nBuilt for health-conscious individuals and the practitioners who serve them. Powered by bioindividual nutrition principles.\nLive now: https://kitchen-intelligence.replit.app/landing",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 56,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:32:15.771Z",
   "updatedAt": "2026-04-01T03:07:55.123Z",
   "tags": [
@@ -51,6 +51,13 @@
     "displayName": "WAYNE HUNTER",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJtpYXhMv6Sv6vkyhlQtOfiY_0wleyW7Je7YLLSX-OZHHIOJw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 56,
+  "bucksTotal": 3380,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -270,7 +277,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

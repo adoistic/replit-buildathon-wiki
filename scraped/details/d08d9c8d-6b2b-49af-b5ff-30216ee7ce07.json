@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d08d9c8d-6b2b-49af-b5ff-30216ee7ce07",
   "name": "Kindred Circles",
   "description": "Kindred Circles( Community Matching App) connects you with people in your city into small, vetted groups based on shared interests, so you can actually build something together in real life. Our app helps you set up Strangers dinners, group coffee dates, or any group outing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:17.186Z",
   "createdAt": "2026-05-02T12:15:16.322Z",
   "updatedAt": "2026-05-02T16:10:07.642Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Kenneth K",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:17.186Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

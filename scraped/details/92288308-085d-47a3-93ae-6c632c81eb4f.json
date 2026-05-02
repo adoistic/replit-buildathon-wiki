@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "92288308-085d-47a3-93ae-6c632c81eb4f",
   "name": "Foster Family Art Club",
   "description": "Mother and Daughter artists. www.FosterFamily.Art is a subscription service for monthly art drops.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:52.440Z",
   "createdAt": "2026-05-02T12:00:51.585Z",
   "updatedAt": "2026-05-02T12:28:54.327Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Will Foster",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:52.440Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

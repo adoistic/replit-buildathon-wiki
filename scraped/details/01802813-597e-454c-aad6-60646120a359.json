@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "01802813-597e-454c-aad6-60646120a359",
   "name": "LifeOS AI",
   "description": "LifeOS AI is a fully functional AI life planner built on Next.js 15, GPT-5-mini, and Framer Motion. You type in a goal - career, fitness, finance, anything and the AI generates a personalized 90-day roadmap with 3 phases, weekly actions, daily habits, milestones, and progress targets. From there, a live AI coach answers your questions with full plan context; a daily briefing card summarizes what to do today; a weekly check-in adapts your plan based on your reflection; and a streak engine keeps you accountable with milestone badges. Everything persists locally, no account required. \n\nTry the live demo at - https://life-os-navigator--jbrijeshkumar.replit.app/ to see a fully pre-populated Career plan for \"Alex\" with a 14-day streak, and all features active.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:00:43.622Z",
   "createdAt": "2026-05-02T12:00:42.855Z",
   "updatedAt": "2026-05-02T17:51:02.069Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "StormbreakerAI",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIkBx8oInAlhAFf-z8PN_zWQh5sRgLFzGCUUgBQFlNHHK1ViHYuFg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:43.622Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

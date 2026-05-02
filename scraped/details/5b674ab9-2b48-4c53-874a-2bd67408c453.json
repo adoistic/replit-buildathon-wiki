@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5b674ab9-2b48-4c53-874a-2bd67408c453",
   "name": "Drylaunch",
   "description": "Drylaunch is an AI co-pilot for sober bar founders. It helps entrepreneurs go from a rough alcohol-free nightlife idea to a more structured and actionable business plan through a guided intake flow and a personalized founder dashboard.\n\nThe idea came from a clear gap: the sober hospitality category is growing, but founders still have to figure out concept positioning, menu direction, sourcing, launch planning, and marketing largely on their own. There are plenty of scattered articles and general business resources, but very few tools built specifically for someone trying to open a sober bar. Drylaunch is designed to fill that gap with a product that is both strategic and practical.\n\nUsers start by answering questions about their city, concept, audience, budget, vibe, and launch goals. As they move through the flow, Drylaunch can interpret their answers, suggest stronger directions, and help refine vague ideas into sharper decisions. Once complete, the platform generates a personalized dashboard with concept positioning, menu recommendations, supplier guidance, launch tasks, marketing strategy, and early profitability indicators. The dashboard is editable, so founders can continue updating assumptions and tracking their progress instead of receiving a one-time static output.\n\nWhat makes Drylaunch a strong buildathon concept is that it is clear, niche, and highly demoable. The product turns one user input flow into multiple useful outputs and artifacts, showing strong AI leverage in a practical business context. It is not just a chatbot or a static resource kit \u2014 it is a guided planning system that helps founders shape, track, and pressure-test a real business idea. The goal is to help sober bar entrepreneurs make smarter decisions, move faster, and launch with more confidence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T09:17:29.588Z",
   "updatedAt": "2026-04-09T18:51:50.549Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Elli Raynai",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

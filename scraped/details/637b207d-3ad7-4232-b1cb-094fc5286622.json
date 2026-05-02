@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "637b207d-3ad7-4232-b1cb-094fc5286622",
   "name": "AI Opportunity Assessment for small business",
   "description": "AI Opportunity Assessment is a simple, interactive tool that helps small business owners identify where AI can save time, reduce costs, and increase revenue. Users answer a short set of questions about their current workflows, and the app generates a personalized AI opportunity report with actionable recommendations. The goal is to turn confusion about AI into clear, practical next steps\u2014and convert that insight into real business growth.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:44:37.347Z",
   "createdAt": "2026-05-02T16:44:36.504Z",
   "updatedAt": "2026-05-02T16:55:48.500Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Tony Mcgarry",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIUnegeTWzCjsFLSEAjZxqh49yaFm_XoSY5FgqEoye5X4UHf8Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:44:37.347Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7c97533a-e5dd-463c-a11d-3682822f5870",
   "name": "Skincare Scanner",
   "description": "The Problem\nThe skincare industry is a $150 billion maze of complex chemical names, misleading marketing, and trial-and-error spending. Consumers are overwhelmed, often buying products that clash with their skin type or contain hidden allergens, leading to frustration, wasted money, and damaged skin barriers.\n\nThe Solution\nMeet Skincare Scanner, an intelligent, vision-enabled application that demystifies skincare routines. Built for the modern consumer, Skincare Scanner leverages advanced optical character recognition (OCR) and machine learning to instantly analyze product ingredient lists and match them against a user\u2019s unique dermatological profile. It is the ultimate bridge between complex cosmetic chemistry and consumer confidence.\n\nKey Features\nSnap & Decode (Smart OCR): Users simply take a photo of an ingredient label or scan a barcode. The app instantly translates complex INCI (International Nomenclature of Cosmetic Ingredients) names into plain English, explaining what each ingredient does and its safety rating.\n\nPersonalized Profile Matching: Users input their skin type, concerns (e.g., acne, hyperpigmentation, rosacea), and known sensitivities. The app flags potential irritants, pore-cloggers, or allergens in real-time with a simple \"Safe,\" \"Caution,\" or \"Avoid\" metric.\n\nRoutine Conflict Detection: Not all active ingredients play nicely together. Skincare Scanner alerts users if they are mixing incompatible products (like Retinol and AHA/BHAs) to prevent chemical burns and irritation.\n\nCommunity & AI Alternatives: If a scanned product is a mismatch, the AI instantly recommends highly-rated, budget-friendly alternatives that fit the user\u2019s exact skin profile.\n\nWelcome to the Skincare Scanner!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T02:34:36.589Z",
   "updatedAt": "2026-04-10T15:45:08.876Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "thanoes",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIsg7oVzZVfx7wmwMVAe7ODVUEUhKJhaa4_MaJufGz1BtMuTe0M=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 3453,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

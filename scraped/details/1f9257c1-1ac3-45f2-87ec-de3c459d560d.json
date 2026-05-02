@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1f9257c1-1ac3-45f2-87ec-de3c459d560d",
   "name": "Synth",
   "description": "An interactive platform where you chat or talk with AI to design your T-shirt. The AI creates designs instantly, places them on your shirt, and lets you tweak everything in real time.\n\nYou just describe what you want. AI creates the design instantly and shows it on your life like model in real time.\n\nFor example, you can say, \u2018an oversized black tee with a subtle dragon.\u2019 In seconds, you can see it, make changes, and adjust it until it feels right.\n\nAnd when you\u2019re happy with it, you can buy it.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:30:53.257Z",
   "updatedAt": "2026-04-10T16:45:36.842Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Kamal",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -231,7 +238,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ab84edb7-8e00-46ea-a117-943dcaf13478",
   "name": "Innovation Orders & Documents Manager",
   "description": "A simple and powerful web app built for a real printing business (Innovation Pub).\n\nThis tool helps manage daily orders, track production status, and create professional documents like Devis and Factures using a custom design template.\n\nMain features:\n\nOrder management with status workflow (Nouvelle, En production, Pr\u00eat, Livr\u00e9)\nFlexible product system (printing, signage, gifts, custom products)\nInternal notes and priority system\nKanban view for better organization\nDevis and Facture generator using real company design\nExport documents as PDF\nSimple and mobile-friendly interface for daily use in a print shop\n\nThe goal is to simplify workflow, avoid confusion, and improve productivity inside a printing business.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:36:59.774Z",
   "createdAt": "2026-05-02T12:36:58.917Z",
   "updatedAt": "2026-05-02T12:42:17.144Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jamal Graphix",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLzqoG-eTD9FpUYnZY0sBKL0cQvO4wv9k0qJZSQKRV2J5Esa00=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:36:59.774Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

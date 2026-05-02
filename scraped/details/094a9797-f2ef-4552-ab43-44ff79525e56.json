@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "094a9797-f2ef-4552-ab43-44ff79525e56",
   "name": "OffAdd",
   "description": "The Off Add app aims to help people overcome addictions\u2014such as cigarettes, alcohol, drugs, pornography, and gambling\u2014through a simple, practical, and accessible digital support system. Its objective is to guide users step-by-step in breaking addictive habits by increasing awareness of triggers, strengthening self-control, and replacing harmful behaviors with healthier routines. By combining personalized tracking, motivational tools, educational content, and daily guidance, the app helps users regain control of their choices, reduce dependency, and build a sustainable lifestyle free from addiction.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:34:21.913Z",
   "createdAt": "2026-05-02T12:34:21.253Z",
   "updatedAt": "2026-05-02T13:11:09.151Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tolisoa ranjason safidy",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLfetIqEzHmnuvWUEmeKiT_U-Gef6nL3vns_gjNCOBbsaG86x0=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:34:21.913Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

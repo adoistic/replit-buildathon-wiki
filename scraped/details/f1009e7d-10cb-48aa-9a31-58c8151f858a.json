@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f1009e7d-10cb-48aa-9a31-58c8151f858a",
   "name": "NestSpot",
   "description": "NestSpot is a global digital platform that connects expectant and young parents with available childcare spots. The platform displays, in real time, which nurseries, daycare centers, and childminders still have availability \u2014 by day, by hour, and near home or work \u2014 while also offering transparent pricing and profiles of the childcare team. Parents no longer need to make dozens of phone calls or wait months for information: everything is available in one place.\n\nThe problem is structural and growing. In Flanders alone, an estimated 29,000 additional childcare places will be needed by 2034. In the first nine months of 2025, only 8 new places were added. West Flanders has the highest usage rate of formal childcare (70.8%), making it an ideal testbed for an MVP. Internationally, the issue is just as pressing: parents in the UK, Germany, Australia, and Canada face similar challenges.\n\nNestSpot addresses three key problems simultaneously: the lack of transparency in availability for parents, the administrative burden of phone inquiries for childcare providers, and the inefficient use of occasional vacant spots. The platform positions itself as the \u201cBooking.com for childcare\u201d: universally understandable, scalable, and emotionally relevant.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:19:44.421Z",
   "updatedAt": "2026-04-14T04:04:16.886Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Nick verschoot",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

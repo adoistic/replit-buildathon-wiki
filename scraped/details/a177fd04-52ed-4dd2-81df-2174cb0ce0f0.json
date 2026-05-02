@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a177fd04-52ed-4dd2-81df-2174cb0ce0f0",
   "name": "Health hyper-tailored app",
   "description": "Track your own personal fitness and nutritional program compliance, view optional alternatives and extra exercising for your routines, monitor biometrics and body measurements and qualitative changes impact, visualize progress on dashboards, review plans and exercises infographics all in the same app. The app is tailored to each user. This is a sample for one specific user.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:29:58.029Z",
   "createdAt": "2026-05-02T18:29:57.054Z",
   "updatedAt": "2026-05-02T19:25:46.180Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Clara Ferd",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK8YqZM9-J3nd9oxbDQqtZSjsRDVnIh0DD4w4kEJntj18JjcX7c=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:29:58.029Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

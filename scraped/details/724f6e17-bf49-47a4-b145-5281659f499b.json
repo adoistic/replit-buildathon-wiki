@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "724f6e17-bf49-47a4-b145-5281659f499b",
   "name": "Omni-Bingo",
   "description": "\ud83d\ude80 Omni-Bingo \u2014 Replit Buildathon Project Description\n\ud83c\udfaf Project Title\nOmni-Bingo: AI-Powered Social Gaming for Venues & Brands\n\ud83e\udde0 Overview\nOmni-Bingo is a real-time, AI-powered entertainment platform that transforms any venue\u2014bars, restaurants, hotels, and event spaces\u2014into an interactive social gaming experience without the need for a live DJ or host.\nInstead of paying $400\u2013$800 per night for a DJ, venues can run fully automated, high-energy bingo nights powered by an AI host, real-time game engine, and sponsor-driven rewards system. \ufffd\nOmni_Bingo_Strategic_Evaluation.md\n\ud83d\udca5 Problem\nLive entertainment is expensive and inconsistent\nRestaurants and venues struggle to drive repeat traffic\nBrands lack engaging ways to connect with local audiences\nSocial experiences are often manual, unscalable, and disconnected\n\u26a1 Solution\nOmni-Bingo replaces traditional entertainment with:\n\ud83c\udfa4 AI Host Experience (script-driven for MVP)\n\ud83c\udfae Real-time multiplayer bingo game\n\ud83d\udcf1 Mobile-first player interface (no app download)\n\ud83c\udfea Venue dashboard to control game flow\n\ud83d\udcb0 Sponsor-powered prize system (\u201cLoot Vault\u201d)\nThis creates a self-running, sponsor-funded entertainment engine.\n\ud83d\udd27 What We\u2019re Building in 24 Hours\nCore MVP Features:\nHost dashboard to run live bingo games\nPlayer join system via game code\nDynamic 5x5 bingo cards\nReal-time game sync using WebSockets\nWinner detection system\nSponsor/prize display between rounds\nMobile-friendly UI for in-venue play",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:15:51.145Z",
   "createdAt": "2026-05-02T12:15:50.037Z",
   "updatedAt": "2026-05-02T13:26:23.481Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "CoachDek",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLGCGCX40dzGv8GmtRsjS-8cqav-9qQo9Q3z90hzQlHOGd1xRPzoQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:15:51.145Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

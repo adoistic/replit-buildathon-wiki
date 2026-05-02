@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c0e57170-b097-44fe-bc14-adda9b06a399",
   "name": "True North",
   "description": "True North \u2014 AI Life Navigation System\nTrue North is an AI-powered life navigation platform designed for women 40+ to gain clarity, stabilize their financial foundation, and design a fully funded next chapter.\nUnlike traditional finance or productivity apps, True North is not built for engagement \u2014 it is built for trust, clarity, and decisive action. It translates complex life situations into a single, calm interface that shows what matters, what\u2019s at risk, and what to do next.\nAt its core, True North operates as a decision system, not a tracking tool. It combines financial data, life context, and personal goals to guide users through two critical phases:\nStability & Control \u2014 securing cash flow, reducing risk, and protecting what matters\nPossibility & Design \u2014 exploring future scenarios and building a realistic, funded path forward\nThe platform is structured around key components:\nA Command Center that provides a real-time view of net worth, cash flow, and next actions\nA Stability Toolkit to identify and repair financial weak points\nA Next Chapter Map that turns goals into a visible, financeable plan\nA Scenario Lab to test bold life decisions without risking security\nA Monthly Anchor Ritual that replaces reactive checking with calm, structured progress\nTrue North adapts to the user\u2019s situation through dynamic modes \u2014 Build, Protect, Push, and Explore \u2014 ensuring the system responds appropriately whether the user is stabilizing after disruption or designing a new future.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:27:10.316Z",
   "updatedAt": "2026-03-26T07:45:48.306Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sophia Fahlen",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

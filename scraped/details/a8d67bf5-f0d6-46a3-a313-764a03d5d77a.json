@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a8d67bf5-f0d6-46a3-a313-764a03d5d77a",
   "name": "BRAHMA TATVA OS",
   "description": "\ud83d\udd31 Brahma Tatva OS \u2014 AI Workspace for Builders & Breakers\n\nMost tools force you to choose \u2014 build OR secure.\nBrahma Tatva OS does both, in one unified system.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\ude80 What is Brahma Tatva OS?\nA full-stack AI workspace with two powerful environments:\n\u26a1 Hacker Mode \u2192 Find vulnerabilities\n\ud83d\udcbb Developer Mode \u2192 Build & debug systems\n\nNo context switching. No fragmented tools. Just one intelligent workspace.\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u26a1 Hacker Mode (Real Security Testing)\n\u2022 Live HTTP reconnaissance across 60+ endpoints\n\u2022 DNS subdomain enumeration\n\u2022 Server fingerprinting via real response headers\n\u2022 AI-ranked vulnerabilities with CVSS (0\u201310) scoring\n\u2022 Direct CVE lookup integration\n\u2022 One-click Markdown security reports (with risk + fixes)\n\u2022 Real-time terminal with live scan streaming\n\n\ud83c\udfaf Demo Mode included\n\u2192 Instantly loads a real-world scenario with\n12 endpoints + 7 vulnerabilities (no setup needed)\\\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udcbb Developer Mode (AI Engineering Desk)\n\n\u2022 Code review \u2192 security issues + logic bugs\n\u2022 API inspection \u2192 auth gaps + misconfigs\n\u2022 SQL debugger \u2192 execution plan + optimization\n\u2022 Log analysis \u2192 anomalies + attack patterns\n\u2022 Architecture review \u2192 system design + bottlenecks\n\n\ud83e\udd16 All powered by a persistent AI chat\n\u2192 Remembers context across the session\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\n\u2699\ufe0f Tech Stack\n\n\u2022 React + Vite (Frontend)\n\u2022 Express + Drizzle ORM (Backend)\n\u2022 PostgreSQL (Database)\n\u2022 Replit Auth (Secure login)\n\u2022 OpenAI (AI engine)\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T07:10:11.652Z",
   "updatedAt": "2026-03-27T05:39:40.040Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Harsh Bardhan",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1633269362517_3302a6ceff4733be560b501ba28b7411.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 7350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "37065090",
@@ -258,6 +264,5 @@
       "profileImageUrl": null,
       "inviteId": "d59576e6-3ec2-4a0e-aec4-d93b91968d00"
     }
-  ],
-  "awards": []
+  ]
 }

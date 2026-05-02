@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7befc05e-64ab-4fa4-aa87-05b0e9180562",
   "name": "AI Powered operated Website Demo",
   "description": "AI Powered and operated Website Demo is a fully custom-built, AI-operated website and business automation platform designed to transform how service-based businesses manage their digital presence, marketing, and customer engagement.\n\nUnlike static websites, this platform acts as an intelligent system that continuously analyzes data, generates insights, and improves performance through AI-driven recommendations and automation. It combines a high-performance public website with a powerful backend command center.\n\nKey Features:\n\u2022 SEO-optimized, conversion-focused pages for search visibility and lead capture\n\u2022 Dynamic content that adapts based on user behavior\n\u2022 AI engine generating business recommendations, content assistance, intelligent marketing workflows, and actionable insights\n\u2022 Admin Command Center with CRM, content management, marketing automation, SEO tracking, and modular scalable architecture\n\nAI-Operated Workflow:\nThe system follows a continuous improvement loop \u2014 collect data, analyze using AI, generate recommendations, allow approval, execute actions, and track results to improve over time.\n\nAccessing the Admin Center:\nLocate the gear icon on the website. Click it exactly 5 times to open the Admin Center. and the username is admin and the password is admin123 This 5-click mechanism is a deliberate security feature \u2014 regular visitors who casually click the icon cannot accidentally access the admin panel. Only the administrator who knows this method can enter the command center, keeping backend operations secure without a visible login page.\n\nTech Stack: React, TypeScript, Tailwind CSS, Express.js, PostgreSQL, LLM-based AI integration.\n\nWhat Makes This Unique:\nThis is not just a website \u2014 it is an AI-powered operational system combining website, CRM, SEO, and automation in one platform. It focuses on actionable AI for real business workflows, built on Replit as a production-ready solution that continuously analyzes, improves, and drives business growth.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:01:49.250Z",
   "updatedAt": "2026-03-26T23:01:28.980Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "jeeva Sanjeevi",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

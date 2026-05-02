@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "625ef339-8506-4c89-80da-f5aecac1866e",
   "name": "Swyft Practice ( Medical Practice Management System )",
   "description": "Swyft Practice is a modern, cloud-based medical practice management platform designed to simplify and unify the day-to-day operations of healthcare providers.\nIt brings together clinical workflows, patient management, and financial operations into a single, intuitive system. I am building this to initially target the Irish market, as we have a small list of companies that have the monopoly and their software is old, clunky and not innovating.\n\nMy app will allow everything from appointments and electronic patient records to prescribing, clinical notes, billing, and communications, Swyft Practice is built to reduce administrative overhead and streamline how practices operate.\n\nThe platform is designed around real-world clinical environments, supporting core workflows such as diagnoses, lab ordering, and patient interactions, while giving administrative teams the tools they need to manage scheduling, invoicing, and reporting efficiently.\n\nSecurity, privacy, and compliance are foundational. Swyft Practice is designed in alignment with healthcare data protection standards, including GDPR, and is built with controls and architecture that support compliance with frameworks such as HIPAA, SOC 2, and ISO 27001, ensuring strong data separation, auditability, and patient data protection.\n\nSwyft Practice also includes a patient-facing experience, enabling online appointment booking, notifications, and secure communication. This helps improve patient engagement while maintaining strict standards for confidentiality and clinical governance.\n\nThe goal is simple: build something new and innovative, for what is currently a legacy dominated market",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:57.367Z",
   "createdAt": "2026-05-02T12:23:56.674Z",
   "updatedAt": "2026-05-02T13:35:14.266Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rob Hopkins",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1747237796874_226d0cba0cd04200ff24ed86e659cecf.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:57.367Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

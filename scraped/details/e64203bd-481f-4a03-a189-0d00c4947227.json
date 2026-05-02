@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e64203bd-481f-4a03-a189-0d00c4947227",
   "name": "Local vibe",
   "description": "Local Vibe is a vibrant two-sided marketplace that connects travelers with unforgettable local experiences \u2014 think private cooking classes in Rome, hidden street food tours in Bangkok, wildlife adventures in Kenya, or sunset sailing in Santorini.Inspired by the best of GetYourGuide, Airbnb Experiences, and Booking.com, Local Vibe makes it effortless for tourists to discover, book, and enjoy authentic activities hosted by passionate locals, while giving hosts powerful tools to grow their business.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:23:08.921Z",
   "createdAt": "2026-05-02T13:23:08.252Z",
   "updatedAt": "2026-05-02T15:29:46.186Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hustlepage9",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ-nXRRdrFFUwIkVKI6QVUAR7TPelhLjBtttTvq3YeFfWPF4A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:23:08.921Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

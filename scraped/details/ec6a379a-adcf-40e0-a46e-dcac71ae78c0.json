@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ec6a379a-adcf-40e0-a46e-dcac71ae78c0",
   "name": "Voix",
   "description": "Voix is an AAC (augmentative and alternative communication) app built for older teens and adults with autism and other communication needs. It's designed to look and feel like a consumer app instead of a medical device. Dark-mode-first with customizable themes, diverse voice profiles that reflect real accents and identities, flat one-tap navigation, and a sentence builder that prioritizes speed. It includes quick phrases for everyday social situations and boundary-setting, a caregiver/therapist admin panel, sentence prediction, custom photo buttons, and usage analytics. Everything about it is built to eliminate the stigma that causes so many AAC users to abandon their tools right when they need them most.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:50:47.374Z",
   "updatedAt": "2026-03-30T20:30:47.529Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Xenia Leshchenko",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

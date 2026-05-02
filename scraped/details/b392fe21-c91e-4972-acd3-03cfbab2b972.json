@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b392fe21-c91e-4972-acd3-03cfbab2b972",
   "name": "FundasMaster",
   "description": "Imagine a situation where you heard/read about a topic \"something new\" in your domain or outside your domain. You will be curious to learn little more about the topic instantly..or Imagine you are heading for a meeting and some of the areas are not familiar with you. Here is the saviour: \"FundasMaster\" - The app should help users answer - \n\u201cI heard about this topic, but I don\u2019t know where to start. Teach me the fundamentals in the right order.\u201d  Make your fundamentals strong by sequential, powerful and mentor-assisted learning..At the end, you will receive an certificate that you can share in socila media..Fantastic..isn't it..It's \"Fundas\"tic..",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T19:12:49.832Z",
   "createdAt": "2026-05-02T19:12:48.850Z",
   "updatedAt": "2026-05-02T19:19:59.261Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-2130274",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T19:12:49.832Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

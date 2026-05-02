@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "01f46288-f741-4165-b0c2-659d871f37b5",
   "name": "Talk to Your Data",
   "description": "Project Idea:\nUpload a CSV \u2192 Business Folks ask questions in plain English \u2192 get answers + charts.\n\nbusiness impact\n\u201cHow many customers churned last month?\u201d\n\nStack:\n\nReplit + Python\nOpenAI /(NL \u2192 SQL)\nSnowflake\nStreamlit App\n\nMVP Scope (6\u20138 hrs):\n\nCSV upload\nPrompt \u2192 SQL \u2192 result\nBasic visualization",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T16:43:44.924Z",
   "createdAt": "2026-05-02T16:43:44.098Z",
   "updatedAt": "2026-05-02T19:37:38.185Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kondal ajjarapu",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:43:44.924Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

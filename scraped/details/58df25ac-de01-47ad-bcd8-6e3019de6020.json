@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "58df25ac-de01-47ad-bcd8-6e3019de6020",
   "name": "Roast My Idea",
   "description": "RoastMyIdea is an idea validator that gives founders the brutal honest feedback they actually need.\n\nPaste your idea. Five distinct AI personas, The Skeptic, The Analyst, The Customer, The Pessimist, and The Hype Guy. Each attack it from a different angle. You get a Survivability Score out of 100 and a one-line verdict you can act on immediately.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:06:02.852Z",
   "updatedAt": "2026-03-27T00:26:39.404Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "sajeeb",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 3150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -176,6 +176,21 @@ def save_detail(project_id: str, payload: dict) -> None:
     (DETAILS / f"{project_id}.json").write_text(json.dumps(payload, indent=2))
 
 
+def merge_listing_into_detail(listing: dict, detail: dict) -> dict:
+    """Build the canonical 'last seen' record for one project.
+
+    The detail endpoint omits a few counters that only exist in the listing
+    (favoriteCount, submissionCount, totalCheckpoints, bucksTotal). Without
+    this merge, every cycle would emit spurious field-change events for
+    those four fields on every project. We layer detail on top of listing so
+    detail-side fields (criteria, submissions, awards, full user object) win
+    while listing-only counters survive.
+    """
+    merged = dict(listing)
+    merged.update(detail)
+    return merged
+
+
 # ─── diffing ─────────────────────────────────────────────────────────────────
 
 def diff_fields(before: dict | None, after: dict, fields: tuple[str, ...]) -> dict:
@@ -358,7 +373,7 @@ def cycle(state: dict) -> dict:
             futs = {ex.submit(fetch_detail, pid): (pid, old, new)
                     for pid, old, new in changed_ids}
             for fut in as_completed(futs):
-                pid, old_listing, _ = futs[fut]
+                pid, old_listing, new_listing = futs[fut]
                 try:
                     detail = fut.result()
                 except HttpError as e:
@@ -418,7 +433,7 @@ def cycle(state: dict) -> dict:
                                 "field": fname, "before": b, "after": a,
                             })
 
-                save_detail(pid, detail)
+                save_detail(pid, merge_listing_into_detail(new_listing, detail))
 
     # 5. Always rewrite the latest snapshots (cheap)
     total = write_combined_snapshot(buildathons, by_buildathon)
@@ -444,7 +459,12 @@ def cycle(state: dict) -> dict:
 
 def bootstrap_details(force: bool = False) -> int:
     """Fetch detail for every currently-listed project. Idempotent: skips
-    project ids that already have a details/<id>.json unless force=True."""
+    project ids that already have a details/<id>.json unless force=True.
+
+    Saves a merged record (listing fields ∪ detail fields) so that follow-up
+    cycle diffs compare like-with-like and don't fire spurious events for
+    listing-only counters.
+    """
     if not (SCRAPED / "all_projects.json").exists():
         log("no scraped/all_projects.json yet — running scrape.py")
         sub = ROOT / "scrape.py"
@@ -454,6 +474,7 @@ def bootstrap_details(force: bool = False) -> int:
         subprocess.run([sys.executable, str(sub)], check=True)
 
     projects = json.loads((SCRAPED / "all_projects.json").read_text())
+    listing_by_id = {p["id"]: p for p in projects}
     DETAILS.mkdir(parents=True, exist_ok=True)
 
     targets = [p["id"] for p in projects
@@ -466,7 +487,8 @@ def bootstrap_details(force: bool = False) -> int:
         for fut in as_completed(futs):
             pid = futs[fut]
             try:
-                save_detail(pid, fut.result())
+                detail = fut.result()
+                save_detail(pid, merge_listing_into_detail(listing_by_id[pid], detail))
                 fetched += 1
                 if fetched % 100 == 0:
                     log(f"  bootstrap progress: {fetched}/{len(targets)}")

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8ea783cb-3391-4513-9830-12479ea56d67",
   "name": "EarPeace!",
   "description": "EarPeace! is not just a volume limiter \u2014 it is a complete hearing protection platform that combines military-grade security primitives, on-device intelligence, and Apple\u2019s ecosystem to give parents unprecedented peace of mind while teaching children healthy listening habits.This is the most tamper-resistant consumer volume enforcement system ever built for iOS!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:48:58.007Z",
   "createdAt": "2026-05-02T16:48:57.042Z",
   "updatedAt": "2026-05-02T16:53:34.583Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "ptbnkika",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:48:58.007Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

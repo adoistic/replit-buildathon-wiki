@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7f4e1282-d71c-426b-9ef3-44e1ea9aa632",
   "name": "ScoutEngine",
   "description": "ScoutEngine is an enterprise football (soccer) scouting platform delivering comprehensive player analytics from 1,100+ leagues worldwide. Live match tracking, market valuation, and predictive insights for professional recruitment operations.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:46:47.649Z",
   "updatedAt": "2026-04-14T05:32:01.952Z",
   "tags": [
@@ -41,6 +41,13 @@
     "displayName": "ScoutEngine",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKI3pX-wpjTmJBD6lJSLGLIGvW4YRVwoUkpytlGEU7IPCsBdg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 8316,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -260,7 +267,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

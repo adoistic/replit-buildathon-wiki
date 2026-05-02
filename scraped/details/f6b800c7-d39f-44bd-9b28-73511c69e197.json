@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f6b800c7-d39f-44bd-9b28-73511c69e197",
   "name": "NEXORA",
   "description": "NEXORA is an autonomous intelligence platform where AI agents connect across disconnected systems, predict outcomes, and take action in real time.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:48:15.606Z",
   "updatedAt": "2026-03-24T22:39:09.852Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "AeroNex Dynamics",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

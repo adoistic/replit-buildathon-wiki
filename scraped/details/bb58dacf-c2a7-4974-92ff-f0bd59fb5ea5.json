@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bb58dacf-c2a7-4974-92ff-f0bd59fb5ea5",
   "name": "Grammar auction app",
   "description": "Learning English grammatical structures in a digital engaging game combines productivity and enjoyment. While observing the prerequisites of gamification such as rewards, rules and competition, it also observes pedagogical principles. The app can be used at many stages of a well-designed lesson.  As a warm up, for reviewing and presenting, or to practice grammatical structures. The auction part of the app targets decision making, critical thinking and other future-ready skills. The app reads the sentences aloud to provide pronunciation models for learners. The answers are used to give feedback and act as an assessment for learning. effective for learners and teachers alike. rectify, plan remedial work accordingly. Grammar is no longer dry prescriptive rules.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:12:18.256Z",
   "createdAt": "2026-05-02T12:12:17.533Z",
   "updatedAt": "2026-05-02T18:03:00.711Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Moujtahid Khalid",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNmzNekUBy5fg0SAMGcu-BbCQiijtKEaOMHlc-1K6WPrvIrMR_Nw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:12:18.256Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

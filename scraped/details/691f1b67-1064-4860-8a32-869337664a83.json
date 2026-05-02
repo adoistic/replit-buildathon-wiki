@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "691f1b67-1064-4860-8a32-869337664a83",
   "name": "Digital Building Directory Signage Software & App",
   "description": "The easiest way to create, manage, and share a professional tenant directory for your commercial property \u2014 completely free. Replace outdated lobby boards with a modern digital solution in minutes. With Android Player App for digital signage and iOS and Android  Manager App to manage and update property and tenant information via Ai Agent. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:41:15.373Z",
   "createdAt": "2026-05-02T12:41:14.678Z",
   "updatedAt": "2026-05-02T12:56:30.314Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "HALI_HTX",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI5Ssu9C2ZbL0qDvx9EnxACj3t_LK5aOU56ewody3FmLLf7pQehHQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:41:15.373Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

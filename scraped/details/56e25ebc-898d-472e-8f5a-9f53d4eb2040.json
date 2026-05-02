@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "56e25ebc-898d-472e-8f5a-9f53d4eb2040",
   "name": "Style.AI",
   "description": "Style.AI is your AI-powered personal stylist that eliminates the daily \"Main aaj kya pehnoo?\" (what do I wear?) decision \u2014 for good.\nUpload your wardrobe once. Style.AI reads your weather, scans your calendar, and understands the occasion \u2014 then recommends two curated looks every morning, complete with mix-and-match logic, layering suggestions, and trend awareness.\nThe more you use it, the sharper it gets. Swipe past a look, it learns. Wear an outfit, it remembers.\nBeyond the daily recommendation, Style.AI connects to Instagram so you can post your outfit-of-the-day directly as a Story \u2014 styled, branded, and ready to share in one tap.\nFor brands, it's precision commerce \u2014 surfacing the right blazer or accessory to the right wardrobe at the right moment.\nStyle.AI doesn't just know fashion. It knows your fashion.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T11:38:04.108Z",
   "updatedAt": "2026-04-09T23:24:00.491Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Nitish Garg",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLgyjrwX1liZ3CSveUZxsOqC5ucz0xC_fi551QLTnblw0UkWJF5=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 5200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56786074",
@@ -268,6 +274,5 @@
       "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIyGhoDz6b0l13_rKrpPDZs6vEGQVkRljISU9jBqMx82D9QZWE8=s96-c",
       "inviteId": "48fd66f0-5da0-4d5c-bb46-b0500c6e27ae"
     }
-  ],
-  "awards": []
+  ]
 }

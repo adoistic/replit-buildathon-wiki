@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e4fadfd5-df87-494a-9b80-962922225ab7",
   "name": "Quran AudioVisual",
   "description": "Designed explicitly to bridge the profound comprehension gap experienced by non-Arabic speakers, The Quran Visual Learn Uses graphics to convey the meaning as well as audio in the native languages. Designed explicitly to bridge the profound comprehension gap experienced by non-Arabic speakers, the application necessitates a multimodal pedagogical approach. This approach must meticulously synchronize the preservation of the original Uthmanic Arabic text with translated, high-fidelity auditory outputs and visually instructive, Islamically compliant graphic design.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:15.091Z",
   "updatedAt": "2026-03-25T05:49:26.470Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hassan Mbatch",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzTjNm_wLhTBhWrQBC7E6kHu2qZJ43pZdG4J8hqnjeL8tFHLCK=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "315df2f6-9c56-41f0-a00d-caae05c2b515",
   "name": "Nakshatra Nav",
   "description": "Every city in India has buses. Almost none have software worth using for them.\nWe built Nakshatra Nav. Live arrival projections for Ahmedabad's Metro and BRTS, with a gamification layer that makes your daily commute actually count.\n\nThe bet we\u2019re making: public transit in India doesn't just need more infrastructure. It needs a better product. The routes exist. The riders exist. What's missing is the software layer that connects them properly.\n\nYour paper ticket at the metro station? It's about to be worth a lot more.\nWaitlist is open: naknav.in",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": "2026-05-02T12:57:30.190Z",
   "createdAt": "2026-05-02T12:57:29.362Z",
   "updatedAt": "2026-05-02T16:14:50.194Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "naman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLazkGSOeZshEf3rZasELDeWn4vkEjLRWMocBY22FgtokXA10c=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:57:30.190Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f34e7219-8c32-49f2-ab5d-3e1e5f44df7f",
   "name": "PR Buddy",
   "description": "PR Buddy is an AI-powered PR outreach platform that helps small businesses get media coverage without hiring a PR agency. Users add their brand, and the AI generates timely PR angles, finds the right journalists, drafts personalized pitches, sends them directly from the app, tracks opens, and auto-generates follow-ups. It replaces the $3K-10K/month PR agency with an intelligent tool any founder can use.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:36:53.332Z",
   "updatedAt": "2026-03-26T13:57:19.337Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Michelle Shemilt",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

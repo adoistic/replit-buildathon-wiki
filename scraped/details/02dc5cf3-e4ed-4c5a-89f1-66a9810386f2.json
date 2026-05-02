@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "02dc5cf3-e4ed-4c5a-89f1-66a9810386f2",
   "name": "Solauna",
   "description": "Solauna is a modular Mind\u2022Body\u2022Beauty application that integrates frequ-based regulation, guided self-reflection, symbolic interpretation, and practitioner services into a single platform.\n\nIt replaces fragmented tools (meditation apps, journaling apps, booking systems) with one cohesive system designed to support both users and wellness practitioners.\n\nToday I plan to expand the app as I remix it into react native preparing for App Stores !!!! Also building up my gamifications!!!!\n\nSolauna organizes the experience into four integrated modules:\n\n1. Frequency Gateway\n\nsound-based regulation through meditations and frequency audio.\n\n2. Reflectorium\n\nGuided journaling for structured self-reflection.\n\n3. Questorium\n\nOracle-style multi-card system for insight and interpretation.\n\n4. Enchantorium\n\nInteractive community exploration, creativity, and identity development\n\n\u2e3b\n\nCore Interaction Model\n\nRegulate \u2192 Reflect \u2192 Interpret \u2192 Expand\n\nThis sequence mirrors how people naturally process change:\n\n* Calm the body\n* Process thoughts\n* Gain insight\n* Explore next steps\n\nThis reduces friction and increases meaningful engagement.\n\n\u2e3b\n\nWhat Makes It Different\n\n* All-in-one system (not feature stacking)\n* Connects internal state \u2192 real-world services\n* Designed for both users and practitioners\n* Modular architecture for scalable feature expansion\n* Reduces reliance on high-cost third-party platforms\n\n\u2e3b\n\nCurrent Build Focus\n\nThis build prioritizes refinement and usability:\n\n* Improved navigation clarity\n* Audio playback stability\n* MP3 upload functionality\n* High-resolution visual assets (oracle system)\n* Multi-card interaction logic\n\nCohort testing will validate usability across user tiers before app stor",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:55:27.136Z",
   "createdAt": "2026-05-02T12:55:26.458Z",
   "updatedAt": "2026-05-02T13:13:20.433Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Lenorah Jessica Jensen",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1765193452777_a78f6fd80ed7ce6891bbc155228f9e1e.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:55:27.136Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

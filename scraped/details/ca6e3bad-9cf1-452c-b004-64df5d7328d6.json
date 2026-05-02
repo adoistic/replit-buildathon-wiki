@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ca6e3bad-9cf1-452c-b004-64df5d7328d6",
   "name": "DALA ~ (from Asia to Latam)",
   "description": "DALA is an all-in-one platform for importers and forwarders.\n\nBuy directly from Asian manufacturers, then create and manage your virtual store brand on DALA to sell the products you import.\n\nIf you are a freight forwarder, manage your entire business on DALA and receive orders from our customers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:26:04.943Z",
   "createdAt": "2026-05-02T17:26:04.110Z",
   "updatedAt": "2026-05-02T17:31:38.186Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Josecarlos de Lima",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1759905265368_ba2dce26ce6fc2be69b8cf765bdc9703.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:26:04.943Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

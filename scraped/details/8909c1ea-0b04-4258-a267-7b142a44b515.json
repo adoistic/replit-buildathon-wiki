@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8909c1ea-0b04-4258-a267-7b142a44b515",
   "name": "Creator OS",
   "description": "Creator OS \u2014 The Unified AI-Powered Platform for Content Creators\n\nWhat it does\n\nCreator OS is a full-stack command center built for modern content creators. Instead of juggling five different tools to run a creator business, everything lives in one place: create, publish, monetize, grow, and protect \u2014 all under a single dark-themed dashboard.\n\nThe problem it solves\n\nCreators today stitch together YouTube Studio, Notion, Gumroad, Later, and spreadsheets just to manage their work. Creator OS replaces that stack with one cohesive platform built specifically for the creator economy.\n\nKey features\n\nCreate Studio \u2014 A full content library with type-based visual cards, status tracking (draft \u2192 scheduled \u2192 published), and an AI generation flow that suggests titles and outlines tailored to your niche and content type.\nPublish & Distribute \u2014 Connect and manage all your platforms (YouTube, Instagram, TikTok, Substack, Spotify, Twitter) with a live scheduling queue and one-click \"Publish Now\" from any content card.\nRevenue & Growth \u2014 Unified view of product sales, storefront management (courses, presets, templates), an interactive growth trajectory chart switchable between revenue, followers, and views, and per-platform engagement breakdowns.\nDeals & Protection \u2014 A full brand deal pipeline (Kanban-style from Pending \u2192 Negotiating \u2192 Accepted \u2192 Completed) combined with blockchain IP registration and automated detection alerts for unauthorized content usage.\nIntelligence & Insights \u2014 AI-generated suggestions surface high-priority actions based on performance data: what to post next, which platform to double down on, which deal to prioritize.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:08:53.115Z",
   "createdAt": "2026-05-02T13:08:52.065Z",
   "updatedAt": "2026-05-02T17:49:58.863Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shreyanshnayak1141",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ5ONfTVvHiAKOs6-hgSXpxe-34YR_o8qoW8FGXLWUp2FhHQg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:08:53.115Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

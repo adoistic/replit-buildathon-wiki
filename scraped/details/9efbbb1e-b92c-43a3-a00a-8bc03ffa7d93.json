@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9efbbb1e-b92c-43a3-a00a-8bc03ffa7d93",
   "name": "Operator OS",
   "description": "Operator OS is an AI-native operating system for your thinking and work \u2014 a SaaS web application where you describe what you're working on in plain language and the AI generates intelligent, structured workspaces to help you think through it.\n\nWhat it does:\nInstead of managing endless lists and documents yourself, you type your intent \u2014 a decision you're wrestling with, a project you're planning, a meeting you're preparing for, a pile of thoughts you need organized \u2014 and the AI builds a structured workspace for it instantly. Each workspace gives you frameworks, options, sequences, and action items tailored to your situation.\n\nThe four workspace types:\n\nDecision \u2014 Structures complex choices with options, pros/cons, risks, and a recommendation\nPlanning \u2014 Breaks down projects into prioritized steps, milestones, and a suggested sequence\nMeeting Prep \u2014 Prepares you with talking points, likely questions, risks, and post-meeting next steps\nOrganization \u2014 Takes messy thoughts, ideas, or notes and categorizes them into clear themes and actions\nBeyond the workspaces:\n\nOperator Studio \u2014 A rich-text document editor with an AI companion and a personal action board\nMy Work \u2014 Aggregates all your action items across every workspace into one view\nWork Execution \u2014 A focused space to actually execute an individual task with an AI assistant at your side\nMemory \u2014 The AI remembers your context across workspaces so responses get more personalized over time\nInsights \u2014 Surfaces patterns and observations about how you work\nWho it's for: High-performers, operators, founders, and anyone who needs to move fast on complex decisions and projects without losing clarity. It's free to use, multi-user, with full account isolation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T14:55:48.013Z",
   "updatedAt": "2026-04-02T19:51:34.973Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Ricky Funk",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774506801527_e20601c530282272343bedfbcd8bd172.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

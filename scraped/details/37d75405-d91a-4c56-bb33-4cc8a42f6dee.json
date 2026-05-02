@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "37d75405-d91a-4c56-bb33-4cc8a42f6dee",
   "name": "A Pocket Doctor",
   "description": "Pocket Doctor is a voice-and-text medical navigation assistant designed to help users better understand symptoms, doctor notes, medical bills, and insurance documents using trusted-source educational guidance.\n\nUsers can input information through voice, text, or document upload to receive plain-language explanations, identify possible inconsistencies in billing or insurance processing, and generate helpful follow-up questions for healthcare providers and insurers.\n\nPocket Doctor does not diagnose or replace professional medical care. Instead, it focuses on clarity, transparency, and confidence by using a multi-source verification approach based on trusted medical and policy resources.\n\nThe MVP includes Symptom Navigator, Doctor Notes Translator, Medical Bill Analyzer, Insurance Decoder, and a Claim Reality Check feature that helps users compare provider billing with insurance responses.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:15:07.456Z",
   "updatedAt": "2026-04-10T16:42:10.016Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Adam Raines",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 2750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

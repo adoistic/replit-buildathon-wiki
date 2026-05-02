@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "4f755606-200b-4379-8cbd-b72ba96cbde5",
   "name": "Style my clothes",
   "description": "Download a picture of a piece of clothing and let the app suggest how to style it for you in different ways (casual, office, or evening date). It will also suggest what type of jewelry will go with the outfit. No more wearing clothes that don\u2019t match or look awkward! Let the app do the thinking for you. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:20:16.359Z",
   "createdAt": "2026-05-02T13:20:15.399Z",
   "updatedAt": "2026-05-02T16:55:45.774Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jrcfz4yvmr",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:20:16.359Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

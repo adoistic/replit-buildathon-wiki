@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "50ac13f3-4774-474f-ac84-84e96d8d1857",
   "name": "CircuitRust",
   "description": "\"Hardware design meets software safety.\"\n\nCircuitRust is a deterministic circuit design and validation engine inspired by the strict safety principles of the Rust programming language. Traditional EDA tools often allow dangerous mistakes\u2014like short circuits or voltage mismatches\u2014that only become apparent when components start smoking.\n\nCircuitRust changes that by treating hardware as code:\n\nStrict Validation: A custom compiler-style engine that detects Short Circuits (E001), Incompatible Pin Types (E006), and Floating Pins (W005) during the design phase.\n\nStrong Typing for Pins: Components are defined with strict metadata, ensuring an Analog pin never accidentally drives a high-speed Digital bus.\n\nKiCad Integration: Once the design passes the \"compiler,\" users can export a standardized .net netlist to jump straight into PCB routing.\n\nAI-Assisted Safety: Integrated with LLM reasoning to provide real-time suggestions on decoupling capacitors and power stability.\n\nStop guessing and start compiling your hardware. Built with Replit Agent for the 10th Anniversary Buildathon.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:56:08.497Z",
   "createdAt": "2026-05-02T12:56:07.827Z",
   "updatedAt": "2026-05-02T13:27:26.154Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ntddcomeback",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLnoMzaxyd9sJdJD213QdB8dHsXxdYoqc_fwfa94za3pKHvY5c=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:56:08.497Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

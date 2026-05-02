@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "206f776e-bc29-4eb2-9054-af7c4b192b19",
   "name": "EZPeazy",
   "description": "EZPeazy is the first service marketplace built with youth safety at its core. While platforms like TaskRabbit and Thumbtack serve adults, no one has solved the problem of giving teenagers a safe, structured way to earn money doing real work in their communities \u2014 until now.\n\nOur Young Entrepreneur program allows teens ages 13-17 to offer services like lawn care, tutoring, pet sitting, and tech help through a platform designed around their protection. Every young worker gets an SOS panic button that sends instant alerts with GPS coordinates. Parents receive real-time SMS notifications when their teen checks in and out of every job. Before any job begins, we automatically screen the surrounding area against sex offender registries. These aren't add-on features \u2014 they're built into every interaction.\n\nBeyond safety, we've built a complete pathway. Young Entrepreneurs graduate to full contractor status at 18, carrying their ratings, reviews, and reputation with them. A portion of every platform fee goes into a trade school scholarship fund for YE graduates, creating a pipeline from first lawn-mowing gig to career.\n\nFor the broader market, EZPeazy is a reverse-auction platform where clients post jobs and contractors compete with bids \u2014 driving prices down and quality up. We serve homeowners, HOAs, property managers, and real estate agents across all 50 states. The platform includes direct booking, contractor verification, background checks, 50-state license validation, in-app messaging, and Stripe-powered payments.\n\nWe're live on the App Store and web at ezpeazy.app with 100+ registered users. Currently raising on WeFunder. Founded by a US Marine veteran in Colorado.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T21:43:22.072Z",
   "updatedAt": "2026-03-26T21:53:39.288Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Lance Smith",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

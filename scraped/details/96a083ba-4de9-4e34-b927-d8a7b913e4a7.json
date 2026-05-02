@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "96a083ba-4de9-4e34-b927-d8a7b913e4a7",
   "name": "CPA License Pathway",
   "description": "A tool for accounting professionals to quickly review progress towards obtaining their CPA (Certified Public Accountant) license requirements and evaluate which state/jurisdiction(s) may be the quickest pathway to being licensed.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:23:11.461Z",
   "updatedAt": "2026-04-10T17:08:53.149Z",
   "tags": [
@@ -37,6 +37,13 @@
     "displayName": "User-49345943",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -220,7 +227,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

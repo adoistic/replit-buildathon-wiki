@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e36740c0-d7ae-4c6a-9429-70459064dc9f",
   "name": "F1 Buddy",
   "description": "F1 fan companion app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:16:33.280Z",
   "createdAt": "2026-05-02T12:16:32.615Z",
   "updatedAt": "2026-05-02T14:36:43.262Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ryan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJm8mjK_tezrdV1xyx8ALcR93CpqKzzuU2qLPJVkd9L9kBLMg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:33.280Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

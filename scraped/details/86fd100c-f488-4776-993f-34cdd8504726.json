@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "86fd100c-f488-4776-993f-34cdd8504726",
   "name": "VibeTools",
   "description": "VibeTools is a curated directory and launch platform for AI-built tools. Developers who build with Claude, Cursor, Replit, Windsurf, and other AI-native tools can submit their projects in minutes and immediately reach an audience of fellow builders actively looking for what's new. Visitors browse trending tools, filter by category, and upvote the ones they love \u2014 no account required on either side.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:48:34.475Z",
   "updatedAt": "2026-03-27T02:11:44.658Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ogho Enuku",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1060,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

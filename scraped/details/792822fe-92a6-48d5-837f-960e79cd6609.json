@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "792822fe-92a6-48d5-837f-960e79cd6609",
   "name": "Klever Route Brain",
   "description": "Build me a web app for cannabis delivery route planning in New York State only.\n\nRequirements:\n- Input multiple stops with addresses and time windows\n- Must NEVER route outside New York State\n- Optimize for shortest time and minimal backtracking\n- Add compliance warnings if route risks leaving NY\n- Show total drive time and ETA per stop\n- Mobile-friendly UI for drivers\n- Simple dashboard layout",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:23:18.618Z",
   "createdAt": "2026-05-02T12:23:17.915Z",
   "updatedAt": "2026-05-02T12:27:38.303Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rich Inzinna",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9CEeo78GVKTF-dFBDwkbyyDJUlJhacoMMtgyrhzf416slHF4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:23:18.618Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2d04299a-eb3b-43bb-955b-391af4e2d81b",
   "name": "Math Nexus AI",
   "description": "An AI-powered math calculator suite with personalized tutoring and real-time chat features to help students solve complex problems easily.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 11,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:17:16.369Z",
   "updatedAt": "2026-04-10T16:00:02.336Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Myint  Naing ",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJlc34RfJtfOijLqsLzq4_nC_t0GDNc3Ea61soSsFYRBhHwA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 6140,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -250,7 +257,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

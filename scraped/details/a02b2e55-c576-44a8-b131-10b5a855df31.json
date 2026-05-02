@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a02b2e55-c576-44a8-b131-10b5a855df31",
   "name": "The AI Trading Alert System",
   "description": "The AI Trading Alert System a comprehensive, AI-powered trading platform specifically designed for binary options traders \u2014 particularly those trading OTC (Over-The-Counter) currency pairs. It's a full Progressive Web App (PWA) that runs in the browser and can be installed on a device like a native app.\n\nThe platform receives real-time CALL/PUT trading alerts (triggered via TradingView webhooks) and intelligently filters, ranks, and delivers them to you. It analyzes signals across 6 timeframes (3m, 5m, 10m, 15m, 30m, 1h) for 64 supported symbols \u2014 12 OTC pairs, 12 regular forex pairs, 15 stocks, and 25 cryptocurrencies.",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:31:16.638Z",
   "updatedAt": "2026-03-24T20:41:55.745Z",
   "tags": [
@@ -33,6 +33,13 @@
     "displayName": "Everette Johnson",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 410,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -197,7 +204,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

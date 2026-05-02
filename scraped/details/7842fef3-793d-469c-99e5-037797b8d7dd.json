@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7842fef3-793d-469c-99e5-037797b8d7dd",
   "name": "eclat",
   "description": "La\u00c9clat \u2014 a custom cake personalization and celebration gifting platform, app-first, launching in Cairo and expanding across Egypt then MENA.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:37:54.367Z",
   "createdAt": "2026-05-02T16:37:53.504Z",
   "updatedAt": "2026-05-02T17:29:02.350Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Ahmed Mohd",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:37:54.367Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

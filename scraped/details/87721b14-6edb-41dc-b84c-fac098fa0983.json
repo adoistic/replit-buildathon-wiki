@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "87721b14-6edb-41dc-b84c-fac098fa0983",
   "name": "Been there done that",
   "description": "Been There Done That is a travel memory app that helps users turn their journeys into interactive map stories.\n\nThe app lets users mark countries they have visited on a personalised world map, create trips, add places visited, and upload travel photos. Each photo can be transformed into a passport-style stamp cut-out with the place name and date. Users can then place these stamps onto a city map and connect them in chronological order to create a dotted travel trail.\n\nThe final trip trail can be turned into a beautiful shareable story or printable travel poster, combining maps, photo stamps, dates, and memories in one visual keepsake.\n\nThe prototype includes:\n- Interactive scratch-style world map\n- Country pages with top places and restaurants\n- Trip creation and travel timeline\n- Photo-to-stamp memory cards\n- City map stamp trail\n- Shareable trip story/poster\n- Future group budget and expense-splitting concept\n\nThe aim is to make travel memories more visual, personal, and shareable \u2014 like a digital passport, scrapbook, and map combined.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:36:18.645Z",
   "createdAt": "2026-05-02T12:36:17.609Z",
   "updatedAt": "2026-05-02T13:11:04.680Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58528801",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJF1K5vtLluM1SUtH5V2FnOsCZsvNvZ3tUVR9D78JpsEz4-TQs2=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:36:18.645Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

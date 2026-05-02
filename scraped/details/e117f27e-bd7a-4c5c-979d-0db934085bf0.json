@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e117f27e-bd7a-4c5c-979d-0db934085bf0",
   "name": "Delvo AI",
   "description": "Delvo AI is an AI-powered deal intelligence platform that transforms raw opportunities into clear, actionable decisions in seconds.\n\nUsers can paste any listing, contract, investment opportunity, or business deal, and Delvo instantly analyzes it to generate a structured breakdown including a deal score, profit potential, key risks, and strategic recommendations.\n\nBuilt for agents, investors, and entrepreneurs, Delvo eliminates guesswork and speeds up decision-making by turning complex data into simple insights.\n\nInstead of manually analyzing every deal, users get an immediate signal on what to do next \u2014 helping them move faster, smarter, and with confidence.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:41:21.114Z",
   "updatedAt": "2026-03-27T10:19:45.852Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "AuthoritySignal AI",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

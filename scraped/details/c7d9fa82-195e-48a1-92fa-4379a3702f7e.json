@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c7d9fa82-195e-48a1-92fa-4379a3702f7e",
   "name": "Wariskhan",
   "description": "Wariskhan",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T02:13:29.076Z",
   "updatedAt": "2026-04-07T02:17:45.451Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Wariskhan3300770",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJN1vr0223QCJN74UNySPVBKvDJYcuVpqUtYxuezyFcaFtOa_9h=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

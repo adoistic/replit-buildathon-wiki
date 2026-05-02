@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1194b02e-1104-4905-8652-ae22a3084473",
   "name": "ForgeApp.ai",
   "description": "ForgeApp.ai is an AI-powered startup builder that transforms raw app ideas into real business opportunities. Simply enter your concept and ForgeApp generates a detailed validation report including market demand, target audience, competitors, monetization strategies, MVP features, launch recommendations, budget estimates, and growth potential. It also creates AI-generated mobile app mockup designs so you can instantly visualize what your product could look like. Designed for founders, creators, and entrepreneurs, ForgeApp.ai helps you move from idea to execution faster with clarity and confidence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T01:50:33.851Z",
   "updatedAt": "2026-04-16T02:41:27.610Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nathan Archer",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

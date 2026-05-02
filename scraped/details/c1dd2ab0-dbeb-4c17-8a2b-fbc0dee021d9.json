@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c1dd2ab0-dbeb-4c17-8a2b-fbc0dee021d9",
   "name": "Voc2Go",
   "description": "Voc2Go is an AI-powered English learning app where users build their own English style through vocabulary that is personally relevant to them. Built on proven language-learning practice, it turns passive words into active speaking through retrieval, use, context, short AI-guided conversations with Vic, mini-stories, and games. The goal is simple: help adult learners stop collecting words and start using English that feels natural, personal, and real.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:27:38.766Z",
   "createdAt": "2026-05-02T12:27:37.816Z",
   "updatedAt": "2026-05-02T15:18:30.337Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-39425108",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:27:38.766Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

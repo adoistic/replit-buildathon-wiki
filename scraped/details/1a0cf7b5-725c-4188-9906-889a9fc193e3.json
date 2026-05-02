@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1a0cf7b5-725c-4188-9906-889a9fc193e3",
   "name": "Open Minds",
   "description": "\ud83e\udde0 Tagline: Be the smartest person in the room.\n\n\ud83d\udccc About the Project\n\nOpen Minds is a mobile first cognitive training platform that transforms brain development into an engaging, game driven experience. Designed for the modern learner, the app combines short, interactive mini games with dynamic knowledge content to improve key mental faculties such as memory, focus, reasoning, perception, and intuition.\n\nUnlike traditional brain training apps that feel repetitive or overly academic, Open Minds creates a fast, rewarding feedback loop:\n\nTrain \u2192 Score \u2192 Learn \u2192 Improve\n\nUsers engage in scientifically inspired cognitive challenges like N-back memory tasks, Stroop-based focus tests, and pattern reasoning games. Each session generates performance data that powers a personalized feedback system, helping users understand their strengths and weaknesses over time.\n\n\ud83e\udde9 Key Features\n\ud83c\udfae Cognitive Game Hub: A collection of fast-paced mini-games targeting different mental skills.\n\ud83e\udde0 AI Coach (Rule-Based): Provides real-time, personalized feedback based on user performance.\n\ud83d\udcca Openness Score: A dynamic metric calculated from recent sessions to reflect overall cognitive engagement and growth.\n\ud83d\udcda Knowledge Hub: Delivers daily \u201cThis Day in History\u201d insights powered by sources like Wikipedia, combined with lightweight quizzes to reinforce learning.\n\ud83d\udd01 Adaptive Learning Loop: The system tracks user behavior and recommends games and knowledge content based on performance trends.\n\n\u2699\ufe0f How It Works\nUsers play short cognitive games (under 60 seconds)\nPerformance is tracked (accuracy, speed, score)\nThe system analyzes recent sessions\nPersonalized feedback and recommendations are generated\nDaily knowledge content reinforces curiosity and learning\n\nThis creates a continuous improvement loop that keeps users engaged and progressing.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:06:26.558Z",
   "updatedAt": "2026-03-31T14:01:09.492Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tselote Haimanot",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLBhO4elshCCGp_nw5pW5jTVjtjC8zx1RgivO_GVKKdrymhuAMo=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

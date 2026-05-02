@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "20372c25-946f-45db-9048-32feb9b94d2d",
   "name": "Gray Fabric Factory management",
   "description": "Gray Fabric Factory management  project for the automation of gray fabric factory so that the workflow can make work easier in the factory",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:08:03.662Z",
   "createdAt": "2026-05-02T18:08:02.824Z",
   "updatedAt": "2026-05-02T18:13:50.329Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Sanchalaanita",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIY5fSxmBEc5lrIeqtd7iIs14-LBfCz5MXsmOHQYJs8ekcZIA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:08:03.662Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

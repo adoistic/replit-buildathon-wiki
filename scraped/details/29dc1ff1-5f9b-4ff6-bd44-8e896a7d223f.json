@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "29dc1ff1-5f9b-4ff6-bd44-8e896a7d223f",
   "name": "Emailwings",
   "description": "EmailWings: The Unfair Advantage Every Marketer, Sales Team & Business Needs\nFind them. Verify them. Reach them. Track them. Hire them. Convert them. All in one platform and yes, it's free to start.\n\nEmailWings is the world's most complete email intelligence and outreach platform. Whether you're a solo founder, a growing agency, or an enterprise sales team, EmailWings gives you every tool you need to dominate your outreach game from day one.\n\nEmail Extractor\nPull verified email addresses from any website, niche, or industry in seconds. Your next 1,000 leads are already out there EmailWings finds them for you.\n\nEmail Verifier\nEliminate bad addresses before they hurt your sender reputation. Real time verification ensures every email you send lands where it matters the inbox.\n\nBulk Sender\nSend thousands of personalized emails at scale with built in SMTP rotation and inbox placement optimization. No spam folder. No limits. Just results.\n\nEmail Tracker\nSee who opened your email, clicked your link, and exactly when they did it. Stop guessing and start closing with real time engagement intelligence.\n\nLead Finder\nAccess a massive B2B contact database. Filter by industry, job title, company size, and location then reach out instantly without leaving the platform.\n\nJob Finder\nDiscover verified hiring contacts and decision makers at companies actively recruiting, one click to apply for thousands opportunity with your smtp setup. Perfect for recruiters, job seekers, and B2B outreach targeting growing teams.\n\nWhatsApp Finder\nTurn email leads into WhatsApp contacts instantly. Reach your audience on the platform they actually respond to and multiply your conversion rate overnight.\n\nAI Email Templates\nGenerate complete, high converting email campaigns with a single again.\n\nAI Humanizer & Bypass Tool\nMake every AI generated email sound 100% human. Our built in humanizer rewrites and refines AI content to bypass spam ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:18:08.050Z",
   "createdAt": "2026-05-02T13:18:07.263Z",
   "updatedAt": "2026-05-02T13:38:05.467Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "PRECIOUS  NDU",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:18:08.050Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

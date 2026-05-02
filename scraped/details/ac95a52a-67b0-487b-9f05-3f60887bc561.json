@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ac95a52a-67b0-487b-9f05-3f60887bc561",
   "name": "Mirro",
   "description": "Mirro is an AI-powered sales for sales reps on live prospect calls. It does two things:\n\nInstant answers \u2014 when a prospect asks any question at all whether about security, compliance, or pricing, Mirro surfaces the right answer from your knowledge base immediately, so you never have to be caught of guard.\n\nLive personalized decks \u2014 as the conversation unfolds, Mirro creates a personalised presentation from what the prospect actually said. Using their actual pinpoints and challenges which you can present it on the spot or share a link the moment the call ends",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:20:08.778Z",
   "updatedAt": "2026-04-10T17:00:58.093Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Switchd",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

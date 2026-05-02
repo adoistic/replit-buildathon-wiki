@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "320aadb7-315e-40df-872f-ee3e151f866d",
   "name": "PokerPal (working title)",
   "description": "A platform to plan your home game, Track your Bankroll, and training module to practice identifying odds and improve decision making",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:23:00.983Z",
   "updatedAt": "2026-04-10T17:09:01.821Z",
   "tags": [
@@ -48,6 +48,13 @@
     "displayName": "Chad Parkhurst",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI7dALufSygwr968UcEDZEPnGBQqi5_4SQsvgNnbC06jiCtd0tC=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -231,7 +238,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

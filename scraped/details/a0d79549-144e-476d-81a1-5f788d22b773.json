@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a0d79549-144e-476d-81a1-5f788d22b773",
   "name": "AI Crypto Decision Assistant",
   "description": "Simple Crypto Decisions in Seconds\n\nThis project is an AI-powered tool designed to help beginners make smarter crypto trading decisions without confusion.\n\nMany beginners lose money because they rely on emotions instead of data. This tool solves that problem by providing a clear and instant decision: BUY, SELL, or HOLD.\n\nThe system uses real-time market data and simple analysis to generate easy-to-understand signals. Instead of complex charts, users get a clear answer in seconds.\n\nTo use the app:\n- Add a coin (e.g., BTC, ETH)\n- Click \"Analyze\"\n- Instantly receive a decision with basic reasoning\n\nThis is the initial version of a larger vision:\nIn the future, it will evolve into a fully autonomous AI agent that analyzes the market deeply and makes intelligent trading decisions.\n\nNote: This tool provides educational signals and not financial advice.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-08T07:39:11.533Z",
   "updatedAt": "2026-04-09T17:30:20.699Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "SaharNoori",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK8ZmCSniSeIM8J6tpnBl9Cf7Lfer4DfviKdGD19VFxRuPi9Q=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 7915,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

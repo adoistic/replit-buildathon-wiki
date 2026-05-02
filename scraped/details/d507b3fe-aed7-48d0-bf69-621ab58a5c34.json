@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d507b3fe-aed7-48d0-bf69-621ab58a5c34",
   "name": "SoulSip \u2014 The Manifestation Water Bottle",
   "description": "\ud83d\udca7 SoulSip \u2014 Drink with Intention. Manifest with Every Sip.\n\n5\u201315 million people worldwide tape handwritten affirmation notes to their water bottles as a daily manifestation ritual. The notes get wet, fall off, and look messy. No technology exists to serve this community \u2014 until now.\n\nSoulSip is the world's first smart manifestation water bottle with an e-ink display. Users write their intentions in their own handwriting directly in the app \u2014 \"I am healthy,\" \"I am abundant,\" \"I attract success\" \u2014 and it instantly appears on the bottle's e-ink screen, looking exactly like a real paper note. Every sip becomes a conscious act of belief.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T16:33:03.867Z",
   "createdAt": "2026-05-02T16:33:01.818Z",
   "updatedAt": "2026-05-02T18:53:32.906Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "vamshi k",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJMKEqRs6abNpP3ODoABh0_pt7Hfh7qbGEqWRSz5D4y_SfLxQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:33:03.867Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6d686287-ddc0-4cbd-bf15-84d58ef64e0e",
   "name": "VibeBlox",
   "description": "VibeBlox. Describe. Analyse. Build.\nTurn your app idea into a structured, audited, AI-ready build plan \u2014 before a single token is spent.\nOptimised for Replit Agent 4. Works with Cursor, Lovable, Bolt, and Claude Code.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T12:22:20.624Z",
   "updatedAt": "2026-04-10T16:26:21.654Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Pitch Junkie",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 3810,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

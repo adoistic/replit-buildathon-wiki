@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "00c6ca24-3165-4fd4-ad9e-f20e3d629e37",
   "name": "OjaExpress",
   "description": "Skip the stress of the market \u2014 OjaExpress helps busy households and small food businesses reliably get fresh market ingredients without visiting crowded markets.\n\nIn cities like Lagos, going to the market can be time-consuming, stressful, and unpredictable. OjaExpress solves this by connecting users with trusted market runners who shop and deliver fresh produce quickly and efficiently.\n\nUsers can simply type or send a voice note of their market list, and the platform converts it into a structured order, assigns a runner, and tracks delivery in real time.\n\nOjaExpress bridges the gap between traditional markets and modern convenience, making everyday life easier for busy professionals, families, and small food vendors.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 22,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:37:39.520Z",
   "updatedAt": "2026-04-15T21:49:24.267Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Esther Okhukpe",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLWNo3tPcv2wXrYQ5yDorXDuzeHTYL_bHWjsW1Ss5nakqpbrAhhpQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 22,
+  "bucksTotal": 5713,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

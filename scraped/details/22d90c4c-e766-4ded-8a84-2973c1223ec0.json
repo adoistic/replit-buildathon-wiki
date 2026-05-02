@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "22d90c4c-e766-4ded-8a84-2973c1223ec0",
   "name": "Kompona",
   "description": "Kompona is a multiplayer memory card matching game where you flip cards to find matching pairs, competing against AI opponents or real players online across multiple themed card packs. Challenge yourself with ELO-based rankings, seasonal tournaments, and difficulty levels from beginner to legendary \u2014 all in a beautifully designed, fast-paced game built for every skill level.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:14:42.676Z",
   "createdAt": "2026-05-02T16:14:41.635Z",
   "updatedAt": "2026-05-02T16:30:00.855Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-33831478",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:14:42.676Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

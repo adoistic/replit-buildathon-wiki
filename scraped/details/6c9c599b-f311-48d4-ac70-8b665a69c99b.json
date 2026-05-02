@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6c9c599b-f311-48d4-ac70-8b665a69c99b",
   "name": "Biblios",
   "description": "A full-stack community library management system for condominiums. Administrators can manage the book catalog, loans, and reservations, while residents can browse and reserve books directly from their smartphones \u2014 no app installation required.\nUsing IA to add books.\n\nIn dev mode use:\nAdmin: admin@biblioteca.com / admin123\nReader: carlos@email.com / reader123\n\nCost to execute the project: $2\n\nOpenSource: https://github.com/made-with-IA/Cond-Library-h26\nhttps://cond-library-h26.replit.app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T13:13:07.740Z",
   "updatedAt": "2026-04-02T20:02:33.408Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "LeoHMoraes-Floripa",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLOjqPQlqcMPc8Q8bzIw6t4Wkw27lOh1vbdPdJ1bp2uVf9_s6w68A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

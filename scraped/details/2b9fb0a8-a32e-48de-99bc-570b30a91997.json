@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2b9fb0a8-a32e-48de-99bc-570b30a91997",
   "name": "RealityOS \u2014 Build Your Reality with AI",
   "description": "Most AI tools help you generate ideas. Some help you build apps.\n\nBut none help you actually execute in the real world.\n\nRealityOS changes that.\n\nIt takes a single goal \u2014 like starting a business, learning a skill, or launching a project \u2014 and instantly turns it into a complete execution system.\n\nYou get:\n\u2022 A clear strategy tailored to your country\n\u2022 Step-by-step tasks and milestones\n\u2022 Built-in tools like landing pages and outreach systems\n\u2022 A progress system to track real-world results\n\nThis isn\u2019t just another AI tool.\n\nIt\u2019s an operating system for turning ideas into reality \u2014 anywhere in the world.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:19.576Z",
   "updatedAt": "2026-03-24T16:26:54.682Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-38853330",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNs-wtLLm4DWgK6CjYz09s5eDnL7ipQYYkktimaQ-jgZIkSblUSQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

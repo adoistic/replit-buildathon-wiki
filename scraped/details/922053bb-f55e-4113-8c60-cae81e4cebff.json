@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "922053bb-f55e-4113-8c60-cae81e4cebff",
   "name": "AdaptLearn",
   "description": "What if learning didn\u2019t feel like a test\u2026 but like an adventure that \"understands you\"?\nMeet AdaptLearn- an AI-powered adaptive learning platform designed to think like a great teacher, not just generate questions.\nInstead of throwing random quizzes at kids, AdaptLearn builds a *living map of understanding*. Every session starts with a personalized, theme-based experience (because kids engage better when learning feels like a story, not a worksheet). But here\u2019s where it gets powerful \ud83d\udc47\nBehind the scenes, AdaptLearn is constantly analyzing *how* a child thinks.\nGot a question wrong? We don\u2019t just say \u201cincorrect.\u201d\nWe identify the exact misconception behind that choice and respond with targeted feedback that corrects the thinking not just the answer.\nStruggling with fractions? Maybe the real issue is multiplication foundations. AdaptLearn traces this through a concept prerequisite graph, walking backward to find the true root gap \u2014 just like a skilled tutor would.\nThis is learning that adapts.\nThis is feedback that teaches.\nThis is progress you can see.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T16:39:18.213Z",
   "updatedAt": "2026-04-09T17:46:20.740Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "captain price",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJEIiGJPGl0smsQbo0RGeIHlCwBfnkbZt_aA887c8tbthnD6g=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

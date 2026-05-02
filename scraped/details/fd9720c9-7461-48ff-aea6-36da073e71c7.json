@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fd9720c9-7461-48ff-aea6-36da073e71c7",
   "name": "Smart Expense Splitter",
   "description": "\ud83d\udcb8 Smart Expense Splitter\nLike Splitwise but smarter:\nAuto detect transactions\nPredict spending patterns",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:44:31.313Z",
   "updatedAt": "2026-03-27T00:50:43.395Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Sai Kalyan Matta",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1610,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

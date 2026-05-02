@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b9db7bb9-3190-4783-9c62-2c600ea00e8d",
   "name": "Substrayt",
   "description": "Substrayt is a real-time spatial intelligence system that guides physical work as it happens. Instead of relying on manuals or delayed instructions, workers can simply point their phone or use wearable devices to receive live, step-by-step guidance in their environment. Substrayt runs alongside the user, understanding context and adapting in real time, turning complex tasks into guided execution. Every session is captured and structured, allowing the system to learn from real-world work and continuously improve over time.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:18:47.176Z",
   "updatedAt": "2026-04-10T15:39:18.057Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "jared palmer",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNPlDM5xLziad1obN7b1V-IU5_CirPcMyhN7hO71CN6Z_2DA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 2350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

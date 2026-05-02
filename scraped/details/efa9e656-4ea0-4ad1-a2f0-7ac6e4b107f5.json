@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "efa9e656-4ea0-4ad1-a2f0-7ac6e4b107f5",
   "name": "League Fuel Finder",
   "description": "A health-first fueling app for developing athletes. League Fuel Finder helps young athletes know what to eat and drink before and after training based on their age, sport, schedule, and session demands. It\u2019s built to support performance, recovery, hydration, and long-term health. The app also uses streaks and community challenges to help athletes build consistent habits that protect them for tomorrow.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:08:53.230Z",
   "updatedAt": "2026-04-10T16:32:14.216Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "JenniferKoo",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

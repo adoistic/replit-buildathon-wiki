@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "834b2c8c-b9fb-47a8-b0d6-adb7b3d33c24",
   "name": "Ellani",
   "description": "Ellani is women\u2019s only right sharing app with a female verification system. This puts the power back in women\u2019s hands.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:18:18.822Z",
   "createdAt": "2026-05-02T13:18:17.991Z",
   "updatedAt": "2026-05-02T13:35:04.615Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Addy O",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIJ3EsmoY7zAbQoXLa_P5z92jvepfCa1-kC3hHwED-7MKyrlXXt4Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:18:18.822Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

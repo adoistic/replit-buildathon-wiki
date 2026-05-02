@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "76f49d39-55ae-4b39-821d-db0f191f0ef9",
   "name": "AURA CAL- calculate your aura",
   "description": "Aura cal. is a sophisticated personal aura analytics application designed to provide objective, data-driven insights into your personal presence, charisma, and social energy \u2014 commonly referred to as \"aura.\"In today's hyper-connected world, understanding how others perceive you remains a significant challenge. People often struggle to accurately assess their own impression, confidence, and magnetic appeal in social, professional, and digital environments. AuraForge solves this problem by delivering precise aura calculations and unbiased external validation.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:10:08.636Z",
   "createdAt": "2026-05-02T15:10:07.573Z",
   "updatedAt": "2026-05-02T18:43:38.671Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "D7746963",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLeu2zao7FppB3rwCEqRsErEG1nP7JZERC8rU4Y5AKYc_1zebA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:10:08.636Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

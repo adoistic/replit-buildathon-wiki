@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "cf37a0e6-955b-4ab7-8466-cfcf824bf1d6",
   "name": "Trade Therapist",
   "description": "Your trades have feelings. We listen.\n\nTrade Therapist is the first trading journal that analyzes your emotional P&L. After every trade, you voice-record a 30-second reflection. Our AI coach, Dr. Trade, instantly detects your emotional state \u2014 FOMO, fear, greed, revenge, calm, confidence \u2014 tags your behavioral patterns, and delivers a one-line verdict in a sharp, tough-love voice: \"You traded the crowd, not the chart.\"\n\n90% of retail traders lose money. Almost none of it is because they don't know technical analysis \u2014 it's psychology. Existing trading journals are spreadsheets with charts: they tell you what you traded. Trade Therapist tells you why, and stops you from doing it again.\n\nWhat it does:\n- Voice-journal after every trade (browser Web Speech API, zero friction)\n- AI emotion + behavior analysis (Groq Llama 3.3 70B)\n- Color-coded dashboard with emotion chips and Dr. Trade verdicts\n- Insights: win rate by emotion, P&L by hour-of-day, top trigger words\n- Weekly psychology report \u2014 one stat that tells the story (\"Win rate when calm: 71%. In FOMO: 14%.\")\n\nStack: Replit Agent \u00b7 Node.js + Express \u00b7 Postgres \u00b7 Tailwind .shadcn ui\u00b7 Chart.js \u00b7 Groq \u00b7 Web Speech API\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": "2026-05-02T12:22:31.474Z",
   "createdAt": "2026-05-02T12:22:30.810Z",
   "updatedAt": "2026-05-02T19:10:55.323Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "yassine bassoumi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK8coYOCeJ3o6XKHn3aTBp-O2r_KS8sRCNHJuq2X4faPw3siQo=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:22:31.474Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

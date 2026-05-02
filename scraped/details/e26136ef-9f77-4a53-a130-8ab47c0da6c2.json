@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e26136ef-9f77-4a53-a130-8ab47c0da6c2",
   "name": "Get the W",
   "description": "Get the W is the first fantasy sports app built for the WNBA. \n\nThis project is an accumulation of a lifetime of fandom and dreams to create something like this. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:46:10.853Z",
   "createdAt": "2026-05-02T16:46:10.050Z",
   "updatedAt": "2026-05-02T18:43:52.693Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jennie Littleton",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777724048626_ee67532a529ffb62ca276f5dbd2615ee.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:46:10.853Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

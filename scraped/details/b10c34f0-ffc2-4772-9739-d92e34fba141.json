@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b10c34f0-ffc2-4772-9739-d92e34fba141",
   "name": "Stick2IT!",
   "description": "Most apps nag you. Stick2IT! learns from you.\n\nYou define your rules \u2014 as broad or as specific as you want. \"Stop scrolling at 1 AM\" gets generic warnings. \"Stop scrolling at 1 AM on weeknights when I have a 6 AM meeting\" gets smart warnings, timed and contextual. The more specific you are, the more the app understands what actually matters to you \u2014 and the more effective the nudges become.\n\nUnlike preset automations (screen dimming, device shutoffs), Stick2IT adapts. It learns your patterns, your exceptions, your real constraints. A grocery store trip near your house triggers a shopping list reminder. A budget threshold gets flagged differently depending on whether it's a weekday splurge or weekend treat.\n\nEarn badges. Close rings. Stay on track. Gamification keeps you motivated \u2014 because accountability shouldn\u2019t feel like punishment. And if your goals align with partner brands? Unlock discounts on the products and services that help you win.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:07:51.888Z",
   "updatedAt": "2026-04-10T16:57:05.790Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Diceman Washington",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

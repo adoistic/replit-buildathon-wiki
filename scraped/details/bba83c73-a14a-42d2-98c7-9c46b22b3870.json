@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bba83c73-a14a-42d2-98c7-9c46b22b3870",
   "name": "Styleswipper",
   "description": "You know that moment when an AI tool asks \"describe what you want\" and you freeze? You're not alone. Most people can't put their design taste into words. That's why every AI-built app looks the same.\n\nStyle Swiper fixes this. Instead of typing a prompt, you swipe. Like Tinder, but for design styles.\n\nWe show you 125 real design aesthetics \u2014 Art Deco, Vaporwave, Neumorphism, Brutalism, you name it. Each one comes with a live preview you can tweak with color pickers and sliders. Swipe right on what you like, left on what you don't.\n\nWhen you're done, AI analyzes your picks and generates a fully styled single-page HTML prototype that blends your favorite aesthetics into one cohesive design. Not a mood board. Not a color palette. A real web page you can download, edit, or open directly in Replit and keep building.\n\nNo design skills needed. No prompt engineering. Just your taste.\n\nBuilt with Replit Agent 4.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-02T12:49:58.878Z",
   "updatedAt": "2026-04-09T18:20:05.579Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nyangoma Borg",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIZx1MNE5etkD8FfNeGITA6Zxd2B7jq0hxVyCgV3q73jRjLbjpS=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 4900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

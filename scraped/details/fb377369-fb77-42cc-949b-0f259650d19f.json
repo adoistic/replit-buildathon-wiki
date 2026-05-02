@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fb377369-fb77-42cc-949b-0f259650d19f",
   "name": "Axiom OS",
   "description": "Axiom Research OS: The \"Associate in a Box\"\nAxiom Research OS is an autonomous intelligence platform designed to replace the manual \"grind\" of high-stakes research. While standard AI tools provide quick summaries, Axiom performs a \"Slow AI\" deep-dive\u2014spending hours scouring thousands of sources to find the hidden truths that others miss.\n\nWhat it does for you:\nAutomates the Grind: Instead of spending 40 hours manually checking news, filings, and sentiment, you select a \"Playbook\" (like M&A Due Diligence or a Forensic Audit) and let the agent take over.\n\nSelf-Correcting Intelligence: It doesn't just search; it triangulates. If it finds a contradiction\u2014like a revenue figure that doesn't match a tax filing\u2014it autonomously loops back to verify the truth before you ever see the report.\n\nAudit-Ready Proof: It provides more than just answers; it gives you an Evidence Ledger. Every claim is backed by a credibility score and a direct link to the source, so you can walk into a boardroom with total confidence.\n\nThe Outcome:\nAxiom turns a week-long research project into a 2-hour autonomous cycle, delivering a polished, McKinsey-style executive report (PDF) and a verified data treasure chest. It\u2019s not just a search tool; it\u2019s a strategic asset that ensures you never miss a red flag again.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:41:03.770Z",
   "createdAt": "2026-05-02T12:41:02.909Z",
   "updatedAt": "2026-05-02T17:00:33.899Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Tanmay Bohra",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:41:03.770Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -158,7 +165,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

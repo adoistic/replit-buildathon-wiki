@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "545af2e6-02c3-477b-8fe2-9be8c6cf8af9",
   "name": "Pulse Assign",
   "description": "PulseAssign is a simple real-time dashboard that shows exactly which consultants in a firm are available using clear colour-coded statuses.\nManagers can quickly filter by skills, location, seniority or rate, then use the smart matching engine to find the best person for a new project in seconds instead of sending endless emails or checking spreadsheets.\nThe app automatically tracks utilisation, prevents overallocation, and helps consulting firms reduce idle time, avoid burnout, and increase billable hours, turning wasted capacity into real revenue.\n\nTo test the app, you can use the following login details:\nHR Manager\n\nEmail: admin@pulseassign.co.za\nPassword: Admin1234!\n\nManager\nEmail: manager@pulseassign.co.za\nPassword: Manager1234!\n\nConsultant\nAny login details\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T15:34:41.394Z",
   "updatedAt": "2026-04-10T15:57:38.595Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Spicey",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "49745263",
@@ -264,6 +270,5 @@
       "profileImageUrl": null,
       "inviteId": "acbeec60-9c46-4723-b029-3faa4239ffe6"
     }
-  ],
-  "awards": []
+  ]
 }

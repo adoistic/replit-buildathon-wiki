@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "41ece6f2-3f30-453e-b4b3-adbf01ab23b2",
   "name": "ORB STRATEGY SCANNER",
   "description": "ORB Terminal is a real-time stock scanner that identifies high-probability intraday trading setups during the first minutes of market open. It monitors a curated watchlist of stocks, detects momentum shifts as they happen, and delivers precise entry signals with built-in risk management, including stop loss placement and multiple profit targets.\n\nThe dashboard gives you a live view of every stock's current status, interactive charts with entry and exit levels plotted in real time, and a signals panel that tracks every trade with profit factor scoring. A built-in trade journal records your daily and monthly performance automatically.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T20:14:26.497Z",
   "updatedAt": "2026-03-30T20:26:40.467Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Steve K",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJtN0rt4z0vKtnyA9lIMkoKs_aS3c0vmpfetDZd3iPfVJca42Yb=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

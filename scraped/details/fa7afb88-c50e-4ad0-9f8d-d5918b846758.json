@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fa7afb88-c50e-4ad0-9f8d-d5918b846758",
   "name": "The Nudge Project: building human connection in the age of AI",
   "description": "hi team replit!\n\n(full transparency, I have ADHD so I use AI to help me structure my thoughts, otherwise I go off piste)\n\nI stumbled into your hackathon at Techarena in Stockholm in February\u2026 and got hooked. I\u2019ve been building with your platform ever since. At this point I might need an intervention (or free credits \ud83d\ude04).\n\nHi, I\u2019m Shaena. I\u2019m a professional Wing Woman. I design human connection.\n\nWhen was the last time someone showed up for you\u2026 without being asked?\n\nI grew up watching my mom build something out of nothing. She created The Rainbow Society, helping children with life-threatening illnesses. She had no money, no network, just a belief that connection could change everything.\n\nAnd somehow\u2026 it did.\n\nThat stayed with me.\n\nBecause now we\u2019re building a world that is faster, smarter, and more automated than ever\u2026 but we\u2019re not building more care.\n\nSo I built The Nudge Project.\n\nA simple human connection experience powered by small prompts:\n\ncheck in on someone\ngive a genuine compliment\nintroduce two people\nask how someone\u2019s really doing\n\nNothing big. Just small actions that turn intention into connection.\n\nI built it using Replit through rapid, vibe-coded prototyping.\n\nAI didn\u2019t replace the human part.\nIt made it easier for humans to show up for each other.\n\nAnd that\u2019s the point.\n\nBecause AI can do a lot.\n\nBut it won\u2019t check in on you.\nIt won\u2019t notice you\u2019re struggling.\nIt won\u2019t sit beside you when things fall apart.\n\nHumans do that.\n\nOr at least\u2026 we can.\n\nThe Nudge Project is a small way to make that happen more often.\n\nBuilt with AI.\nPowered by humans.\n\nBecause no matter how advanced technology becomes\u2026\n\nwe will always need each other.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:42:20.577Z",
   "createdAt": "2026-05-02T16:42:19.739Z",
   "updatedAt": "2026-05-02T17:33:10.800Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shaena Harrison (Wing Woman)",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1771078001208_a0c0704410e342c2d5e5091621114ca2.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:42:20.577Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

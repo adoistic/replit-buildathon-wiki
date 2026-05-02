@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "dca3a2a3-9712-4a6a-8cf5-a747b5f8eef0",
   "name": "Cosec Core Banking system",
   "description": "CoreChain is a next-generation core banking platform built for the Zimbabwean financial environment \u2014 and beyond. It replaces legacy systems like Temenos T24 with a modern, AI-powered, blockchain-secured alternative that meets real regulatory demands out of the box.\n\nAt its core, CoreChain runs a custom SHA-256 blockchain general ledger with double-entry accounting, Merkle root integrity checks, and proof-of-work verification \u2014 making every transaction tamper-proof and fully auditable. On top of that sits an AI Intelligence Hub for automated loan underwriting, regulatory briefings (RBZ, Basel III), credit scoring, and balance-sheet stress testing.\n\nThe system handles Zimbabwe's 10-currency RBZ framework natively, automates IMTT and VAT tax deductions under Finance Act 13/2023, and integrates with ZimSwitch (ZIPIT) and Paynow. Compliance is built in \u2014 OFAC/UN sanctions screening, AML monitoring, Capital Adequacy (Basel III) reporting, and a 3-step dual-control authorization chain protect every sensitive operation.\n\nBuilt with React 19, TypeScript, TailwindCSS, and a Laravel 13 REST API backed by PostgreSQL, CoreChain ships with 70+ features across 17 modules: multi-currency account management, tiered KYC onboarding, loan origination pipelines, Nostro/Vostro treasury ops, interbank lending, fixed-income portfolio tracking, and a full customer self-service portal.\n\nThis is not a demo \u2014 it is a production-grade banking operating system.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:42:55.310Z",
   "createdAt": "2026-05-02T12:42:54.639Z",
   "updatedAt": "2026-05-02T13:02:22.565Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-55766136",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:42:55.310Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1f3edb6d-fdd2-41c6-b390-945abb5b8e7c",
   "name": "NephroShield",
   "description": "NephroShield is an AI-powered kidney health companion that helps users monitor risk factors, track symptoms, and understand lab results \u2014 making early detection of kidney disease accessible to everyone. Built to empower patients and caregivers with clear, actionable insights.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:52:00.423Z",
   "createdAt": "2026-05-02T12:51:59.574Z",
   "updatedAt": "2026-05-02T18:23:16.705Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ahmed 3aabed",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKUfPPlG2nAOsTlTqpMIqNrCRRs4AkzknH78Qyu3OFfnGjGJQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:52:00.423Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

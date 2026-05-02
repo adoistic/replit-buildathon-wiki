@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "66007bb2-670d-42a8-ba3f-f4ca4d649174",
   "name": "WhoCalled.fyi",
   "description": "WhoCalled.fyi is an AI-powered platform that helps users instantly identify unknown callers. By combining phone number analysis with community reports, it provides a clear risk level (safe, telemarketer, or potential scam) along with intelligent explanations.\n\nUsers can search any number, view real-time community feedback, and contribute their own reports to help others avoid spam and fraudulent calls. The goal is to make caller identification simple, transparent, and community-driven.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:02:43.980Z",
   "updatedAt": "2026-03-25T04:50:31.582Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-56461173",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

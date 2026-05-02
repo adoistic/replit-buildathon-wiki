@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c5e667d9-d38e-4ff3-be4e-18c2dd353228",
   "name": "ereja",
   "description": "Multi-Vendor Social E-commerce Web Application (With Multi-Agents AI Personalized Per User)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:27:10.713Z",
   "createdAt": "2026-05-02T12:27:09.883Z",
   "updatedAt": "2026-05-02T12:35:31.507Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Kennedy Ratemo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIpdTaXCq0rWvoLyK68BYgyDVrd4J70GE2KZTcZxymhovpc-A8=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:27:10.713Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

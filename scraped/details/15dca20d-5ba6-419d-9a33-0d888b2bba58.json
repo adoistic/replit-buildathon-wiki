@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "15dca20d-5ba6-419d-9a33-0d888b2bba58",
   "name": "ITZA Smart Fishing Planner",
   "description": "ITZA Smart Fishing Planner is an AI-assisted fishing trip planning tool built for anglers.\n\nThe project helps anglers choose better fishing days by combining practical fishing factors like tide movement, wind, weather, moon phase, and catch patterns. Instead of guessing when to fish, anglers can check a simple smart score and understand whether a spot or day looks good for fishing.\n\nThis buildathon version is a safe demo concept inspired by the ITZA Anglers app. It focuses on helping the angling community plan smarter trips, avoid failed sessions, and learn from fishing conditions in a simple and mobile-friendly way.\n\nKey features:\n- Smart fishing day score\n- Tide and bite window style planning\n- Spot-based trip planning concept\n- Simple angler-friendly UI\n- Built as a demo that can later be improved into a production feature",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:24:10.541Z",
   "createdAt": "2026-05-02T12:24:09.521Z",
   "updatedAt": "2026-05-02T12:50:52.637Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Abhishek Alekar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIofdV2JSDp1IMHObDfY9bL2TZXMRdnsNsDNPVtF5IKhFezLw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:24:10.541Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

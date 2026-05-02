@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "586c903a-e181-424d-a43d-fd7e71f0e25c",
   "name": "Agent Shield",
   "description": "Agent Shield is a security firewall for healthcare AI chatbots and agents. It scans for prompt injections and redacts patient data in real time, preventing PHI leaks and HIPAA violations. Hospitals integrate it with no code setup\u2014we handle compliance so they don't have to.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T20:43:47.524Z",
   "updatedAt": "2026-03-27T15:56:56.752Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Vasu Patel",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

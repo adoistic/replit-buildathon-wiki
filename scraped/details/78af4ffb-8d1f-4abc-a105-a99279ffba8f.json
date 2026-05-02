@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "78af4ffb-8d1f-4abc-a105-a99279ffba8f",
   "name": "Niche Finder Ai",
   "description": "Niche Finder AI is a real-time market intelligence tool that discovers underserved, high-opportunity niches globally using AI.\n\nIt analyzes any topic and instantly generates:\n\nUnderserved niche ideas\nOpportunity score\nCompetition level\nFuture growth insights\nTarget audience\nMonetization strategies\n\nInstead of spending hours on research, users get validated business ideas in seconds.\n\nBuilt to help entrepreneurs, creators, and startups make smarter, data-driven decisions and avoid saturated markets.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:07:15.388Z",
   "createdAt": "2026-05-02T17:07:14.518Z",
   "updatedAt": "2026-05-02T18:47:28.593Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Muhammad Zeeshan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJQJ_tUnePAx_eUoMd-EvzYJsdAE2z8D63hMK4jLnolB0j732Mr=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:07:15.388Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7213a85a-162a-4290-b02e-1cab941b45b9",
   "name": "FiNet",
   "description": "A strategic vision to \"revamp finance with AI for the world\" by targeting CFO, accounting firms, and SMBs.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:05:36.941Z",
   "createdAt": "2026-05-02T12:05:35.989Z",
   "updatedAt": "2026-05-02T15:32:39.633Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Nidhal Shaikh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocID9ClRxtgi26UljG1zCncQNUsbXTCKFA96_Nw0VEWvCPU5kUCV=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:05:36.941Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

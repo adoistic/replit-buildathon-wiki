@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "add80f46-2f20-487a-92c8-66df51d17b24",
   "name": "StudyBeat",
   "description": "StudyBeat is an AI-powered study tool that transforms dense, forgettable study notes into catchy rhymes, raps, songs, jingles, and poems that actually stick.\n\nThe problem it solves: Traditional studying is passive and inefficient. Students re-read the same notes over and over, yet still forget 70% of what they've read within 24 hours. Music and rhythm are proven memory anchors we remember song lyrics from decades ago without trying.\n\nWhat it does: You paste any study material biology notes, history facts, vocabulary choose a style (Rhyme, Rap, Song, Jingle, or Poem), and in seconds the AI rewrites it as a memorable, rhythmic piece you can read, play back as audio, and save to your library.\n\nWho it's for: Students of any age who want to study smarter, not longer especially those who retain information better through auditory or creative learning.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:45:47.784Z",
   "updatedAt": "2026-04-10T18:03:10.957Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Keoni Keanu",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIdiFmoj9UEv1hQIqwr0UFsvrSH6mNs4dKU1twnfvZiwyhLQw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 2350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

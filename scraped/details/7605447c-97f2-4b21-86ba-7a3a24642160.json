@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7605447c-97f2-4b21-86ba-7a3a24642160",
   "name": "Voyager",
   "description": "Voyager gives AI agents verifiable identity and secure permissions across systems - so businesses and users know what they're allowed to do before they act.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T19:27:24.617Z",
   "updatedAt": "2026-04-02T17:58:07.120Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Designer Malcolm",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774905381635_9939fd3c30a3326fed0d2aaa676d98ad.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

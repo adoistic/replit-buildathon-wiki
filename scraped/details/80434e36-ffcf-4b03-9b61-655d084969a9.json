@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "80434e36-ffcf-4b03-9b61-655d084969a9",
   "name": "Diver",
   "description": "Diver exists because Google Analytics SUCKS. Why does Google Analytics suck? It's because its reporting focuses on the wrong metrics, like top pages and number of visitors, because those are what beginner users are most interested in. What really matters is conversions. PERIOD. (Unless it's not. \ud83d\ude02) Any conversation about top pages, visitors, countries, devices, etc. should be framed around conversions, not the other way around. The #1 job of your website is to make conversions. Unfortunately, getting this data from Google Analytics is cumbersome. Anyone who has tried creating Explorations knows what I\u2019m talking about. Why is this so hard??\n\nDiver exists to tell stories of your website\u2019s conversions that are easy to understand and explain to stakeholders. Diver is a conversion diagnostics and optimization intelligence platform for marketers. It unifies marketing and behavioral data from multiple channels (e.g. Google Analytics, Google Ads, Google Search Console) and continuously answers:\n\n- What is producing conversions?\n- Which sources produce the most valuable conversions?\n- Where is friction occurring in the funnel?\n- Which channels are wasting money?\n- Which pages should be optimized first?\n- What action should be taken next?\n\nThe platform prioritizes:\n\n- conversion efficiency\n- conversion quality\n- conversion velocity\n- conversion profitability\n- conversion stability\n\nDiver connects the full causal chain:\n\nChannel \u2192 Session \u2192 Intent \u2192 Behavior \u2192 Friction \u2192 Conversion \u2192 Value \u2192 Cost \u2192 Efficiency\n\nDiver helps marketers by detecting inefficiencies, bottlenecks, anomalies, risk concentration, and growth opportunities.",
@@ -20,7 +21,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:12:28.582Z",
   "updatedAt": "2026-04-15T21:55:48.559Z",
   "tags": [
@@ -40,6 +40,13 @@
     "displayName": "Ryan Masterson",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 7275,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -259,7 +266,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

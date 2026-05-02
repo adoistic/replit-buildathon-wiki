@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "77e2aa9c-cb29-405a-b24d-26bddba3ee9b",
   "name": "Cosy Cosmos Story Maker",
   "description": "Cosy Cosmos Story Maker is an interactive storytelling app that creates short, illustrated choose-your-own-adventure and bedtime stories for children and families.\n\nUsers enter a character name, choose a story world and mood, and the app presents a magical multi-page story using carefully designed, pre-developed storylines and illustrations. This ensures a consistent, high-quality storytelling experience while keeping the magic simple and engaging.\n\nThe app allows users to explore story paths, view illustrated pages, share their stories, and download a finished version. Over time, Cosy Cosmos Story Maker will evolve into a playful storybook platform, with plans for narration, saved story journals, expanded story worlds, and optional AI-enhanced story creation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:40:16.014Z",
   "updatedAt": "2026-04-16T13:08:58.255Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Astroshelle Shelle",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775110977826_ffd1ecef6420acd59d132b18249883b5.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 820,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

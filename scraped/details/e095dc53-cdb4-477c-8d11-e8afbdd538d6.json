@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e095dc53-cdb4-477c-8d11-e8afbdd538d6",
   "name": "ClaimWatch Australia",
   "description": "ClaimWatch Australia is an AI-powered platform that helps Australians find class actions they may qualify for, understand them without legal jargon, and complete a guided eligibility check in minutes. It is built to make class actions simpler, clearer, and more accessible for everyday users.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:30:24.673Z",
   "updatedAt": "2026-04-05T04:07:46.611Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Chris Rayner",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 1250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "55295157",
@@ -256,6 +262,5 @@
       "profileImageUrl": null,
       "inviteId": "2571bf16-a6b9-4487-938a-4a05b7add91a"
     }
-  ],
-  "awards": []
+  ]
 }

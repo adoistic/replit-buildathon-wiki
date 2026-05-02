@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "00e96f13-0dbb-49f5-930a-7c794d402365",
   "name": "PagoYa - \"Paga Todo. Sin Filas\"",
   "description": "PagoYa is a mobile-first payment app that allows users in Mexico to pay any bill they would normally pay at convenience stores\u2014like utilities, mobile plans, internet, and more\u2014directly from their phone, powered by a smart assistant that simplifies and accelerates the entire payment process.\n\nMillions of people still rely on physically visiting convenience and other stores to complete essential payments. This has been further complicated by recent violence that has targeted those same stores. PagoYa removes that friction by digitizing the entire experience into a fast, simple, and secure mobile interface.\nFrom electricity and internet to mobile plans and everyday services, PagoYa removes the need to travel, wait in line, or rely on cash-based payment locations.\n\nWith a simple, intuitive interface, users can enter a service, confirm the amount, and complete a payment in seconds\u2014receiving a digital receipt they can instantly share.\n\nPagoYa is designed as the first step toward a broader fintech ecosystem, eventually integrating with Pago Seguro to enable escrow payments, rent transactions, and trusted financial infrastructure across Mexico.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:52:12.905Z",
   "updatedAt": "2026-03-27T04:32:28.535Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "lloyd wright",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

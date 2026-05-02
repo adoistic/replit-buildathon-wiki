@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8cfb98b5-8d1b-4ec8-99ad-980c959c5084",
   "name": "\ud83d\udc49 LMSY Marketplace",
   "description": "LMSY Marketplace is a modular app builder that lets you create working applications by connecting ready-made modules instead of building everything from scratch.\n\nInstead of writing code for common features like lead capture, email automation, call systems, or analytics, you simply select modules and build your app in minutes.\n\nThis project demonstrates how a single platform can combine multiple systems \u2014 Lead Engine, Cold Email, Call Center, AI Domain analysis, and more \u2014 into one unified workflow.\nThe goal is simple:\nturn complex software development into a fast, modular, plug-and-play experience that anyone can use.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:07:27.138Z",
   "createdAt": "2026-05-02T12:07:26.430Z",
   "updatedAt": "2026-05-02T19:37:32.310Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Damjan Cesnik",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIAYeB6VQFyf7hjYzN5laIjdv6f002cAX5CPHjmLz7tBDeKKif6=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:27.138Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d28fea9a-b6fd-43e1-8df1-5e3eaffe855e",
   "name": "LetsMeet - Consent Compass",
   "description": "LetsMeet - Consent Compass is a privacy-first nearby intent demo for people who\nwant meaningful real-life plans without exposing too much too soon. The flow\nstarts with a temporary intention, shows only approximate area and boundary-safe\ndiscovery cards, and requires mutual consent before identity reveal. It includes\naccept, decline, report, block, public-place-first guidance, reflection, and an\nAmsterdam waitlist that collects only minimal approved fields. The project shows\nhow social discovery can be calmer, safer, and more intentional when consent is\npart of the product architecture from the first screen.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:05:44.366Z",
   "createdAt": "2026-05-02T12:05:43.351Z",
   "updatedAt": "2026-05-02T15:15:59.760Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "livastar.observer",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKg_a1eJPwspln3iV7ND6izVwwbvsUyL4a3Pl8Dtk-n0DfNk4Py3A=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:05:44.366Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

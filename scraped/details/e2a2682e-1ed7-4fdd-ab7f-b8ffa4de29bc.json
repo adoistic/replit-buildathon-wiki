@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e2a2682e-1ed7-4fdd-ab7f-b8ffa4de29bc",
   "name": "ASHFALL",
   "description": " ASHFALL \n(PS5 GAME)\nASHFALL is a third\u2011person action\u2011RPG set in a dead city buried in eternal ash storms. You play a lone hooded wanderer hunting relics in the ruins while battling corrupted warriors and ash\u2011woken beasts.\nCore pillars\nTone: Dark, grounded fantasy; ruined cityscapes; swirling ash and torn cloaks.\nGameplay: Agile melee combat (dodges, parries, quick slashes, heavy finishers).\nVisual Identity:\nDesaturated world (greys, cold blues)\nSingle hot accent: ember orange / red scarf, eyes, or weapon.\nTheme: Survival, memory, and the cost of wielding the ash.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:46:57.081Z",
   "createdAt": "2026-05-02T12:46:56.406Z",
   "updatedAt": "2026-05-02T13:04:52.202Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Anas  Lataiwish",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK25_9hE9Db_gxX6zforKOC7rz8GyIT0PO6YEXsuGZ3CJj5ZQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:46:57.081Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

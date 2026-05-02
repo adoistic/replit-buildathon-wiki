@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3415b51e-3153-46b5-80b5-12f75ecbcd49",
   "name": "Smart Fuel For Bad-Ass Women",
   "description": "Train hard. Fuel smarter.\n\nWomen are training harder than ever, but many still struggle to see results.\nOne reason is that most nutrition guidance was developed using male physiology. In fact, only around 10% of sports science studies focus exclusively on women.\n\nAs a result, many active women unintentionally under-fuel their training and under-recover. Research suggests 30\u201360% of active women do not consume enough energy relative to their workouts, which can reduce performance, slow recovery, and lead to frustrating plateaus. But also mess with their hormones and long term health benefits (leading to serious long term health issues such as hormonal issues, muscle loss, bone density, frailty, etc...).\n\nFuelling timing also matters more than people realize. Proper carbohydrate intake before training can improve workout performance by up to 20%, and distributing protein correctly across the day / workouts significantly improves muscle recovery and adaptation. Most people - especially women - don't know this, yet alone understand how to calculate this easily.\n\nAt the same time, women\u2019s metabolism changes across the menstrual cycle. Energy expenditure and nutrient utilization drastically shift between phases, yet most nutrition apps ignore this completely!\n\nThis means many women are training consistently but not fuelling their bodies in a way that supports their physiology, goals and long term health.\n\nOur solution is a simple tool that helps women align nutrition timing with workouts and hormonal cycles, making it easier to train effectively, recover properly, and finally see the results they are working (so hard) for.\n\nThis is not a macro tracking app, this is a smart nutrition / PT coach in their pockets that adapts to their very specific needs, every single day, taking into consideration all the metrics necessary to optimise results and long term health!\n\nJOIN early access to get your plans for free :)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T14:08:12.282Z",
   "updatedAt": "2026-04-10T18:35:17.903Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "PaulineHan",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 2950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

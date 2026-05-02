@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c3be663b-d9fd-4c95-ba2a-1dd22a75702c",
   "name": "Careboard",
   "description": "When someone is seriously ill, the love and support from friends and family gets scattered across texts, chats, and calls. Often arriving in fragments at the wrong moments and disappearing into notification feeds.\n\nCareboard gathers it all in one calm, private place the patient can open whenever they have the energy, so no message of love is ever lost.\n\nA family member/friend creates a board for someone they love who is seriously ill or recovering. They share a link. Friends and family add messages, prayers, or digital bouquets. The patient opens the board when they have energy and feels everyone's love gathered in one calm place. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:04:00.200Z",
   "updatedAt": "2026-04-09T20:55:40.497Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hodo Elmi Aden",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774844817934_0d54d53c4510153a090c9a83155ac95b.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 4450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "238a178c-3df4-4b41-8053-b3fe821e302d",
   "name": "EstiQuote",
   "description": "EstiQuote streamlines operations for small service businesses by combining estimate creation, invoicing, and team coordination in one intuitive platform. Small business owners can create professional estimates in under 2 minutes using customizable templates, convert approved estimates to jobs with one click, assign work to team members, and automatically generate invoices upon completion. Unlike complex competitors like Jobber ($129/mo) or Housecall Pro ($249/mo), EstiQuote offers a web base, (PMV) Progressive Mobile Version, team-focused solution at $29-99/mo that businesses can master in minutes, not days. Built with real-world validation from an actual cleaning startup, EstiQuote targets the underserved market of 500K+ small service businesses (1-10 employees) who currently juggle spreadsheets and text messages because existing tools are too expensive or complicated. Revenue model: SaaS subscription with 14-day free trial, targeting $360K ARR in Year 1 with 500 customers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T01:12:19.761Z",
   "updatedAt": "2026-04-09T17:49:41.755Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Anthony Miller",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK2K-NU5jps30jVRKYNsWnoDwrIgEsAPAvmOKuKDFTpgJbG9g=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 1750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

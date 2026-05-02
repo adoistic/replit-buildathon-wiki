@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "243ced16-dd70-4261-8d09-3a1b86fa5e55",
   "name": "SHIPIt",
   "description": "\"80% of indie projects die\nin the 'now what?' gap.\"\nNot because the code was bad. Because the builder didn't know how to write a headline, draft a PH post, or record a 60-second demo. ShipIt removes that wall entirely.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T17:21:45.792Z",
   "createdAt": "2026-05-02T17:21:45.112Z",
   "updatedAt": "2026-05-02T17:45:57.629Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ram prasad somaraju",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:21:45.792Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

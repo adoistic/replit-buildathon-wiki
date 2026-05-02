@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6e6eda85-51d5-4dbc-98ef-a50f4b7bff21",
   "name": "WriteWise: All-in-one writing tool",
   "description": "WriteWise is your all-in-one writing companion\u2014built for students, authors, and professionals who want to write smarter and faster. From speech-to-text and seamless translation to an intelligent AI assistant, WriteWise brings everything you need into one powerful, easy-to-use workspace. Whether you're drafting essays, crafting stories, or polishing professional documents, WriteWise adapts to your workflow and elevates your writing.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": "2026-05-02T15:43:35.532Z",
   "createdAt": "2026-05-02T15:43:34.471Z",
   "updatedAt": "2026-05-02T17:10:33.364Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ahmed Saleh",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocITrVmgY67KC1cxTOJ7MktJFZ4PGAnC1zU7Qf5xmDwYyvJxSg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:43:35.532Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

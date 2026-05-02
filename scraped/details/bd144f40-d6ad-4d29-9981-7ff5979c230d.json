@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bd144f40-d6ad-4d29-9981-7ff5979c230d",
   "name": "Droplets - Fill your mind, one droplet at a time",
   "description": "Watching or Reading is not same as Knowing!\n\nTeenagers spend seven hours a day on screens. Most of it leaves nothing behind. Not because they are lazy \u2014 but because consuming content was never the same as learning it. \n\nDroplets closes that gap. Students bring any YouTube video or a chapter of book or a report; AI vets it for quality and duplication, breaks it into atomic concepts, and guides them through notes, recall tests, and a live review. \n\nOnly what they can prove they know gets saved permanently to their own Knowledge Base. \n\nEvery concept mastered is a drop. Drop by drop, an ocean of real knowledge builds \u2014 searchable, exam-ready, entirely theirs. \n\n\"Your knowledge. Your ocean. Fill your mind, one droplet at a time.\"\nRead more at - dropletslearner.replit.app/droplets-pitch/",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:37:42.871Z",
   "updatedAt": "2026-04-09T18:56:05.749Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-197708",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

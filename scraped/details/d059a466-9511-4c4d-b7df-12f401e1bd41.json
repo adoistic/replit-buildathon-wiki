@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d059a466-9511-4c4d-b7df-12f401e1bd41",
   "name": "RE-mind",
   "description": "Change your mind with reminders and nudges that are personally important to you!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": "2026-05-02T12:47:55.749Z",
   "createdAt": "2026-05-02T12:47:54.884Z",
   "updatedAt": "2026-05-02T13:40:22.851Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Kevin T",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:47:55.749Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

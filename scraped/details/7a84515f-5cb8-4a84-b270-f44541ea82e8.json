@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7a84515f-5cb8-4a84-b270-f44541ea82e8",
   "name": "Tadbir DZ \u2014 Financial Foresight for Algerian Families",
   "description": "Tadbir DZ is a privacy-first Arabic financial foresight tool for Algerian families. It helps users plan salary, fixed expenses, seasonal costs, debts, and savings over 6 months, then warns them before they fall into financial pressure.\n\nUnlike generic expense trackers, it answers one practical question: \"Can I spend this money now without creating financial pressure later?\"\n\nFeatures include demo mode, 6-month projection, safe daily spending limit, scenario simulator, risk labels, practical recommendations, and a printable report.\n\nAll data stays on-device. No backend. No banking connection. No tracking. No identity collection.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": "2026-05-02T13:33:13.471Z",
   "createdAt": "2026-05-02T13:33:12.703Z",
   "updatedAt": "2026-05-02T14:51:51.391Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mohammedmehdihaffaressas",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK76nGKGi30LqmlWuSPLoxPEc_m5kMrv-wnsagDOkLCl5nsFQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:33:13.471Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

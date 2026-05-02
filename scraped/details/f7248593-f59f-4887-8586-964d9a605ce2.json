@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f7248593-f59f-4887-8586-964d9a605ce2",
   "name": "FAMILY SUPPORT HUB",
   "description": "This is the brainstorm",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:17.764Z",
   "createdAt": "2026-05-02T12:14:17.084Z",
   "updatedAt": "2026-05-02T13:27:47.996Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Tom Brennan",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775223900349_f5e8cd6acf9a54b1227366deea7178e5.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:17.764Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

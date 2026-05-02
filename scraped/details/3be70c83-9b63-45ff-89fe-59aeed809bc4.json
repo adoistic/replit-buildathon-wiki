@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3be70c83-9b63-45ff-89fe-59aeed809bc4",
   "name": "Batla AI",
   "description": "Batla AI is an AI-powered opportunity aggregation platform that automates the discovery of jobs, business opportunities, and funding sources.\nBy leveraging user profiles, CV data, and keyword targeting, the platform continuously scans global digital sources and delivers curated, high-value opportunities to users through a centralized dashboard.\n\nThe platform operates on a subscription model, offering premium insights, automation, and personalized matching at scale.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:34:18.962Z",
   "updatedAt": "2026-04-10T16:45:29.106Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Wafrika Technologies ",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJqOG75LAET1kgb6fYV8Hcfm9r965VrLMggHGvV7wYJPazq8A=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 2050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -240,7 +247,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

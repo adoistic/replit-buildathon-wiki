@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "411463c6-3d05-4253-a9eb-26a17875fbd0",
   "name": "Syncly \u2013 Your Family, Perfectly in Sync",
   "description": "Syncly is a smart family calendar that automatically brings everyone\u2019s schedules into one unified view\u2014so nothing slips through the cracks.\n\nFrom doctor appointments and school events to sports practices and social plans, Syncly pulls in activities from everyday sources like text messages, emails, and event links, and organizes them into a single, easy-to-use calendar for the entire family.\n\nNo more juggling multiple apps, missed updates, or constant back-and-forth. Syncly does the work for you\u2014detecting, syncing, and updating events in real time\u2014so your family stays effortlessly coordinated.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:13:24.496Z",
   "updatedAt": "2026-03-27T09:24:53.642Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Sarita Pinto",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

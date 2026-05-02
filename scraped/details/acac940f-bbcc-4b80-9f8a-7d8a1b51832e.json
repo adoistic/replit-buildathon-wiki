@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "acac940f-bbcc-4b80-9f8a-7d8a1b51832e",
   "name": "AI-Augmented Strategy Navigator",
   "description": "The idea is to develop an interactive \u201cAI Strategy Navigator\u201d for executives, grounded in my recently published book (\"Mastering AI for Strategic Business Success\") and my accompanying (Replit) platform on AI and strategy (https://mastering-ai-for-strategic-business-success.replit.app/). Designed for executive seminars, the navigator aims to transform traditional AI and strategy education into a hands-on, experiential format.\n\nAt its core, the navigator serves as a digital embodiment of the central framework presented in my book, translating it into an interactive and visually intuitive feature. It is built on the premise that organizations require distinct strategic pathways, depending on their context, capabilities, and competitive environment. Accordingly, the platform leverages a 3D interactive rendering of the framework in which only the most relevant pathways for a given organization are activated. This enables users to clearly see how their organization can move from AI technologies, through strategic frameworks, toward specific organizational AI roles, thereby making the logic of AI-driven value creation both explicit and actionable.\n\nThe navigator also incorporates three complementary modes. It first maps the organization\u2019s current situation to identify the most relevant strategic pathways. It then highlights adjacent or underutilized pathways that may unlock additional value. Finally, it allows executives to test how different strategic priorities and environmental conditions could reshape their optimal pathway.\n\nA central design principle is that there is no one-size-fits-all AI strategy. The platform reinforces this by presenting tailored pathways grounded in the organization\u2019s capabilities, and constraints, ensuring both strategic rigor and practical feasibility. Ultimately, the navigator is designed as a gamified strategic experience in which participants actively engage with their own organizational context rather than passively consuming content. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:07:09.870Z",
   "updatedAt": "2026-04-10T16:33:05.969Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jonas Debrulle",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774513208476_efe594508efab44ba3336317f8d02ba2.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

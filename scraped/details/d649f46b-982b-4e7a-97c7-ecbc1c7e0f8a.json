@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d649f46b-982b-4e7a-97c7-ecbc1c7e0f8a",
   "name": "Simpl",
   "description": "See where your money could go \u2014 before you move it.\n\n88% of retail F&O traders lose money, yet no pre-decision tools exist for the average investor. Existing tools like Portfolio Visualiser are institutional-grade and US-centric, lacking coverage for Indian assets like SGBs, PPF, and NSC.\n\nMobile-first tool designed for India\u2019s 120 million+ retail investors. It uses plain-language \"what-if\" queries to provide probabilistic, data-driven outcomes for investments in equities, mutual funds, gold, and fixed deposits.\n\nSimpl becomes the decision layer for every Indian retail investor \u2014 the tool they open before moving money.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:54:26.615Z",
   "createdAt": "2026-05-02T12:54:25.954Z",
   "updatedAt": "2026-05-02T13:17:26.287Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "sam",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:54:26.615Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

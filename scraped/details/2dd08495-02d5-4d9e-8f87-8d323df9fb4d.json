@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2dd08495-02d5-4d9e-8f87-8d323df9fb4d",
   "name": "DBHop",
   "description": "DBHop is a browser-based database migration tool for developers to move data between MongoDB and PostgreSQL/Supabase \u2014 no terminal or scripts needed.\n\n\nZero credential storage \u2014 credentials are never saved, only held in-memory during the job\nVisual schema mapping \u2014 auto-suggests column types with manual override controls\nReal-time progress \u2014 live progress bars and record counts during migration\nPost-migration validation \u2014 automatic record count comparison to confirm data integrity\nExportable audit log \u2014 full session log downloadable as JSON or CSV\n\ncustomers are developers (solo devs, startup engineers, DevOps/DBAs) who need a fast, trustworthy, one-off migration without writing custom scripts.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:46:51.864Z",
   "updatedAt": "2026-04-10T17:11:13.977Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "imshreekumar",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "57d8c137-d72b-427e-b98e-67823dcb56fe",
   "name": "Dink Cartel",
   "description": "Dink Cartel helps pickleball players understand their level, identify what\u2019s holding them back, and improve with clear, actionable guidance.\n\nPlayers get a personalized breakdown of their game, including their skill level, strengths, weaknesses, and the key areas they need to fix. From there, they receive a structured plan that shows exactly how to improve.\n\nBuilt for beginner to intermediate players who feel stuck, Dink Cartel removes the guesswork so players can train with clarity and improve faster.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T02:54:09.112Z",
   "updatedAt": "2026-04-15T21:39:12.972Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ray Deo",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 4350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

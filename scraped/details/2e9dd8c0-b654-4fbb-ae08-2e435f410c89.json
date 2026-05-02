@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2e9dd8c0-b654-4fbb-ae08-2e435f410c89",
   "name": "Ai Agent",
   "description": "AI AGENT WORKFLOW",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:28:22.728Z",
   "createdAt": "2026-05-02T13:28:21.894Z",
   "updatedAt": "2026-05-02T13:31:53.496Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Andri Yansah",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLVhxv3sUl_qTIr6qHGRIkIh1MP7xuYkq1ZNZAEBb7QZhT1gg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:28:22.728Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d17bb8ca-3128-44d5-8afb-4a18876e6e71",
   "name": "cowork",
   "description": "Cowork is a two-person real-time accountability app. You invite one person \u2014 a friend, classmate, or study buddy \u2014 and the two of you commit to working together every day. It is invite-only, no public matching, no strangers. The app shows both users' timers, tasks, and statuses live. The core mechanic is a daily challenge streak system where each user runs their own personal challenge, submits proof of work every day, and the buddy verifies it. The streak only counts when the buddy confirms. This makes accountability real \u2014 not self-reported, not based on honor system, but verified by someone you know.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:06:52.700Z",
   "createdAt": "2026-05-02T12:06:51.566Z",
   "updatedAt": "2026-05-02T12:09:57.871Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Yash Sonalekar",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:06:52.700Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

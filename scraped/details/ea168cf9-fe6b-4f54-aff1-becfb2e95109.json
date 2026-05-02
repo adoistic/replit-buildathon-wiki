@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ea168cf9-fe6b-4f54-aff1-becfb2e95109",
   "name": "EDT Loader PUDS",
   "description": "About this project EDT Loader PUDS.is a special platform designed to streamline the use of the universal public payment system PUDS.distribution and loading of mobile data for thousands of Filipino users.of dual simcard smart phones.. Main Problem: for those who work as riders,drivers.field technicians.. using smartphone dual sim cards. the signal is weak in the area of \u200b\u200bthe simcard with load, so they are obliged to reload one sim2 just to continue the transaction. waste of money.. almost all simcards here in the Philippines already know which area the signal is strong. in the payment system at the cashier it is a bit slow to process when gcash or other payment methods using cellphone it also takes a bit long.. especially if your phone signal is weak.. you can't scan. there are many thieves or holdapers anywhere in the world.. even if your money is in your pocket.. in the PUDS payment system logic this is the answer. Our Solution: We created a functional, code-based interface to Replit that automates the process of availing user apps. of single load payment multiple network..and universal payment system. By using cloud infrastructure, we ensure that data sharing is fast, reliable, and the universal payment system is easy to use. avoid holdapers this universal public payment system. even if the PUDS user no longer carries a cellphone or card or cash.. just fingerprint and secret code... a one time transaction. you can pay. for your purchases at merchants or grocery etc. Traction and Status: Our system currently serves over 8,000 active users and is officially Patent Pending (IPOPHL No. 1-2026-50120). This project is part of our mission to bridge the digital gap in the Philippines through universal public payment systems and automated telco solutions.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:46:57.534Z",
   "updatedAt": "2026-04-04T11:05:58.671Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "Michael Coralde Macaraeg",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ0DH3umJxJ--dTKmtq-UbOn59cPmmn2kIkZeFRgBUnyau_ow=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 966,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -268,7 +275,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

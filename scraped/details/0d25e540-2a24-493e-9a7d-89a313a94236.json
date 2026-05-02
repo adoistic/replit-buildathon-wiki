@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0d25e540-2a24-493e-9a7d-89a313a94236",
   "name": "Debug Replayer",
   "description": "Bug Replayer is a simple visual debugging tool designed to help beginners understand how code actually executes step by step.\n\nInstead of showing only error messages or static explanations, the app simulates code execution line by line. It tracks variable changes, highlights the current line being executed, and visualizes the call stack as functions are called and returned.\n\nThe goal is to make program execution easier to follow, especially in cases involving recursion, loops, and runtime errors. By turning code into a step-by-step process, users can clearly see where things go wrong and why.\n\nThe system focuses on clarity and structure rather than complexity. It avoids unnecessary features and instead provides a clean, consistent view of execution flow that feels similar to a simplified debugger.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:19:48.067Z",
   "createdAt": "2026-05-02T12:19:47.398Z",
   "updatedAt": "2026-05-02T18:57:39.652Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ibrahimnasser",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIeC5HTIuwHMYy0-bTCwgvei1YiVKAQvR5XWloqFxXB5YdvTNw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:19:48.067Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

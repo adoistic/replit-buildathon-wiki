@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "647af9c3-e07f-4e09-82dc-6b28d61c8db9",
   "name": "Neuro Agents",
   "description": "NeuroAgent is your AI decision team \u2014 a system of distinct personalities working together to solve your most important problems.\nIt debates, challenges, and aligns on the best course of action before you commit.\nAfter approval, it translates decisions into structured execution with clear next steps and accountability.\nSpeed, clarity, and alignment \u2014 in one system.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T20:15:00.546Z",
   "updatedAt": "2026-04-09T17:40:10.550Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Max H",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKZq46OWc4S2VotpCmGhvna7h6n7PkIXUeJ5w_wmP6T_PQKNg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

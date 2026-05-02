@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a40ba206-66d1-477b-8576-74ea53e7b4be",
   "name": "PlanPenguin",
   "description": "An app to help groups of people plan events together (vacations, dinners, or other events) without the drama of long chats.\nJust \"Plan. Vote. Go!\"\n\n1. Organizers create an event and receive a unique link to share with the group.\n2. Participants open the link in a browser \u2014 no installation required, no account registration required.\n3. Participants select dates they can attend (voting via a visual calendar).\n4. Participants fill in brief preferences (activities, dietary restrictions).\n5. A real-time calendar heatmap overlay appears \u2014 darker = more participants.\n6. Organizers trigger AI to generate three destination/activity recommendations.\n7. All participants vote for each recommendation.\n8. Organizers make the final decision and create a daily itinerary.\n9. The itinerary is locked and appears as a timeline for all participants.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 5,
   "peakFavorites": 60,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:31:46.095Z",
   "updatedAt": "2026-04-08T17:49:21.302Z",
   "tags": [
@@ -47,6 +47,43 @@
     "displayName": "Yahya Ekananta",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777602425791_507b6ccff4206b7bf9a1620d1db2b5ed.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "0db248fb-bc5b-4315-ba4c-c7806f9f4f20",
+      "projectId": "a40ba206-66d1-477b-8576-74ea53e7b4be",
+      "prizeId": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-03-28T18:04:23.759Z",
+      "prize": {
+        "id": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Underdog)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Underdog",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 15,
+        "createdAt": "2026-03-26T18:56:52.995Z"
+      }
+    }
+  ],
+  "favoriteCount": 60,
+  "bucksTotal": 20810,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,37 +303,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "0db248fb-bc5b-4315-ba4c-c7806f9f4f20",
-      "projectId": "a40ba206-66d1-477b-8576-74ea53e7b4be",
-      "prizeId": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
-      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-03-28T18:04:23.759Z",
-      "prize": {
-        "id": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 5x Runners-Up (Underdog)",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$1,000 Replit Credits",
-        "categoryTag": "Underdog",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 15,
-        "createdAt": "2026-03-26T18:56:52.995Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

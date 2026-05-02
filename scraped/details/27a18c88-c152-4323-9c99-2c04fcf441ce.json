@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "27a18c88-c152-4323-9c99-2c04fcf441ce",
   "name": "Circl",
   "description": "Circl \u2014 your family & friends, written live.\n\nNo feed, no algorithm, no likes. Circl is a private, multigenerational app where small family or friend circles \u2014 from kids to grandparents \u2014 reconnect through play, gentle prompts, and shared memories. Invite-only, chronological, and free from engagement farming: members quiz each other, play, share ideas, store photos, and answer weekly questions together.\n\nWhat makes Circl unique is the living book. Every Memorial grows into an AI-woven biography of a parent, grandparent, or anyone in the circle \u2014 built not after death, but while everyone is still alive, from the memories, quotes, and voice recordings the circle shares together. Memories written by the people who lived it.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:14.756Z",
   "createdAt": "2026-05-02T12:13:14.128Z",
   "updatedAt": "2026-05-02T14:38:01.394Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Maarten Robaeys",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzDcqcUd7bcxs6GHPeDIFg1NieJLlr_4iJaQo9kNuwUeUj_QAdcw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:14.756Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

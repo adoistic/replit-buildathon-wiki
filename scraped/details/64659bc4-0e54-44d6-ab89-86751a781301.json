@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "64659bc4-0e54-44d6-ab89-86751a781301",
   "name": "Chess Picture to Digital (ChessPic)",
   "description": "Chess is played everywhere in real life. \n\nClubs, cafes, tournaments, and parks. \n\nBut all the tools for analysis and improvement live online.\n\nThat creates a frustrating gap.\n\nIf you see an interesting position during an in-person game, there\u2019s no fast way to capture it besides taking a photo. \n\nSetting up the pieces again afterwrds is slow and tedious.\n\nThen when the analyzing part comes, you have to remember the original position again.\n\nAnalysing online gives you a more productive way to learn.\n\nChessPic solves this. (I bought the domain, chesspic.com)\n\nIt\u2019s a mobile-first app that lets you take a photo of any chess board and instantly convert it into a clean digital position. \n\nFrom there, you can fix pieces if needed, copy the FEN, analyze it on your favourite chess platform, or email it to yourself. No login required.\n\nBack story: I\u2019ve been playing chess since I was a kid, including tournaments and social games. \n\nIn Dubai, I play in-person chess at a social club every Saturday.\n\nAnd I have pictures on my phone from every week.\n\nI face this annoying and tedious problem weekly.\n\nSome of the most interesting positions I\u2019ve ever seen happened in real games, and I had no easy way to revisit them later. \n\nThat\u2019s what led me to the idea to build ChessPic.\n\nThis is a simple but powerful bridge between offline and online chess.\n\nLong term, as a passionate chess lover, I'd love to figure out a monetization strategy and a real business.\n\nI purchased the domains Chessoholic.com (and Chessoholics.com) and this Chess Picture app will be a way to build awareness and lead gen to the chess hub I'd love to build.\n\nBut to solve the immediate problem and have an MVP, the core idea is: \n\nTake a picture. Capture the moment. Make it usable to analyze later with ease. \n\nTaking part of this Buildathon is giving me the opportunity to bring these ideas to life starting with this simple solution to solve my own problem.\n\nEran Bucai",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T09:53:56.577Z",
   "updatedAt": "2026-04-09T18:51:18.179Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Eran Bucai",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 3850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

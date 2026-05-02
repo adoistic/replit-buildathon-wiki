@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f8833bd0-8381-4887-81cd-70d46a86e34a",
   "name": "AsilParla",
   "description": "AI destekli e-ticaret otomasyon platformu. Sat\u0131c\u0131lar\u0131n \u00fcr\u00fcn, fiyat, stok ve i\u00e7erik s\u00fcre\u00e7lerini tek panelden y\u00f6netmesini, optimize etmesini ve \u00f6l\u00e7eklemesini sa\u011flar.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:11:26.296Z",
   "updatedAt": "2026-03-27T11:20:18.318Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Muhammed Kulay",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

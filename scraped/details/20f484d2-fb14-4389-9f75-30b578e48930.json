@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "20f484d2-fb14-4389-9f75-30b578e48930",
   "name": "Tinh Tu AI",
   "description": "Tinh T\u00fa AI is an AI-powered spiritual and metaphysical platform tailored for Vietnamese culture. It offers personalized readings across 15+ disciplines including T\u1eed Vi (Four Pillars astrology), Tarot, Numerology, I Ching, Palmistry, Face Reading, Feng Shui, Dream Interpretation, and Compatibility Analysis.\n\nBuilt with React 19 + Vite on the frontend and a Cloudflare Workers backend with smart AI model routing (Gemini, Llama, DeepSeek via Cloudflare AI Gateway). Features multi-language support (Vietnamese/English), Firebase authentication, two-tier AI response caching (Cloudflare L1 + Supabase L2), daily usage limits, and offline-capable profile management.\n\nUsers create a personal profile (name, date of birth, gender, birth time) and receive AI-generated interpretations grounded in traditional metaphysical systems \u2014 presented as reflective guidance rather than absolute predictions.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:56:37.709Z",
   "updatedAt": "2026-03-26T03:55:08.471Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Trung Le",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

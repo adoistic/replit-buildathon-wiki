@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f70bc35e-7a32-406c-97d9-86d0077e5cc4",
   "name": "Astrelia",
   "description": "Astrelia is astrology learning app that helps users discover astrology in a simple, engaging, and visually beautiful way. With it you can learn about zodiac signs, birth charts, and cosmic concepts feel approachable and inspiring.\n\nI\u2019m currently studying astrology, but in the rush of everyday life I sometimes don\u2019t have enough time to review what I\u2019ve learned and strengthen the very foundations of astrology. That\u2019s why I wanted to build an app that would make this learning process easier not only for me, but for others as well.\n\nPlease check out Astrelia TikTok account: https://www.tiktok.com/@astreliaastro?_r=1&_t=ZN-9578GZ4e15y",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T06:27:35.217Z",
   "updatedAt": "2026-04-16T13:05:17.803Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Laura",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLXxUSVWrWOksHgDjQQ4UA5K0TDyY2qm1BDAwLXG64W=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 23,
+  "bucksTotal": 13050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

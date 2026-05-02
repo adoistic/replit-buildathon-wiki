@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b4d98d52-9df8-4c7c-a553-fed0bc2bffaf",
   "name": "Story Whispers",
   "description": "Every street corner holds a secret. Every park bench has witnessed something unforgettable. Most people walk right past them.\n\nWhisper Walk is a location-aware storytelling app that turns the world around you into a living anthology of atmospheric short fiction. As you move through a city, a neighborhood, a coastline \u2014 the app senses where you are and surfaces original stories rooted in that exact place. Not generic content. Not a map overlay. Stories written about the ground beneath your feet: the history buried there, the strange thing that might have happened, the feeling a place carries after dark.\n\nWhat makes it different:\n\nThe stories aren't pre-written and filed away. Whisper Walk uses Claude to generate original fiction in real time, pulling in actual location data \u2014 street names, landmarks, neighborhood history from Nominatim and Wikipedia \u2014 and weaving it into a 300-word narrative you've never read before and no one else will read in quite the same way. Mystery, folklore, horror, romance, history, science fiction: the genre shifts with your mood.\n\nUsers aren't just readers. They're contributors. Anyone can pin a story to a place they know \u2014 the haunted-feeling alley they pass every morning, the caf\u00e9 where something went wrong \u2014 and the community votes the best ones to the top. The app becomes a living, crowdsourced ghost tour of everywhere.\n\nThe technical story:\n\nBuilt in two days as a full-stack mobile app: Expo (iOS + Android), Express API, PostgreSQL, JWT auth, real-time GPS tracking, custom dark-mode map with animated story pins, and a Claude Sonnet integration that generates location-specific fiction in under five seconds. Every piece was written by an AI agent, working alone, from a single brief.\n\nThe idea behind it:\n\nWe spend our lives walking through stories we don't know exist. Whisper Walk gives those stories a voice.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:35:10.345Z",
   "updatedAt": "2026-04-10T16:30:29.156Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Happy Sisyphus",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

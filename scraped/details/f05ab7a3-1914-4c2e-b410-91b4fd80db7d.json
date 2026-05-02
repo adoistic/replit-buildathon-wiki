@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f05ab7a3-1914-4c2e-b410-91b4fd80db7d",
   "name": "Pet Sitting / House Sitting App",
   "description": "An app where pet owners can create specific pet sitting instructions for a pet sitter. This includes a daily checklist by animal, videos and photos of where items can be found at the home or a specific way to do something with a dog that requires extra special care, as well as basic house information/rules. The owner can view and monitor progress each day by the pet/house sitter on the checklist.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:48:37.719Z",
   "updatedAt": "2026-03-26T16:00:18.567Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Meredith Lewis",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "018d2271-040b-4b9f-910c-62e797deba8f",
   "name": "Fruit Life - a fruit game life simulator",
   "description": "Will you start as a hardy Granny Smith Apple, a dramatic Dragon Fruit, or a humble Blueberry? Your species dictates your lifespan, but your choices dictate your legacy.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T08:55:32.581Z",
   "updatedAt": "2026-04-01T09:34:31.309Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "A M",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIns-cYTSKARAZhRDeT1Jvg-ORSfolk0e4xh3Bjfx3kZCiWScI=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7f08d39d-12e3-409c-8c92-a5a262f20430",
   "name": "Full service repository for special needs clients",
   "description": "I am creating a full online repository where caretakers of special needs clients can upload their information, receive reminders for renewals and offer a legacy option in case anything happens to them. ",
@@ -17,7 +18,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T00:25:46.458Z",
   "updatedAt": "2026-04-10T16:37:09.731Z",
   "tags": [
@@ -33,6 +33,13 @@
     "displayName": "Veronica Cortez",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -216,7 +223,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

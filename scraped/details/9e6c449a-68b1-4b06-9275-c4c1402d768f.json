@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9e6c449a-68b1-4b06-9275-c4c1402d768f",
   "name": "MindScribe",
   "description": "Capture your thoughts before they disappear. MindScribe is a voice-first thinking tool that turns messy voice notes into structured, revisitable ideas, so your best thoughts don\u2019t get lost.\n\nEvery day, I have thoughts that matter, ideas, observations, things I want to explore and most of them disappear before I can do anything with them. Not because I don't care, but because life doesn't pause when a good thought appears. I'd be driving, or walking, or just about to fall asleep, and by the time I had something to write into, it was gone. I got tired of losing my own thinking.\n\nMindScribe is what I built to solve that. It's a thinking capture system, not a notes app, not a journal, not another productivity tool. It's the fastest way to get a thought out of your head and somewhere safe, before it vanishes. You open it, you speak, and it's saved. Transcribed, titled, and waiting for you when you're ready to come back to it. The whole experience is built around one idea: capture first, everything else later.\n\nWhat excites me most isn't the capture, it's what happens after. MindScribe is designed to grow into something that helps you rediscover your own thinking. Ideas you forgot you had. Patterns in how you think. Thoughts that were ahead of their time. I'm building this because I believe the most valuable ideas most people will ever have are already in their heads. They just need somewhere to land.\n\nI would love for you to be one of the first ones to try it! \n\nJoin early access pls :)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 36,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:04:24.227Z",
   "updatedAt": "2026-04-16T13:36:25.772Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Eric Jivraj",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774379012755_f4d25b4447c450632b9de9351c62ada0.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 36,
+  "bucksTotal": 16830,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "818fb9ef-d3d0-44f2-8b8b-a169a6e1c11a",
   "name": "Time Made Clear for Early Stage Dementia Sufferers",
   "description": "My father and father-in-law both have early stage dementia and their executive function is impaired which means their ability to plan (e.g. their day, or what to wear) is something that they are battling with. My father-in-law seems to be increasingly confused about time and when he needs to leave for e.g. for a tennis match. He needs constant pointers to orientate himself, and doesn\u2019t seem able to look at the clock and understand what time it is, and therefore interim of time before his one set activity for the day, e.g. tennis. He will wake up and phone at 2.30am to check if he has tennis that day. Then wake up at 5.30/6am and will want to leave at 6.30am for tennis when it\u2019s only at 9am. This morning alone I have had to stop him leaving 8 times and it\u2019s only 7.35am. This is exhausting for a carer. We have just stepped in while my mother-in-law is visiting family and I can tell you after 4 days of this we are just exhausted. \n\nWhat I would like to build is an app (interface) for his iPhone that links to his Apple Watch that simplifies time for him, linked to the calendar, reminders, alarms and locations. This would need to be a very visual design integrated with a visual coloured countdown and haptics linked to location which will vibrate and tell him its too early to leave. Something visual that would make sense to a 2 or 3 year old. So for example when he wakes up in the morning, and picks up his phone or Apple Watch it will tell him the time in and what he should do, eg: get dressed, have breakfast, read the newspaper. That will explain what activity he has at what time but in a visual way with time chunking in colours. Normal clocks and presenting of time is not enough, ie 7.45 am.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T06:00:01.531Z",
   "updatedAt": "2026-03-27T02:19:52.946Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Daniella Sachs",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 11,
+  "bucksTotal": 2150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -218,7 +225,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

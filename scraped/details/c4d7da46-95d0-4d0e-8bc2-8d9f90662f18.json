@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c4d7da46-95d0-4d0e-8bc2-8d9f90662f18",
   "name": "Meek Millionaires: The Meek Mill Hackathon",
   "description": "MEEK MILLIONAIRES is the most cracked out hackathon of all time.  \n\nWhy?  Meek needs our help.\n\nEver since Meek Mill went mega viral on X every autist this side of hong kong is blowing up his replies & DMs with pitches.\n\nFrom big wigz at YC and NVIDIA to your local claude-pilled vibecoder, there's no unified portal for Meek to interface with his new best friends on X and tons of good stuff is slipping through the cracks.  \n\nEnter HackStars - we've run hackathons for some of the dopest artists/labels in music and we're ready to run a straight BANGER for Meek and Dream Chasers.  He just doesn't know it yet.  \n\nWe'll use a portion of whatever prize money we win in this buildathon to fund prizes for the MEEK MILLIONAIRES Prizes and specifically we will allocate a prize for anyone in the Agent 4 cohort to pivot and start building for Meek.\n\nLet's make this moment even more psychotically hilarious and absurd than it already is.  LET'S HACK MEEK MILL!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T03:41:05.164Z",
   "updatedAt": "2026-04-10T15:38:34.610Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Zor the HackStar",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

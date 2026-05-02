@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b513d738-32dd-4587-813d-8d7edb05c46c",
   "name": "ProofStack",
   "description": "ProofStack uses AI to turn scattered compliance evidence into audit-ready packs in minutes, mapping proof to SOC 2 and ISO 27001 controls and eliminating manual audit prep.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T22:15:28.119Z",
   "updatedAt": "2026-04-09T18:40:37.123Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Bob Vasic",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773575621901_c32fe9607d2b1d5e237fa38f58385e3a.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 600,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

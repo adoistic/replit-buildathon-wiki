@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6cf72e4e-14f5-450d-93f1-4496460096a1",
   "name": "Trimly",
   "description": "Trimly is an intelligent AI-powered web application that automatically cleans and pre-edits raw footage for short-form videos \u2014 specifically Instagram Reels, TikTok, and YouTube Shorts \u2014 in just minutes instead of hours. When creating a single Reel (typically 15 to 90 seconds long), content creators and video editors usually record 10 to 20 different takes. These raw clips often contain many imperfections such as shaky camera movement, blurry or out-of-focus shots, poor framing, inconsistent lighting, spoken words that don\u2019t match the script, excessive filler words, and long awkward silences. Trimly solves this painful first stage of editing by intelligently analyzing the raw footage using advanced AI. It detects and removes shaky, blurry, and poorly framed clips, matches the spoken audio against the uploaded script and eliminates takes that deviate more than 25%, reduces common filler words in Tunisian Arabic and English, and cuts out long silences. When multiple takes of the same line are recorded, Trimly intelligently selects the best one based on audio clarity, facial expression, and camera stability. The tool supports batch processing of multiple Reels and delivers a clean, ready-to-edit vertical video (9:16 format) along with a detailed smart report showing the exact time saved \u2014 typically 70-80%. Trimly is not a full video editing tool; it is a specialized, fast, and highly efficient pre-cleaning assistant designed exclusively for the first and most time-consuming stage of short-form video production. By saving creators and editors up to 80% of their pre-editing time, Trimly allows them to focus immediately on the creative part of editing, produce more Reels faster, and reduce editing burnout",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:00:11.196Z",
   "updatedAt": "2026-03-27T02:56:31.986Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "MOHAMED RHOUMA",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKT7avTeb-nrTOsgYBT6xH6JFwxuY1FHmRgqt_hPmJ_IsZNTzg=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 676,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

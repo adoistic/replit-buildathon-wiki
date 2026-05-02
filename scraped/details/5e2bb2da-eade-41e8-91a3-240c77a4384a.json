@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5e2bb2da-eade-41e8-91a3-240c77a4384a",
   "name": "DOLR",
   "description": "DOLR turns supermarket specials into family dinners.\n\nThe Problem\nAustralian families are spending over $200/week on groceries \u2014 up more than 10% from last year. That's an extra $1,040/year just to buy the same food. On top of that, the average household throws away $2,000-$2,500 worth of food annually because they bought ingredients without a plan.\nEvery week, millions of parents face the same exhausting loop: scroll through supermarket catalogues hunting for deals, then separately figure out what to actually cook, then realise half the \"specials\" they found don't fit any recipe they know, then give up and buy whatever's easy.\nDiscount apps show you what's cheap. Recipe apps show you what to cook. Nothing connects the two.\n\nWhat DOLR Does\nDOLR flips meal planning on its head.\nInstead of picking recipes and then hunting for ingredients, DOLR starts with what's already on sale at major Australian  supermarkets each week \u2014 then uses a AI to generate family-friendly recipes built around those discounted items.\nThe core loop is dead simple:\n\u2192 Open DOLR, see this week's best grocery deals\n\u2192 Tap \"What should I cook?\"\n\u2192 Get 3 recipe options that maximise your savings\n\u2192 One tap generates your complete shopping list, organised by store.\nFrom app open to a ready-made dinner plan in under 3 minutes.\n\nWhat Makes DOLR Different\nEvery meal planning app starts with recipes. Every discount app stops at showing you prices. DOLR is the first to connect the two \u2014 starting with what's cheapest RIGHT NOW and working backwards to meals your family will actually eat.\nThis isn't a ChatGPT wrapper that generates generic recipes. DOLR's engine knows what's on special this week at your local supermarkets, understands your family size, dietary needs, and budget \u2014 and generates recipes specifically optimised to save you the most money on this week's shop.\nThe result: families save $50+ per week without changing what they eat \u2014 just changing how they plan.\nWho It's For\nDOLR is built for budget-c",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:58:42.391Z",
   "updatedAt": "2026-03-30T10:46:16.950Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tee Carter",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bbfad0a7-c238-48b1-a6ff-076b9c6c8d3e",
   "name": "Pantryshare",
   "description": "This is an SAAS app focused around community preparedness related to food security. Reduce shame by normalising share, swap or request food, pantry items, between households which is postcode specific. This software can be licences to government disaster focused departments, NGO\u2019s, smaller organisations that support community members, households, and visitors travelling in those areas. A live dashboard shows what areas are demonstrating food related stress eg natural disaster areas including flood, fire and cyclones. Data can be used to support agencies making financial decisions where to budget or for assistance during severe or extreme situations in a community. The data can be used for more informed planning of organisations financial expenditure to support regional communities.\nAI will be integrated to support fast actions based on clear data and support decisions. I want this SAAS app to be initially tested in Australia then role out to New Zealand then globally. It can be accessed via the web and be ready for pc users or handheld phones. I have already launched a web app but have not created all the back end support and features or AI integration regarding data collection and privacy. The website is Famine & Feast. The option to  share , swap or request food by individuals or households may also can help reduce food waste, this a sustainable cashless option.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:09:07.715Z",
   "createdAt": "2026-05-02T12:09:06.961Z",
   "updatedAt": "2026-05-02T13:07:33.956Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Joanna Jones",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJnUo7Y39-QS6VI_Lo-WZquQfk4YKBTLMSA-nQFAPBMCQ5EHU8R=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:07.715Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

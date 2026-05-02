@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fffa9721-af5b-4fe4-b9ad-765e45a55e65",
   "name": "Film House AI",
   "description": "Film House AI Content Intelligence Agent is an autonomous system that analyzes a company's entire digital ecosystem and recommends what video content to create, improve, or stop producing.\nA client enters their website URL and the agent takes it from there \u2014 automatically researching the company's web presence, active social channels, direct competitors, and what's trending on platforms like Instagram, YouTube, TikTok, and Reddit. Within 24 hours, it delivers a structured set of prioritized recommendations to a visual dashboard: what to make, why, in what format, and on which channel.\nThe agent runs on a continuous weekly cycle, monitoring changes in the client's content performance, competitor activity, and emerging trends \u2014 so the intelligence stays current without any manual effort from the client.\nWhat makes it genuinely different is memory. Every video Film House produces gets tracked across a precise performance timeline: at 2 hours, 24 hours, 1 week, 2 weeks, one month, and every month after publication. Each checkpoint updates the agent's understanding of what works for that specific client, in that specific industry, on that specific platform. Over time, it stops making generic recommendations and starts making highly personalized ones, grounded in real accumulated results.\nBy month six, the agent knows which content formats drive results for this client, which competitors are worth watching, which trends are worth acting on, and which are noise. It becomes smarter with every cycle.\nThe result is a system that functions like a continuously learning content strategist running in the background \u2014 turning data into decisions, and decisions into measurable video performance.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T16:14:52.271Z",
   "updatedAt": "2026-03-26T17:14:22.454Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-34343048",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

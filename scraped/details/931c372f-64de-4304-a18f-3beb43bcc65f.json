@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "931c372f-64de-4304-a18f-3beb43bcc65f",
   "name": "My First Custom Executive Interactive Portfolio",
   "description": "A modern, interactive portfolio showcasing executive expertise, strategic leadership, and innovative digital presence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-05T14:13:48.174Z",
   "updatedAt": "2026-04-05T14:22:51.363Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "John Libao",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK-U4q8UTYVWZt1ehxWlVsFRgkLeTDRnun25tNY5LYDXrnA4g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0702b6f4-1a2c-4036-a28f-5937efcfd213",
   "name": "FreeCustomResumes.com",
   "description": "Most \"free\" resume builders paywall your PDF or slap on watermarks. We don't. Build unlimited resumes, get AI-powered bullet rewrites, and export clean PDFs \u2014 no account required for tools, no watermark ever. \n\nWhat makes it different: \n* AI rewrites bullets in your resume's language (not just English) \n* 22 ATS-optimized themes (4 free, 18 premium from $3) \n* LinkedIn PDF import \u2014 paste or drag-drop \n* 11 free AI resume tools for SEO \n* Resume scoring with actionable feedback",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-09T19:07:41.300Z",
   "updatedAt": "2026-04-09T19:13:19.272Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ryan Merket",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "155aa8d1-9d5b-43e1-aa5f-93e18fec46ce",
   "name": "FundOne",
   "description": "FundOne is a short-form video donation platform that transforms storytelling into instant impact.\nInspired by the engagement of social media and the purpose of crowdfunding, FundOne allows users to discover real people and causes through vertical video content and support them directly in just a few taps.\n\nInstead of relying on long descriptions or static posts, FundOne makes giving more human, immediate, and accessible by placing stories at the center of the experience. Each post highlights a cause, tracks progress in real time, and enables seamless contributions through an intuitive, mobile-first interface.\n\nFundOne turns scrolling into giving where one discover stories, fund what matters.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T02:52:34.401Z",
   "updatedAt": "2026-03-26T15:34:46.021Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Camille Kuwahara",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "56563551",
@@ -217,6 +223,5 @@
       "profileImageUrl": null,
       "inviteId": "93b87fea-8a99-4cce-b17c-26eb4c90bf7f"
     }
-  ],
-  "awards": []
+  ]
 }

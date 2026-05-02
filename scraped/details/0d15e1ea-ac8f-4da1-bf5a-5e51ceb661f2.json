@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0d15e1ea-ac8f-4da1-bf5a-5e51ceb661f2",
   "name": "TerritoryIQ",
   "description": "Imagine you have to knock on doors or call people to sell something, but you don\u2019t know where to start.\n\nSome houses are a waste of time. Some are perfect. The problem is\u2026 they all look the same.\n\nTerritoryIQ is like a smart map that helps you figure out where to go.\n\nYou put in a list of addresses, and it turns them into a map with colors and scores. The best opportunities stand out first, so you know who to talk to today instead of guessing.\n\nAs you work, you rate each lead based on what you learn, and the app keeps track of everything for you. Who you talked to, who said \u201cnot now,\u201d and who might be ready soon.\n\nEvery day, it gives you a short list of the best people to visit, based on your activity, your scores, and how long it\u2019s been since you last reached out.\n\nInstead of walking around hoping to get lucky, you follow the map and go straight to the right doors.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:26:04.984Z",
   "updatedAt": "2026-04-10T12:11:35.307Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Wilson Pun",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

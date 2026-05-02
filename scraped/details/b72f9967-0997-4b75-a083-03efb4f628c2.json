@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b72f9967-0997-4b75-a083-03efb4f628c2",
   "name": "Stephanos Tracking",
   "description": "A tracking platform that allows African logistics companies to effectively communicate and ensure minimal late acquittals, fuel efficiency and reliability when traveling in foreign countries.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:16:00.869Z",
   "createdAt": "2026-05-02T12:16:00.205Z",
   "updatedAt": "2026-05-02T12:19:05.081Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Munyaradzi David Mazambani",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-c7EKbnTRI2Lhwhl60B59EsRFJ3AlrBXi1aFtUB1AZV_Iwvg9iQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:00.869Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

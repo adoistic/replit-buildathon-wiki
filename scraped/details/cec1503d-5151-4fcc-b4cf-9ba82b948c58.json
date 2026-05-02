@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cec1503d-5151-4fcc-b4cf-9ba82b948c58",
   "name": "Chinampa game",
   "description": "An educational game where you restore a chinampa in Xochimilco, Mexico. Plant crops, attract 33 real species, explore canals, and trade with merchants \u2014 all while learning about one of the world's most unique ecosystems.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:32:20.345Z",
   "updatedAt": "2026-03-27T11:31:58.017Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Luis Gerardo Yanes Fal",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1772473294138_17932396222fd21b67b82471f612a273.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

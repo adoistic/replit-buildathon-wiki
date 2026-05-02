@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "341f5c68-4a9b-492b-af15-e6b814873c73",
   "name": "NILEA",
   "description": "Private workspace for content creators inner circle management, enabling creators to recognise obsessive fan early warning signs, parasocial behavior red flags through direct message analysis tool.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:53:47.054Z",
   "updatedAt": "2026-04-10T17:16:20.767Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Andrew",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

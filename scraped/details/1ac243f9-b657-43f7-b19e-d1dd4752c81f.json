@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1ac243f9-b657-43f7-b19e-d1dd4752c81f",
   "name": "Spot my Lift",
   "description": "TEST FLIGHT IS LIVE - EXPO LINK:\nhttps://a0901049-a710-4e85-ad4a-7300d7f57dfc-00-1fqd1drb4gn1r.expo.spock.replit.dev/onboarding\n\nHey there, I'm Hannah, I\u2019m a certified personal trainer! Every day I see new gym members stand in front of machines with no idea what the machines do or how they use them. Nobody has fixed this barrier to entry. \n\nUntil now.\nThis app is a product of knowledge, understanding, experience, feedback and empathy. Spot My Lift is a mobile app that lets you point your phone at gym equipment and instantly know what it is and how to use it. Within seconds of scanning, you\u2019ll see a form demo, a body map showing which muscles are being worked & recommended rep ranges, all written in plain english that a complete beginner can understand.\n\nWhat\u2019s made it different is how it\u2019s been built \u2014 I\u2019m face to face with members every day. I\u2019ve had the luxury of testing it in real time and getting raw feedback. Every feature has been shaped by real members testing it with me. Telling me what makes sense, and what doesn\u2019t; It\u2019s been fine tuned by the exact people it\u2019s built for. \n\nDesigned by a trainer, built for a beginner, and shaped by the people that have been in your shoes. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 45,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:33:57.767Z",
   "updatedAt": "2026-04-16T20:34:17.138Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hannah B",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775226729747_679addca538aa2bc69e08f99bf6231c1.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 45,
+  "bucksTotal": 2413,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

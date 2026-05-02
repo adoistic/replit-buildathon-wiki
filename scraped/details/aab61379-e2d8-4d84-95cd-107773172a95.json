@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "aab61379-e2d8-4d84-95cd-107773172a95",
   "name": "B2C Legal Workspace for Pro Se (i.e. Self-Represented) Litigants",
   "description": "Butterfly Legal is a B2C AI-powered legal platform built for the 3 in 4 people who face a legal dispute and never get professional help \u2014 because lawyers are expensive AF. \n\nThe Client Workspace is a structured case management app for self-represented litigants, integrated with Bella \u2014 an AI legal coach powered by Claude. Bella guides clients through their case from filing to trial: conducting intake interviews, setting tasks and deadlines, drafting documents, and taking agentic actions inside the workspace. When the client needs a licensed lawyer, one is available inside the platform, already briefed on their file.\n\nBuilt on Replit using React + Node/Express + Claude API. The founder is a licensed BC lawyer and certified legal coach who has personally guided 75+ real clients through this process. This isn't a concept \u2014 it's a product being built by someone who knows exactly what the user needs.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T20:23:11.368Z",
   "updatedAt": "2026-03-27T04:22:28.637Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Matt Canzer",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

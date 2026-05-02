@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e08d8ecf-8d57-4adb-b5c8-b9fbbba30c6f",
   "name": "Clearng",
   "description": "Stuck at work? We all hit moments where everything feels equally urgent and we can't see what matters most. The to-do list doesn't help. Thinking it through in circles doesn't help.\n\nClearng guides you through a five-minute AI session \u2014 reflecting back what's going on, asking the right questions \u2014 until you find your way to one clear next step. Not advice. Not therapy. Just clarity, fast.\n\nThe idea for Clearng comes from nine qualitative interviews with professionals experiencing work-related stress and overload.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 15,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:28:17.910Z",
   "updatedAt": "2026-04-15T21:52:28.441Z",
   "tags": [
@@ -50,6 +50,13 @@
     "displayName": "TPB",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKzJGQq29mvTdvAjs-2Re-p_7M1W5FMQkQ0b0aOLqULyWULyg=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 15,
+  "bucksTotal": 2950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -269,7 +276,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

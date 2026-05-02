@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ab8f0796-0529-4b49-8f04-2aafbcccd86b",
   "name": "shopflow ai",
   "description": "Our focus is on small shop owners (such as grocery stores, salons, local retailers, and service providers) who do not have the time, budget, or technical knowledge to create and manage their own websites.\n\nWe aim to onboard at least 8 small local businesses and provide them with a simple solution where they can create their own online store using our shared domain (for example: shopname.ourplatform.com).\n\nThe platform allows shop owners to:\n\nEasily set up their digital shop without coding\nAdd and manage products using a simple interface (or WhatsApp)\nReceive and manage orders\nTrack inventory\nShare their shop link with customers\n\nThis solution is designed to replace manual work and help small businesses go digital quickly, increasing their reach and sales without complexity.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 22,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T17:23:16.136Z",
   "updatedAt": "2026-04-09T19:42:48.769Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "AutoNXT Replit",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJq2D0ST8Fiz3B7hql7Fiv9kSnH-Jsk5a1GLbo5CobAuYiTjw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 22,
+  "bucksTotal": 11792,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

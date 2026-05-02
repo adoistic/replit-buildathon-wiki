@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "af0b8c78-5123-4c55-9e07-6bc77aac9090",
   "name": "CRE OnSite",
   "description": "CRE OnSite is a mobile first field intelligence engine for The Hybrid Agent\u2122. I'm using Replit Agent 4 to transform one trillion dollars of Maricopa County parcel data into actionable proprietary deal signal.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:33:48.990Z",
   "updatedAt": "2026-04-10T17:15:26.103Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Daniel Cruz",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774227095721_237cd305bcc91e77d6a5bcb6bf23933e.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 1050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

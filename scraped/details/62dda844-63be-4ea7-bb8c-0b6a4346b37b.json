@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "62dda844-63be-4ea7-bb8c-0b6a4346b37b",
   "name": "EliteEffect Supps",
   "description": "EliteEffect Supps is designed to supply you with everything you need to stay at your cognitive and physical peak. Our Supplement Stacks are essential for anyone who takes their health seriously.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:15:07.893Z",
   "updatedAt": "2026-03-26T20:14:56.874Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Arthur Schmiegelow",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "54836966",
@@ -217,6 +223,5 @@
       "profileImageUrl": null,
       "inviteId": "dd79cc2b-686f-48f6-b174-e6fd58101fe1"
     }
-  ],
-  "awards": []
+  ]
 }

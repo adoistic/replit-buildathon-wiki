@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "50a4ad83-234d-4c83-86e7-83fdd0f97a98",
   "name": "OvernightAgent",
   "description": "Most of the AI conversation right now is about loss \u2014 jobs disappearing, data harvested, value extracted. OvernightAgent is the inversion. Like Replit it's, pointed back at the person sitting at the keyboard bringing real value to real people.\n\nIt's a local-first agent platform that runs on your hardware via LM Studio and Gemma 4. Plugins do real work overnight: ApplyBot writes tailored cover letters from real job URLs against your real resume, so fifty applications a week stops feeling like fifty hours. Locksmith maps the public API surface of any SaaS into a structured spec, so you can build the wrappers and integrations the company never shipped. Structured so a community driven plugin system can help AI work for us.\n\nBuilt in 24 hours on Replit.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:09:51.857Z",
   "createdAt": "2026-05-02T12:09:51.165Z",
   "updatedAt": "2026-05-02T17:33:42.653Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nathan Stockbridge",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLe7UOCT7TJIozvYvA7L7QBBh_DDbfmd955owJVElHb5rCdLToM=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:51.857Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

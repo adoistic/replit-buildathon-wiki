@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f5700aaf-2166-4dc6-a82c-f27aa0625777",
   "name": "DollarVibeClub.com",
   "description": "We are here to bridge the gap between students that have zero AI knowledge and vibe coders with max AI knowledge. Our platform will be focused around co-working and the future of collaboration. Welcome to DollarVibeClub.com, $1 for a month, locked in for a lifetime. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T13:05:15.154Z",
   "createdAt": "2026-05-02T13:05:14.272Z",
   "updatedAt": "2026-05-02T13:45:10.735Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tommy Yipxyz",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKO7KrgUpL9KUV3oHy1H-aFeAcv2rfFJFzMAktxWvDvOlUrwGnR=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:05:15.154Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

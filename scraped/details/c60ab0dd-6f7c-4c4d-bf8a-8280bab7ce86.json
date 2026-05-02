@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c60ab0dd-6f7c-4c4d-bf8a-8280bab7ce86",
   "name": "Offline Pay",
   "description": "This solution enables seamless financial transactions across India and globally without requiring an active internet connection. Leveraging existing SIM card infrastructure and basic cellular networks, the system allows users to execute instant payments via USSD or SMS protocols.\n\nUsers simply scan a recipient's QR code or manually enter their phone number, specify the transaction amount, and confirm. The system processes the request over the cellular network, ensuring secure and immediate fund transfer even in areas with zero data connectivity. This bridges the digital divide, making digital finance accessible to everyone, regardless of internet availability.\n\nKey Features:\n1.Zero Internet Dependency: Works entirely on 2G/3G cellular networks and SIM-based authentication.\n2. Instant Settlement: Real-time fund transfer upon confirmation.\n3. Universal Accessibility: Compatible with any mobile phone, from basic feature phones to smartphones.\n4. Simple Interface: Payments initiated via phone number entry or QR scanning.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:54:19.803Z",
   "createdAt": "2026-05-02T14:54:18.377Z",
   "updatedAt": "2026-05-02T16:07:21.300Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Subhankar Patra",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1695317385036_0000f16e636b48970af7ed0f070b122b.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:54:19.803Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

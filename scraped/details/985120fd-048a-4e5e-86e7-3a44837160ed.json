@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "985120fd-048a-4e5e-86e7-3a44837160ed",
   "name": "Project Sakura",
   "description": "Japan SME Succession & Consolidation Platform:\n\nJapan faces a structural business succession challenge. A significant portion of small and medium\u2011sized enterprises are owned by founders approaching retirement age, many of whom lack a clear succession plan. Despite being profitable and operationally stable, these businesses risk closure due to the absence of successors.\n\nAt the same time, many of these companies operate in sectors that are:\n- highly fragmented\n- locally rooted\n- operationally stable\n- suitable for consolidation\n\nThis creates an opportunity to build a platform focused on acquiring, consolidating, and professionalizing selected SME sectors in Japan.\n\nThe goal is to build a platform that can provide a comprehensive well thought through solution rather than a market place for buyers and sellers.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T09:13:42.001Z",
   "updatedAt": "2026-03-26T16:12:33.815Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ammar  Zawaideh",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

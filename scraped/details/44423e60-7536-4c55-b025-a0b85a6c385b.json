@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "44423e60-7536-4c55-b025-a0b85a6c385b",
   "name": "SGX IVEE",
   "description": "Meet the Spatialgineers Experience Interactive Visualizer and Embed Engine, the Universal Interactive Visualizer.\n\nBring your content to life in seconds. SGX IVEE is a lightweight, web-based engine that instantly transforms any 3D model, 360\u00ba photo, 2D artwork, or audio track into a stunning, interactive visualizer.\nNo forced uploads, no storage limits, and no accounts required. Just paste a link to your existing media, customize the lighting and vibe in real-time, and get a clean <iframe> code to embed it on any website.\nWhether you want your 3D art to react to a music track, or need to showcase a virtual space on your portfolio, SGX IVEE is the fastest, zero-friction way for creators and brands to add immersive spatial computing to the web.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:26:23.641Z",
   "updatedAt": "2026-04-10T17:03:32.811Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Danny Maldonado",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJsVeovpBFXrAl8X_L6rq2ywtJaRk9UtCsc6PL_gBy3FT2rKA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

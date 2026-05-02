@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "badf6c10-fcb6-4b5e-ae71-4e807ee5c73d",
   "name": "TradeEdge OS",
   "description": "TradeEdge OS is a performance-focused trading system designed to help traders track, analyze, and improve their trading results.\n\nUnlike traditional journals, TradeEdge OS combines trade logging, risk management, and advanced analytics into one clean dashboard.\n\nKey Features:\n\u2022 Smart trade journal with automatic RR calculation\n\u2022 Risk management calculator for position sizing\n\u2022 Performance analytics (win rate, streaks, profit tracking)\n\u2022 Mistake tracking system to identify behavioral errors\n\u2022 Strategy tagging for consistent execution\n\nBuilt for forex and crypto traders who want to become consistent and data-driven.\n\nSimple. Fast. Focused on results.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:45:57.970Z",
   "createdAt": "2026-05-02T17:45:57.141Z",
   "updatedAt": "2026-05-02T18:16:20.883Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Abdullah Al Sadman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKOtL1ayBESwM7UOKp4vJbN_osQviIJZVo7MDHfXyy97IX8Mw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:45:57.970Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

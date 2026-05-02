@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c78f8c34-1500-407a-aef8-bf336bcf9220",
   "name": "1v1",
   "description": "1v1 is a peer-to-peer football wager platform where fans challenge each other on match outcomes. Unlike traditional sportsbooks, 1v1 is fan-vs-fan \u2014 no house, no bookmaker. Any fan creates a wager, sets the terms, deposits funds, and publishes it. Other fans accept it (fully or partially). An AI layer verifies match outcomes from trusted sources and auto-settles all wagers based on the creator's stated conditions.\nThe tone is bold, social, and competitive \u2014 think \"street banter meets fintech.\"\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:12:24.438Z",
   "updatedAt": "2026-03-25T12:46:57.891Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "User-39578096",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

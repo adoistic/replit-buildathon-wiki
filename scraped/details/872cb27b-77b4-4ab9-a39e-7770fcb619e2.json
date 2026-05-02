@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "872cb27b-77b4-4ab9-a39e-7770fcb619e2",
   "name": "RestauraCred",
   "description": "RestauraCred \u00e9 um app inteligente que restaura cr\u00e9dito banc\u00e1rio no Brasil usando a Lei do Superendividamento (14.181/2021). Com 80,2% das fam\u00edlias brasileiras endividadas (recorde fev/2026 \u2013 CNC) e 8,7 milh\u00f5es de empresas inadimplentes (jan/2026 \u2013 Serasa Experian), o app analisa d\u00edvidas com bancos e cooperativas de cr\u00e9dito, calcula o m\u00ednimo existencial, gera propostas personalizadas de negocia\u00e7\u00e3o, simula score e entrega plano completo de recupera\u00e7\u00e3o financeira caso a caso. e mantendo os acordos p\u00fablicos e open source \u00e9 o objetivo para o bem de todos, at\u00e9 psicol\u00f3gico!\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:26:13.657Z",
   "updatedAt": "2026-04-07T16:40:59.028Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Omar Boucherville",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJgh1lvfe6aV68wOVUbeyDu6qcTthPDneRgn7wrDQxhNiQkEKHZ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 725,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

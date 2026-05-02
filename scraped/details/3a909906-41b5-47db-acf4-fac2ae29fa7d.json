@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "3a909906-41b5-47db-acf4-fac2ae29fa7d",
   "name": "Stage",
   "description": "I start projects everywhere. Cursor. Claude Code. Replit. Random Desktop folders at 2am. Most die.\n\nYou probably do the same.\n\nStage is the home base I built for myself  and for every other vibe coder drowning in half-finished apps. Login with GitHub, watch every repo turn into a project card. See what's stalled. See what's almost done. See what to ship today.\n\nClick into a project and an AI shipping coach reads your commits and tells you the one thing to do next. No \"10 ideas.\" Just the move.\n\nStage Desktop ships next week  watches your folders, Cursor, and Claude Code so nothing slips.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:49:53.809Z",
   "createdAt": "2026-05-02T12:49:52.478Z",
   "updatedAt": "2026-05-02T14:48:20.438Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "momkedir247",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLghlXdzM9cmDQQttQmZneEq3qHIBA2ElCvke1_EYMQzyM-orn9=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:49:53.809Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

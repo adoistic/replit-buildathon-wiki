@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "562c3849-3a85-404d-a4df-37a5b8fa115c",
   "name": "UXBoost AI",
   "description": "UXBoost AI is a simple AI-powered UX audit tool designed to help businesses improve their website experience and conversions.\n\nUsers can input a website link and receive actionable UX suggestions, including layout improvements, usability issues, and conversion-focused recommendations.\n\nThis project focuses on solving a real problem: many websites look good but fail to convert users effectively. UXBoost AI helps bridge that gap with clear, practical insights.\n\nBuilt as part of a 3-week Buildathon, focusing on fast execution, clean design, and real-world usability.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T05:00:11.607Z",
   "updatedAt": "2026-04-02T23:21:19.035Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Harika",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

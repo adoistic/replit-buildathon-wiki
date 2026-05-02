@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1357212a-47b9-4b91-b09e-fd1bb7d3ad5b",
   "name": "StepConnect",
   "description": "\nStepConnect is a mobile-first social fitness application that transforms daily walking into an engaging and competitive experience. The system tracks user steps automatically and connects users with friends to participate in challenges and leaderboards.\n\nThe platform focuses on motivation through social interaction, making fitness simple, fun, and accessible.\n\n2. Business Problem\n\nMany individuals struggle to maintain consistent physical activity due to:\n\nLack of motivation\nAbsence of social accountability\nBoring or complex fitness applications\nLimited feedback on performance\n\nExisting solutions either focus on tracking or social interaction, but not both in a simple and engaging way.\n\n3. Business Objectives\nEncourage daily movement through social competition\nProvide automatic step tracking without user effort\nCreate a community-driven fitness experience\nImprove engagement using leaderboards and challenges\nDeliver a simple and accessible user experience\n4. Key Features (From Real Analysis)\n\nBased on your extracted data:\n\nCore Features:\nAutomatic step tracking (no manual setup)\nSocial connection with friends\nLeaderboard ranking system\nCompetitive challenges\nAdvanced Features:\nIntegration with wearable devices (Fitbit, Garmin)\nInclusive design (Wheelchair mode with adjusted calculation)\nUser Flow:\nDownload & Sign Up\nConnect with friends\nStart tracking and competing\n5. Scope\nIn Scope:\nStep tracking (Apple Health integration)\nLeaderboard system\nFriend connections\nBasic dashboards (daily/weekly stats)\nSimple challenges\nOut of Scope:\nMessaging system\nAdvanced AI recommendations\nMulti-platform full support (PoC phase)\n6. Functional Requirements\n\nThe system must:\n\nAutomatically retrieve step data\nAllow users to connect with others\nRank users based on daily steps\nDisplay leaderboard dynamically\nSupport basic challenges between users\nShow progress in simple dashboards",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:36.852Z",
   "createdAt": "2026-05-02T12:13:36.055Z",
   "updatedAt": "2026-05-02T12:31:09.306Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "big dev",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLEVBv3JfBaN7Sk6I4i1MKEgDFTlZAj7xqNcMUR83SCQ40t8g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:36.852Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0f09eb58-4bf7-483b-a6b2-06512a5f070b",
   "name": "Magical Journey Podcast",
   "description": "Paranormal/UFO/Cryptid podcast.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:41:52.044Z",
   "createdAt": "2026-05-02T13:41:51.385Z",
   "updatedAt": "2026-05-02T13:53:17.097Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58532866",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK5Wmc0tnJm1VF_rHQ44eQgbTme2wSOXidmAEJEbwa3FYQbhWInmg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:41:52.044Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

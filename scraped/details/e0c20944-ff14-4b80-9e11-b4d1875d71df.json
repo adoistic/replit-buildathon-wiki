@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e0c20944-ff14-4b80-9e11-b4d1875d71df",
   "name": "MarketMirror",
   "description": "MarketMirror : Competitive Intelligence in Under 60 Seconds\n\nRunning a small business is hard enough without spending days researching your competitors and market position. MarketMirror changes that. \n\nIn under a minute, you get a professional-grade competitive intelligence report \u2014 the kind that used to cost thousands of dollars and weeks of consultant time.\n\nMarketMirror is an AI-powered platform built for SMBs. You tell it about your business; it tells you everything you need to know about your market. Your dedicated analyst agent Max conducts a short intake, either as a natural conversation or a quick form, then enriches your profile with real market signals before generating a full, structured report streamed to your screen in real time.\n\nEvery report includes a competitive score, SWOT snapshot, market gap analysis, positioning strategy, digital presence plan, AI opportunity brief, and a seven-step action plan. \n\nOnce complete, five specialist agents unlock to take your insights further: \n- Business planning,\n- Landing page generation, \n- Competitor deep-dives, \n- Brand Kit (business cards, email signature), \n- PDF export and sending to your email.\n\nThe platform runs in English and French, generates permanent shareable report links, and includes one-click booking for a live strategy call.\n\nKnow your market. Own your position.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 28,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T23:51:50.498Z",
   "updatedAt": "2026-04-10T15:51:37.583Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Philip Couboura",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIVDFowQP412l2aUXpL-Ml0iA17jLBcu0lPZYiOxzd3KI_Nlw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 28,
+  "bucksTotal": 1500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "20766d08-cd1e-4a35-bedf-a4ec9f3c1e7d",
   "name": "TERRAWARE \u2014 Global Climate Intelligence Dashboard",
   "description": "A real-time climate monitoring dashboard that visualizes Earth's most critical environmental signals in a high-fidelity \"Scientific Cyberpunk\" interface. Built with React, Three.js, and live data from NOAA and NASA, it presents an interactive 3D globe alongside continuously updated telemetry from the world's leading scientific observatories.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T15:43:52.041Z",
   "updatedAt": "2026-04-09T17:26:09.623Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Vetri",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775148195854_7e865a6780fb20cbe17f367c9b0c0b58.jpeg"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 1100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

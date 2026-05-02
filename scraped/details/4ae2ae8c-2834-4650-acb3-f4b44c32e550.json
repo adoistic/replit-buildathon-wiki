@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4ae2ae8c-2834-4650-acb3-f4b44c32e550",
   "name": "Tenure.",
   "description": "Property management runs on spreadsheets, group chats, and memory. A tenant reports a burst pipe; the landlord texts a plumber, follows up three days later, forgets to log the cost, and loses the receipt before tax season. Multiply that by ten units, and the whole operation becomes a liability waiting to happen.\nTenure fixes this. It gives landlords and short-term rental hosts a single place to track maintenance requests, document repairs, manage costs, and keep a full history of every property. No more chasing threads across WhatsApp. No more scrambling at year-end.\nBuilt with React Native and Expo, Tenure is a mobile-first app designed for the landlord who is already stretched thin. The MVP is live. The landing page is at usetenure.com, with a waitlist actively growing.\nThe problem is not obscure. Millions of landlords manage property the same inefficient way because nothing built for them actually fits how they work. Tenure does.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 26,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T13:15:40.574Z",
   "updatedAt": "2026-04-09T17:32:45.863Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "skibo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKOk5JiKocSW-m3EwITX-zyt0b9uQdh0YxWYipOVtfWD2emBIQ=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 26,
+  "bucksTotal": 5250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

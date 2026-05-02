@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f394c489-124a-4a6e-9594-7e0eed8b0048",
   "name": "AgendaPilot.ai",
   "description": "AgendaPilot is a real-time AI meeting coach that listens to your meetings and keeps them on track. Paste your agenda, hit start, and voice recognition detects which topics you're covering as you speak \u2014 progress bars fill in real time.\n\nThe problem: 71% of meetings are unproductive. Agendas get abandoned. Conversations drift. Nobody remembers who owns what. AgendaPilot fixes all three.\n\nCore features: real-time voice-powered agenda tracking with auto-generated keyword detection, AI coaching (smart transition prompts, drift detection, probing questions), and post-meeting analysis including AI summaries, action item extraction, CRAID logs, follow-up email templates, meeting flow diagrams, mind maps, and meeting score gamification.\n\nThe differentiator: Council Mode. It sends your meeting transcript to 11 frontier AI models in parallel \u2014 GPT-5.4, Claude Opus 4.6, Gemini 3.1 Pro, Grok 4.20, and 7 more \u2014 then synthesizes consensus, unique insights, and where models disagree. No other meeting tool does this.\n\n31 features shipped in 17 days. Three pricing tiers (Free trial with all Pro features, Basic $2.99/mo, Pro $5/mo) via Stripe. Magic link auth via Resend. PostgreSQL database. PWA installable on Android/iOS. Omi AI wearable integration. Privacy-first: audio is never stored.\n\nBuilt entirely with Replit Agent 4. Multi-artifact submission: web app, landing page, pitch deck (/pitch), blog, changelog, interactive demo, PWA, and mobile app framework. Creative use of OpenRouter for multi-model AI (Council Mode), Stripe for billing, and Resend for auth.\n\nTry it free at agendapilot.ai. No credit card required.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T16:30:11.195Z",
   "updatedAt": "2026-04-09T18:19:33.064Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "neelank tiwari",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1443,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

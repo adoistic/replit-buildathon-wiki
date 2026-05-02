@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bbffddd6-793c-4513-8ac2-d57b1f0bed1d",
   "name": "StratIQ - Free Demo: https://stratiqapp.com/demo",
   "description": "StratIQ is an AI-powered digital strategy platform for e-commerce, service, agency, and wellness businesses, built entirely with Replit Agent 4.\nConnects to Google Analytics 4 via Service Account (no OAuth verification required) and uses Claude Sonnet (claude-sonnet-4-20250514) to generate plain-English strategy briefs ranked by revenue impact across seven dimensions: Dashboard, Traffic, Conversions, Social, Store Health, Campaigns, and Tracking Links.\nWhat makes StratIQ different:\n12 Store Health dimensions with benchmark thresholds and weighted composite scoring (0-100)\nDeep Dive chat panel: ask follow-up questions on any finding\nPersona mode: Owner view (plain English) or Analyst view (full depth)\nMulti-store architecture with team roles and MFA\nService Account GA4 connection: no token expiry, no whitelisting, connect in minutes\nCurrency-aware benchmarks: revenue converted to USD for accurate cross-currency comparison\n6 business type profiles (E-commerce, Service, E-commerce + Services, Healthcare and Wellness, Agency, B2B) each with tailored AI prompts and thresholds\nValidated on two live stores with real GA4 data from day one.\nLive finding Store 1: 623 sessions with zero sales, three ranked root causes, revenue impact calculated, priority actions delivered in seconds.\nLive finding Store 2: 40% conversion rate decline despite 18% traffic growth, $6,700+ monthly revenue opportunity identified.\n4 early adopter businesses confirmed globally.\nComing next: Paid Search, Paid Social, and Growth Strategy: a cross-channel intelligence layer delivering a full digital strategy from all three data sources combined.\nTech: React, TypeScript, Node.js, Express, PostgreSQL, Claude API, GA4 Data API, ExchangeRate-API, Resend. POPIA-compliant legal framework included.\nGA4 shows you numbers. StratIQ tells you what to do about them.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 19,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:43:41.747Z",
   "updatedAt": "2026-04-16T20:37:03.571Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Alek  Nikolic",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 19,
+  "bucksTotal": 7800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -262,7 +269,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "52744156",
@@ -272,6 +278,5 @@
       "profileImageUrl": null,
       "inviteId": "cf3e02b8-4e64-4dbd-b8d1-1d36fe9c8a09"
     }
-  ],
-  "awards": []
+  ]
 }

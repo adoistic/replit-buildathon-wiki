@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "771c1281-7b01-4b9f-af45-c5cb77b84ad3",
   "name": "Vouch",
   "description": "Vouch: Friends give the best advice!  Keep all your valuable recommendations in one place.  A web app to share and receive friends\u2019 favorites across multiple categories (books, shows, restaurants, spas, doctors even plumbers).  No more random notes and searching DM\u2019s!\n\nVouch is a minimalist, high-signal recommendation engine designed to capture the \"word-of-mouth\" economy. Unlike existing platforms that rely on broad social networks or anonymous reviews, Vouch serves as a private, persistent digital repository for \"Trusted Gems\"\u2014restaurants, medical specialists, and niche resources (like Mahjong tutorials, tennis camps, or fav books/podcasts) that individuals share within their inner circles.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:27:54.370Z",
   "updatedAt": "2026-03-27T05:54:48.452Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Cindi Fitzmaurice",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ_bpMY-WwLh8aCOzWveJHZagW-qcLiSPg2mLk4h2J-YHvopw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

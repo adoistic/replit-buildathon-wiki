@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5d4deb94-f75c-4623-82f2-912ed674696d",
   "name": "Arab Hikers Community website and App",
   "description": "Arabhikers.com is for hikers community around the world, users can create account to join a hiking group or to start a hiking group, the group can be closed to a small group by invitation or open for public to join. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": "2026-05-02T13:06:23.417Z",
   "createdAt": "2026-05-02T13:06:22.777Z",
   "updatedAt": "2026-05-02T16:41:27.251Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shadi Salama",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1763822148272_abf5370e7487daeb021bb0d9bd68af34.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:06:23.417Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f0f6c4af-366a-462e-b769-175405114559",
   "name": "Civic sense",
   "description": "Social networking platform for voter, politicians and political party to engage with voters and their issue.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:16:08.364Z",
   "createdAt": "2026-05-02T12:16:07.671Z",
   "updatedAt": "2026-05-02T12:47:55.630Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Shishilkumar Patel",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJIBlhkL5Uz8KSSyqzRrZDSvf5UiMMwDIaCXWRF_6mxctwizw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:08.364Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

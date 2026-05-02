@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f6c43da5-ea84-47a4-ac3a-4f1d2e1205e2",
   "name": "aura",
   "description": "Aura transforms the real world into an interactive digital playground.\nInstead of endlessly scrolling content, Aura lets you explore it in real life.\nWith Aura, users can drop content at real-world locations and others must physically move to unlock it. From hidden videos and challenges to Instagram reel drops, every place around you becomes part of a living social experience.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:19:53.749Z",
   "createdAt": "2026-05-02T16:19:53.024Z",
   "updatedAt": "2026-05-02T16:27:17.069Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "abhi",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777718089520_6a7691675c4e55383c1724e662999c90.png"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:19:53.749Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

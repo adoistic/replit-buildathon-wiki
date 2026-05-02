@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b7e7b640-f2de-4a12-8053-60b4d0253abe",
   "name": "RideGuard",
   "description": "A micro app where your close circle can see where you are going, who is your driver, etc. cab safety reimagined, one platform at a time :)",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:06:03.935Z",
   "createdAt": "2026-05-02T12:06:03.065Z",
   "updatedAt": "2026-05-02T15:18:50.394Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Afnan",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1644850851797_8ba8bdb7f5ec695020039443570cedbc.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:06:03.935Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

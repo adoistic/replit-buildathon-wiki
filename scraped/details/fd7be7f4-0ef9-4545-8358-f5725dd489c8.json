@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fd7be7f4-0ef9-4545-8358-f5725dd489c8",
   "name": "Daytrip",
   "description": "Find something fun to do, right where you are.\n\nDaytrip is a hyper-local, community-driven travel planning app. Locals can browse, build, and submit itineraries from their favourite neighbourhood stops.\n\n[APP] https://daytrip-planner-1--gilbertfung.replit.app/mobile\n\n[Apr 9, 2026] Got quite busy this week but managed to record a !nothink, just-get-it-done video ad, featuring my neighbourhood! I also updated the landing page with a fancy animation for the hero lol.\n\n[Apr 2, 2026] Building out the main flow through the app, and polishing some details! Still need to connect everything under the hood.\n\n[Mar 25, 2026] First draft! Did zero testing including the Landing page's copywriting... just needed to put this out for the buildathon. Loads of tweaks to come. And don't follow the tours on the app just yet - they aren't human-vouched.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:39:30.427Z",
   "updatedAt": "2026-04-15T21:54:30.498Z",
   "tags": [
@@ -51,6 +51,13 @@
     "displayName": "Gilbert Fung",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIgZP46dhWDL3D9XSHNFCzKWvzfnyzgx2bLQo42Mbc3gtH7nAblCw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 21,
+  "bucksTotal": 7550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -270,7 +277,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

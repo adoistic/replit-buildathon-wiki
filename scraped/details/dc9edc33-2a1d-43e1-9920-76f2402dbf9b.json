@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "dc9edc33-2a1d-43e1-9920-76f2402dbf9b",
   "name": "SamskaraAI",
   "description": "SamskaraAI is a privacy-first digital wellbeing application designed to help individuals understand and reflect on their evolving mental and emotional patterns. The name \u201cSamskara\u201d comes from yoga and Indian philosophy, referring to the subtle mental imprints formed by our past thoughts, actions, and experiences\u2014patterns that quietly shape our behavior and future responses.\n\nBuilding on this concept, SamskaraAI uses ethical, consent-based AI to analyze user inputs such as mood check-ins, journal entries, voice reflections, and optional visual cues to identify trends over time. Instead of focusing on isolated moments, the app highlights deeper behavioral patterns\u2014your digital \u201csamskaras\u201d\u2014and presents them through a daily wellbeing score and insightful weekly summaries.\n\nBy bringing awareness to these patterns, SamskaraAI empowers users to make conscious choices, encourages self-reflection, and gently supports them during periods of emotional decline. When needed, it can also involve trusted contacts through controlled alerts, creating a supportive safety circle around the user.\n\nSamskaraAI is not just a monitoring tool\u2014it is a mindful companion that helps you understand your inner patterns and guide your future with awareness.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T05:32:58.121Z",
   "updatedAt": "2026-03-27T08:22:23.525Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-2130274",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

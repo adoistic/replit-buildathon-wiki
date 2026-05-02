@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2b9ab8cf-c046-4a87-a91f-8e13bcd9b1fd",
   "name": "BrainLatch",
   "description": "Capture what matters \u2014 names, ideas, how-to\u2019s, training and work info \u2014 always ready when you need it.\n\nMost people don\u2019t lose big ideas.\n\nThey lose the small things that matter.\n\nA name you just heard.\nA fix you figured out on-site.\nA process someone explained once.\nA thought you know you\u2019ll need later.\n\nAnd by the time you try to remember\u2026 it\u2019s gone.\n\nThat\u2019s why I built BrainLatch.\n\nNot another notes app.\nNot a journal.\nNot something you need to manage.\n\nCapture anything important in seconds \u2014 and get it back exactly when you need it.\n\n\ud83d\ude80 Latest Updates (09.04.2026)\n\u2022 Improved voice + text capture\n\u2022 Real-time speech-to-text\n\u2022 Import voice notes (.opus / .ogg) from WhatsApp and transcribe them\n\u2022 Image support added\n\u2022 \u201cSensitive\u201d mode \u2014 blur content, tap to reveal\n\u2022 Tap memory to expand long content\n\u2022 \u201cPolish\u201d clean up messy input\n\u2022 \u201cSummarize\u201d shorten/Summarize long recordings\n\u2022 Improved recall & search\n\u2022 Recycle bin added\n\u2022 Full guest access (no signup required)\n\u2022 Cleaner UI + performance improvements\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 18,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T06:38:48.317Z",
   "updatedAt": "2026-04-16T13:04:16.867Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "RUAN THOMAS",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 18,
+  "bucksTotal": 7761,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

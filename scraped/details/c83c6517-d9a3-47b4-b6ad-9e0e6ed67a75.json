@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c83c6517-d9a3-47b4-b6ad-9e0e6ed67a75",
   "name": "CutAI",
   "description": "Here's a concise paragraph about your app:\nCutAI is a lightweight, GPU-free editing assistant built to run entirely on a standard laptop, either as a standalone web app or as a companion tool to DaVinci Resolve. At its core, it lets video editors type natural language instructions \u2014 like \"at 00:25 zoom in\" or \"add an energetic caption at 00:40\" \u2014 and converts them into a structured, editable timeline of actions using a cloud LLM (GPT-4o-mini or Claude Haiku), meaning all the heavy AI lifting happens remotely with no local model required. The visual preview is handled entirely in the browser through HTML5 video and CSS overlays, so subtitles, zoom effects, and styled captions appear in real time without any video encoding or ffmpeg processing. What separates this tool from a simple AI generator is the human control layer \u2014 every AI-generated action is fully editable, deletable, and reorderable in an interactive timeline UI, giving the editor final say over every decision. The system also supports an iteration loop where editors can refine an existing timeline with follow-up instructions like \"make it more energetic\" without starting from scratch, behaving more like an intelligent collaborator than a one-shot generator. For professional workflows, a Lua bridge script pushes the finalized timeline directly into DaVinci Resolve as markers and edit points. The entire stack runs on React, FastAPI, and SQLite, keeping it fast, portable, and easy to set up with nothing more than a Python environment and a browser.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T07:30:22.841Z",
   "updatedAt": "2026-03-27T08:05:14.321Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Insaf Hashem",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

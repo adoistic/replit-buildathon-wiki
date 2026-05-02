@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "448e5169-2230-43d7-9eaa-e5278838f336",
   "name": "Articular",
   "description": "Figure out what users want \u2013 convert user interviews into structured, actionable product specs. Sort, group, and label your way to clarity with the real-time canvas. Invite your team and your AI Agent - it's the next level creative jam.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:01:51.471Z",
   "updatedAt": "2026-04-10T15:48:35.393Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Abe Han",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKrLGIh7bJ9SMVmIPwYKXomhHhTJzuGIEQjgXamVuOcyAnI-xHY4g=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 4650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

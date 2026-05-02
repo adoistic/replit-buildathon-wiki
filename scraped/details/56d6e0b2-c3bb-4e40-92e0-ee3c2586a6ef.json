@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "56d6e0b2-c3bb-4e40-92e0-ee3c2586a6ef",
   "name": "A Revenue Leak Finder",
   "description": "Find hidden revenue in your business in 60 seconds!\n",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 13,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:59:38.641Z",
   "updatedAt": "2026-03-31T16:50:33.200Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Michael Pierce",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL25oFPsWd7TZ5go2Iw4Pr4hv-AG9hmqioGgX_moDm2HQdqvQ=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 13,
+  "bucksTotal": 6353,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

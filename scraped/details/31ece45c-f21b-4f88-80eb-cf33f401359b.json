@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "31ece45c-f21b-4f88-80eb-cf33f401359b",
   "name": "Flareheal",
   "description": "FlareHeal predicts autoimmune flares using wearable biometric signals. Published research (Sharma et al. 2026, Scientific Reports, n=53) confirms wearable metrics change up to 4 weeks before RA flares. Early patient discovery suggests prediction value is highest for severe patients \u2014 we're validating this and whether pacing guidance increases adoption.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:23:05.063Z",
   "updatedAt": "2026-04-02T23:19:54.142Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Nwe Ni Aung",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJoFrmAU8wRdTZPDz762RNPvt0Qp2GrJXT2YU00tVD_I23pk7c=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 800,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

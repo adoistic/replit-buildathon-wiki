@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a16241b3-e50f-4025-aa00-035b9a040578",
   "name": "ReLearn",
   "description": "ReLearn is an adaptive learning app that flips the script on how we study. Instead of you hunting for the right lessons, the AI takes the wheel. It actively shows you concepts, picks the best examples, and guides the conversation. You're still the pilotdeciding what you want to learn and when but the AI does all the heavy lifting to make sure you actually get it. It\u2019s learning that feels like a chat with a super-knowledgeable friend, not a lecture from a textbook.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:18:55.756Z",
   "createdAt": "2026-05-02T12:18:55.096Z",
   "updatedAt": "2026-05-02T12:37:36.075Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Andromeda",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKl3QNDsDCSZNUdUeTzNH5PqwGB6374rTkvGYzT6oxcqp7ys3uu=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:55.756Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

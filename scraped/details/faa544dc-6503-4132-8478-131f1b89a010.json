@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "faa544dc-6503-4132-8478-131f1b89a010",
   "name": "Penmint",
   "description": "Penmint is a premium service for freelancers that turns any job post into a winning proposal in under 60 seconds.\n\nThe problem is real and universal; freelancers spend hours writing proposals from scratch, losing jobs to people who pitch better, not work better. Penmint fixes that by combining your background and the job description into a sharp, personalised proposal that sounds like you at your best, not a generic template.\n\nKey features built and live: professional proposal generation with three tone modes (Authoritative, Collaborative, Creative), a win-rate scoring system that grades each proposal and gives specific improvement suggestions, profile memory so users never re-paste their background, a full proposal history vault with Won/Lost tracking, user authentication, Stripe subscription payments (Free and Pro tiers), a shareable win card for social sharing, and a secured admin dashboard with analytics, user management, and MRR tracking.\n\nComing soon:\n- Custom external Job Searching from inside the app.\n- Freelancer forums to discuss experience, companies they work with and connect.\n- Space for Agencies to upload job requests.\n\nBuilt on React, Vite, Express, and the Anthropic Claude API.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T02:09:42.504Z",
   "updatedAt": "2026-03-28T13:00:24.129Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "James Barnard",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

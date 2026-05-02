@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f57116c9-4988-4f8b-a630-6d603849f357",
   "name": "Proto Dev Guide - Building for the Other",
   "description": "A prototype development guide for building enduring products  (not slop) in digital age (loosely based on my prototype development workbook from 2020 for inventors)\n\nOpen to collaborators that are design and user focused first!",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:06:38.974Z",
   "updatedAt": "2026-03-27T10:40:09.027Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "K F",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJSLvf6DpSfk-QyctkPiFkU39AxTUV1-sqmeMOOVhLnzZPbztw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

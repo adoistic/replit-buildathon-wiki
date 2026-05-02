@@ -1,7 +1,8 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "5deaf394-bd7a-482f-81fa-acb66f0bc54d",
   "name": "Focusy",
-  "description": "I am passionate about programming. I would like to do my best in this competition.",
+  "description": "I am passionate about programming. I would like to do my best in this competition.\nI am from Palestine.\n\ud83c\udf81\ud83c\udf81",
   "thumbnailUrl": "/objects/uploads/c0e9114b-9d4c-4f5f-beff-5437374c9b16",
   "demoUrl": "https://focusy.tareq.ps/",
   "replitProjectUrl": "https://replit.com/@54348449/Focus-Flow",
@@ -15,9 +16,8 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:35:31.575Z",
   "createdAt": "2026-05-02T13:35:30.744Z",
-  "updatedAt": "2026-05-02T17:40:49.627Z",
+  "updatedAt": "2026-05-02T19:55:08.698Z",
   "tags": [
     {
       "id": "37979bbb-3fca-42ad-97e5-722963b6357f",
@@ -39,6 +39,13 @@
     "displayName": "Siraj 2020",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1770487531867_2029fccb655cc51a7dc03c6943a6df28.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:35:31.575Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c4ce0d0d-a677-4a88-a12a-c973a0679e95",
   "name": "Buildable",
   "description": "I built Buildable, an AI-powered founder copilot that turns messy ideas into structured, buildable startup plans in minutes. The problem it solves is simple. Many people have good ideas but get stuck figuring out what to do next. Most tools help with brainstorming or coding, but not the transition from idea to execution.\n\nUsing Agent 4, I created a flow where users answer a few focused questions about their target user, core use case, monetization, and tech scope. Based on this, the app generates a complete plan including the problem and solution, MVP features, tech stack, build roadmap, landing page copy, and a pitch deck outline. It also includes a brutally honest review that highlights risks, competition, and what might fail.\n\nWhat makes this interesting is that it helps structure thinking and decision-making, not just generate ideas. It gives solo founders clarity on what to build, how to build it, and what to prioritize. The goal is to help users move from overthinking to actually building something real.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T00:51:51.234Z",
   "updatedAt": "2026-04-02T19:49:39.148Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shreya Pagaria",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIDOPXh6wJIJm6fHO2rPFQk7gf5f5oAiqCmdA-ezmon-7wqLr5K=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

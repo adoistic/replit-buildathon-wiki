@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b1726d25-af04-4475-be96-cf0883a70a48",
   "name": "Luxury Stay Hub",
   "description": "With KALLAS, I didn\u2019t just build a website; I engineered a 365-day Revenue Engine for a 13-room boutique hotel in Heraklion, Crete. Leveraging the full-stack power of Replit, I transformed the challenge of 'off-season' vacancies into a strategic advantage.\nWhy KALLAS wins:\nThe Intelligence: A built-in Dynamic Pricing Engine that automates revenue\u2014calculating live rates based on occupancy and seasonality, just like enterprise-grade software.\nThe Strategy: Our 'Winter Magnet' logic (Stay 3, Pay 2) activates automatically to ensure the hotel breathes life even in March, maximizing yield when others stay empty.\nThe Control: A robust Role-Based Access Control (RBAC) system that gives the Manager an operational 'Command Center' and the Admin a 'Financial Cockpit' to track commission savings vs. OTAs.\nThe Experience: A mobile-first, native-feeling UI with gesture-based room discovery and multilingual support for a global audience.\nKALLAS is proof that with Replit Agent, a single visionary can build a sophisticated, professional SaaS that empowers small business owners to reclaim their profits and manage their legacy with 100% transparency.\nWelcome to the Urban Oasis. Welcome to the future of Boutique Hospitality.",
@@ -18,7 +19,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 14,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:39:33.895Z",
   "updatedAt": "2026-04-10T17:13:24.231Z",
   "tags": [
@@ -50,6 +50,13 @@
     "displayName": "Julia Brinza",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLvLRojn-5A4frYdIiaYy5YZc5bce2pH8QEgQLLcCT-YfYHs-aL=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 14,
+  "bucksTotal": 7200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -251,7 +258,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

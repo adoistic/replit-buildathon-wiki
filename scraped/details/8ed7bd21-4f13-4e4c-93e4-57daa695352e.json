@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8ed7bd21-4f13-4e4c-93e4-57daa695352e",
   "name": "Ur manager",
   "description": "Just like name suggests, it's ur manger",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:36:00.318Z",
   "createdAt": "2026-05-02T14:35:59.663Z",
   "updatedAt": "2026-05-02T14:39:38.242Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Grei7656",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJErqtLYalbiaGY14dNkcik96mxrW0YCm1Po-38fKF3Q8yqPA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:36:00.318Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

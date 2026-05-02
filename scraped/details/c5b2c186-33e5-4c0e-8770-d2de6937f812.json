@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c5b2c186-33e5-4c0e-8770-d2de6937f812",
   "name": "scamguard",
   "description": "An android mobile app hosting a local AI agent a user can query to review the legitimacy of a communication (text, email, social DM). Local to the device, the agent learns from the users past interactions and any supplemental data allowed via user granted permissions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:16:24.002Z",
   "createdAt": "2026-05-02T12:16:23.343Z",
   "updatedAt": "2026-05-02T12:20:30.222Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "unkwn1",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:16:24.002Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

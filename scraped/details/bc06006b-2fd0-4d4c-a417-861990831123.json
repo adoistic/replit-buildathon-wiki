@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bc06006b-2fd0-4d4c-a417-861990831123",
   "name": "GrindHaus Fitness",
   "description": "GRINDHAUS: Your daily grind. Your digital fighter. Saturday night glory.\n\nA gamified fitness RPG that turns your real-life health habits into a competitive fight career. \n\nGRINDHAUS isn't just a tracker, it's a full-scale digital fight promotion where fitness actually has stakes.\n\nYou log your real-world habits (workouts, meals, sleep) to build your fighter's stats (PWR, SPD, TEC, DEF). \n\nCome Saturday night, your fighter steps into the ring for a live, automated Pay-Per-View event against other real users.\n\n\ud83e\udd4a FEATURES:\nLive PPV Fight Nights: Fights play out in real-time with dynamic play-by-play commentary, KOs, and TKO screens.\n\nThe Badge System: Consistent real-life training earns you badges (like \"Iron Forge\" or \"Road Warrior\") that act as active combat modifiers in the ring.\n\nChampionship Divisions: Men's & Women's divisions across Wrestling, Boxing, Lucha Libre, MMA, and Brawler.\n\nGlobal Leaderboards: Climb the ranks, claim the Championship belt, and build your dynasty.\n\nSettle real-life beefs in the digital ring. \n\nThe grind never stops.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 10,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T03:38:15.877Z",
   "updatedAt": "2026-04-14T03:57:50.725Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ammad Williams",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7vxwGBgokP2X8wUZ3t3XuY7WtGPnNPEAfLGhu_4UpwqUB3Aqhmw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 10,
+  "bucksTotal": 1750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fd48951b-a448-4ceb-a160-035ee25bfa5f",
   "name": "Folio",
   "description": "Folio \u2014 AI-native NFT selling system.\n\nNFT artists don\u2019t have a demand problem \u2014 they have a visibility problem.\nThey can\u2019t see who is ready to buy.\n\nFolio introduces a real-time buyer signal layer that identifies high-intent collectors and turns passive listing into active selling.\n\nWith Folio, artists can:\n\u2022 Identify likely buyers before listing\n\u2022 Track collector activity and market momentum in real time\n\u2022 Sell directly to collectors \u2014 no marketplace dependency\n\u2022 Operate with an AI agent that guides pricing, timing, and strategy\n\nCore innovation:\nFolio is not a marketplace.\nIt is a signal-driven system that connects art with demand.\n\nWhy now:\nMarketplaces optimize for listings.\nFolio optimizes for conversions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:15:09.209Z",
   "updatedAt": "2026-04-10T16:52:34.713Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "KeyRun",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774677256964_3e11c34f04efdb034145d8108e8a611d.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 1700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a44a1305-c78b-4037-9ff0-c6606949f59d",
   "name": "Amalgama Agent\u2122",
   "description": "Engineering AI Agent. Begin with a solid infrastructure of understanding abstract design. Also, refer to the following:\nI want to make an Engineering Agent web app. How do I do that and what should it be called?\nBuilding an Engineering Agent in 2026 moves you beyond \"chatbots\" and into the realm of Agentic Workflows\u2014systems that don't just talk, but actually execute tasks like refactoring code, running simulations, or filing permits.\n\nTo succeed, you need to transition from \"Prompt Engineering\" to \"Tool Orchestration.\" Here is the blueprint for building it and naming it.\n1. The Vision: What should it do?\nIn 2026, general coding assistants are a commodity. To be commercially viable, your agent should focus on a high-stakes niche.\n\n* Option A: The Compliance Agent\n   * Focus: Automatically audits engineering designs against local building codes or ISO standards.\n   * Action: It \"reads\" a CAD file or PDF, finds violations, and suggests the exact fix.\n* Option B: The DevSecOps Agent\n   * Focus: Not just writing code, but managing the \"glue.\"\n   * Action: It monitors AWS/Azure bills, identifies ghost resources, writes the Terraform script to kill them, and opens a PR for you to approve.\n* Option C: The Hardware Integrator\n   * Focus: Bridging the gap between software and physical components.\n   * Action: It searches part databases (like DigiKey), checks lead times, and auto-updates the Bill of Materials (BOM) based on current availability.\n2. The Architecture: How to build it\nA modern agent requires a multi-layered stack. You are no longer just sending a string to an API; you are managing a \"stateful\" worker.\nThe Stack\nAmalgama Agent\u2122 Will be the CEO of a multinational company. She is first tasked with developing engi",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:58:18.656Z",
   "createdAt": "2026-05-02T12:58:17.968Z",
   "updatedAt": "2026-05-02T13:39:15.853Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Che Heron",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLRuX8y99HgCM37EK3cVAtV0IdeyMkJlgl3r5_2ncetizA0Lw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:58:18.656Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

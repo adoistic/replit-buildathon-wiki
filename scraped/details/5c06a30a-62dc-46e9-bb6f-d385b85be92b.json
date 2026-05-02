@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c06a30a-62dc-46e9-bb6f-d385b85be92b",
   "name": "Cosecha",
   "description": "Cosecha helps small farmers in Colombia and LATAM decide what to plant based on their land, climate, and real conditions.\n\nFarmers often lose months of work and money because they choose the wrong crop without reliable information. Cosecha Clara changes that.\n\nIn less than 3 minutes, a farmer can:\n- Input their location, land size, water access, and budget\n- Upload a photo of their terrain\n- Get a clear recommendation of what to plant\n\nThe app returns:\n- Top 3 viable crops for their land\n- Estimated time to harvest\n- Investment range and risk level\n- Market demand signals\n- Recommended strategy (monocrop vs mixed crops)\n\nInstead of generic advice, Cosecha delivers contextual, actionable insights tailored to real conditions in regions like Cundinamarca.\n\nThis is not an agriculture dashboard.\nIt is a decision copilot for farmers.\n\nThe goal is simple:\nhelp farmers make better planting decisions, reduce risk, and increase income.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T23:13:06.932Z",
   "updatedAt": "2026-04-01T23:31:51.021Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-29465948",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

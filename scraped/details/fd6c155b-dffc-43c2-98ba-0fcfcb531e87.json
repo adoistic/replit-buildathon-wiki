@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "fd6c155b-dffc-43c2-98ba-0fcfcb531e87",
   "name": "Bioverse",
   "description": "AI is transforming medicine, food, and genetics, but the science behind it is locked inside journals and jargon.\n\nBioverse turns biotechnology into something you can explore, not just read.\n\nEnter who you are. A patient, student, investor, policymaker, or simply a curious citizen. Bioverse builds you a personalized, interactive journey through real biotech.\n\nSearch your own medicine and see the exact protein it targets, rotating in 3D in your browser.\nExplore how AI designs drugs from scratch.\nInteract with CRISPR-Cas9 and understand how genes are edited.\nNavigate real-world biotech decisions, from farming to ethics.\n\nAll powered by the same scientific data used by researchers worldwide.\n\nAt the end, you earn a Bio-Literacy Certificate, a verifiable credential that proves you understand the technologies reshaping every industry on Earth.\n\nFree to explore. Paid certification for individuals and classrooms.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T09:24:42.529Z",
   "updatedAt": "2026-04-09T17:33:01.630Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mythical",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 1000,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -244,7 +251,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

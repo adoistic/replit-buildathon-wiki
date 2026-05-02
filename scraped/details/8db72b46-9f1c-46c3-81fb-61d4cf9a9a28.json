@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8db72b46-9f1c-46c3-81fb-61d4cf9a9a28",
   "name": "Clover",
   "description": "Clover AI is a context-aware AI co-founder designed to help founders make better business decisions. Unlike traditional chatbots, Clover doesn\u2019t just answer questions \u2014 it understands your startup, remembers key data, and challenges your thinking.\n\nIt analyzes factors like growth, runway, hiring, and product performance to provide practical, decision-focused insights. Clover automatically adapts its role based on the situation \u2014 thinking like a founder, investor, operator, or strategist \u2014 to deliver the most relevant perspective.\n\nBuilt to be concise, realistic, and actionable, Clover helps turn uncertainty into clear direction, acting as a reliable decision partner for modern startups.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:50:21.198Z",
   "createdAt": "2026-05-02T14:50:19.623Z",
   "updatedAt": "2026-05-02T15:14:14.110Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-33109240",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLDV8l7_EPNujtyHzCgsEnvDo55rRtqNQWZ1KPTNFcEXQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:50:21.198Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

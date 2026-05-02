@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b2d40cef-854b-4f8b-b695-c90b79a3109d",
   "name": "Color & Codes",
   "description": "\nBeyond color extraction, colour & codes goes a step further by generating wireframe-style previews that show how those colors can be applied across different contexts such as mobile apps, websites, presentations, and branding. This helps users move from simply identifying colors to actually using them in a structured way.\n\nAdditionally, this tool provides design guidance in the form of prompts and practical guidelines. This supports users in making better decisions about color usage, layout, and visual hierarchy, making the tool useful not just for designers but also for developers, students, and content creators.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 21,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:54:34.334Z",
   "updatedAt": "2026-04-10T12:47:11.044Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jaa",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJYIW7lj1YXKPjXPe7cBDpON8B6V8NMo7wptzHtD0HOGdtDJQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 15250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

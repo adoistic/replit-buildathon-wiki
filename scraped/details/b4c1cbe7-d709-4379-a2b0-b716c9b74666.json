@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b4c1cbe7-d709-4379-a2b0-b716c9b74666",
   "name": "Machine Cost Control for Construction",
   "description": "This app helps construction companies track and analyze machine expenses in real time.\n\nUsers can quickly register costs by machine and visualize where money is being spent.\n\nIt is designed based on real operational needs to reduce hidden losses and improve decision-making.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:14:27.691Z",
   "updatedAt": "2026-03-24T20:43:48.356Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "PATRICIA BARRUTIETA ANDUIZA",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKoxp8A4vspJhTOF-emnOY1ee2Jt72--v3jJQLCzCBYqOJtxA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 550,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

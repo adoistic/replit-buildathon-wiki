@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "12bf8327-ce08-483f-90cc-fec184f73e24",
   "name": "Pitch Karaoke",
   "description": "Pitch Karaoke is a voice-driven game where users speak a startup idea and instantly hear it transformed into a dramatic, over-the-top pitch. The app uses speech recognition to capture input, applies playful startup-style transformations, and delivers the result through voice narration with sound effects like drum rolls and applause. Each pitch is scored based on hype, buzzwords, and \u201cfounder energy,\u201d turning the experience into a fast, interactive performance rather than a traditional tool.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:09:56.529Z",
   "createdAt": "2026-05-02T12:09:55.617Z",
   "updatedAt": "2026-05-02T12:21:12.148Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Aleksandra Sremcev",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIt9fm6wPv6bo6frUtKi9pN8u1k2LOUDtLqDpBl5ass9MLEmr9J=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:09:56.529Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

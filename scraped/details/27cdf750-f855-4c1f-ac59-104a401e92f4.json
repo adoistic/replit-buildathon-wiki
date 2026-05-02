@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "27cdf750-f855-4c1f-ac59-104a401e92f4",
   "name": "Shield - AI Advocate",
   "description": "We gave 4 billion people who can't afford a lawyer the same fighting power as the institutions that have been taking advantage of them.\n\nEvery single day, billions of people get notices, bills, contracts, and demands from institutions that have lawyers and entire departments designed to confuse you into giving up. An overcharged hospital bill. A landlord illegally withholding your deposit. A bank fee that violates federal regulations. An insurance claim denial with zero justification. People lose these battles not because they're wrong \u2014 they lose because they don't know their rights and don't know how to write the letter that makes the institution back down.\nShield reads the document, identifies every violation and unfair practice by name, explains your legal rights in plain English, and hands you a professional letter ready to sign and send. One successful dispute pays for years of the subscription.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T04:41:19.765Z",
   "updatedAt": "2026-04-02T20:28:05.495Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ikechukwu Ezekiel",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 250,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

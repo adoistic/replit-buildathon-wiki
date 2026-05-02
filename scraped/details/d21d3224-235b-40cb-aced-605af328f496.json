@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d21d3224-235b-40cb-aced-605af328f496",
   "name": "SolMates",
   "description": "We are NOT:\n\u2022 a dating app  \n\u2022 a social network  \n\u2022 a reputation system  \nWe\u2019re building: the trust layer for human connection. \nIn a world built on swipes, profiles, and surface-level interactions, people are left feeling unseen, uncertain, and disconnected. We\u2019ve been taught to present ourselves instead of be ourselves\u2014to guess instead of truly know.\n\nSolMates exists to change that.\n\nAt the heart of SolMates is the Connection Ledger\u2122\u2014a private, evolving system that reflects how you and others truly show up over time. Not what you say. Not what you post. But what you consistently do.\n\nBecause real connection isn\u2019t built in a moment\u2014\nit\u2019s revealed through patterns.\n\nInside the Connection Ledger are two powerful layers:\n\t\u2022\tTrust Layer \u2014 where reliability, consistency, and integrity take shape\n\t\u2022\tRelationship Layer \u2014 where depth, engagement, and shared experiences come to life\n\nTogether, they create something that has never existed before:\na way to see connection clearly.\n\nBut SolMates isn\u2019t just a system\u2014it\u2019s an experience.\n\nGuiding you through it is Sol, your personal connection mentor.\nSol is warm, intuitive, and uniquely yours\u2014designed to understand how you connect, what you value, and where you want to grow.\n\nNot to judge you.\nBut to guide you.\n\nSol helps you recognize patterns, strengthen what matters, and move with intention\u2014like a quiet voice reminding you that real connection is something you build, not chase.\n\nHere, there are no public scores.\nNo performative metrics.\nNo pressure to be anything other than who you are.\n\nEvery interaction is private, consent-based, and fully in your control\u2014creating a space where trust can grow naturally, safely, and honestly.\n\nSolMates is built for every kind of connection\u2014\nlove, friendship, mentorship, collaboration, and community\u2014because your life isn\u2019t one-dimensional, and your relationships shouldn\u2019t be either.\n\nThis isn\u2019t about matching faster.\nIt\u2019s about connecting with clarity, depth, and intention.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:28:55.416Z",
   "updatedAt": "2026-04-10T15:50:15.723Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Rochelle Young",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJCdMQVJz1Te1VBHZuHExZwNthXqylL4Jd0AEnzfH7qw3O4G04f=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 1100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "29918642",
@@ -276,6 +282,5 @@
       "profileImageUrl": null,
       "inviteId": "e665c692-ddb2-4c7a-a387-cb8f5164f240"
     }
-  ],
-  "awards": []
+  ]
 }

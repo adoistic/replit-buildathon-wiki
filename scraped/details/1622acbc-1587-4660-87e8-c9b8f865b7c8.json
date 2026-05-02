@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1622acbc-1587-4660-87e8-c9b8f865b7c8",
   "name": "KILOCOLIS",
   "description": "KILOCOLIS is a digital logistics platform designed to streamline last-mile delivery in Morocco by connecting e-commerce sellers, pickup points, and end customers within a unified, real-time ecosystem.\n\nIt enables merchants to create shipments, automatically assign nearby pickup points, and track deliveries. Pickup points manage parcel reception, tracking, and payouts, while customers benefit from real-time tracking, notifications, and flexible pickup options.\n\nThe platform improves transparency, reduces delivery inefficiencies, and optimizes logistics through a scalable network of relay points and automated workflows.\n\nVision: to become the core logistics infrastructure powering local e-commerce through a smarter, more connected delivery network.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T18:26:45.385Z",
   "createdAt": "2026-05-02T18:26:44.528Z",
   "updatedAt": "2026-05-02T18:57:39.342Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mohamedkilouli",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJmSNg1myrEDH4tg42Jqa22E67YK8l93rompo0Sw6ZbKeCVNA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:26:45.385Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

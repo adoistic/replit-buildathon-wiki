@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "d9e42264-e862-4682-91be-eb42acccee73",
   "name": "TokenGuard",
   "description": "AI Wallet is a smart financial layer for AI usage. It tracks token consumption, estimates costs before execution, and automatically optimizes usage across providers\u2014giving users full visibility and control over their AI spend.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T00:17:37.317Z",
   "updatedAt": "2026-03-28T01:59:15.007Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "dain russell",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

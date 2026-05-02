@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cc66bbf8-e030-42c1-ace5-f0b4311bb901",
   "name": "Shiny - Card Trader",
   "description": "Millions of collectors trade cards through chaotic Discord servers and Facebook groups \u2014 messy, slow, and frustrating. Shiny fixes that. List what you have, find what you want, and get matched with collectors nearby for a simple local trade. The app every collector has been waiting for.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:00:18.009Z",
   "updatedAt": "2026-04-10T16:50:03.822Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Ngoc Pham",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774524574937_9b8eb318c6bf722c402239efcb131d9a.png"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -254,7 +261,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

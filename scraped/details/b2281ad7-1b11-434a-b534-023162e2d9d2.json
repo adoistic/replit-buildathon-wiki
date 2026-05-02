@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b2281ad7-1b11-434a-b534-023162e2d9d2",
   "name": "International Space Station Tracker",
   "description": "I am currently a space engineering student at the International Space University, Strasbourg, France. Our past alumni, Jessica Meir is currently serving as the Spacecraft Commander for NASA\u2019s SpaceX Crew-12 mission and Expedition 75. She launched in February and is in the middle of an eight-month stay aboard the International Space Station (ISS). While the ISS is in Low Earth Orbit (LEO) with minimal delay, future missions (Artemis, which Meir is part of) face significant latency.  I can leverage real-time orbital data to turn Jessica Meir\u2019s current command of the ISS into a live educational asset for International Space University. Since her Crew-12 mission docked in February 2026, she has been leading critical operations for Expedition 74\u2014including a 7-hour spacewalk in March to upgrade the station's power systems\u2014and is scheduled to officially take over as ISS Commander this July. By integrating live TLE (Two-Line Element) data and NASA\u2019s telemetry feeds into a dedicated dashboard, I can track her position as she orbits at 27,500 km/h, identifying precise windows when she passes directly over Strasbourg. This allows me to solve the challenge of asynchronous motion: AI can automatically alert the ISU community during overhead passes, effectively bridging the 420 km gap between the ISS and the ISU Central Campus with actionable, real-time mission intelligence.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:12.327Z",
   "createdAt": "2026-05-02T12:14:11.622Z",
   "updatedAt": "2026-05-02T12:33:32.221Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Aruna",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:12.327Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

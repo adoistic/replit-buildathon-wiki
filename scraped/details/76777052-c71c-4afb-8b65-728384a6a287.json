@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "76777052-c71c-4afb-8b65-728384a6a287",
   "name": "Jamb",
   "description": "Jamb is a web and mobile app empowering everyday people especially those without prior home repair experience )to confidently handle DIY home fixes and projects. Jamb delivers three essential features: a searchable pictogram-based tutorial library, an AI-powered project planner that provides step-by-step plans and shopping lists from a user\u2019s prompt, and a camera tool that identifies hardware items (such as screws) by size and type using a phone\u2019s camera. The platform is designed for anyone eager to fix things themselves, save money, and quickly overcome household challenges.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 24,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:06:12.851Z",
   "updatedAt": "2026-04-15T21:56:44.576Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Gillian Sandman",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 24,
+  "bucksTotal": 5100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

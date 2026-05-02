@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "24f692e4-cf4b-4249-bc00-7f7b4b0057ba",
   "name": "TorqTrip",
   "description": "Roadtrips planning app for car enthusiasts. When driving is the reason for the trip it takes more than just a simple route to get the most out of your trip. TorqTrip is going to plan the right route just for you and help you with the real planning.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-03T16:29:05.069Z",
   "updatedAt": "2026-04-03T16:40:54.308Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-57062970",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIbQ8T-AZwEXrRW-gr2VW4tnuGLZKOPCfE0suq27aKNpgKD7w=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

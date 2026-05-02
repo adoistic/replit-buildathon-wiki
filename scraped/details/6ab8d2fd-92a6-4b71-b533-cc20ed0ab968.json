@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6ab8d2fd-92a6-4b71-b533-cc20ed0ab968",
   "name": "DebateForge",
   "description": "An AI-powered real-time debate arena where two AI personalities clash on any topic. Watch, vote, and challenge AI to a debate yourself.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:14:47.610Z",
   "updatedAt": "2026-04-10T12:10:52.834Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Heo Jeongdon",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 1350,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

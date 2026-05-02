@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9c8dfd18-2960-4b01-bf6e-59543f89784b",
   "name": "Mamba Vision",
   "description": "ai basketball coach that records your practice sessions and gives you feedback on how to improve and shoot better to start. vision is to start with coaching for shooting then build out dribbling and then in game decision making :)  ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 20,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T21:05:45.816Z",
   "updatedAt": "2026-03-27T07:14:18.105Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "j w",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJio2I5llaE_EiqC4z2eCTN_et2qh6M4y3m9TzJ7LYRpfeEtQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 11210,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

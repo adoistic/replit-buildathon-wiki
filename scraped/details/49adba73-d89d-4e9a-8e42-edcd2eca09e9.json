@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "49adba73-d89d-4e9a-8e42-edcd2eca09e9",
   "name": "Audio Incites and Analysis",
   "description": "everything you ever wanted to know about a song. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:14:40.211Z",
   "createdAt": "2026-05-02T15:14:39.346Z",
   "updatedAt": "2026-05-02T15:20:47.932Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Ryan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJOMhlUizfdlXpww3rAsMEHW62doeQHb1cQmz2eKtM-QGjYJwjdfQ=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:14:40.211Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

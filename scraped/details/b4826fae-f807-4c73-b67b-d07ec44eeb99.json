@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b4826fae-f807-4c73-b67b-d07ec44eeb99",
   "name": "Ordinya V2",
   "description": "Data Products at scale",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:53.656Z",
   "createdAt": "2026-05-02T12:13:53.004Z",
   "updatedAt": "2026-05-02T12:18:09.413Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Kay",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKY7s0L8AGirB-1pw9ZqYyzU0ibLicqjDzQOv--H6vhr0kMWF8=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:53.656Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

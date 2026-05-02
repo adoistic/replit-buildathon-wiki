@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e5a1f8c8-1248-422a-9590-adb3c5174db0",
   "name": "Football 4 Her Podcast",
   "description": "I want to build a web application using React. The app is a sports and podcast hub called 'Football 4 Her'. Please use a clean, modern aesthetic with a white and gray color palette. Please structure the app with modular components including:\n\u200bA top Header that includes a placeholder for my logo (make sure the CSS is ready to apply a thin black border specifically to the text of the logo, not the image border) and an embedded podcast audio/video player.\n\u200bA 'GameTracker' component that connects to a free sports API to display the upcoming NFL schedule and broadcast channels in a clean grid.\n\u200bAn auto-updating 'Word of the Week' component that fetches a new word weekly from a free dictionary API.\n\u200bA 'PollWidget' component with a subtle 'Sponsored by' tag at the bottom for community engagement.\n\u200bMonetization placeholders: Create reserved <div> containers for future display ads in the sidebar, and a 'Game Day Essentials' flexbox card section for future affiliate links.\n\u200bA responsive Footer component containing links and standard icons for my four social media channels: Facebook (Football 4 Her), Instagram (Football_4_Her), YouTube (@Football_4_Her), and TikTok (@Football4Her).\nEnsure the entire layout is mobile responsive.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:43:55.342Z",
   "createdAt": "2026-05-02T12:43:54.685Z",
   "updatedAt": "2026-05-02T13:19:46.606Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-58529300",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIpIgX_pzwuzRlMue6lg5C12uW7oxk3KWPzreDOE3MkQKtaRXM4=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:43:55.342Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

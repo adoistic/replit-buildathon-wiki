@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "fdd115c4-c373-466e-92d3-a20ce0f2696f",
   "name": "LifePlanner AI",
   "description": "LifePlanner AI \u2013 Autonomous Work & Life Agent\n\nLifePlanner AI is an autonomous, multi-agent system designed to act as a true digital work partner\u2014not just an assistant. Instead of waiting for instructions, it proactively plans, executes, and completes real-world tasks across apps, devices, and workflows.\n\nBy combining voice interaction, persistent memory, and modular sub-agents, LifePlanner AI can break down complex goals, write code, automate processes, navigate applications, and deliver results with minimal supervision. It continuously operates through a heartbeat system and self-healing architecture, allowing it to adapt, recover from errors, and improve over time.\n\nWhat sets LifePlanner AI apart is its ability to take initiative\u2014identifying opportunities, generating ideas, and executing meaningful work even while the user is offline. Users don\u2019t just get suggestions\u2014they wake up to progress.\n\nLifePlanner AI represents a shift from reactive AI tools to autonomous execution systems, enabling individuals to scale their productivity, decision-making, and output far beyond traditional limits.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:22:06.649Z",
   "createdAt": "2026-05-02T17:22:05.976Z",
   "updatedAt": "2026-05-02T18:19:54.812Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Justin Battles",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLIU7SO59C1c8bj1Iy5lXA7kMmn_DLNOSQcbAroYFGU4phqbQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:22:06.649Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "40fc7edd-bb5d-4543-b346-87152f2426e7",
   "name": "Ripple for Granola",
   "description": "A proactive intelligence layer on top of Granola.ai meeting data. \n\nWhile Granola captures rich conversational signals \u2014 competitor mentions, budget objections, feature requests, deal blockers \u2014 that data sits idle until someone manually queries it. \n\nRipple monitors your Granola calls continuously and pushes the right information to the right people in Slack, automatically. \n\n\"Stripe mentioned 3x this week.\" \n\"Time to ping Client X that you've forgotten.\" \n\"Top feature request from 5 discovery calls.\" \n\nThe company brain that makes every meeting smarter than the last.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:08:34.930Z",
   "updatedAt": "2026-03-24T17:37:23.708Z",
   "tags": [
@@ -49,6 +49,13 @@
     "displayName": "User-56544085",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -213,7 +220,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

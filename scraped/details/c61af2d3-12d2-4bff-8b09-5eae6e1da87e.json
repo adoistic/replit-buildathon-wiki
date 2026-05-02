@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c61af2d3-12d2-4bff-8b09-5eae6e1da87e",
   "name": "ShipProof Run",
   "description": "ShipProof Run is a proof-of-ship layer for AI-built apps.\n\nAI agents can now help anyone build apps in minutes, but most AI-built products are not actually ready to demo, launch, or submit. They may look finished, but still fail in the first user journey, break on mobile, show console errors, lack a clear CTA, require login too early, or leave judges confused within the first 30 seconds.\n\nShipProof Run solves that problem.\n\nPaste a public app URL and ShipProof Run opens it in a real browser, captures desktop and mobile evidence, checks visible content, CTAs, links, console errors, failed requests, and demo readiness. It then generates a launch-readiness score, predicts what will likely fail during a live demo, and gives the builder exact Replit Agent prompts to fix the app before submission.\n\nThe product is built around a simple loop:\n\nBuild \u2192 Scan \u2192 Find demo-breaking issues \u2192 Fix with Replit Agent \u2192 Rescan \u2192 Share proof.\n\nEach scan generates a public Proof Card with the app\u2019s Ship Score, demo risk level, browser run status, screenshots, failed checks, critical fixes, and copy-paste prompts for Replit Agent.\n\nShipProof Run is not a generic startup validator, landing page roast, or idea checker. It is a browser-based launch gate for the AI builder era \u2014 designed for people shipping fast with tools like Replit Agent and needing a practical way to know whether their app is actually ready to be shown.\n\nBuilt for builders shipping at agent speed.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T12:07:52.487Z",
   "createdAt": "2026-05-02T12:07:51.807Z",
   "updatedAt": "2026-05-02T14:45:56.980Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sthefan Consorte",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI5J1Wp7R6-qZWenaYLVgEcULpFrPTcT-_cv8PstXwjmQ_YOOXl=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:52.487Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

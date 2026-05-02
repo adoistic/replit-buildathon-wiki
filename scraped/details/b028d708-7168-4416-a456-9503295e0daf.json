@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "b028d708-7168-4416-a456-9503295e0daf",
   "name": "Flixime",
   "description": "Flixime is a low cost motion comic movie creation platform that brings your movie ideas into life! \n\n WHAT DOES THAT MEAN?  it means you can create long form motion comic style movies from simple prompts or large scripts you write yourself or together with friends!  \n\nWHY MOTION COMIC?  to keep cost low, makes long form movies for fractions of the cost of any AI video generator.  its basically images with motion effects that work in sync with Cinematic audio and Character voice dialogs.\n\nAI will take whatever input you give it and do all the work to make your movie vision come to life, creates image assets, motion effects, music, sound effects, All the different character dialog and then assembles and edits it into a finished cinematic motion comic movie!\n\n-Uses character creation and Voice cloning,  you and your friends can be in the movie!\n- Allows you to collaborate with friends building movies together!\n- allows you to story board your movie idea to later make into fully Animated movie\n-allows you to Explore movie concept ideas or For pure entertainment watching your ideas come to life!\n\n you can be in the movie yourself with character creation and voice cloning\n\nThink of motion comics like Anime except with less animation, the main concept is to get an Immersive cinematic movie feel but at a fraction of the cost of AI video generators by using pictures with motion effects along with high quality music, sound effects and voice character dialog.  \n\nI only found out about this Replit buildathon last night so forgive me if anything seems rushed up to this point but i have had this project idea in my head for weeks and this is a great excuse to actually make it a reality, I been a fan of replit for a long time and i feel its at a point where its good enough and cheap enough that i can actually make almost anything, wish me luck, stay tuned!",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:56:17.011Z",
   "updatedAt": "2026-04-09T21:39:19.058Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Neo Seven",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774567220369_438f0c6d5b7eb7d814c764bc41f00dca.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 3913,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

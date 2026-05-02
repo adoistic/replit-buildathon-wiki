@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8d9cd6d7-bb13-48ca-a2e3-8e8134537991",
   "name": "MyMusic.FM",
   "description": "MyMusic.FM \u2014 your music taste, made public.\n\nWe've all been there. You're at a birthday party, a backyard BBQ, or a house party, and someone hooks their phone up to the speaker and starts playing banger after banger off YouTube. You're shazaming, screenshotting, asking \"wait, who is this?!\" \u2014 and then the next morning\u2026 nothing. You can't remember a single artist or song name. \nThe vibe is gone, and so is the music.\n\nThat's exactly the problem MyMusic.FM solves. It's a site where you build a beautiful public profile of the music you actually love, and share it with one simple link: mymusic.fm/@yourname. \nSo next time you're the DJ at the party, instead of people fumbling for Shazam, you just say \"it's all on my MyMusic\" \u2014 and they've got the whole night's playlist in their pocket forever.\n\nThink of it like a digital record crate. You curate it, decorate it, and show it off.\n\nA few things that make it fun:\n1. Add tracks straight from YouTube. Paste a video or playlist link and it gets pulled into your collection in seconds. \n2. Organize your way. Make categories like \"Party Starters,\" \"Late Night Drives,\" or \"Birthday Vibes\" and give each one its own icon and color. Add tags for moods or genres so visitors can filter through your taste.\n3. Built-in player. Friends who visit your profile can hit play and listen right there on the page. No jumping to another app.\n4. Pin your favorites. Put your top tracks at the top of your profile so visitors see your absolute best picks first.\n5. Synthwave look. The whole site has this neon, retro-futuristic vibe \u2014 glowing cards, gradient backgrounds, the works. It actually feels like a place you want to hang out in, not just another boring playlist app.\n\nSo if you're tired of great songs disappearing into thin air the morning after, give it a try. Drop your profile link in the replies \u2014 I'd love to see what everyone's listening to.\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T14:40:26.709Z",
   "createdAt": "2026-05-02T14:40:25.859Z",
   "updatedAt": "2026-05-02T19:33:02.521Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Adrian Baussen",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773924016972_05a697b6e6346efba5d029c806808538.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:40:26.709Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -177,7 +184,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

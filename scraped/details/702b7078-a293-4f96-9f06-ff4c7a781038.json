@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "702b7078-a293-4f96-9f06-ff4c7a781038",
   "name": "Global Career Strategist",
   "description": "\ud83c\udf0d Global Career Strategist \n Project Description Overview\n\nGlobal Career Strategist is an intelligent career guidance platform designed to help students, professionals, and international job seekers make informed and strategic career decisions across global markets.\n\nUnlike traditional job portals that only list job opportunities, this system acts as a decision-support engine that analyzes user profiles, global job market trends, skill demand data, and international constraints to generate personalized career pathways.\n\nThe goal is to reduce uncertainty in career planning by transforming scattered job data into structured and actionable career strategies.\n\nProblem Statement\n\nMost existing career platforms fail in three major ways:\n\nThey overwhelm users with job listings without providing guidance\nThey ignore international constraints such as visa requirements, eligibility, and relocation feasibility\nThey do not connect skills, career paths, and long-term growth in a meaningful way\n\nAs a result, users\u2014especially international students\u2014make career decisions based on incomplete or unstructured information.\n\nProposed Solution\n\nGlobal Career Strategist solves this problem by introducing a multi-layered intelligence system that evaluates career decisions across four key dimensions:\n\nSkills match\nMarket demand\nGeographic and visa feasibility\nLong-term career growth trajectory\n\nInstead of asking \u201cWhat jobs are available?\u201d, the system answers:\n\u201cWhat career path should I follow based on my skills, constraints, and global opportunities?\u201d\n\nCore Features\n1. Intelligent Career Profiling\n\nUsers input their skills, education background, interests, and preferred countries. The system builds a structured career profile.\n\n2. Global Job Market Intelligence\n\nThe system analyzes:\n\nIn-demand skills by region\nSalary trends\nEmerging industries\nCompetition levels\n\nThis converts raw job data into structured insights.\n\n3. Visa and Eligibility Awareness Layer\n\nThe system filters opportunities ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:36:54.559Z",
   "createdAt": "2026-05-02T14:36:53.763Z",
   "updatedAt": "2026-05-02T18:20:59.368Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Dhirankarki",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJxnxoZdZpNyDxd2avjmEgckggR1bThH4Q9m_5HRGPqCQhWDA=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:36:54.559Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

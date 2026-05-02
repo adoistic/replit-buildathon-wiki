@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "45e179c8-6e6c-4942-9b7f-e33e570c59eb",
   "name": "Lent",
   "description": "Never lose track of something you've lent again.\n\nLent is the simplest way to log borrowed items, follow up with borrowers, and keep a record of everything out on loan \u2014 whether it's a book, a tool, money, or anything else.\n\nLog it in seconds\nAdd an item, a borrower, and an optional photo so you have visual proof of what you lent and what condition it was in. No accounts, no spreadsheets.\n\nNever forget with reminders\nSet a nudge reminder when you log a loan. Lent will remind you when it's time to follow up so you never have to awkwardly wonder if you should ask.\n\nPhoto proof \u2014 both ways\nSnap the item when you hand it over, and again when it comes back. No more disputes about whether something was borrowed or what condition it was in.\n\nKnow who to trust\nThe Do Not Lend list lets you flag borrowers you'd rather not lend to again. Lent will warn you if you try to add a loan for someone on the list.\n\nPick borrowers from your contacts\nAdd a borrower directly from your contacts so their name and number are filled in automatically.\n\nYour data, always with you\nSign in with just your phone number \u2014 no password needed. Your loans sync to your account so they follow you even if you switch phones.\n\nlentapp.com",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T15:54:10.808Z",
   "updatedAt": "2026-03-27T00:47:54.908Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Tom De Groot",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ2k5hACLRZ3kqMV01ygqvyXXCLpesEFgs2XVmpT4Tc1Yx6GcMxxA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

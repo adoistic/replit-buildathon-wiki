@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "750ea332-ee2e-4b22-b29e-251ced774072",
   "name": "Morgan's Mastery Method complete build",
   "description": "A full-stack collection of AI-powered tools, websites, dashboards, and student-facing applications for Morgan's Mastery Method\u2122 \u2014 an in-person emotional intelligence and leadership program for teens ages 14\u201322 based in Marietta, Georgia. Built and operated by Paige Morgan, founder and Chief Convergence Officer. Tools include the MMM website, student survey app, AI Mastermind Council, Betty chatbot, grant writing machine, content brain, social intelligence dashboard, token tracker, parent portal, facilitator timer, cohort progress wall, outreach letter generator, pitch coach, and more. Powered by the Anthropic Claude API. Brand colors: deep purple galaxy, rainbow iridescent gradient, cobalt blue, cyan, gold. \"Life comes from you, not at you \u2014 design your life on purpose.\"",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T16:58:00.167Z",
   "createdAt": "2026-05-02T16:57:59.501Z",
   "updatedAt": "2026-05-02T17:20:25.788Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58052862",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIEqTJXQel2PLkUtC7RjnPuPm2YDBQDX51u856gD97dk_K0JQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T16:58:00.167Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

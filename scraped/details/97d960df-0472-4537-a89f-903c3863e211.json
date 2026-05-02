@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "97d960df-0472-4537-a89f-903c3863e211",
   "name": "DayDream",
   "description": "Stop fixating on other people's dreams. Use Daydream to focus on your own.\n\nDaydream is an agentic life-companion designed to hijack your dopamine loops for personal progress. Instead of serving a global feed of distractions, Daydream serves a \"Future Feed\" of your own ambitions. Built with a persistent Heartbeat Engine on Replit, the app proactively pushes AI-curated micro-steps to your lock screen, ensuring your biggest goals stay at the front of your mind\u2014not the back of a notebook.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T01:39:16.194Z",
   "updatedAt": "2026-03-28T04:25:16.101Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "rick kraay",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJxI1-t77BbEdjjU8DsjQbNr7KjhWTRSUzOX7pvFFU3iJxYasVx=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

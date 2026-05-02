@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "0cd7b61c-cfe8-4eb8-b514-1d7c2a82aa32",
   "name": "New Mailing List Sign-Up System",
   "description": "1.. I want to build a mailing list system that I own on my own website\n2.. Each new subscriber will receive a dedicated profile page\n3.. My AI agent will get location, age, marital status, and interests from social media and add it to each subscriber\u2019s profile\n4.. When I post a video, write an article, offer a new product, an email (or text) will be sent to all my subscribers\n5.. My system will register on each subscriber\u2019s profile if they opened my email and if they clicked the links\n6.. I will create a dashboard where I can see each subscriber\u2019s actions so that I can create targeted promotions.\n7.. I will be able to add to each profile what products were purchased and when so that I can keep track of future mailings/promotions\n8.. I will add more features later. But this is what I want to build right now.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:35:45.913Z",
   "updatedAt": "2026-03-26T19:58:26.480Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Franz Frieda",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

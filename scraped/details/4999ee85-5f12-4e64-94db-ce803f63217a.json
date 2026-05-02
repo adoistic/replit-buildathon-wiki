@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4999ee85-5f12-4e64-94db-ce803f63217a",
   "name": "VulnGuard AI",
   "description": "VulnGuard AI is an AI-powered smart contract vulnerability scanner that instantly detects security flaws in Solidity code. Paste your contract \u2192 Get real-time analysis of reentrancy, overflow, access control, and 10+ other vulnerabilities with plain-English explanations and AI-generated fix suggestions.\n\nBuilt for Web3 developers, auditors, and security researchers who need fast, intelligent code review without expensive audits.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T19:46:30.155Z",
   "updatedAt": "2026-04-09T23:14:54.140Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hammad",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJhUXZSXeJH5G2vcIeuq_0J6zumatOSbfMw6uMSV1UZZ5YrZWc=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 4400,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

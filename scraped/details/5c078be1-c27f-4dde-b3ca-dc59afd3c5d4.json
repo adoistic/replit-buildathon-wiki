@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5c078be1-c27f-4dde-b3ca-dc59afd3c5d4",
   "name": "Lift Eez",
   "description": "I have created a CarPool app that I could not find on the market. When my daughter started high school at a school 40 minutes away from us, it was a 80 minute round trip for me twice a day. But in my neighbourhood there were so many families at the same school in the same boat. So we got together and formed a car pool. But trying to coordinate who lifts who on what day over Whatsapp was becoming a pain. So I started a Google spreadsheet, colour coded to drivers and set out in a weekly schedule. Add your lifts and others add their kids. Whatsapp was still the main communication tool but the driving schedule was there at a glance. This got me thinking we should use an app. But no app on the market came close to what I wanted. So I decided to create it myself. The basic premise is thats its a community carpool manager built around fairness and trust. Parents, neighbours, and teammates coordinate lifts together \u2014 tracking who gives and who receives so the load is always shared equally. No money changes hands. Just good people helping each other out. Key features include Carpool groups, Lift scheduling, Instant booking for your dependents , Give & take balance , Live GPS tracking, En-route notifications, Parent alerts , Group chat, Member profiles, Vehicle management, Lift transfers, Push notifications ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T08:23:47.716Z",
   "updatedAt": "2026-04-07T08:40:47.029Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Tricia Francois",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

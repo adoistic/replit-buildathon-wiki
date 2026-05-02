@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c9cf9f96-8627-4059-8525-067f85c5e55d",
   "name": "FightTRIBE",
   "description": "UFC has main events with multiple fighters fighting on each card. \n\nThe problem is sharing your picks with friends and having a place where you can have dirct communication about fights, stats and banter with eachothers picks.\n\nFightTRIBE is a place to make selections from main UFC events, share your picks, have a section to connect with friends, join a comunity,have a leaderboard, gamifies in a fun way that isnt boring and connected to the fans .",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:26:45.632Z",
   "createdAt": "2026-05-02T15:26:44.603Z",
   "updatedAt": "2026-05-02T15:36:14.174Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Sanjay",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLW9YFIPHXtH112HhZnEEtPxGyuAPtIFGRDv3DENzW1tNq2PVbp=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:26:45.632Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "107f5b98-e36e-4cd8-be61-e374b091c8b0",
   "name": "Yeti Journal \u2014 A Symptom & Emotion Tracker for Kids",
   "description": "Yeti Journal helps children with chronic illness communicate how they're feeling through the beloved characters of Rowan & the Yetis. Kids select which Yeti represents their symptoms today. Milo for fatigue, Drift for brain fog, Ember for pain, Prism for sensory overload, Whisper for numbness/tingling, and Willow for emotional dysregulation - creating a visual symptom journal caregivers and \nparents can review. Bridges the gap between what children feel and what adults need to understand.  Built on the world of Rowan & the Yetis, published \nby MindXpansion via Barnes & Noble Press.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T18:32:07.608Z",
   "updatedAt": "2026-03-26T19:00:13.452Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Daryl Lantz",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "536ec67b-499e-4a13-915b-1170ec77d9ad",
   "name": "Maze-Runner",
   "description": "Navigate a procedurally generated first-person maze. Collect gems, dodge enemies, and escape before time runs out.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T09:05:19.467Z",
   "updatedAt": "2026-03-31T09:46:03.530Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Kiribaaki Hassan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLM4edH3HqRGA1-NwgbqyXOWZy-qCxnowzORgfM3OEOYJQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

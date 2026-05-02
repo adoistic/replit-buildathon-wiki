@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1b086cfc-6413-4bb0-94c5-629076b009e8",
   "name": "STOCK ANALYZER",
   "description": "Enter ticker symbol and get up to date AI analytics and report. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T07:24:08.392Z",
   "updatedAt": "2026-03-26T07:50:36.084Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-53295714",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIQQIV72dbpbkj4tRTXhwgxXo1sQ-JcY8LjX_8q-wRo9ElalWS_=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

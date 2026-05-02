@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5a427665-5713-49af-a3b9-7f0ebad6ee15",
   "name": "DoFirst: Priority Matrix",
   "description": "A todo app for when you have way too much to do \ud83e\udee0\n\nNot 2 or 3 tasks. Dozens! Every day. \ud83e\udd26\n\nIt is built for people who are juggling a lot and need a clear way to decide what matters now.\n\nThe app uses the Eisenhower Matrix to sort tasks by urgency and importance. Simple system, but surprisingly effective.\n\nI've used it \"on paper\" for years. And, I can attest that it just works\u2122.\n\nThe goal is simple: help people get clarity, focus, and momentum when everything feels important.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 17,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T12:24:28.199Z",
   "updatedAt": "2026-04-15T21:52:09.052Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nikola Bre\u017enjak",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzyz0eq3ey1198gR0Iq5IuXBBUitr-08sUU-6eNRxOrEVi4B_Q=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 17,
+  "bucksTotal": 5425,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "39893707",
@@ -276,6 +282,5 @@
       "profileImageUrl": "https://storage.googleapis.com/replit/images/1740643551359_78a6bc9e5d1cae5ac4d6c34d55d486a4.png",
       "inviteId": "bd020ed1-c0cc-49c5-9d72-77d7c36393ca"
     }
-  ],
-  "awards": []
+  ]
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "9115274f-8ee8-487e-954b-2ba77e47d7f9",
   "name": "Contentkit Studio",
   "description": "Edit videos effortlessly using transcript-based controls. Automatically remove silence and filler words, then refine your content with a precise timeline editor.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T12:18:57.014Z",
   "createdAt": "2026-05-02T12:18:56.361Z",
   "updatedAt": "2026-05-02T13:44:37.194Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Ahmed Sleem1206",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI1eFyG74GYVajk81fkmvrbFN2yXkMPgNWUvC6kRVwFXeIylQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:18:57.014Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -162,7 +169,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

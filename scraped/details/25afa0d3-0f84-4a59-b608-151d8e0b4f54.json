@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "25afa0d3-0f84-4a59-b608-151d8e0b4f54",
   "name": "SimFlow",
   "description": "It\u2019s an PWA that deploys solvers, discrete event simulators and agents to simulation supply chain flow and provide recommendations for distribution center operations and supply chain teams. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T14:53:30.472Z",
   "createdAt": "2026-05-02T14:53:29.789Z",
   "updatedAt": "2026-05-02T18:47:50.804Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Cedric",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T14:53:30.472Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

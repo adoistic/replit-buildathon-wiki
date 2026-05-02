@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a000e441-1fe6-485b-8373-79a72c107375",
   "name": "eduVirtual \u2014 YouTube to Academy in 24h: From URL to Certified Course",
   "description": "eduVirtual is a multi-agent EdTech SaaS platform built on Replit. Before this buildathon, the core pieces existed but were disconnected: YouTube videos could be imported and turned into AI-generated courses, students could subscribe to creator academies, and an SM-2 flashcard engine was running \u2014 but there was no creator dashboard, no way for subscribed students to actually study inside an academy, no podcast player UI (even though the backend generated audio), and no certificates for academy course completions.\n\nIn 24 hours I closed the entire loop:\n\n1. Podcast Player \u2014 Added a \"Listen\" tab to the study experience. The backend already generated GPT-scripted + TTS audio per lesson; now students have a full episode player with progress, download, and offline access.\n\n2. Creator Dashboard \u2014 Built /professor/academy: a dedicated page showing challenge progress toward the subscriber goal, active subscriber count, estimated revenue, and per-course completion rates. The \"control center\" that was missing.\n\n3. Student-inside-Academy flow \u2014 From \"My Academies\", students can now click directly into any course of a subscribed academy and study with Duvi (AI tutor), flashcards, and the new podcast player \u2014 without needing an institutional enrollment code.\n\n4. Academy Course Certificates \u2014 Reused the existing UUID verification system: when a student completes the quiz of an academy course, a verifiable certificate is automatically generated and delivered. Same public QR verification, zero extra login.\n\nBefore: disconnected pieces. After: a creator imports a YouTube video, sees their dashboard update, a student subscribes, studies with Duvi, listens to the podcast episode, completes the quiz, and receives a verifiable certificate \u2014 all in one seamless flow.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:58:51.651Z",
   "createdAt": "2026-05-02T17:58:50.785Z",
   "updatedAt": "2026-05-02T18:25:11.198Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Pablo  Rueda",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIukC-avVjQxBXdOkkn2h6aWm8MVtU1x3wlyEIOikFIh7WjyA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:58:51.651Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "31ad158a-b158-4341-8da9-90427eeb7358",
   "name": "AI-Powered and Operated Website",
   "description": "AI-Powered and Operated Website is a fully custom-built platform that transforms how service businesses manage their digital presence. Unlike static websites, this is an intelligent system that continuously analyzes data, generates insights, and drives growth through AI automation.\n\nThe public website features SEO-optimized pages, conversion-focused layouts, and integrated lead capture forms \u2014 all designed to perform, not just present.\n\nAt its core is an AI engine (Gemini) that generates business recommendations, creates and optimizes content, powers marketing workflows, and delivers actionable insights \u2014 not generic responses.\n\nThe Admin Command Center is a centralized control hub accessed through a hidden gear icon in the footer (click it 5 times). Inside, judges will find 40+ tools organized across 9 navigation groups: a full CRM with pipeline management, an AI Assistant with 7 specialized tabs (Google, Analytics, Social, Content, CRM, Image Generation, Voice), SEO intelligence with keyword research and competitor tracking, a visual page builder with real-time AI suggestions, an AI Communication Engine for email/SMS campaigns, executive dashboards, and data intelligence with smart alerts.\n\nThe system follows a continuous improvement loop: collect data, analyze with AI, generate recommendations, execute updates, track results, and optimize \u2014 creating a self-improving business system.\n\nBuilt entirely on Replit using 4 connectors: PostgreSQL database, Gmail connector for automated emails, Gemini AI for content and image generation, and Object Storage for file management. Secured with role-based access across 5 user roles. Login: admin / admin123\n\nThis is not a static website \u2014 it is an AI-powered operational system that continuously analyzes, improves, and drives business growth.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T11:06:29.016Z",
   "updatedAt": "2026-03-28T05:42:23.414Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "jeeva sanjeevi",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

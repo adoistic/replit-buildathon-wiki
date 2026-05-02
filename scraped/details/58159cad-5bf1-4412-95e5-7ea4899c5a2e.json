@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "58159cad-5bf1-4412-95e5-7ea4899c5a2e",
   "name": "Market Attractiveness Score",
   "description": "A composite indicator designed to quantify the overall difficulty of entering a specific market by combining multiple entry-relevant indicators into a single standardized score.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T00:43:12.978Z",
   "updatedAt": "2026-04-09T18:00:16.191Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Kate Unzhakova",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ2N5pQyUZLesK3q4Kvfd803OEpxm7It-2fx_ytxB49B3s7K-0YvQ=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

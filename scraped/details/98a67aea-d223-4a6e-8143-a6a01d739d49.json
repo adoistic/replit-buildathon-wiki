@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "98a67aea-d223-4a6e-8143-a6a01d739d49",
   "name": "Echos of Eternity",
   "description": "Echoes of Eternity is an endless AI-powered choose-your-own-adventure app that lets anyone create and live their own stories.\nDescribe any idea or vibe you want, and the AI storyteller instantly begins. Every choice you make is sent to an intelligent AI agent that generates fresh, immersive scenes, new branching options, and natural consequences in real time.\nStories evolve naturally and reach their own logical conclusions based on your decisions \u2014 whether you solve the mystery, get caught by the killer, find true love, or meet a dramatic end.\nFeatures include save/load adventures, shareable story links so friends can continue exactly where you left off, and a clean, modern interface that feels premium on both web and mobile.\nInfinite stories. Your choices shape everything.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:14:29.471Z",
   "updatedAt": "2026-03-24T23:30:27.201Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Che Guevara",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

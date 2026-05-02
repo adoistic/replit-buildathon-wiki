@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "ff0e6017-22e1-4fcb-9778-602ef4d66780",
   "name": "Balsm",
   "description": "Balsm is an open-source healthcare technology initiative designed to provide a comprehensive, unified platform for patients and healthcare providers. The project aims to bridge the gap between different healthcare entities\u2014clinics, pharmacies, and hospitals\u2014while ensuring patient data remains accessible and secure.  \n\nThe business model focuses on high-performance mobile products that are reliable regardless of internet connectivity. By offering a hybrid infrastructure, Balsm allows entities to operate for free using local hardware while providing paid cloud-based services for enhanced networking and discovery.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:05:41.231Z",
   "createdAt": "2026-05-02T15:05:40.524Z",
   "updatedAt": "2026-05-02T15:09:40.884Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Hossam Eldin Mahmoud",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:05:41.231Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

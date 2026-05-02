@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a479df9a-3ef8-4e82-ab81-c0216dd7d995",
   "name": "SEO Domination Plan",
   "description": "The SEO Domination Plan is a Progressive Web App (PWA) engineered to transform SEO from a fragmented, slow-moving discipline into a streamlined, execution-first growth engine. Built using Replit\u2019s AI-powered development environment, the application demonstrates how modern builders can rapidly design, deploy, and iterate high-impact digital tools without traditional overhead.\nAt its core, the platform removes the complexity that typically surrounds search engine optimization. Instead of requiring users to juggle multiple tools, dashboards, and disconnected workflows, the app provides a unified system that guides users through the most critical layers of SEO: keyword alignment, content structuring, and on-page optimization. Each step is designed to be actionable, reducing decision fatigue and enabling immediate implementation.\nThe application prioritizes execution over theory. Users are not just given insights\u2014they are guided toward deploying optimized content and strategies in real time. This shift from analysis-heavy workflows to action-oriented processes significantly reduces the time between idea and measurable outcome.\nAs a Progressive Web App, the SEO Domination Plan delivers a fast, reliable, and device-agnostic experience. It runs directly in the browser while maintaining app-like performance, including quick load times, responsive design, and accessibility across desktop and mobile environments. This ensures users can operate and iterate on their SEO strategies from anywhere without dependency on heavy software installations.\nFrom a technical standpoint, the project showcases the power of AI-assisted development within Replit. It highlights how developers and entrepreneurs can leverage AI agents to accelerate build cycles, reduce complexity, and bring functional products to market faster. The architecture is intentionally lightweight and modular, allowing for rapid iteration and future scalability without requiring complete rewrites.\nBeyond its functionality,",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T06:58:49.332Z",
   "updatedAt": "2026-03-27T11:04:24.794Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Zachary Ribble",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

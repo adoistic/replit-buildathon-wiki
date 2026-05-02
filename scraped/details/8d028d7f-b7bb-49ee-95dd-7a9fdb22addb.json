@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "8d028d7f-b7bb-49ee-95dd-7a9fdb22addb",
   "name": "Forward",
   "description": "Forward is a real-time micro-support platform designed for life\u2019s small but critical moments.\n\nSometimes people don\u2019t need a loan, a fundraiser, or a long application\u2014they just need a few dollars to get through the moment. Gas to make it to work. Lunch after covering bills. A small gap that can make or break a day.\n\nForward turns the idea of \u201cpay it forward\u201d into a simple, living system.\n\nUsers can give small amounts\u2014typically between $1 and $200\u2014to help others in real time. In return, they earn the ability to request help when they need it. There\u2019s no repayment, no pressure, and no debt\u2014just a continuous cycle of support powered by reciprocity.\n\nEvery action contributes to a growing network where:\n\nsmall contributions create immediate impact\ngenerosity builds trust and reputation\none moment of help can ripple outward through others\n\nForward is not charity. It\u2019s not lending.\nIt\u2019s a new kind of social infrastructure\u2014where dignity is preserved, help is immediate, and kindness moves forward.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T01:09:39.754Z",
   "updatedAt": "2026-04-09T17:49:47.437Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Randy Strickland",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

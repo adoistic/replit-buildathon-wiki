@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0e3797c8-031c-47d0-ab8e-e35f4649dc9a",
   "name": "ThriftDay",
   "description": "A complete AI-powered budget day planner that creates a full time-slotted\nitinerary using real deals, free activities, verified merchants, local discounts, and intelligent logistics.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:44.251Z",
   "createdAt": "2026-05-02T12:00:43.514Z",
   "updatedAt": "2026-05-02T15:22:43.583Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Bharath Kumar Gajjela",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:44.251Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

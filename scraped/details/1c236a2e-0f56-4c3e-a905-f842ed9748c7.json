@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1c236a2e-0f56-4c3e-a905-f842ed9748c7",
   "name": "RURAL WATER",
   "description": "Billing app",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:49:34.189Z",
   "createdAt": "2026-05-02T15:49:33.528Z",
   "updatedAt": "2026-05-02T15:55:40.437Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Zbair",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJZCv07GLSla2h_i2VclzJkQ8Oj2vNNgQV8ZxAZfbJBE8KcYw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:49:34.189Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

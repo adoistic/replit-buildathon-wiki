@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "607ce072-8994-4f15-b761-fcd3fe2518de",
   "name": "myPlaylists",
   "description": "MyPlaylists is a free web app that helps music lovers never lose their YouTube playlists. Users can back up unlimited YouTube playlists, track changes when songs are added or removed, download their playlist as PDF or Excel, and get notified when their playlist is updated. Built with React, Supabase, and YouTube Data API v3. No more losing your carefully curated music collection if your YouTube account gets deleted or suspended.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:34:44.685Z",
   "createdAt": "2026-05-02T15:34:44.035Z",
   "updatedAt": "2026-05-02T16:09:22.138Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "MjUk",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:34:44.685Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

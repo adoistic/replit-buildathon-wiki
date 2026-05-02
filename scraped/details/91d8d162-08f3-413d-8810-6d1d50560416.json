@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "91d8d162-08f3-413d-8810-6d1d50560416",
   "name": "Gritty",
   "description": "Gritty is the social fitness hub for tweens and teens! I made this with Replit's AI Agent.\n\nFeatures:\n\n- Customizable Tabata timer\u23f1\ufe0f\n\n- Lists of workouts for 28 different sports or just general fitness or  \n   even CrossFit!\ud83c\udfcb\n\n- Build your own custom workouts from scratch or AI\ud83d\udcaa\n\n- Upload music for workouts and make playlists\ud83c\udfb6\n\nPost and share vids, pics, comments, workouts\ud83d\udcac\n\n- Follow other athletes/users\ud83d\udc4d\n\n- Track your progress, streaks, and earn badges\ud83c\udf96\ufe0f\n\n- Chat with the AI Coach\ud83e\udd16",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T23:00:39.813Z",
   "updatedAt": "2026-04-10T15:51:19.775Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Jude Anderson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775952844139_fe85641bbd2cb767128671f87602e0a4.png"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1063,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

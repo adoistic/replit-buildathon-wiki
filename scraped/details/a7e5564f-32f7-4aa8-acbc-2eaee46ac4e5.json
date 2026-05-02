@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a7e5564f-32f7-4aa8-acbc-2eaee46ac4e5",
   "name": "API Key Vault",
   "description": "API Vault is a professional, client-side encrypted manager for API keys and sensitive credentials, built on a Zero-Knowledge architecture. It ensures that users maintain full sovereignty over their data, as the service provider never handles plain-text information.\n\u200bThe Problem\n\u200bDevelopers and small businesses often store sensitive API keys (Payments, AI, Databases) in insecure plain-text files or centralized third-party managers. This creates a single point of failure and a massive privacy risk.\n\u200bThe Solution\n\u200bAPI Vault decentralizes security by performing all cryptographic operations directly in the user\u2019s browser. It uses the native Web Crypto API to encrypt data locally before any storage occurs.\n\u200bTechnical Features\n\u200bZero-Knowledge Encryption: Data is encrypted/decrypted exclusively on the client side. The server only stores encrypted blobs, making it technically impossible for the provider to access them.\n\u200bAES-256-GCM: Industry-standard authenticated encryption for maximum confidentiality and integrity.\n\u200bPBKDF2 Key Derivation: Transforms user passwords into high-entropy keys with a unique salt, protecting against brute-force attacks.\n\u200bLocal-First & Offline-Ready: Uses IndexedDB for fast local persistence and minimal external dependencies.\n\u200bSession Security: Automatic timeouts and clipboard clearing to prevent local data leakage.\n\u200bTech Stack\n\u200bFrontend: React / Vite (Lightweight & High-performance).\n\u200bSecurity: Web Crypto API (Standardized browser cryptography).\n\u200bDeployment: Optimized for the Replit environment.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T03:25:25.796Z",
   "updatedAt": "2026-04-01T03:43:05.409Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Irene Pelayo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJqbSNe880qBH7KonFnzTdXSCJ1LXlt5OsvZk4KITDL342StFQ=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -222,7 +229,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

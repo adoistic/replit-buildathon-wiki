@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "ea8285e9-5f7b-48cf-9461-ec1a00f58643",
   "name": "AutoPilot HQ",
   "description": "Nonprofits and small businesses spend hours every week writing grants, emails, and content from scratch \u2014 AutoPilot HQ generates all of it in minutes.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T13:33:03.774Z",
   "updatedAt": "2026-04-06T23:06:41.941Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Paula Johnson",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJtMHpw3fU_9a1cn_-Wlu9U1tLdHZR4fQ02AwHVlEwZKkmK1sw=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 2650,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

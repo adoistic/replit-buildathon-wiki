@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "81e068e0-fd70-430b-b2a0-27d651e558b2",
   "name": "QBreak : Kill the wait",
   "description": "The Problem: Long queues at amusement park, restaurants, event venues often lead to frustrated customers, abandoned lines, and lost sales.\n\nThe Solution: Meet Q-Break, the ultimate queue game-changer that transforms idle waiting into a marketing opportunity. It turns bored, waiting people into engaged customers using instant, interactive play.\n\nHow it Works:\n1. Display: Place beautifully designed, branded QR posters at your queue entry points.\n2. Scan & Play: Customers scan the code to instantly access the game in their browser. There is no hardware to manage, no app downloads required, and absolutely no ads.\n3. Engage: Customers stay entertained, share their experiences on social media, and arrive at the counter much happier.\n\nKey Features:\nA. Instant Multiplayer Fun: Built for speed and scale, WebSockets enable seamless real-time online multiplayer or pass-and-play modes. Customers can enjoy a variety of action, social, brain, and reflex games like Space Wars, Trivia Battle, Mini Pictionary, and Reaction Race.\nB. Immersive Brand Integration: Whitelabeling and custom themes let you seamlessly match the games to your business style. Each organisation has a separate subdomain for their game. \nC. Gamified Loyalty: Turn players into loyalists by offering gamified coupons and host offers to high scorers. Players earn XP, unlock titles like \"Wait Warrior,\" and track their stats to encourage return play.\nD. Automated & Secure: A self-driving system with server-side authority prevents cheating, meaning your team can focus entirely on hospitality rather than tech support.\n\nWhy Businesses Love Q-Break:\n1. Queue Retention: Engaged customers stay in line, significantly reducing walk-aways.\n2. Reduced Perceived Wait: Gamifying the wait leads to happier customers and higher satisfaction.\n3. Data & Marketing Insights: Benefit from custom branding, built-in social sharing, and optional data collection on customer behavior.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 20,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T18:23:38.118Z",
   "updatedAt": "2026-04-09T18:37:44.007Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Shubham",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIJ-bXx8Hj8KRT4pqTorhaqmNGHd61KaNCcXzwwSwpqEc93EA=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 2700,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,6 @@
       ]
     }
   ],
-  "averageScore": null,
   "teamMembersLinked": [
     {
       "id": "53852839",
@@ -276,6 +282,5 @@
       "profileImageUrl": null,
       "inviteId": "3949e398-77e1-41c3-aee4-bb2c99b0e42d"
     }
-  ],
-  "awards": []
+  ]
 }

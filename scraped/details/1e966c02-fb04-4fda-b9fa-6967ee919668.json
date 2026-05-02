@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1e966c02-fb04-4fda-b9fa-6967ee919668",
   "name": "Watarank",
   "description": "Real-time rankings for the people who matter, powered by live data and community votes. Every week, scores update automatically based on what actually happened. The community swipes to agree or disagree. Rankings shift. Debate starts.",
@@ -19,7 +20,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:31:46.614Z",
   "updatedAt": "2026-03-27T17:05:34.344Z",
   "tags": [
@@ -51,6 +51,13 @@
     "displayName": "Ricardo Guia",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI_Y7ivu2RSlt6Gc6xitvvoiomXsQJiCtbK0HJKeHQBlYp4ecqO=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 1950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -252,7 +259,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

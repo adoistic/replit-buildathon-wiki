@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "3a7062c1-ba01-4286-a66b-c54facaeb9b6",
   "name": "Collage Studio",
   "description": "Architectural collage and image composition tool to create illustrated photo collages.\n\n\nThe app can be understood as a very specific kind of tool that sits between modeling software and image editing, but without trying to replace either. It is not concerned with generating architecture or simulating reality. Instead, it focuses entirely on how architecture is represented. In that sense, it takes the language you described, architectural collage rendering, post digital representation, atmospheric perspective, and turns it into a controlled, repeatable workflow. The interface revolves around composition rather than modeling. Surfaces in the image can be selected and reassigned with curated materials. These are not physically accurate materials in the rendering sense, but controlled textures that behave more like graphic elements. A concrete surface is not defined by roughness maps or reflections, but by tone, scale, and how much of its inherent shading is preserved or flattened. The same logic applies to wood, brick, or any other finish. The goal is not realism, but clarity and intention. Entourage elements such as people, trees, and objects are introduced as cutouts that behave like placed components. They are scaled, positioned, and adjusted in brightness and contrast so they sit correctly within the scene, but they retain a slight independence from the background. This is where the \u201cillustrated photomontage\u201d quality comes in. The image is clearly assembled, yet cohesive.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T01:28:55.430Z",
   "updatedAt": "2026-03-30T15:00:00.352Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dincer Savaskan",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 950,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

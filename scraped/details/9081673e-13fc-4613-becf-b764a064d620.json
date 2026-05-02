@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9081673e-13fc-4613-becf-b764a064d620",
   "name": "InItPic",
   "description": "InitPic is an AI-powered photo discovery and commerce platform for photographers and event experiences.\n\nUsers upload a single selfie, and InitPic instantly finds every photo containing them across large galleries or event collections\u2014no manual tagging, folders, or searching required.\n\nFor photographers, InitPic acts as an automated sales engine. Once users find their photos, they can instantly purchase digital downloads or order physical products such as prints and merchandise. The platform integrates directly with Printify, enabling on-demand fulfillment with no added operational work.\n\nInitPic is built for real-world use cases like weddings, conferences, nightlife, sports, and festivals. It saves photographers time, improves the guest experience, and unlocks new revenue through a fast, frictionless workflow\u2014all while maintaining a privacy-first approach to facial data.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T05:37:03.541Z",
   "updatedAt": "2026-03-26T05:41:33.317Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mory K",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

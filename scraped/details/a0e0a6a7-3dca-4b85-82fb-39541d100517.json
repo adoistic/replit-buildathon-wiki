@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "a0e0a6a7-3dca-4b85-82fb-39541d100517",
   "name": "Closa",
   "description": "Closa is a mobile-first couples game designed to help partners (married or dating) get closer through fun, meaningful, and intimate conversation. Players take turns selecting questions from a tile grid and sending them to their partner, who must respond within a set time limit. The experience is playful, personal, and designed to feel like a game you play together, even when you are apart.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T03:18:30.738Z",
   "updatedAt": "2026-04-14T04:04:22.546Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Dale Harris",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 850,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

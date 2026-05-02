@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "4f5ffa21-48d1-4166-a51e-9199e17975ab",
   "name": "BetLens Insights",
   "description": "BetLens is a premium sports betting analytics platform that delivers AI-powered recommendations for NFL, college football, NBA, and college basketball. Whether you are looking for daily player props or spread and total picks, BetLens gives you the edge you need to make smarter betting decisions. ",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T22:40:18.768Z",
   "updatedAt": "2026-03-24T22:55:50.969Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Eric Pannell",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1768760784351_bf1fee26870dc57e33c15a46a5b4ab5b.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

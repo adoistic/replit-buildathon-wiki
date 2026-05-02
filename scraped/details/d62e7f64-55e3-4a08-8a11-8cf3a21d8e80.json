@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "d62e7f64-55e3-4a08-8a11-8cf3a21d8e80",
   "name": "BREAK-EVEN ENTERPRISES (BEE)",
   "description": "An app that lets everyone subscribe to services (i.e. babysitting, car fixes, home repairs, etc.) provided they are members have invested into the organization.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:18:34.515Z",
   "createdAt": "2026-05-02T13:18:33.847Z",
   "updatedAt": "2026-05-02T13:29:11.922Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Pavankumar Santhanam",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:18:34.515Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

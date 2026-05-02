@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e134a9f5-5813-4022-8099-5545bce9e2be",
   "name": "My Staffing Solution",
   "description": "A fully automated staffing agency management platform \u2014 essentially everything needed to run a staffing business from one place.\n1. Multi-Role Authentication \u2014 Four distinct user types (Admin, Recruiter, Candidate, Client) with secure login/registration. Admin has full control: reset passwords, enable/disable accounts, change roles, and delete users.\n2. Industry-Specific Onboarding \u2014 First-time users pick their industry (Healthcare, IT, Finance, etc.) and everything in the app filters accordingly.\n3. Job Management \u2014 Create, edit, and track job listings with industry/status filters, location filtering, and search.\n4. Candidate Tracking \u2014 Full talent pool management with status tracking (available, placed, inactive), skills, experience, and location-based filtering.\n5. Client Management \u2014 Track client businesses with contact info, industry tagging, and location filtering.\n6. Dual-Contract Model \u2014 Handles both client contracts (agency-to-company) and candidate contracts (agency-to-worker). Supports direct hire and staffing placements with linked contracts.\n7. Contract Calendar with Net 60 Tracking \u2014 Visual monthly calendar showing contract start dates, end dates, and payment due dates (auto-calculated at 60 days from start). Great for cash flow visibility.\n8. AI-Powered Candidate-Job Matching \u2014 Automatically scores candidates against jobs (0-100) using AI, factoring in skills, industry, location, and experience. Review and accept or dismiss suggestions from the dashboard.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:46:34.424Z",
   "updatedAt": "2026-03-26T16:08:11.062Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "User-39684956",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

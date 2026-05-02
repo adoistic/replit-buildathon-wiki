@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "632a0d5c-ed42-412c-9baf-f65717881ba3",
   "name": "Morphea & Systemic Scleroderma Progression Tracker",
   "description": "This software is designed as a clinical diary for monitoring Morphea en coup de sabre. It allows users to upload data, lab reports, treatment plans, and medical photos, as well as log daily health notes to easily track the progression, evolution, and course of the disease. While initially conceived as a support tool for Morphea and Systemic Scleroderma patients, the ultimate goal is to make the software fully customizable to monitor any medical condition.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:20:08.349Z",
   "createdAt": "2026-05-02T12:20:07.674Z",
   "updatedAt": "2026-05-02T13:27:48.911Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Antonio Moncelsi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIvIboO_Y-qxnku_6L4wMQVmULKULePxawI66av-RHWu23bEL_v=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:20:08.349Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "76f48367-4a55-4b84-9937-6b56b34f98cd",
   "name": "CloseMode AI",
   "description": "Real-time AI sales coaching for hotel revenue SDRs. CloseMode AI listens to live sales calls and tells the SDR exactly what to say next \u2014 powered by live hotel market intelligence, SPIN selling methodology, and Claude AI.\nBuilt in 24 hours during the Replit 10 Year Buildathon by a solo builder from the Philippines who makes these calls for a living.\n\nWhat it does:\n\nFetches live OTA competitive pricing, STR market data, and local events for the prospect's exact property location before you dial\nGenerates SPIN selling scripts (Situation, Problem, Implication, Need Payoff) adapted to actual market conditions\nRefines scripts live as the call transcript progresses\nSurfaces a Market Narrative the SDR can read out loud \u2014 written like a hotel GM, not an SDR reading data\nHandles objections in real time with a 6-step response script\nGenerates post-call summary and follow-up email automatically\nSupports 12+ languages\n\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:14:17.657Z",
   "createdAt": "2026-05-02T12:14:16.981Z",
   "updatedAt": "2026-05-02T12:55:22.799Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Macky Suson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1777712229674_15cab5473fe08e7aabd6e28deeaf7768.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:14:17.657Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

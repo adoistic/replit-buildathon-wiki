@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "32be0d37-9df4-4422-a94e-50e412a72ced",
   "name": "Scout Check Or Wreck",
   "description": "Is your app actually ready? Get honest feedback before your first real customers hit it.\n\nScout Check Or Wreck gives every Replit Buildathon participant what the competition can't: honest, structured feedback scored against the exact criteria judges use (clarity, functionality, and market fit).\n\nBuilders paste their entry URL \u2192 Scout's AI agents crawl the deployed app and evaluate it on Clarity of Concept, Design & Aesthetics, Functionality, Marketing & Distribution, Checkpoint Adherence, and Use of Replit. Each criterion gets a score, specific rationale, and actionable improvement tip.\n\nPowered by Scout, an AI vibe testing platform by Katalon and built on AWS. Katalon is trusted by 30,000+ teams worldwide for software quality \u2014 Scout brings that same rigor to every buildathon submission with over 6,800K web app tested, automatically.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-30T15:09:58.569Z",
   "updatedAt": "2026-04-09T17:48:46.932Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Scout Katalon",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 6300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

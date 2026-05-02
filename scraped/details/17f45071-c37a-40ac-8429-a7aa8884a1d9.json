@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "17f45071-c37a-40ac-8429-a7aa8884a1d9",
   "name": "Cort\u00e9a",
   "description": "Understand habbits and traditions around the globe. How can you easy connect more efficiently with people from other countries by understanding their traditions. Solve questions on how to respond when you meet a culture you are not familiar with... Do's and don't Do's in other country's.  How to dress for witch occasion... ask and you will be welcomed more easy. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-16T16:21:22.532Z",
   "updatedAt": "2026-04-17T07:59:41.033Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nico Goossens",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLwzXY9GuazePexMel4xWiAPNJtWJPY8SuIvH8LBnRgxQLN7nmN6g=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

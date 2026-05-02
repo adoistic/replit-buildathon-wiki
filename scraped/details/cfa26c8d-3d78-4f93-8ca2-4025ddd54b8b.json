@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cfa26c8d-3d78-4f93-8ca2-4025ddd54b8b",
   "name": "Subscriptionsmart",
   "description": "SubSmart is a dead-simple subscription reminder app \nbuilt for real people.\n\nThe average person pays for 12+ subscriptions and \nforgets half of them. Every existing solution asks \nyou to connect your bank account \u2014 which most people \ndon't trust.\n\nSubSmart is different. You add your subscriptions \nmanually, set your renewal dates, and we send you \nemail reminders 7, 3, and 1 day before you get \ncharged.\n\nNo bank linking. No credit card syncing. No \nsubscriptions to track your subscriptions.\n\nJust honest, simple reminders that save you money.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 16,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T10:51:29.062Z",
   "updatedAt": "2026-04-10T16:28:45.897Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Malik Abdullah",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 16,
+  "bucksTotal": 1500,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

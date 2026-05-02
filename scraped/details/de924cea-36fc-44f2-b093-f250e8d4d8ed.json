@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "de924cea-36fc-44f2-b093-f250e8d4d8ed",
   "name": "Visual Encyclopaedia",
   "description": "Information is beautiful. Visual Encyclopaedia is an interactive map built for curious learners. Instead of searching for answers, you wander through connected subjects, following threads across science, history, philosophy and beyond, discovering what you didn't know you wanted to find.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:18:17.576Z",
   "updatedAt": "2026-03-24T19:36:55.825Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Theodore Elijah",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

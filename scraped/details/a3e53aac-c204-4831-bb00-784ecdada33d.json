@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "a3e53aac-c204-4831-bb00-784ecdada33d",
   "name": "Fitweek",
   "description": "FitWeek is an AI-powered wardrobe planner that helps you decide what to wear, before the week even begins.\n\nInstead of making rushed outfit decisions every morning, FitWeek lets you plan your entire week in minutes using only clothes that are clean, available, and appropriate for the weather.\n\nSimply upload your wardrobe once, and FitWeek turns it into a smart, interactive closet. As you plan your week, the app filters out anything in the laundry, avoids repeat usage, and adapts suggestions based on the forecast, so every outfit actually works in real life.\n\nWith a swipe-based interface, building outfits becomes fast and intuitive. Confirm your looks for each day, preview them in advance, and start every morning knowing exactly what to wear.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:09.693Z",
   "createdAt": "2026-05-02T12:00:09.019Z",
   "updatedAt": "2026-05-02T12:34:20.807Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Moses Mwai",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:09.693Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

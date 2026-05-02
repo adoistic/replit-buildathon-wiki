@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "49dbd67f-409c-4407-a242-45827a07bec6",
   "name": "Whole Learning Coach",
   "description": "Whole Learning Coach (WLC) is an AI-powered learning companion designed to support the full development of K\u201312 students across the African diaspora. WLC goes beyond traditional edtech by integrating academic mastery, cultural identity, and wellness into a single daily learning experience.\n\nToday\u2019s education systems often fail to reflect students\u2019 lived experiences or support their holistic growth. Most curricula lack culturally relevant content, and students are significantly more engaged when they see themselves in what they learn. WLC directly addresses this gap by delivering culturally-grounded, adaptive learning powered by AI.\n\nThe platform combines:\n\n- Adaptive AI instruction that generates personalized math, reading, and writing content in real time\n- Cultural affirmation woven into every lesson through names, histories, and global African perspectives\n- Whole-child wellness through daily check-ins, movement, mindfulness, and habit-building\n- Progress tracking with visual skill maps, writing portfolios, and teacher dashboards\n\nWLC is designed as a daily rhythm, not just a tool. Each session includes a structured flow of wellness check-ins, academic learning, cultural connection, and reflection, all within a 30-minute experience that builds consistency and confidence over time.\n\nVision: Every scholar deserves to see themselves in their education and to grow academically, culturally, and personally every single day.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:35:24.935Z",
   "updatedAt": "2026-04-09T17:51:40.746Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nikala Asante",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJOk5wYTQQCAtHLFYDVJU5b0nJh8ExMeFqJNh_lyx7QzTIxPQ=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 688,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "703cfc3a-2c44-4588-9a12-0b2e4606cbc4",
   "name": "Liflio AI",
   "description": "Liflio is an AI platform that enables small and medium-sized businesses to create professional marketing materials in seconds and automatically distribute them to consumers in their local area \u2014 something that until now, only large retail chains could do.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T17:15:25.803Z",
   "updatedAt": "2026-03-31T17:24:47.474Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Liflio SAS",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1752334582435_0a5034930bd79f8e2b75375fbe44efad.png"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -207,7 +214,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

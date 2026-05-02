@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e7074300-c3da-4fd3-8a3d-692dbbc94b94",
   "name": "OrderIntel",
   "description": "OrderIntel is an AI-powered order management platform built for merch and promotional product agencies. These teams juggle orders across email, spreadsheets, supplier portals, and shipping trackers with no single source of truth. OrderIntel syncs with all of these tools and consolidates every order into one intelligent dashboard. Teams get real-time visibility into order status, supplier timelines, and fulfillment progress without switching between ten different tabs. Built by a merch agency operator who got tired of the chaos.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T22:26:27.610Z",
   "updatedAt": "2026-03-26T01:51:34.728Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Tope",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 200,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "2ab3b2d6-7234-42d3-93f3-be8784d0feb0",
   "name": "The Daily Crack",
   "description": "a mobile app that turns your morning routine into a moment of joy. Every day, users are greeted by a single egg, tap to crack it open and reveal a warm, uplifting quote to set the tone for the day ahead.\nIn a world of endless notifications and information overload, The Daily Crack offers the opposite: one intentional moment of positivity, delivered through a delightful, satisfying interaction. No feed. No scrolling. Just crack, read, and go.\nThe mechanic is simple but sticky,  the same way people can't resist popping bubble wrap, cracking the egg becomes a cherished morning ritual that users come back to every single day.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T19:50:56.029Z",
   "updatedAt": "2026-03-26T19:58:24.606Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Mohammed  Alwahdanee",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -203,7 +210,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

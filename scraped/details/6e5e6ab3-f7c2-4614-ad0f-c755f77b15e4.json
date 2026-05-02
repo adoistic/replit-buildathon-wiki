@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6e5e6ab3-f7c2-4614-ad0f-c755f77b15e4",
   "name": "Community Building",
   "description": "App that lets people with same interests get connected. Communities like Swingers, polyamory, liberal, gays, BDSM, etc needs a place to meet each others, share interesests in a private place specific to that purpose. Even though instagram is used for this purpose it's very much less exposed if done in a private site. This app will charge for premium subscrition that allow to seach on more details of the profiles and see images in large as some of the premium features.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:45:28.526Z",
   "updatedAt": "2026-03-27T21:56:51.552Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Chris Conn",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 125,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -195,7 +202,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

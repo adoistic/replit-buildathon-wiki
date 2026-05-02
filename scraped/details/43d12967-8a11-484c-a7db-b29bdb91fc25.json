@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "43d12967-8a11-484c-a7db-b29bdb91fc25",
   "name": "ExcelaTrack - automatically matches real-world receipts to bank transactions",
   "description": "ExcelaTrack is an AI-powered personal finance platform that doesn\u2019t just track your money \u2014 it proves it.\n\nBy combining real-time bank data (via Plaid) with OCR-powered receipt matching, ExcelaTrack automatically links purchases to their real-world evidence, creating a verified financial timeline.\n\nUsers can:\n\nSync bank accounts and credit cards\nUpload receipts that auto-match to transactions\nDetect missing receipts and anomalies\nView intelligent insights into spending behavior\n\nBuilt as a full-stack SaaS with a unified backend, ExcelaTrack runs seamlessly across web and mobile, ensuring real-time synchronization and secure, isolated user data.\n\nIn a world of financial noise, ExcelaTrack creates clarity, accuracy, and trust.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:02:08.114Z",
   "updatedAt": "2026-04-10T16:59:21.665Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "ali attari",
     "profileImageUrl": null
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

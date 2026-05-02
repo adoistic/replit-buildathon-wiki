@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e2cc7526-c7c0-4e5f-9096-12a091b5fb00",
   "name": "EcoDrop",
   "description": "EcoDrop is a smart platform that uses AI, real-time maps, and rewards to make e-waste recycling easy, trackable, and engaging for users.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": "2026-05-02T18:19:24.635Z",
   "createdAt": "2026-05-02T18:19:23.774Z",
   "updatedAt": "2026-05-02T18:59:03.641Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Mukesh",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T18:19:24.635Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -181,7 +188,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

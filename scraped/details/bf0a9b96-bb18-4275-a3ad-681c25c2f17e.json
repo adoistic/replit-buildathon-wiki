@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "bf0a9b96-bb18-4275-a3ad-681c25c2f17e",
   "name": "Age Calculator",
   "description": "Age Calculator for WordPress",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T17:27:48.173Z",
   "createdAt": "2026-05-02T17:27:47.430Z",
   "updatedAt": "2026-05-02T17:32:41.800Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Rahimuddin Saifi",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKuYXfZb6U5GGaQadsoREWQfsaUmC0WFPwcBIE3_hOOxj57Ug2Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T17:27:48.173Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

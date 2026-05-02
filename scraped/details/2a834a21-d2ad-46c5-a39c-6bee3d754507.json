@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "2a834a21-d2ad-46c5-a39c-6bee3d754507",
   "name": "Peekabooth",
   "description": "A family-friendly photobooth app that lets you create custom photo, video, and GIF booths for any occasion \u2014 with everything stored privately on your device, never in the cloud.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:56:18.739Z",
   "createdAt": "2026-05-02T12:56:18.081Z",
   "updatedAt": "2026-05-02T13:07:39.474Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "User-58493771",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWf7nOhwtrY3B190Z-MsIRbR-9GZZAntF1PTA_zw6c5GDz_tc=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:56:18.739Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

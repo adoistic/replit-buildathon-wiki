@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "bf20b783-920c-46e0-8b3e-688502c5a41f",
   "name": "Sistema Flow Relacional 74\u2122 Convierte conversaciones en ingresos, con estructura.",
   "description": "\nEl mayor obst\u00e1culo para vender no es la falta de talento.\nEs \u201cLa Intrusa\u201d: el s\u00edndrome del impostor que habla con tu voz y te mantiene en pausa.\n\nFlow Relacional 74\u2122 es una app dise\u00f1ada para l\u00edderes y profesionales que ya tienen una red de contactos valiosa\u2026 pero no la est\u00e1n activando de forma consistente.\n\nLa app transforma el networking en un sistema consciente, medible y accionable.\n\nCombina:\n\n* Un sistema de puntos (Flow 74\u2122) basado en el modelo MDRT para generar consistencia relacional\n* Un pipeline humano inspirado en Ninja Selling (servir antes de vender)\n* Un framework de comunicaci\u00f3n (Tu Voz Sagrada) que alinea identidad, mensaje y acci\u00f3n\n\n\u00bfC\u00f3mo funciona?\nEl usuario registra interacciones diarias, asigna un nivel de relaci\u00f3n (1\u20135) y visualiza en tiempo real su actividad relacional. Esto convierte una habilidad intangible \u2014las relaciones\u2014 en datos claros que impulsan decisiones y oportunidades.\n\nEl resultado:\nLas relaciones dejan de ser contactos pasivos y se convierten en un activo estrat\u00e9gico.\n\nSabes:\n\n* qui\u00e9n conf\u00eda en ti\n* qui\u00e9n te refiere\n* qui\u00e9n est\u00e1 listo para una conversaci\u00f3n de negocio\n\nFlow Relacional 74\u2122 no solo organiza contactos.\nActiva relaciones.\n\nYa est\u00e1 siendo utilizado por participantes del programa \u201cTu Voz Tu Marca\u201d en el mercado hispanohablante.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 4,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T13:08:23.790Z",
   "updatedAt": "2026-04-09T18:17:29.007Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Catalina Valencia",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIFQKFNzKbDDD3xifpk68ziJ0YT0F3zqORy3izEAnEye1vkbS6m=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 4,
+  "bucksTotal": 2450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

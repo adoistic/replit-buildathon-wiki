@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "943489cb-4ff6-4b13-adf1-b3a914d092e4",
   "name": "LaunchPilot",
   "description": "LaunchPilot is the all-in-one launchpad for people who built apps with AI tools \u2014 but have no idea how to get users or make money from it.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T16:52:42.053Z",
   "updatedAt": "2026-03-24T18:04:02.109Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Ademola Adebimpe",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

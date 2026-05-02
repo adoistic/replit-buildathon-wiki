@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "89cb0804-dd9d-4315-b643-f46c58725171",
   "name": "Coovia",
   "description": "Coovia is a modern, all-in-one cooperative management platform designed to simplify how organizations operate, communicate, and grow.  Built with clarity and usability at its core, Coovia replaces scattered tools, paperwork, and manual processes with a single, clean system that brings everything together. From member management to financial tracking, communication, and decision-making, every part of a cooperative can be handled in one place.  At its core, Coovia helps leaders run things more efficiently. Administrators can register and manage members, track contributions, monitor financial activity, and generate clear reports without needing complex systems or technical knowledge. Everything is structured in a way that makes sense, even for first-time users.  For members, Coovia creates transparency and trust. Instead of being left out of the loop, members can see their contributions, stay updated with announcements, and understand exactly what\u2019s happening within their cooperative. This level of visibility helps build confidence and encourages stronger participation.  The platform is designed to be flexible, supporting different types of cooperatives and organizational structures. Whether it\u2019s a savings group, an agricultural cooperative, or a community-based organization, Coovia adapts to the way people already work\u2014while improving it.  Coovia also focuses on accessibility. With a mobile-friendly experience and a simple interface, it\u2019s built for real-world environments where not everyone is tech-savvy or always connected. The goal is to make powerful tools feel natural and easy to use.  More than just software, Coovia is a system for growth. By improving organization, accountability, and communication, it helps cooperatives operate more effectively, make better decisions, and create lasting impact within their communities.  Coovia isn\u2019t just about managing operations\u2014it\u2019s about building stronger, more transparent, and more connected communities.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:53:33.337Z",
   "createdAt": "2026-05-02T13:53:32.656Z",
   "updatedAt": "2026-05-02T14:29:21.392Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Patience Omali Phiri",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:53:33.337Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

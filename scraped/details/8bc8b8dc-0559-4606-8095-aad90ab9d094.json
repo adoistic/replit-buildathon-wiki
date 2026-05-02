@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "8bc8b8dc-0559-4606-8095-aad90ab9d094",
   "name": "Research Engineering Toolkit for Microfluidics, COMSOL, and AI Workflows",
   "description": "This project presents an integrated Research Engineering Toolkit designed to accelerate scientific development in microfluidics, biosensing, and environmental monitoring. The platform combines four intelligent modules into a unified web-based system:\n\n1) Markdown-to-LaTeX/DOCX Converter for automated scientific paper generation (IEEE-ready formatting).\n2) COMSOL Multiphysics Java Code Generator to design and simulate microfluidic and sensor-based models programmatically.\n3) Circuit Design Generator for biosensors and impedance-based detection systems, including SPICE-ready outputs.\n4) Block Diagram & Flowchart Designer for visualizing research workflows, algorithms, and system architectures.\n\nThe toolkit bridges modeling, simulation, documentation, and system design into one workflow, enabling researchers to move from idea to implementation efficiently.\n\nApplications include:\n- Agricultural water contamination detection\n- Bacterial sensing systems\n- Lab-on-chip microfluidic platforms\n- Biomedical signal processing and sensor design\n\nKey contributions:\n- Automates research workflows from modeling to publication\n- Integrates COMSOL simulation with Python-based tools\n- Enables rapid prototyping of circuits and biosensors\n- Provides visual tools for system design and communication\n\nThis solution improves productivity, reproducibility, and scalability for engineers, researchers, and students working in advanced scientific domains.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:33:38.786Z",
   "createdAt": "2026-05-02T12:33:37.948Z",
   "updatedAt": "2026-05-02T12:51:38.612Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sameh Sherif",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI9Hb0jE2r_1WwFzHVZfkSzxotCJdaxTQ_TnkCnoUVy2o7zNw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:33:38.786Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

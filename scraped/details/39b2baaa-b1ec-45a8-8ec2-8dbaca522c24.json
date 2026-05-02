@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "39b2baaa-b1ec-45a8-8ec2-8dbaca522c24",
   "name": "Roster",
   "description": "Roster is an all-in-one sports team management platform that helps coaches run their entire season \u2014 from practice planning and play design to game-day logistics \u2014 while keeping parents and athletes connected and informed. It supports 17 sports across youth and adult leagues, with tailored drills, stat tracking, real-time weather and playability scores, team communication, and everything in between. Whether you're coaching U6 soccer or playing in an adult kickball league, Roster brings your whole team onto one simple platform.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 7,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T02:47:13.229Z",
   "updatedAt": "2026-03-30T10:52:38.592Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "James Jackson",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774049323712_6bc1d8933cb10f8c212d70dc807f2a46.png"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 7,
+  "bucksTotal": 2450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

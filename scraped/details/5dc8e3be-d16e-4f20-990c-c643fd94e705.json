@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5dc8e3be-d16e-4f20-990c-c643fd94e705",
   "name": "404 GLITCH",
   "description": "404 Glitch is a real-time crypto intelligence dashboard that helps users detect hidden market signals (\u201cglitches\u201d) like whale activity, sudden pumps, and social sentiment \u2014 all in one place.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T19:06:35.239Z",
   "updatedAt": "2026-04-16T08:05:25.081Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "xstarlight",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJUjihe0ls7IiTfJXPvvRQMlrySn6g97lHCENBkquQ4ebECxWcf=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6b6a27e1-e376-4c1a-b248-105cf586755a",
   "name": "JobOrbit | Save, track, analyse your job search \ud83e\ude90 Join Waitlist\ud83e\ude90",
   "description": "Capture, organise, and track listings from job boards with a single keystroke \u2014 turning hours of browsing into a structured, searchable database and pipeline. \n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 26,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T12:55:26.528Z",
   "updatedAt": "2026-04-10T15:30:18.403Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Sasha",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1774979884793_a61f7a49c398027fb792095ea1b07c91.jpeg"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 26,
+  "bucksTotal": 6330,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

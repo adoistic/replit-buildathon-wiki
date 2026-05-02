@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "5b117e29-1c2f-48bb-9189-ac02e4d575fa",
   "name": "Approval Twin by Halozen",
   "description": "Approval Twin is an agentic permit-and-compliance readiness workspace built for mid-market general contractors ($50\u2013500M/year) running infrastructure projects \u2014 roads, bridges, utilities, and public works.\n\nInfra projects touch multiple jurisdictions and overlapping agencies (planning, environmental, DOT, fire, stormwater, utility easements). Mid-size GCs win this complex work but lack dedicated approvals teams. The PM or estimator ends up calling county offices, digging through municipal websites, and cross-referencing code PDFs \u2014 burning 2\u20136 weeks per project. One missed environmental clearance or stormwater permit can delay a job by months.\n\nApproval Twin fixes this. Enter a site address, select your infra project type, upload drawings \u2014 and five AI agents collaborate: AHJ Finder identifies every authority having jurisdiction, Code Extractor pulls relevant provisions, Checklist Builder maps required documents and clearances, Risk Narrator flags gaps, and Timeline Planner maps the approval schedule across the full project lifecycle.\n\nThe output: a Go / Risk / Missing Inputs decision screen plus a downloadable approval brief your team can act on immediately.\n\nBuilt on Replit Agent 4 as a companion to Halozen.ai \u2014 enterprise-grade approval intelligence without the enterprise overhead.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T14:10:28.903Z",
   "updatedAt": "2026-04-02T20:02:18.763Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Sambit Mahapatra",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

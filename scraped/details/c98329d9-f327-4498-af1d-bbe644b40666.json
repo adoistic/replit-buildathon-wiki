@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c98329d9-f327-4498-af1d-bbe644b40666",
   "name": "Echophoria",
   "description": "Echophoria \u2014 One Father's Solution. Every Person's Coach.\nIt started at home.\nI watched my son struggle to present his school projects \u2014 not because he didn't know the material, but because he didn't know how to deliver it. He had the ideas. He just didn't have the confidence or the tools to let them shine. So I built him one.\nI built Echophoria. And when I watched him walk into his next presentation and own the room, I realized something bigger.\nMy son's struggle wasn't unique to students. It was human.\nThe job candidate who blanks under pressure. The entrepreneur whose pitch loses the room in the first 30 seconds. The content creator who knows their message but can't make it land on camera. The leader whose team stops listening because delivery overshadows substance. We all carry ideas worth sharing \u2014 most of us just were never taught how to share them powerfully.\nThat's the gap Echophoria was built to close.\n\nUsing real-time AI, Echophoria acts as a personal speech coach in your pocket \u2014 analyzing pace, clarity, structure, confidence, filler words, energy, and delivery, then giving you instant, actionable feedback tailored to you. Whether you're a student preparing a presentation, a professional nailing a job interview, a creator building an audience, or a leader commanding a room \u2014 Echophoria meets you where you are and grows with you.\n\nAnd because I believe this shouldn't be a privilege, I'm offering Echophoria free to schools \u2014 so that every student, regardless of background, has access to the same coaching that once only executives and public figures could afford.\nCommunication is the one skill that unlocks every other skill. I built Echophoria to make sure nobody is held back from the opportunities they deserve \u2014 just because of how they say it.\n\nI started by giving my son a voice. Now I'm here to help the world find theirs.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": "2026-05-02T12:07:01.905Z",
   "createdAt": "2026-05-02T12:07:00.865Z",
   "updatedAt": "2026-05-02T13:21:20.678Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Imad Alhamo",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKsWbjs7rVQOKbCub5Ncor_hxs0_Lj5xDiM0E_Z2IuZqi3KDA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:07:01.905Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

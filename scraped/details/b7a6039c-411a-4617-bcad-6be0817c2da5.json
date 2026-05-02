@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "b7a6039c-411a-4617-bcad-6be0817c2da5",
   "name": "Closetfy",
   "description": "Closetfy es un cl\u00f3set virtual inteligente que extrae y categoriza tu ropa autom\u00e1ticamente con solo subir una foto tuya.\nNuestra IA aprende de tu estilo para recomendarte el outfit perfecto para cada d\u00eda o retarte a salir de tu zona de confort con combinaciones \u00fanicas.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:46:47.472Z",
   "createdAt": "2026-05-02T15:46:46.739Z",
   "updatedAt": "2026-05-02T17:14:01.090Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-31952179",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK2SJvRsEAvlM5NRU2MvegAIiB7AdfVHfrd0i9y6qF-IO0=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:46:47.472Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

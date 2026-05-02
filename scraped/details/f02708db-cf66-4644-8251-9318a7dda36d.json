@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "f02708db-cf66-4644-8251-9318a7dda36d",
   "name": "RedactInBrowser",
   "description": "Try it on IOS -Document redaction for the everyday Joe or Jane.  Enabling users to get the full use of AI and while also keeping their private information private.  We have a webapp - main use as well as a chrome extension and Apple app (both still in testing but available to try!  All built on Replit\n https://redact-app.replit.app/redactiq-extension/\nhttps://redact-app.replit.app/redactiq-ios/",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 69,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T00:38:46.440Z",
   "updatedAt": "2026-04-17T17:11:51.041Z",
   "tags": [
@@ -39,6 +39,72 @@
     "displayName": "Tasha",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [
+    {
+      "id": "5bc9758a-8708-4a7f-83dc-22d48e47778e",
+      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
+      "prizeId": "c0d160e3-60c3-4667-a4ee-c74600655ec6",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:33:39.249Z",
+      "prize": {
+        "id": "c0d160e3-60c3-4667-a4ee-c74600655ec6",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Best Use of Agent 4",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Best Use of Agent 4",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 7,
+        "createdAt": "2026-03-26T18:56:51.862Z"
+      }
+    },
+    {
+      "id": "97c33d9c-5f4e-4974-b1c0-99599a26c315",
+      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
+      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
+      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-03T15:53:25.466Z",
+      "prize": {
+        "id": "006f4aee-54d3-41e0-9237-33371287715e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 1st Place",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$3,500 Cash",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 11,
+        "createdAt": "2026-03-26T18:56:52.400Z"
+      }
+    }
+  ],
+  "favoriteCount": 69,
+  "bucksTotal": 27750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,66 +324,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": [
-    {
-      "id": "5bc9758a-8708-4a7f-83dc-22d48e47778e",
-      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
-      "prizeId": "c0d160e3-60c3-4667-a4ee-c74600655ec6",
-      "checkpointId": null,
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-17T17:33:39.249Z",
-      "prize": {
-        "id": "c0d160e3-60c3-4667-a4ee-c74600655ec6",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Category Winners - Best Use of Agent 4",
-        "description": "Replit Credits Each",
-        "subtitle": null,
-        "category": "grand",
-        "amount": "$2,000",
-        "categoryTag": "Best Use of Agent 4",
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 7,
-        "createdAt": "2026-03-26T18:56:51.862Z"
-      }
-    },
-    {
-      "id": "97c33d9c-5f4e-4974-b1c0-99599a26c315",
-      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
-      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
-      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
-      "awardedBy": "49930869",
-      "awardedAt": "2026-04-03T15:53:25.466Z",
-      "prize": {
-        "id": "006f4aee-54d3-41e0-9237-33371287715e",
-        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
-        "name": "Weekly Prizes - 1st Place",
-        "description": "Weeks 1-3",
-        "subtitle": null,
-        "category": "weekly",
-        "amount": "$3,500 Cash",
-        "categoryTag": null,
-        "iconName": null,
-        "imageUrl": null,
-        "displaySize": "small",
-        "gridX": 0,
-        "gridY": 0,
-        "gridW": 2,
-        "gridH": 2,
-        "backgroundColor": null,
-        "accentColor": null,
-        "sortOrder": 11,
-        "createdAt": "2026-03-26T18:56:52.400Z"
-      }
-    }
-  ]
+  "teamMembersLinked": []
 }

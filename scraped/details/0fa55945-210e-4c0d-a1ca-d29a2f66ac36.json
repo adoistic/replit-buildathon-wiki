@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "0fa55945-210e-4c0d-a1ca-d29a2f66ac36",
   "name": "LearningCompanion",
   "description": "An AI-driven learning platform that creates YOUR unique coding path.\n\nWhether you're learning JavaScript, React, Python, or Node.js, \nPathCode adapts to your pace and style. Work through guided projects \nbuilt by an intelligent AI tutor that understands how you learn.\n\nGet real-time feedback, personalized challenges, and adaptive exercises \nthat grow with your skills. No two learning journeys are the same\u2014\nand PathCode makes sure yours is uniquely yours.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:00:31.385Z",
   "createdAt": "2026-05-02T12:00:30.684Z",
   "updatedAt": "2026-05-02T19:46:45.604Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Radioactive_Cookie",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJBnTYyyAfulGjliATKgNkSZk5kHjQ_l3h1X-Dm0ZEiFg3xsEkw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:00:31.385Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -173,7 +180,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

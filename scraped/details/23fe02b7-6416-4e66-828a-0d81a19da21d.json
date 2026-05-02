@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "23fe02b7-6416-4e66-828a-0d81a19da21d",
   "name": "Nomad Agentic Wallet",
   "description": "Ai Agents Self custodial Crypto Wallet with Digital Assets, RWA, Crypto Cards, USD / EUR IBANs, agentic wallet",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-31T10:05:19.910Z",
   "updatedAt": "2026-04-09T17:48:16.521Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Nick majumdar",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIFo9Tkj8QLd3TXWKZICQpJgI2ya5Z5-gWoxLUyfUj_7nNEs4w2nw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 50,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

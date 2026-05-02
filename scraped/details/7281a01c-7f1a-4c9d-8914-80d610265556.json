@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7281a01c-7f1a-4c9d-8914-80d610265556",
   "name": "HaloCall",
   "description": "What if you could call someone instantly, even when no one is available?\n\nHaloCall is an AI-powered safety companion designed to help you feel safer in vulnerable moments, whether you're walking home late at night, in a taxi, or in a situation that doesn\u2019t feel right.\n\nWith a single tap, HaloCall creates a realistic, live phone call with an AI that sounds like someone you trust, a parent, sibling, or close friend. The AI responds in real time, understands your situation, and adapts naturally to keep the conversation believable.\n\nTo make every interaction feel real, HaloCall can use your location or details you provide, like your destination or even the car you\u2019re in. The AI can reference where you are, how close you are to home, or mention things like a car\u2019s license plate during the conversation, adding an extra layer of realism and reassurance.\n\nWhile anyone can use HaloCall, it\u2019s built with a deep understanding of the everyday safety concerns many women and young people face, offering a simple way to feel less alone and more in control.\n\nHaloCall doesn\u2019t just simulate a call, it creates presence when you need it most.\n\nIn critical moments, HaloCall can also escalate the situation by helping you quickly contact emergency services or a trusted person, ensuring you\u2019re never truly alone.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T17:17:36.819Z",
   "updatedAt": "2026-04-10T16:52:06.024Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Abdirahiim",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 2450,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

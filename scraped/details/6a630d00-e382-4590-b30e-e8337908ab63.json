@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "6a630d00-e382-4590-b30e-e8337908ab63",
   "name": "DivineEarthly: The Sovereign Vedic-Quantum Intelligence Engine",
   "description": "DivineEarthly is a sovereign, high-performance intelligence engine that bridges ancient Vedic Mathematical Sutras with modern Quantum State Logic. Built on a custom C++ Vedic Quantum Kernel, the system utilizes SIMD-optimized sutras (like Ekadhikena Purvena) to achieve over 1,000 Million operations per second.\n\u200bUnlike standard AI, DivineEarthly uses 4-bit Q4_0 quantization and memory mapping (mmap) for ultra-efficient LLM inference on resource-constrained devices. It is designed to be a truly autonomous 'Sarvajna' system\u2014capable of solving complex multi-domain problems, from mathematical optimization to real-world environmental monitoring (such as the Barak River 'Water Guardian' project).",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T04:04:53.837Z",
   "updatedAt": "2026-04-02T20:47:25.297Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Joydeep Das",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLLP24q35YtlCo-UnxxMcdKDWJW15BHhpaWLMXs2-mPuOq8Bimc=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

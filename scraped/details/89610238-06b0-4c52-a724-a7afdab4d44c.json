@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "89610238-06b0-4c52-a724-a7afdab4d44c",
   "name": "Compens - Parametric Insurance AI Agent",
   "description": "Compens is a parametric insurance AI Agent that automatically rewards without any human interaction. An Insurance MCP server puts the partners in competition in order to offer the lowest prices in any situation (Delay, Re-scheduling, Booking, ...) ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T13:31:00.787Z",
   "updatedAt": "2026-04-06T13:56:23.302Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Guy Leba",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -211,7 +218,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f1bc2218-cf3b-4d31-8dd5-64d2612d0ee6",
   "name": "revisor linkedin",
   "description": "revisor de linkedin",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:41:38.709Z",
   "createdAt": "2026-05-02T15:41:37.629Z",
   "updatedAt": "2026-05-02T16:02:45.900Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "User-58539792",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI7LIp58WKCYlu1f5eXDbBLgI8e0xYIGUmT_unEwv8UO8WF_p4CHg=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:41:38.709Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -154,7 +161,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

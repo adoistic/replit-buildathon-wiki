@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cec60719-922d-40ea-8f5f-11e9ef0c43d2",
   "name": "Somewhere",
   "description": "UK Day Trip Planner: Tell it where you are and how much time you have \u2014 it generates a complete, routed day trip with hidden gems, food stops, and perfect timing.\n\nProblem: People want to explore on weekends but waste 30-60 minutes googling, opening tabs, and trying to stitch together a coherent day out. Most give up from decision paralysis and either stay home or go to the same places. This is worse for people without cars who need public transport routing \u2014 no existing app generates day trips optimised for trains and buses.\n\nTarget user: UK adults 30-55 who want to explore on weekends. Particularly: couples without cars, families looking for fresh ideas, travel photographers wanting new spots, and anyone who's bored of their usual haunts. Public transport users are the most underserved.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 20,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T18:17:30.784Z",
   "updatedAt": "2026-04-15T22:04:06.560Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Tom Murton",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 4900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

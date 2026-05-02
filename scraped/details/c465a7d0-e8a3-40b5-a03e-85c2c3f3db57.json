@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c465a7d0-e8a3-40b5-a03e-85c2c3f3db57",
   "name": "Braai Now - Making hosting a bring-and-share meal or BBQ easy!",
   "description": "BraaiNow is a Cape Town-based food-tech venture that blends social technology, urban agriculture and modern convenience food into a single integrated ecosystem. The business is built around two reinforcing engines. The first is the BraaiNow app, a fully operational social event-planning platform centred on braais and cookouts. The second is an urban aquaponics farm in the Southern Suburbs of Cape Town that generates steady revenue today and anchors the long-term strategy to build food hubs, smart-fridge distribution and prepared-meal offerings.\n\nBraaiNow\u2019s mission is to address food insecurity and unemployment while building a commercially sustainable, scalable food-tech company. By connecting culture, technology and local food production, the venture aims to create real income opportunities, resilient food systems and long-term asset value. \n\n\nStrategically, the app serves as the beachhead for the entire venture.\n\nApp strategy:\n\u2022 2025\u20132026 focus on user growth, engagement and brand building rather than monetisation\n\u2022 Aggressive rollout in Cape Town as the initial market, with the app already configured for international use\n\u2022 Expansion of users outside South Africa, particularly in barbecue-heavy markets\n\u2022 Begin monetisation toward the end of 2026 through advertising, affiliate partnerships, sponsored placements and e-commerce\n\nOver time, the app becomes both a consumer platform and a communications channel for BraaiNow\u2019s broader mission of poverty reduction, food security and ethical enterprise. Future opportunities may include mission-aligned investment or participation models that allow users to support farmer growth and impact initiatives through the platform.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T21:03:56.437Z",
   "updatedAt": "2026-03-27T09:00:36.100Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ashley Tuttle",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 1050,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -230,7 +237,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

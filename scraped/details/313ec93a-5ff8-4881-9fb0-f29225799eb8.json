@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "313ec93a-5ff8-4881-9fb0-f29225799eb8",
   "name": "Maalkamao.pk",
   "description": "MaalKamao.pk is a Pakistan-focused short-gig workforce connector that helps everyday people find safe, flexible paid work and helps organisers hire verified workers fast.\n\nThe platform is designed for low-income workers, students, unemployed youth, women seeking safe flexible work, and anyone who wants to earn from short tasks in their own city or area. Workers can set their availability, view matched jobs, accept or reject offers, receive instructions, start and end shifts, and track earnings through a simple mobile-first dashboard.\n\nFor organisers, MaalKamao.pk provides a fast workforce dashboard where they can post jobs, see required/accepted/checked-in workers, send instructions to all workers or individual workers, and manage event staffing with transparent proof and reporting.\n\nThe system includes worker availability, women-safe job options, verified organiser labels, shift tracking, instructions, payout ledger, safety rules, and organiser workforce reporting. It is not a bank or wallet provider; real payouts would be handled through licensed payment partners such as EasyPaisa, JazzCash, bank transfer, or Raast-enabled providers.\n\nThe mission is simple: replace unreliable middlemen with a transparent system where ordinary people can earn fairly and organisers can access trusted workforce with speed, safety, and proof.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T15:08:44.920Z",
   "createdAt": "2026-05-02T15:08:43.573Z",
   "updatedAt": "2026-05-02T15:32:43.945Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ubaid-ur-Rehman",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwU-n3j3LolTUpco52ieq0EI0R73ag3FOthewPFtK1-aD6Aw=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T15:08:44.920Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

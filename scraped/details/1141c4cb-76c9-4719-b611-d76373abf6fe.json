@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "1141c4cb-76c9-4719-b611-d76373abf6fe",
   "name": "Behavioral Endpoint Protection Platform (EPP + AI Risk Intelligence)",
   "description": "Behavioral Endpoint Protection Platform (EPP + AI Risk Intelligence) is a next-generation enterprise security solution that uses artificial intelligence to detect threats through behavioral analysis, user activity profiling, endpoint telemetry inspection, and file movement intelligence. Instead of depending only on known signatures, it continuously studies how devices are used, how files behave, how processes evolve, and how user actions may increase the likelihood of malware infection or system compromise. The platform identifies abnormal patterns, predicts infection risk, and delivers early, explainable security alerts before traditional defenses would normally react.\nBuilt with a centralized server and administrative control panel alongside a lightweight persistent endpoint client, the solution enables continuous fleet-wide monitoring, real-time local protection, centralized analytics, policy enforcement, and investigation-ready visibility. It is designed for companies that need more than standard antivirus, combining behavioral malware detection, endpoint risk scoring, suspicious activity monitoring, and operational security intelligence into a single enterprise platform.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:36:00.477Z",
   "updatedAt": "2026-04-10T20:27:57.188Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "cyber",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLw52DYnTkNiGWPDgN4SlDMfic10QSFOeH181asnnf-nA7cQw=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "521b07ce-0f98-47e9-b571-3641a8364b05",
   "name": "LabFlow",
   "description": "{LabFlow}\n\n\u2022TAGLINE;\nEmpowering smarter, faster, and more connected laboratory systems with intelligent automation.\n\nLabFlow is an AI-powered medical laboratory platform designed to improve lab efficiency, data accuracy, and global collaboration. It combines smart automation, secure systems, and intelligent support tools to solve critical gaps in laboratory science.\n\n\u2022PROBLEMS;\nMedical laboratories face several challenges:\n\t*Disconnected systems causing data silos and delays\n\t*Heavy reliance on manual processes, leading to errors\n\t*Limited access to AI-based quality control and predictive maintenance\n\t*Poor internet connectivity in remote or resource-limited areas\n\t*Lack of global collaboration and visibility for laboratory professionals\n\nThese challenges result in inefficiencies, delayed results, and reduced quality of healthcare delivery.\n\n\u2022SOLUTION;\n\nLabFlow provides a unified ecosystem that:\n\t*Automates lab processes and inventory tracking\n\t*Uses AI to support analysis, detect anomalies, and suggest preventive actions\n\t*Enables offline-first workflows that sync when connectivity is available\n\t*Secures data with multi-factor authentication and real-time monitoring\n\t*Offers an AI-powered chatbot for support, including local (Nigeria/Africa) and global language support\n\t*Connects lab professionals globally to share insights and collaborate.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:37:02.315Z",
   "updatedAt": "2026-03-25T00:23:37.700Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Joel Philp",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -217,7 +224,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

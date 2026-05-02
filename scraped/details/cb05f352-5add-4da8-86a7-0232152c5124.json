@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cb05f352-5add-4da8-86a7-0232152c5124",
   "name": "AI Resume & Portfolio Builder",
   "description": "\ud83d\ude80 AI Resume & Portfolio Builder  \nBuild professional resumes & portfolios in seconds using AI.\n--\n\ud83d\udca1 Problem  \nCreating a high-quality resume is time-consuming, confusing, and difficult \u2014 especially for students and job seekers.\n---\n\u2728 Solution  \nAn AI-powered platform that instantly generates, improves, and optimizes resumes while also creating a shareable portfolio.\n---\n\ud83d\udd25 Key Features  \n\ud83e\udd16 AI Content Generation  \n\u2022 Auto-generate summaries, bullet points, and skills  \n\ud83c\udfaf Tailor to Job Description  \n\u2022 Paste a job post \u2192 AI optimizes your resume  \n\ud83d\udcc4 PDF Upload & Extraction  \n\u2022 Upload resume \u2192 AI extracts & improves content  \n\n\ud83d\udd17 LinkedIn Import  \n\u2022 Convert LinkedIn profile into a professional resume  \n\n\ud83c\udf10 27+ Language Support  \n\u2022 Create resumes in multiple languages instantly  \n\ud83c\uddef\ud83c\uddf5 Japan Resume Templates  \n\u2022 Part-time (\u30a2\u30eb\u30d0\u30a4\u30c8) & Full-time (\u6b63\u793e\u54e1) formats  \n\ud83c\udf0d International Resume  \n\u2022 ATS-friendly modern global template  \n\ud83d\udcbc Portfolio Builder  \n\u2022 Create & share your portfolio with one link  \n\ud83d\udcca Live Analytics  \n\u2022 Track usage, feedback, and engagement  \n---\n\u26a1 Why This Matters  \n\u2022 Saves time \u23f1\ufe0f  \n\u2022 Improves quality \ud83d\udcc8  \n\u2022 Increases job chances \ud83c\udfaf  \n---\n\ud83c\udfaf Perfect For  \n\u2022 Students \ud83c\udf93  \n\u2022 Job Seekers \ud83d\udcbc  \n\u2022 Beginners \ud83d\ude80  \n*************\n\ud83d\udc49 Live Demo  https://ai-resume-and-portfolio-builder.replit.app/?fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNDM3NjI2MzE2OTczNzg4AAEebZ8QIv2sb-zWFWIrs36N2Vo2Dr1hAPVWSZY8eLzNSS7NxbJLzWUBf3SL6Ng_aem_yoA7_iClYS601_wLIOUz1Q\n\ud83d\udcac Open to feedback & suggestions",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 9,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T19:15:14.218Z",
   "updatedAt": "2026-04-10T17:09:11.913Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Ram kumar  Mandal",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLefH-NcbYlwAdDC6thEEzS3wP1cSB3pFFFjKXUVKcc8Vef-Pw=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 9,
+  "bucksTotal": 2163,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -248,7 +255,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

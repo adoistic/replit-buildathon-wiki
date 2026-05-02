@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7c3eb054-ebc8-44f7-890c-819696e37848",
   "name": "CommentCatalyst",
   "description": "CommentCatalyst turns casual scrolling into daily revenue \u2014 without ads or bots.\nAirbnb hosts and eco-brands are drowning in expensive ads but completely missing the free high-intent conversations happening right now on Facebook and Instagram. CommentCatalyst is the only tool that finds those conversations every day, analyses your brand DNA from your website, and delivers ready-to-paste, natural-sounding comments that feel 100% human.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 8,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T13:54:47.081Z",
   "updatedAt": "2026-04-10T16:24:44.184Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Viktor Kondas",
     "profileImageUrl": null
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 8,
+  "bucksTotal": 4915,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

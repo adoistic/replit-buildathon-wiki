@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "78a65903-575a-4602-9c08-7ddab86a771f",
   "name": "RealVibe Dj",
   "description": "# RealVibe DJ\n\n**Feel the room. Forge the mix. Live.**\n\nRealVibe DJ is an interactive web-based DJ app that lets you play, mix, and **build music sets on the fly** \u2014 while the app senses the real crowd vibe and adapts in real time.\n\nUsing browser sensors (webcam for movement/dancing energy + mic for cheers/volume), it reads the room and automatically:\n- Ramps up energy with bigger drops or risers\n- Generates new loops and seamless transitions\n- Suggests or creates the \"next segment\" to match the detected vibe\n\n**Core Features:**\n- Professional 2-deck mixer with crossfader, 3-band EQ, effects (delay, reverb, filter sweeps)\n- Real-time looper/sequencer for live track building\n- Waveform visualizers + reactive canvas animations synced to the music\n- BPM sync, cue points, and set export\n- Vibe dashboard showing live energy score\n\nBuilt with **Tone.js** for pro browser audio and client-side ML (MediaPipe/TensorFlow.js) for vibe detection \u2014 everything runs smoothly in the browser with minimal server load.\n\nCreated by **Krave Productions** (immersive music & live experiences) and **Smart Assistant Solutions** (AI-powered adaptive tools) during **Replit Agent 4 Buildathon (March\u2013April 2026)**.\n\nThis prototype shows the future of DJing: not just playing tracks, but co-creating with the crowd in real time. Point your webcam at the room and watch the music evolve with the energy.\n\nPerfect for parties, events, or solo practice \u2014 the smart DJ assistant that truly feels the vibe.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-28T03:44:17.990Z",
   "updatedAt": "2026-03-28T05:31:50.367Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "User-56675957",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

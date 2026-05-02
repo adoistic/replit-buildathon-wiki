@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "c0e881ca-e03c-49d1-9351-ebddf7a6ab16",
   "name": "BridgeBasket",
   "description": "BridgeBasket connects neighbors facing emergencies to donors, community partners, and 300+ local resources. Dignity-first. Always free. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-27T17:57:06.934Z",
   "updatedAt": "2026-04-16T21:55:37.078Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Trevor Jackson",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwpVorDXX5N7tvps7__H5dmoQ9twpvudqenerTpyUDvt-IN4w=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 1235,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

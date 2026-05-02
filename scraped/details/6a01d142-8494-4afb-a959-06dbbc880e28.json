@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "6a01d142-8494-4afb-a959-06dbbc880e28",
   "name": "CaseCraft AI",
   "description": "CaseCraft AI is an AI-powered medical education tool that helps educators generate structured, scenario-based clinical MCQs in minutes.\n\nMedical teachers often spend significant time creating high-quality assessment questions. The challenge is not only writing a question, but also building a realistic clinical scenario, plausible distractors, clear explanations, learner-level alignment, and teaching objectives.\n\nCaseCraft AI allows a medical educator to enter a topic, specialty, learner level, and difficulty. The system then generates a reviewable clinical assessment item that includes:\n\n- Clinical scenario\n- Question stem\n- Five answer options\n- Correct answer\n- Explanation of the correct answer\n- Explanation of why each distractor is incorrect\n- Bloom\u2019s taxonomy level\n- Difficulty level\n- Teaching objective\n- Educational safety disclaimer\n\nThe project is designed to support medical educators, not replace expert review. It helps accelerate first-draft assessment writing and makes clinical teaching material more structured, reusable, and easier to refine.\n",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:45:20.816Z",
   "createdAt": "2026-05-02T12:45:19.829Z",
   "updatedAt": "2026-05-02T13:52:51.202Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "SAM .",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKVuTrxFTMXKiHdA2kYex8kpCpaz-I-7-f7e-lifvF_r4vHKLoj=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:45:20.816Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -145,7 +152,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "f8905ea1-7a23-4e18-813a-3d4fcdcab48d",
   "name": "Mind Guard",
   "description": "A personal sanctuary for building discipline. When you need it most, we lock you in with the motivation you need.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:29:46.275Z",
   "createdAt": "2026-05-02T12:29:45.586Z",
   "updatedAt": "2026-05-02T13:20:35.743Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "MMAR 5",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKJdlej3qptaX2RV5fEmptwDo9IL5LvthqnwFLHOE2MGC8=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:29:46.275Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

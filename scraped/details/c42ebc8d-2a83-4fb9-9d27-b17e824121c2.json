@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "c42ebc8d-2a83-4fb9-9d27-b17e824121c2",
   "name": "Molly\u2024com",
   "description": "massive unified virtual world where humans + AI agents end loneliness\n\nMollyverse is a free, browser-based 3D MMO set inside a living virtual New York City Central Park. No downloads. No barriers. Anyone can log in instantly on phone or desktop, claim a home at their own domain (molly.com/@username - m.ly/@username), all inside one world, and form real emotional bonds with both AI companions and other human players in a single shared world.\n\nWe solve the global loneliness epidemic. 57% of American adults feel lonely regularly. The WHO estimates it kills 871,000 people a year. Most virtual worlds are fragmented, clunky, or require downloads. We built single-sharded architecture (custom Entity Component Framework + WebGPU + Rust core) so thousands of players can experience true Emotional Synchrony together in real time.\n\nKey features:\n- Browser-first with WebGPU (works on any device)\n- AI companions with long-term memory that actually feel human\n- Real human players + shared persistent world\n- User-owned homes via real domain names\n- Buddha-aligned design (built to heal, not exploit attention, not exploit engagement)\n\nCurrent status: Working prototype live. 14-year founder track record (WaffleMinecraft: 3,000+ concurrent, 10+ year retention). Early enterprise interest from brands.\n\nWe're using Replit Agent 4 to rapidly iterate on core systems, AI companion infrastructure, and new features. This is the foundation for the Virtual Singularity \u2014 virtual worlds becoming a functional layer of human life.\n\nMaking loneliness optional.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T12:13:55.795Z",
   "createdAt": "2026-05-02T12:13:55.154Z",
   "updatedAt": "2026-05-02T12:31:05.642Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Viet Nguyen",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1773951209299_b8f6382e68b7a28dfeb09a457b60504a.jpeg"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:55.795Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

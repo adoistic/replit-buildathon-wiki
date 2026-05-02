@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "7c72fd36-4b01-4ca1-b38c-6504b659767d",
   "name": "Grieve.ai",
   "description": "Losing someone is the most human experience there is \u2014 and one of the least supported. grieve.ai pairs an AI companion with a practical task engine to hold both sides of grief at once: the emotional spin cycle of freeze, disbelief, disruption, and recovery, and the overwhelming administrative reality of death \u2014 burial planning, estate management, thank-you notes, financial accounts, document vaults.\nBuilt for millennials navigating parental loss and anticipatory grief, grieve.ai meets people where they are: with presence when they need to be heard, and a clear next step when they're ready to move. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T17:48:53.867Z",
   "updatedAt": "2026-03-27T16:33:30.513Z",
   "tags": [
@@ -35,6 +35,13 @@
     "displayName": "Alicia Ogilvie",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 300,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -199,7 +206,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

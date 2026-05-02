@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "39310528-0592-4a47-9fc3-d36dad6bab21",
   "name": "Get Better Together",
   "description": "Get Better Together is a social fitness app that helps you stay accountable with friends through shared challenges, streak tracking, and friendly competition \u2014 making it easier (and more fun) to stay consistent and finish strong.\n\nThe app is built around one core idea: consistency is easier when you\u2019re not doing it alone. Instead of tracking habits in isolation, users join private, time-bound challenges with friends, where progress is visible and everyone moves forward together.\n\nFeatures include:\n- Creating customizable challenges (pushups, pullups, squats, walking, running, reading, meditation, etc.) with daily targets and flexible durations\n- Inviting and joining via unique links or codes for seamless onboarding\n- Joining multiple challenges at once and managing them from a personal profile with stats\n- Smart progress tracking with quick logging, adaptive inputs, and automatic backfill for missed days\n- Optional variable routines and rest days to prevent plateaus and support sustainability\n- Visual day-by-day progress that clearly shows completed, missed, and upcoming days\n- Real-time leaderboards with streak-based ranking to keep motivation high without being discouraging\n- Streak tracking that reinforces daily consistency and builds momentum over time\n- A clean, mobile-first interface with intuitive navigation, fast logging, smooth interactions, and responsive design for daily use\n- Secure authentication with seamless sign-in and persistent user state across sessions\n\nRecent updates:\n- Added anonymous guest mode, allowing users to join and participate in challenges instantly without creating an account\n- Introduced a seamless guest-to-account upgrade flow so progress is preserved after sign-up\n- Launched an always-on demo challenge (\u201c10-Day Pushup Challenge\u201d) with seeded participants for immediate onboarding\n- Enabled guest join and logging flows to reduce friction in trying the product\n- Improved UI consistency with unified CTA/button sizing and aligned leader",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 23,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-29T08:30:54.790Z",
   "updatedAt": "2026-04-16T20:36:12.532Z",
   "tags": [
@@ -39,6 +39,13 @@
     "displayName": "Muhammad A Anwer",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJH1LwsOM-Pb4hcPQK73Oii5_eWj8aZEONG0YQRUGK43v4y=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 23,
+  "bucksTotal": 15430,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -258,7 +265,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

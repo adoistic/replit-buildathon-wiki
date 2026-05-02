@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "de7cab37-7b78-40c5-896d-0a96c66daeb9",
   "name": "QuoteFlow AI",
   "description": "QuoteFlow AI is an AI-powered quoting and lead management tool built for local service businesses, starting with the stone, countertop, marble, and granite industry.\n\nBuilt from my experience as the owner of Venezia Marble in Connecticut since 2008, QuoteFlow AI helps businesses respond faster, organize leads, generate quote letters, manage their pipeline, and follow up with confidence.\n\nThe goal is simple: replace slow manual quoting and missed opportunities with a faster, more organized AI-powered sales process.\n\nThis is more than a demo. It is a real tool inspired by real business needs, built to help Venezia Marble grow and eventually support other contractors, fabricators, remodelers, and local business owners.\n\nBuilt with Replit, QuoteFlow AI represents my journey from local business owner to AI builder \u2014 turning everyday business problems into practical software solutions.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": "2026-05-02T13:18:07.799Z",
   "createdAt": "2026-05-02T13:18:07.115Z",
   "updatedAt": "2026-05-02T17:39:51.466Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Fabz",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775242623779_69bacaf9e3785e95885e8f52f55fbbd8.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:18:07.799Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -104,7 +111,7 @@
       "submittedAt": "2026-05-02T16:37:24.353Z",
       "isLate": false,
       "createdAt": "2026-05-02T16:37:18.452Z",
-      "updatedAt": "2026-05-02T16:37:24.353Z"
+      "updatedAt": "2026-05-02T20:02:53.026Z"
     }
   ],
   "criteria": [
@@ -185,7 +192,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

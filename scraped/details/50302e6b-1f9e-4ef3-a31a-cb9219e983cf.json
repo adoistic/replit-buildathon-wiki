@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "50302e6b-1f9e-4ef3-a31a-cb9219e983cf",
   "name": "MedTerm",
   "description": "MedTerm is a mobile-first pocket terminal interface for doctors to manage and test AI agents used in clinical practice. ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 3,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T23:37:41.327Z",
   "updatedAt": "2026-03-28T17:19:35.121Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Frank Martinez",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1696084951540_c10020869a658a004c36f798487f3849.jpeg"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 3,
+  "bucksTotal": 750,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -214,7 +221,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

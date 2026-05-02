@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "cd95b81b-a132-4d58-bac7-03c8842d47fa",
   "name": "GoNoGo.site. Stop Guessing. Start Gating.",
   "description": "The \"Instinct\" Trap\n\nIn property development, \"gut feel\" is a liability. Every year, thousands of SME developers fall in love with a site\u2019s \"potential\" before they ever run the numbers. They spend weeks on manual appraisals and thousands on consultants, only to realize\u2014too late\u2014that the site offers a measly 5% margin. In a high-interest, high-cost environment, a 5% margin isn't a business; it\u2019s a catastrophe.\n\nThe Binary Decision Gate\n\nGoNoGo.site is not another clunky spreadsheet or a generic property portal. It is a high-speed Vertical SaaS Decision Engine designed to act as a professional \"Gate Keeper.\"\n\nWe\u2019ve stripped away the noise of legacy PropTech to deliver a binary verdict: Buy or Walk. Using a \"Mastra-inspired\" dark-mode interface, GoNoGo provides land agents and originators with an industrial-grade workspace to stress-test deals in sixty seconds.\n\nThe 20% Rule\n\nThe platform is built on a single, uncompromising principle: The Gate only opens at 20% profit. By hardcoding the Residual Land Value logic into a high-performance \"Vibe Coded\" UI, we empower users to:\n\nRun Instant Appraisals: Input GDV, Purchase, Build, and Finance costs to get a real-time margin check.\n\nKill Bad Deals Fast: If the math doesn't clear the 20% threshold, the screen flashes NO-GO. No negotiations. No \"maybe.\"\n\nBuild a Ground Crew: Transition from a \"Go\" verdict to execution by linking vetted architects, planners, and surveyors directly to the mission.\n\nPushing Agent 4 to the Limit\n\nGoNoGo.site leverages the full Multi-Artifact power of Replit Agent 4:\n\nThe Command Center (Web): A premium, data-rich dashboard for deep financial stress-testing.\n\nThe Field Scanner (Mobile Native): A high-speed UI for land agents to run \"Go/No-Go\" checks while standing on the plot.\n\nThe Investor Brief (Artifact): Automated, high-fidelity PDF \"Verdict Reports\" generated instantly to secure JV funding.\n\nStop guessing. Start gating. Clear the gate at GoNoGo.site.",
@@ -21,7 +22,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 2,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-24T20:20:16.785Z",
   "updatedAt": "2026-03-27T10:07:52.056Z",
   "tags": [
@@ -53,6 +53,13 @@
     "displayName": "Gary Pine",
     "profileImageUrl": null
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 2,
+  "bucksTotal": 100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -236,7 +243,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "85cb48ba-df37-4030-bc36-73fdd06c28a2",
   "name": "CoachOS",
   "description": "CoachOS is an education-first platform that teaches fitness and wellness coaches how to actually run and grow their business. It covers marketing, sales, coaching psychology, client retention, and business operations through structured courses, an AI Coach that gives personalized advice, and a business analytics dashboard powered by RISECRM (our white-label GoHighLevel CRM).\n\nI run a coaching business and admin a 100K+ member personal trainers Facebook community. I've watched thousands of coaches struggle not because they're bad at coaching, but because nobody taught them how to run a business.\n\nThe magic: learn the principles in CoachOS, execute them in RISECRM, let the AI Coach analyze your results and tell you what to improve. Education + real data = personalized coaching at scale.\n\nBuilt by a coach, for coaches.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 5,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-26T23:35:04.989Z",
   "updatedAt": "2026-04-06T18:58:38.276Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Steve Kopshaw",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK3Ctd6FbRZjSUO3KKA3BPwQoAnkM6TsJ9jSvMz9JTgefjobQ=s96-c"
   },
+  "submissionCount": 2,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 5,
+  "bucksTotal": 3100,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -232,7 +239,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

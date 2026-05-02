@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "1c727cd8-a20e-4463-9b4a-340d98939dde",
   "name": "barter_app",
   "description": "BarterApp (Hat w Kheth) - Project Overview\n\n  BarterApp is a community-driven digital marketplace designed to facilitate the exchange of goods and services between users.\n  By reviving the concept of bartering through modern technology, it provides a sustainable and cost-effective alternative to\n  traditional cash-only commerce.\n\n  1. Core Concept\n  The application connects individuals who want to trade what they have for what they need. It fosters a circular economy where\n  items find new value through direct exchange, supported by a dedicated role for delivery agents (Pilots) to ensure safe\n  logistics.\n\n  2. Key User Roles\n   * Member (Customer/User): Can list items for exchange, browse listings, negotiate via chat, and send/receive swap proposals.\n   * Pilot (Delivery Agent): Specialized users who handle the logistics. They share their GPS location and are selected by\n     members to deliver swapped items.\n   * Admin: The system overseer with full access to all user data, transaction history, pilot management, and platform analytics\n     to ensure safety and integrity.\n\n  3. Main Features & Advantages\n   * Mandatory Profile Completion: To ensure trust, users must complete all fields (Name, Phone, WhatsApp, and Bio) before they\n     can list items.\n   * GPS Integration: The app tracks the last known location of members and pilots, facilitating efficient proximity-based\n     delivery.\n   * Reputation System: A built-in rating and review system allows users to build trust based on their previous successful\n     swaps.\n   * Digital Wallet: An integrated wallet handles shipping fees and ensures automated, secure payouts to Pilots once a delivery\n     is confirmed.\n   * Real-Time Negotiation: A dedicated chat system allows parties to reach an agreement on the \"value\" of the swap before\n     committing.\n\n  4. Swap & Exchange Methods\n  The app offers flexible ways to reach a deal:\n   * Pure Barter (Item-for-Item): A direct exchange of one product for another of similar ",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:26:17.835Z",
   "createdAt": "2026-05-02T13:26:17.031Z",
   "updatedAt": "2026-05-02T17:44:11.728Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Mohamed Zeini",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJp_7_otVaUncVaTZZpmGo-sgsf5wHr-aGxjmR9YXCiqq38U56b=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:26:17.835Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -166,7 +173,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

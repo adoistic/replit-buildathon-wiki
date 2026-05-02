@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "e288a0fb-b8e3-4d4d-b780-7ec2155a0c24",
   "name": "Cotrea",
   "description": "Learn traditional manners talks and behaviors around the globe and get better connections .",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 6,
-  "communityTagSyncedAt": "2026-05-02T12:13:17.331Z",
   "createdAt": "2026-05-02T12:13:16.503Z",
   "updatedAt": "2026-05-02T12:22:13.255Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Nico Goossens",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLwzXY9GuazePexMel4xWiAPNJtWJPY8SuIvH8LBnRgxQLN7nmN6g=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 6,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T12:13:17.331Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -169,7 +176,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

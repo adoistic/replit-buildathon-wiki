@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "9865566a-49a8-4f1a-bd8e-4da6bf476db9",
   "name": "AI Italy Trip Planner",
   "description": "A Dual System: AI Generator + Selected Catalog\nMost AI travel tools do one thing - generate itineraries. Our platform does two: it creates personalized trips with artificial intelligence, and it curates a verified catalog of expert-designed tours. Both converge on the same goal: turning digital inspiration into a real, bookable experience.\n\nAI Itinerary Generator\nPowered by the Perplexity SONAR model, the generator creates personalized day-by-day itineraries in seconds. Describe your ideal trip in natural language - destinations, dates, group size, budget, and interests - and receive a complete travel plan with interactive map, real-time weather, and a detailed budget calculated from 452 authentic service rates.\n\nFour budget tiers - Basic, Premium, Luxury, VIP - with prices drawn from 20 specialized CSV rate files covering hotels, restaurants, guides, museums, ferries, transport, and premium experiences across Italy. Zero invented prices.\n\nSelected Tour Catalog\nA collection of 260+ verified private tours designed and refined by our editorial team. Each tour features a complete day-by-day itinerary, flat-rate pricing by group size (INTERCUSTOM system), optional add-on services with transparent pricing, a coupon system, and an interactive Google Maps route covering 383 Italian cities.\n\nTours span Rome, Florence, Venice, Milan, Naples, the Amalfi Coast, Tuscany, Sicily, Umbria, Puglia, Cinque Terre, the Dolomites, and dozens of hidden gems - all available in Italian, English, and Spanish with AI-powered translation.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-01T14:28:03.961Z",
   "updatedAt": "2026-04-01T14:36:34.513Z",
   "tags": [],
@@ -26,6 +26,13 @@
     "displayName": "Franco Rea",
     "profileImageUrl": null
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -190,7 +197,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

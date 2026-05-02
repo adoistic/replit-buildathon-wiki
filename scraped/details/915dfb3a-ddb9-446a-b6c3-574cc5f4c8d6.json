@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "915dfb3a-ddb9-446a-b6c3-574cc5f4c8d6",
   "name": "Community OS",
   "description": "A private, verified digital platform built exclusively for gated residential communities.  \nIt becomes the **single** hub for all internal communication and daily interactions.\n\n- Replaces scattered WhatsApp groups and spreadsheets with a structured community feed.  \n- Offers a trusted, verified vendor directory for in-community services.  \n- Supports time-sensitive posts like buy/sell, help requests, and urgent announcements.  \n- Ensures residents interact only within a secure, verified network for higher trust, relevance, and privacy.  \n- Aims to become the digital operating system that powers everyday life inside gated communities.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 1,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-06T19:44:55.857Z",
   "updatedAt": "2026-04-09T17:41:58.692Z",
   "tags": [
@@ -43,6 +43,13 @@
     "displayName": "Rajan",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLWiEzqTaKLyaejyZKxkBrCTAvLEqr2LvRL_F4i2Vg56t2dUA=s96-c"
   },
+  "submissionCount": 1,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 1,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -226,7 +233,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

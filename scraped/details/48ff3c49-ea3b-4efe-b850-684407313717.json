@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "48ff3c49-ea3b-4efe-b850-684407313717",
   "name": "Daily Skill up",
   "description": "Daily Skill Up is a scenario-based learning app that helps people build real career judgment in short daily sessions. I\u2019m solving the gap between knowing about a field and being able to think through real situations\u2014especially in AI, where implementation, governance, risk, and human oversight matter as much as technical capability. My audience is overwhelmed self-learners, career pivoters, and busy people who want practical growth without sitting through long courses.\n\nWhat makes this different is that users do not just answer quiz questions or memorize concepts. They move through realistic decision scenarios, see the consequences of their choices, and get feedback from Professor Skiller, an alien robot guide who explains what they did well, what they missed, which concept was being tested, and why it matters. The goal is to teach pattern recognition, judgment, and confidence through consequence-based learning.\n\nFor Week 1, I used Replit to shape the brand, visual identity, mascot, landing page, validation polls, and interactive scenario previews that demonstrate the product loop. Going forward, I plan to expand this into a full app with richer branching scenarios, stronger daily progression, and broader career tracks starting with AI-focused real-world applications. From a marketability standpoint, I\u2019m building this to be highly shareable and visually memorable, with a strong mascot-led brand, webtoon based scenario content for social media, and a product concept that is easy to understand quickly: stop passively learning and start practicing how to think",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 20,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-03-25T11:41:15.427Z",
   "updatedAt": "2026-04-10T16:28:04.132Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Dominique H",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPenZioO0rta04b86r69fhPC0Eo80HIPM5-zbzlf5Uy7RqIDx8=s96-c"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 20,
+  "bucksTotal": 7150,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

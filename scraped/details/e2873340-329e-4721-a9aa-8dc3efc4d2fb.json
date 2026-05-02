@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "agent-4-buildathon",
   "id": "e2873340-329e-4721-a9aa-8dc3efc4d2fb",
   "name": "Martinel.co - Maritime Intelligence For Technology Assessment & Validation",
   "description": "Marintel began where most maritime technology problems do \u2014 inside the ship itself.\nWe started by building a ship ERP: a system designed to bring operational order to vessels running on disconnected spreadsheets, paper logs, and legacy software that hadn't kept pace with modern compliance demands. That work put us inside shipping companies, sitting with crews, port managers, and fleet operators. We learned quickly that the data problem was only the surface issue. The deeper problem was trust or specifically, the absence of any independent layer that could tell operators, owners, and investors what was actually true about the technology they were running or considering.\n\nThat insight led us to our second chapter: an AI-powered maritime risk intelligence platform. We built a compliance and risk detection layer \u2014 tracking regulatory documents, charter agreements, insurance policies, and incident data \u2014 and translating them into actionable risk scores supported by human-in-the-loop professional oversight. The platform worked. But it pointed us toward a larger, more urgent gap in the market.\n\nMaritime technology investment is accelerating. AI navigation, autonomous systems, operational automation, digitized compliance infrastructure \u2014 capital is moving fast and mostly blind. Investors, financiers, and ship owners are making decisions based on vendor pitches, broker-sourced deals, and secondhand validation. There is no independent intelligence function between the pitch and the capital commitment. Marintel is now that function. We are a maritime technology intelligence agency \u2014 independent evaluators for investors and ship owners who need to know what's real before they commit. We assess technology on its merits, validate claims against operational reality, and deliver clear, unvarnished intelligence that answers the only question that matters: what do you actually pay for?",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 12,
-  "communityTagSyncedAt": null,
   "createdAt": "2026-04-07T16:32:43.067Z",
   "updatedAt": "2026-04-09T18:14:27.943Z",
   "tags": [
@@ -47,6 +47,13 @@
     "displayName": "Daryl Wallace",
     "profileImageUrl": "https://storage.googleapis.com/replit/images/1775174650405_4afbce7027edcdbeb0262d4bea4ea8cc.png"
   },
+  "submissionCount": 3,
+  "totalCheckpoints": 3,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 12,
+  "bucksTotal": 3900,
+  "communityTagSyncedAt": null,
   "buildathon": {
     "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
     "name": "Agent 4 Buildathon",
@@ -266,7 +273,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }

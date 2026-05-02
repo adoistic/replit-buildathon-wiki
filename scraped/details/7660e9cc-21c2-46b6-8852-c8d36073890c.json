@@ -1,4 +1,5 @@
 {
+  "buildathonSlug": "replit-10-year-buildathon",
   "id": "7660e9cc-21c2-46b6-8852-c8d36073890c",
   "name": "Groundtruth",
   "description": "Groundtruth is a farmer-owned web app that finds suitable farmland in the Hudson and Mohawk valleys of NYS, auto-fills ecoregion, soil, and climate data, and becomes the permanent digital record for the farm after purchase.",
@@ -15,7 +16,6 @@
   "legacyAdminTags": null,
   "displayOrder": 0,
   "peakFavorites": 0,
-  "communityTagSyncedAt": "2026-05-02T13:09:24.580Z",
   "createdAt": "2026-05-02T13:09:23.914Z",
   "updatedAt": "2026-05-02T14:03:57.052Z",
   "tags": [
@@ -31,6 +31,13 @@
     "displayName": "Kim L",
     "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL5_pS22fYYopdDHSLrPNcdgY2SxzPtDe3wfSIP9_eBonYitxid6Q=s96-c"
   },
+  "submissionCount": 0,
+  "totalCheckpoints": 1,
+  "averageScore": null,
+  "awards": [],
+  "favoriteCount": 0,
+  "bucksTotal": 0,
+  "communityTagSyncedAt": "2026-05-02T13:09:24.580Z",
   "buildathon": {
     "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
     "name": "Replit 10 Year Buildathon",
@@ -150,7 +157,5 @@
       ]
     }
   ],
-  "averageScore": null,
-  "teamMembersLinked": [],
-  "awards": []
+  "teamMembersLinked": []
 }
