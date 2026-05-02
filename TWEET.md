@@ -198,6 +198,79 @@ neutral-reporter tell.
 >
 > #Replit #Buildathon #OpenSource #LLM #ClaudeCode
 
+### Tag placement — pick one
+
+The LinkedIn composer resolves tags as you type "@" + name; the four
+options below are different **placement strategies** for the same set of
+people. Pick whichever fits your voice. All four use the same body copy
+above; only the tag positions change.
+
+**Option 1 — Tags woven into the prose** (most natural; recommended)
+
+Replace these three lines in the body with their tagged equivalents, and
+delete the "Tagging:" line at the bottom:
+
+| Original line | Tagged version |
+|---|---|
+| `Andrej Karpathy's LLM Wiki pattern` | `@Andrej Karpathy's LLM Wiki pattern` |
+| `Thanks to Jeremy Fritzhand and the team at VentureStudio at Ahmedabad University` | `Thanks to @Jeremy Fritzhand and the team at @VentureStudio at @Ahmedabad University` |
+| `to the Replit team for running an actually open public API` | `to the @Replit team — @Amjad Masad, @Matt Palmer, @Suraj Sharma, @Faris Masad — for running an actually open public API` |
+
+Optional: drop the partner orgs (@Anthropic / @Google Cloud / @RevenueCat)
+into the opening sentence so they're acknowledged where they belong:
+> Replit just turned 10. They made @Replit Agent free for 24 hours, with
+> @Anthropic, @Google Cloud, and @RevenueCat as partners, and ran a
+> buildathon with $100K in prizes.
+
+This reads as a builder's note, not a tag-bomb.
+
+**Option 2 — Tags as a closing line** (current draft, more visible)
+
+Keep the body as written. The closing `Tagging:` line surfaces every name
+in one place. Lower friction for the reader, but reads more "marketing-y".
+
+**Option 3 — No tags, soft launch** (for posting privately or DM-first)
+
+Delete the `Tagging:` line entirely. Post the body as a personal note. DM
+the link to the people in the table below before posting publicly so they
+hear from you, not from a notification. Then re-post (or repost-with-thoughts)
+when one of them engages.
+
+**Option 4 — Tier the tags**
+
+Body tags only the people who actively ran the buildathon (the smallest
+high-signal set). Closing line lists organizations:
+
+> ...thanks to @Jeremy Fritzhand and the team at @VentureStudio at
+> @Ahmedabad University for the steady push to ship in public, and to
+> @Amjad Masad, @Matt Palmer, and the @Replit team for running an actually
+> open public API.
+>
+> Built during the @Replit × @Anthropic × @Google Cloud × @RevenueCat
+> 10-Year Buildathon. Repo link in the first comment. MIT-licensed.
+
+### Tag-set templates
+
+Copy-paste these into the body or closing line based on which audience you
+want notified.
+
+```
+[FULL — every person + every org]
+@Amjad Masad @Matt Palmer @Suraj Sharma @Faris Masad
+@Andrej Karpathy @Jeremy Fritzhand
+@VentureStudio @Ahmedabad University
+@Replit @Anthropic @Google Cloud @RevenueCat
+
+[REPLIT-ONLY — just the people running the buildathon]
+@Amjad Masad @Matt Palmer @Suraj Sharma @Faris Masad @Replit
+
+[ECOSYSTEM — the people who'd care most about the wiki pattern]
+@Andrej Karpathy @Jeremy Fritzhand @VentureStudio @Ahmedabad University
+
+[PARTNERS — Replit team + corporate partners only]
+@Replit @Anthropic @Google Cloud @RevenueCat
+```
+
 ## First comment (link only, no tags)
 
 > https://github.com/adoistic/replit-buildathon-wiki
@@ -205,10 +278,10 @@ neutral-reporter tell.
 > If you submitted a project and the record looks off, the watcher is still
 > running and will pick up your edits within five minutes.
 
-(LinkedIn algorithm note: tags belong in the body, not the comment. The
+LinkedIn algorithm note: tags belong in the body, not the comment. The
 "link in first comment" rule is for outbound URLs, not for spreading tag
 notifications. Doubling tags between body and comment is flagged as
-engagement bait and gets downweighted.)
+engagement bait and gets downweighted.
 
 ## Suggested LinkedIn handles — verify before posting
 
