@@ -1,0 +1,266 @@
+{
+  "id": "7f4e1282-d71c-426b-9ef3-44e1ea9aa632",
+  "name": "ScoutEngine",
+  "description": "ScoutEngine is an enterprise football (soccer) scouting platform delivering comprehensive player analytics from 1,100+ leagues worldwide. Live match tracking, market valuation, and predictive insights for professional recruitment operations.",
+  "thumbnailUrl": "/objects/uploads/4e7c8162-d369-4561-8e90-8a258513fd8d",
+  "demoUrl": "https://scoutengine.app",
+  "replitProjectUrl": "https://replit.com/@parkercoledyer/Scout-Engine-Video",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48419347",
+  "legacyTags": [
+    "#soccer"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 9,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T19:46:47.649Z",
+  "updatedAt": "2026-04-14T05:32:01.952Z",
+  "tags": [
+    {
+      "id": "9c55f9e9-d2af-46f9-bb81-00678d4f8bb5",
+      "name": "soccer"
+    },
+    {
+      "id": "77c1a352-6836-425a-8d39-30c17bfa8d0b",
+      "name": "analytics"
+    },
+    {
+      "id": "0642571c-2f51-4e1d-a739-947be26bd744",
+      "name": "football"
+    }
+  ],
+  "user": {
+    "id": "48419347",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "ScoutEngine",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKI3pX-wpjTmJBD6lJSLGLIGvW4YRVwoUkpytlGEU7IPCsBdg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "64c8b667-875a-440c-acc8-652912bdad14",
+      "title": "Football scouting and analysis is fragmented, time-consuming, and inaccessible, with data spread across multiple platforms and lacking a unified, real-time, and intuitive solution.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@parkercoledyer/BetTheModel",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48419347",
+      "projectId": "7f4e1282-d71c-426b-9ef3-44e1ea9aa632",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:56:44.970Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:56:45.005Z",
+      "updatedAt": "2026-03-26T15:56:45.005Z"
+    },
+    {
+      "id": "e3a21866-31d2-411b-8168-f9d1f73ed43a",
+      "title": "Manual scouting creates a bottleneck in player discovery, making it difficult to evaluate talent efficiently and at scale.",
+      "description": "We refined ScoutEngine from a general analytics tool into a focused scouting workflow platform that directly addresses the manual bottlenecks in player discovery and evaluation. This shift was driven by user feedback, emphasizing the need for faster, more scalable, and accessible talent identification across global leagues.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@parkercoledyer/Scout-Engine-Video",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48419347",
+      "projectId": "7f4e1282-d71c-426b-9ef3-44e1ea9aa632",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T22:00:31.146Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T21:15:06.764Z",
+      "updatedAt": "2026-04-01T22:00:31.478Z"
+    },
+    {
+      "id": "2e01d16d-02f8-444d-9884-0ee67d3f3ab1",
+      "title": "Week 3 - Launch",
+      "description": "ScoutEngine is distributed through a combination of organic and direct outreach strategies:\n\nSocial media content (X, Instagram, TikTok, YouTube Shorts) featuring player analysis, scouting visuals, and match insights to attract analysts and fans\nSEO strategy building indexed player and match pages to capture search traffic (e.g., player stats, scouting reports)\nDirect outreach to clubs, analysts, and scouts, offering free trials and demos\nFreemium model \u2014 users can access live matches for free, with advanced analytics behind a subscription\nCommunity-driven growth, leveraging feedback from early users to improve the product and increase retention\n\nThis approach allows ScoutEngine to grow organically while targeting high-value users in professional football environments.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@parkercoledyer/Scout-Engine-Video",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48419347",
+      "projectId": "7f4e1282-d71c-426b-9ef3-44e1ea9aa632",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T16:10:04.475Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T16:09:57.176Z",
+      "updatedAt": "2026-04-07T16:10:04.809Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

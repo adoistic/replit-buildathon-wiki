@@ -1,0 +1,268 @@
+{
+  "id": "85c44330-5a84-4038-849c-bc4aa1b284f4",
+  "name": "DogUSign",
+  "description": "Your dog has important documents too!\n\nVaccination records, vet history, registration, council certificates, insurance - scattered across emails, apps, and kitchen drawers. DogUSign brings it all together in one link that travels everywhere your dog does.\n\nAnd yes, naturally they come with Two-Factor Paw-thentication\u2122",
+  "thumbnailUrl": "/objects/uploads/daa797ea-6ba1-4c5c-9f9d-37575472cd96",
+  "demoUrl": "https://dogusign.ai",
+  "replitProjectUrl": "https://replit.com/@paulminehan/Dog-Usign",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38421316",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 33,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:12:09.395Z",
+  "updatedAt": "2026-04-16T17:02:11.457Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "44d20265-6bac-4c21-a4ec-858b8b4e4e52",
+      "name": "dog"
+    },
+    {
+      "id": "2cf89a1e-700a-4238-9d90-71103947e722",
+      "name": "pet"
+    },
+    {
+      "id": "c5c71292-5e39-46ce-9371-1d09abbc0b85",
+      "name": "petcare"
+    }
+  ],
+  "user": {
+    "id": "38421316",
+    "firstName": "Paul",
+    "lastName": "Minehan",
+    "displayName": "Paul Minehan",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774495613380_a114bb7e16e758cbc406a317d351b4c8.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b4b8beca-591e-48cc-aa41-1bd400b6639b",
+      "title": "Your dog's most important documents are scattered across vet clinics, breeders and kitchen drawers - with no single verified source of truth.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@paulminehan/Dog-Usign",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38421316",
+      "projectId": "85c44330-5a84-4038-849c-bc4aa1b284f4",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T18:36:15.363Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:36:12.527Z",
+      "updatedAt": "2026-03-26T18:36:15.629Z"
+    },
+    {
+      "id": "88320049-9cfc-40a8-a5b0-820d45ad441c",
+      "title": "Dogs have important documentation too - easily store and share via DoguSign",
+      "description": "Continued to build out DogUSign this week and made some tweaks and pivots along the way. The major change was the change in messaging, the paw print signatures and two-factor paw-thentication are fun but the real underlying product is the Dogumentation Hub - one easy place to store and share all of your dog's info - so the CTA's and messaging really evolved towards that.\n\nHeaps of features have been built out so I invite everyone to have a sniff around - you can access the bulk of the site without an account set up and I can easily set up a test business account if anyone wants to explore those features further. For businesses the key product is a tally.so like form building wizard to allow easy onboarding of new pet business clients, custom agreements etc and all with built in' two-factor paw-thentication.\n\nCouple of fun things on the site as well - business cards and the 'a-paw-logy generator' which are fun but designed to funnel users towards the core products. Would be stoked if you guys try those out and share the fun things you come up with!\n\nLastly, please feel free to check out the build notes (click on the floating feedback widget) which I'm contstantly updating as we move through the project. I find this is a great way to keep a really solid record of all the tasks, edits and progress! The Posthog integration is fun too!\n\nHaving heaps of fun so far and looking forward to finishing this build, polishing it all up and building out the roadmap from there..\n\nWe are live at https://Dogusign.ai , https://Dogusign.dog and https://dogusign.app",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38421316",
+      "projectId": "85c44330-5a84-4038-849c-bc4aa1b284f4",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T06:11:08.395Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T06:11:04.876Z",
+      "updatedAt": "2026-04-02T06:30:46.146Z"
+    },
+    {
+      "id": "822b2a9e-de61-4b26-aa9f-9acb5b723da0",
+      "title": "Week 3 - Launch",
+      "description": "Further to the videos above - Final Loom run through below - I run the the 2FPA flow etc\n\nhttps://www.loom.com/share/b05c426243164ccbaba0d96855fa7a76\n_________________________________________________________________________\n\nRex and I have split the marketing and distribution role squarely down the middle.\n\nI'm taking care of:\n- https://x.com/DogUSign\n- https://www.youtube.com/@dogusign\n- Instagram\n- Tik Tok\n- Reddit\n- Influencer outreach across these platforms\n\nWe have four potentially viral funnels: The Two-Factor Paw-thentication, The Apology Generator, Business Cards and the branding/product itself. If all of these fail we'll just start some public beef with Docusign....\n\nRex is taking more of a 'paws-to-floor' style approach. He's handling:\n- Dog parks, the beach and any other local hangouts\n- Paw-to-paw sales\n- B2B sales (he's already signed up his dog walker!)\n- Loud barking and howling (just to get the word out there)\n- Peeing on things - apparently this is the canine equivalent of X.com\n\nUltimately this is a serious product that is actually super useful, we just get to have some fun with it along the way!",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@paulminehan/Dog-Usign",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38421316",
+      "projectId": "85c44330-5a84-4038-849c-bc4aa1b284f4",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:36:59.026Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:36:54.721Z",
+      "updatedAt": "2026-04-09T15:36:59.350Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,302 @@
+{
+  "id": "7d02fd70-822d-4d10-aca1-d9661fdf8585",
+  "name": "Epic Bible Journey",
+  "description": "Interactive Bible story app for children featuring 24 stories, all 80 books including the Apocrypha, authentic Black African representation of biblical characters, branching story choices, collectibles, quizzes and sound effects. Built entirely with Replit Agent 4 by a stay at home mum with zero coding experience and a \u00a3100 budget. Every character has deep brown skin and natural African features  because our children deserve to see themselves in Scripture",
+  "thumbnailUrl": "/objects/uploads/d1c01424-513c-4373-8bc3-deb90b9e0b2f",
+  "demoUrl": "https://epic-bible-journey.replit.app",
+  "replitProjectUrl": "https://replit.com/@designsbyv24/Bible-Adventure-Epic",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "45801158",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 1,
+  "peakFavorites": 83,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T19:51:49.937Z",
+  "updatedAt": "2026-04-02T15:11:02.282Z",
+  "tags": [
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    },
+    {
+      "id": "603733c6-af3b-4c10-a900-a00fac6c3739",
+      "name": "kids game"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "81e6c627-d2b4-4d53-be53-dbc95ae70804",
+      "name": "educational app"
+    },
+    {
+      "id": "f48ae25d-d494-4623-9733-16f531cf29dc",
+      "name": "kidseducation"
+    }
+  ],
+  "user": {
+    "id": "45801158",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Ukishma",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLUmfq_Evj_xK5-38cnyvkNVudkL7nTWW3PWaRF-YEnECuFmg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "5038b395-ca5d-4b0c-a341-3937753088b2",
+      "title": "Black children have no Bible app that represents them so I built one",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45801158",
+      "projectId": "7d02fd70-822d-4d10-aca1-d9661fdf8585",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T20:07:45.074Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T20:07:45.110Z",
+      "updatedAt": "2026-03-25T20:07:45.110Z"
+    },
+    {
+      "id": "bdc17c51-918b-49b0-ae67-004387593038",
+      "title": "There are no bible apps where black kids can see themselves in the scriptures and learn real live values from the untold stories of the Bible .",
+      "description": "The app evolved from a story reader into a full faith platform. Added a fully illustrated KJV Bible with Genesis illustrated inline, redesigned Bible games section with ten premium locked games, rebuilt Joseph story with correct imagery, added Bible reader with highlights stickers and notes, added five new story landing pages for untaught Bible stories.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@designsbyv24/Bible-Adventure-Epic",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45801158",
+      "projectId": "7d02fd70-822d-4d10-aca1-d9661fdf8585",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:41:50.644Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:08:22.117Z",
+      "updatedAt": "2026-04-02T15:41:51.036Z"
+    },
+    {
+      "id": "d84a5cf1-666d-41ec-9de9-96783b0bf21e",
+      "title": "Week 3 - Launch",
+      "description": "Epic Bible Journey is being distributed through organic content across TikTok, YouTube Shorts, Instagram, X, and Facebook. Content targets faith-driven parents, homeschool families, and Pan-African diaspora communities using pain-point led hooks to test which angles drive the most engagement. A waitlist marketing page is live at kids-epicbible-journey.replit.app capturing email signups ahead of App Store launch. The app launched on social media this week and is gaining early traction with zero paid advertising.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@designsbyv24/Bible-Adventure-Epic",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45801158",
+      "projectId": "7d02fd70-822d-4d10-aca1-d9661fdf8585",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T01:05:16.178Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T17:36:27.346Z",
+      "updatedAt": "2026-04-09T01:05:16.633Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "079534ed-9557-4cfd-b73d-d90ae34d6e9c",
+      "projectId": "7d02fd70-822d-4d10-aca1-d9661fdf8585",
+      "prizeId": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
+      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-03-28T18:02:39.915Z",
+      "prize": {
+        "id": "cb6bd0e3-8e01-4c3b-952d-f349282c978d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Crowd Favorite)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Crowd Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 12,
+        "createdAt": "2026-03-26T18:56:52.580Z"
+      }
+    }
+  ]
+}

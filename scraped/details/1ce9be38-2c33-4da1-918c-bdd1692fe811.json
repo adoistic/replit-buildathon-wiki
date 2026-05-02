@@ -1,0 +1,250 @@
+{
+  "id": "1ce9be38-2c33-4da1-918c-bdd1692fe811",
+  "name": "ComplyEasy",
+  "description": "\ud83d\udd10 Introducing ComplyEasy\nA compliance co-pilot built for early-stage startups who are too busy building to think about security and compliance \u2014 until it's too late.\n\ud83c\udfaf The Problem:\nVanta and Drata are great \u2014 if you're Series A. Early-stage founders get overwhelmed or ignore compliance altogether. ComplyEasy reduces the barrier so startups build the compliance habit from day one.\n\u2705 What it does:\n\u2022 Describe your product in plain English \u2192 get a personalized compliance roadmap\n\u2022 Frameworks ranked basic to complex with indicative timelines\n\u2022 AI-generated compliance documents + checklists based on industry standards\n\u2022 Progress dashboard to track your compliance journey\n\u2022 No integrations, no overwhelm, no paywall\n\ud83d\udcb0 Business Model: (Work in progress)\nFreemium with tiers for number of frameworks and documents",
+  "thumbnailUrl": "/objects/uploads/e0659713-c947-43be-9d45-120af6109901",
+  "demoUrl": "https://comply-easy--rpeesapaty.replit.app/",
+  "replitProjectUrl": "https://replit.com/@rpeesapaty/Comply-Easy",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Team Dreamers",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54322546",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T04:22:33.288Z",
+  "updatedAt": "2026-04-02T05:52:05.649Z",
+  "tags": [
+    {
+      "id": "0a9f3a3b-b468-4194-8acb-3324c246d45e",
+      "name": "compliance"
+    },
+    {
+      "id": "c8d933cf-fe96-4e6a-b028-5410f4da19a4",
+      "name": "founders"
+    },
+    {
+      "id": "d9598706-b01e-4462-99dd-78a86fc2e5ae",
+      "name": "grc"
+    },
+    {
+      "id": "ef83d2ba-6dd4-43a4-8a98-e55e339f4dcd",
+      "name": "bestpractices"
+    }
+  ],
+  "user": {
+    "id": "54322546",
+    "firstName": "Ramesh",
+    "lastName": "Peesapaty",
+    "displayName": "Ramesh Peesapaty",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLBgWYrURICCv2meDywbHyXy2I9Nxgx2krqjw01_Fu-ovOAfw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a3ea643b-0fcb-4e8d-b047-7ce09fb8ca7a",
+      "title": "The Problem: Vanta and Drata are great \u2014 if you're Series A. Early-stage founders get overwhelmed or ignore compliance altogether. ComplyEasy reduces the barrier so startups build the compliance habit from day one.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@rpeesapaty/Comply-Easy",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54322546",
+      "projectId": "1ce9be38-2c33-4da1-918c-bdd1692fe811",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:22:49.058Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:22:49.094Z",
+      "updatedAt": "2026-03-26T15:22:49.094Z"
+    },
+    {
+      "id": "5f62f320-ab96-4376-961a-dfca3511652a",
+      "title": "Most founders discover compliance requirements too late and too expensively \u2014 ComplyEasy changes that with a generous free tier that gives every startup an AI-powered compliance roadmap, checklists, and documents from day one.\"",
+      "description": "This week I improved the app flow, fixed bugs and added features to show case full feature state of the app. Now users get to see the results even before signing up, a huge improvement. Added FAQs, checklist and best practices. Added Replit Auth, improved recommendations for consistent results based on the user description. Improved look and feel overall.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54322546",
+      "projectId": "1ce9be38-2c33-4da1-918c-bdd1692fe811",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:53:55.165Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T05:33:06.777Z",
+      "updatedAt": "2026-04-02T15:56:04.871Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

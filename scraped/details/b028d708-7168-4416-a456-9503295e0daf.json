@@ -1,0 +1,272 @@
+{
+  "id": "b028d708-7168-4416-a456-9503295e0daf",
+  "name": "Flixime",
+  "description": "Flixime is a low cost motion comic movie creation platform that brings your movie ideas into life! \n\n WHAT DOES THAT MEAN?  it means you can create long form motion comic style movies from simple prompts or large scripts you write yourself or together with friends!  \n\nWHY MOTION COMIC?  to keep cost low, makes long form movies for fractions of the cost of any AI video generator.  its basically images with motion effects that work in sync with Cinematic audio and Character voice dialogs.\n\nAI will take whatever input you give it and do all the work to make your movie vision come to life, creates image assets, motion effects, music, sound effects, All the different character dialog and then assembles and edits it into a finished cinematic motion comic movie!\n\n-Uses character creation and Voice cloning,  you and your friends can be in the movie!\n- Allows you to collaborate with friends building movies together!\n- allows you to story board your movie idea to later make into fully Animated movie\n-allows you to Explore movie concept ideas or For pure entertainment watching your ideas come to life!\n\n you can be in the movie yourself with character creation and voice cloning\n\nThink of motion comics like Anime except with less animation, the main concept is to get an Immersive cinematic movie feel but at a fraction of the cost of AI video generators by using pictures with motion effects along with high quality music, sound effects and voice character dialog.  \n\nI only found out about this Replit buildathon last night so forgive me if anything seems rushed up to this point but i have had this project idea in my head for weeks and this is a great excuse to actually make it a reality, I been a fan of replit for a long time and i feel its at a point where its good enough and cheap enough that i can actually make almost anything, wish me luck, stay tuned!",
+  "thumbnailUrl": "/objects/uploads/71f71424-53d6-4f4f-b08e-c473512ee823",
+  "demoUrl": "https://motion-comic-creator.replit.app/",
+  "replitProjectUrl": "https://replit.com/@airplanetimemac/Motion-Comic-Creator",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "31712939",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 6,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T11:56:17.011Z",
+  "updatedAt": "2026-04-09T21:39:19.058Z",
+  "tags": [
+    {
+      "id": "34dd034c-d949-42de-b120-4ed0fa563bf3",
+      "name": "2d art"
+    },
+    {
+      "id": "cc075a57-4c68-4282-96ad-2bb1eb9b25cd",
+      "name": "content creation"
+    },
+    {
+      "id": "3da24450-1601-4947-8976-dcb071370881",
+      "name": "movies"
+    },
+    {
+      "id": "aea0d5bf-5a1f-4610-9ef7-b14141b04c90",
+      "name": "aivideo"
+    },
+    {
+      "id": "5795567c-41d9-41ed-8c10-a6a189b69a3c",
+      "name": "voice editing"
+    }
+  ],
+  "user": {
+    "id": "31712939",
+    "firstName": "Neo",
+    "lastName": "Seven",
+    "displayName": "Neo Seven",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774567220369_438f0c6d5b7eb7d814c764bc41f00dca.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c8d973c5-e7e4-439e-801d-672e416ea464",
+      "title": "Making AI movies but for cheap",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31712939",
+      "projectId": "b028d708-7168-4416-a456-9503295e0daf",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:59:52.904Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:59:52.939Z",
+      "updatedAt": "2026-03-26T15:59:52.939Z"
+    },
+    {
+      "id": "1b3ceecd-862f-410a-ab48-66d7b9c0f090",
+      "title": "Long form Ai Cinematic video content that is cheap and easy",
+      "description": "I been mostly focused on the core architecture of how it will take a prompt and then turn it into a full Cinematic Motion comic video with consistent characters, dialog, sound effects, Imagery, music,  My original idea was overly complex,  i spent a lot of time thinking and researching, i have decided on several ways to simplify it and now beginning on the core architecture that'll actually turn a prompt into a motion comic video, I have also spent a lot of time On researching all the AI models i will need and the APIs, Calculating cost and evaluating quality, I have decided on the core models I will be using and will swap out some other potential candidates for further testing along the way.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@airplanetimemac/Motion-Comic-Creator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31712939",
+      "projectId": "b028d708-7168-4416-a456-9503295e0daf",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T19:42:52.312Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T19:42:48.091Z",
+      "updatedAt": "2026-04-02T19:42:52.576Z"
+    },
+    {
+      "id": "94325434-41be-45b3-8482-7b1dd6df0248",
+      "title": "Week 3 - Launch",
+      "description": "My project was a bit ambitious while having health issues but i just now have it ready for public testing, its in a Prototype phase and i am still doing tons of improvements but i plan on, my project creates motion comic videos and i plan on adding a community prompting feature where many people can contribute to the prompt, so i plan on trying to get small live streamers i know to generate videos with there community as a Collaborative fun idea and hopefully it can get the project name out there.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@airplanetimemac/Motion-Comic-Creator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31712939",
+      "projectId": "b028d708-7168-4416-a456-9503295e0daf",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:57:19.356Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:57:15.846Z",
+      "updatedAt": "2026-04-09T15:57:19.687Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

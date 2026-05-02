@@ -1,0 +1,278 @@
+{
+  "id": "4184f834-98a6-459d-8b32-06d8e90f1bb9",
+  "name": "MyBizValue",
+  "description": "AI powered business building advisor with Free business valuation tool to help solopreneurs determine their own business valuation and what you should do to scale towards success. ",
+  "thumbnailUrl": "/objects/uploads/3328a0a9-e620-40d1-a681-cb89c25ed6f9",
+  "demoUrl": "Https://replit.com/@SustainX",
+  "replitProjectUrl": "https://replit.com/@SustainX/MyBizValue",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51389357",
+  "legacyTags": [
+    "#smallbusiness",
+    "#sales",
+    "\u2022\t#batlaai \t\u2022\t#opportunitydiscovery \t\u2022\t#aijobssearch \t\u2022\t#businessopportunities \t\u2022\t#fundingopportunities \t\u2022\t#careergrowth \t\u2022\t#smartsearch \t\u2022\t#automated opportunities",
+    "#buildathon",
+    "#replit"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 5,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T21:59:34.339Z",
+  "updatedAt": "2026-03-27T07:47:35.407Z",
+  "tags": [
+    {
+      "id": "9760afc9-ee0d-4374-9522-90d3c94e9bd4",
+      "name": "mybizvalue"
+    },
+    {
+      "id": "5760bc6c-37f7-4acd-9db0-9d12ba01d580",
+      "name": "buildathon"
+    },
+    {
+      "id": "2a36cafa-11a7-4c1e-ab67-ce0976705797",
+      "name": "sales"
+    },
+    {
+      "id": "be95a47a-f03b-48e3-a7d1-aeba5c8ee988",
+      "name": "replit"
+    },
+    {
+      "id": "509c81c4-36c5-4c64-8e8b-4fa9f6c2264a",
+      "name": "smallbusiness"
+    }
+  ],
+  "user": {
+    "id": "51389357",
+    "firstName": "Sustainability",
+    "lastName": "Global EduTech Pte Ltd",
+    "displayName": "Sustainability Global EduTech Pte Ltd",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1765783073627_a3cea5504e8c60e8b8f243c070d410a7.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c916dd54-1a1b-4617-9746-3db0b966e6a7",
+      "title": "Many business owners don't know their own business valuation and I'm trying to create a platform for them to determine their business valuation so that they can cash out with better value based on their truth business values.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51389357",
+      "projectId": "4184f834-98a6-459d-8b32-06d8e90f1bb9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:08.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T05:54:11.183Z",
+      "updatedAt": "2026-03-26T20:38:08.700Z"
+    },
+    {
+      "id": "0bd24e48-d252-4e44-b541-8fea0fab6261",
+      "title": "I'm trying to build a website that help Singapore businesses to determine their business valuation and list up for Sales/Franchise/for fundraising, and it got to look better aesthetically then current Businessforsale.sg  website.",
+      "description": "I was exploring for a better idea and observing what everybody is doing, as I need to figure out Replit's capabilities, which I am still unsure about. Hence, late submission.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@SustainX/MyBizValue",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51389357",
+      "projectId": "4184f834-98a6-459d-8b32-06d8e90f1bb9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-07T12:09:05.837Z",
+      "isLate": true,
+      "createdAt": "2026-04-07T12:09:01.734Z",
+      "updatedAt": "2026-04-07T12:09:06.100Z"
+    },
+    {
+      "id": "5ad2a362-2c8e-4456-8d4d-981271b90a17",
+      "title": "Week 3 - Launch",
+      "description": "I would distribute this product through the existing Feed9B network and community that we have built throughout the years. Other channels will be through social media posting, events, and institutions.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@SustainX/MyBizValue",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51389357",
+      "projectId": "4184f834-98a6-459d-8b32-06d8e90f1bb9",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T03:05:45.537Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T03:05:41.859Z",
+      "updatedAt": "2026-04-08T03:05:45.797Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

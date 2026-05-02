@@ -1,0 +1,272 @@
+{
+  "id": "8e4b2b9c-9cd7-4e18-89a1-1620ea20c1e2",
+  "name": "ScopeLock",
+  "description": "ScopeLock turns scope creep into paid Stripe invoices. Freelancers forward a client email, AI compares it to the original contract, and generates 3 response options \u2014 Goodwill, Trade-off, or Upsell \u2014 with a Stripe payment link. Stop doing free work.",
+  "thumbnailUrl": "/objects/uploads/7224b5b0-8831-41f8-8c94-0a309c62a410",
+  "demoUrl": "https://scope-lock.replit.app/",
+  "replitProjectUrl": "https://replit.com/@Dario-Solutions/ScopeLock",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "43967936",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T15:26:10.980Z",
+  "updatedAt": "2026-04-10T15:57:57.259Z",
+  "tags": [
+    {
+      "id": "1c4ff908-8dbe-499b-bbbf-80958f107331",
+      "name": "freelance"
+    },
+    {
+      "id": "fbb2a294-37a6-4790-a0d6-192ccbad52a2",
+      "name": "scope creep"
+    },
+    {
+      "id": "5793dde8-ccf6-41e5-9d5f-f345b24013fd",
+      "name": "stripe"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "21e9040f-49df-423e-8a8b-8c8bf55f8ea5",
+      "name": "micro saas"
+    }
+  ],
+  "user": {
+    "id": "43967936",
+    "firstName": "Dario",
+    "lastName": "De Sousa Brito",
+    "displayName": "Dario De Sousa Brito",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1773154867254_ebcfcbeee39a4314296e66faf7b85609.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "8853f4ba-8bf3-4ec1-9616-4731ffad55df",
+      "title": "Freelancers lose thousands of dollars every year doing out-of-scope work for free because asking a client for more money is too uncomfortable.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43967936",
+      "projectId": "8e4b2b9c-9cd7-4e18-89a1-1620ea20c1e2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:47:39.075Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:47:39.111Z",
+      "updatedAt": "2026-03-26T18:12:40.399Z"
+    },
+    {
+      "id": "3d8f58b7-bf8f-4c72-9490-46f7dddb7333",
+      "title": "Freelancers lose $7,800\u2013$15,600/year to scope creep because they're too afraid of awkward conversations to invoice for out-of-scope work.",
+      "description": "No pivot. Doubled down on execution. Week 2 shipped: AI contract comparison engine, Magic Email Gateway (SendGrid Inbound Parse), client approval portal, Stripe per-request checkout, Settings page, Admin panel, Command Centre dashboard, and full legal compliance layer. All live at scopelocked.com.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Dario-Solutions/ScopeLock",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43967936",
+      "projectId": "8e4b2b9c-9cd7-4e18-89a1-1620ea20c1e2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:59:48.423Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:59:39.348Z",
+      "updatedAt": "2026-04-02T15:59:48.683Z"
+    },
+    {
+      "id": "2e26a092-9322-439f-bea3-c6847e277528",
+      "title": "Week 3 - Launch",
+      "description": "Distribution is multi-channel, pain-first, and already live.\nLinkedIn \u2014 Two published articles (macro-to-micro thesis connecting systemic coordination failure to scope creep), three launch posts, a \"build in public\" series titled The Story of ScopeLock, and a company page repost strategy. All posts tag Replit Ambassadors (@Raymmar Tirado, @Manny Bernabe, @Andrew Blumson). Total reach growing week over week.\nX (Twitter) \u2014 Parallel posts on every LinkedIn publish. Build-in-public narrative maintained throughout the Buildathon. Article preview cards used for click-through. Hashtags: #ScopeLock #BuildInPublic #Replit #Agent4 #Freelancers.\nReplit Buildathon Discord \u2014 Community post targeting 1,000+ members. Pain-first format: founding story, competitor flaw analysis, and a single CTA \u2014 run your number at scopelocked.com/calculator. FOUNDING20 offer: first 20 people who share their calculator result get 3 months ScopeLock Pro free. Engagement-first, product second.\nReddit \u2014 Live post on r/microsaas: \"I lost 2 years of work in one conversation. So I built the tool that would have prevented it.\" \u2014 no URL in post body (new account spam filter avoidance), genuine founding story format.\nscopelocked.com/pay-cut-calculator \u2014 Free tool used as the top-of-funnel entry point. Users calculate their real scope creep cost before they ever see the app. Converts curiosity into emotional investment. Optional email gate for lead capture.\nInteractive Demo \u2014 Embedded on the homepage. 11-step guided walkthrough showing the full flow \u2014 client request \u2192 AI verdict \u2192 three response options \u2192 Stripe payment \u2014 with no form filling required. Direct response to the most common objection: \"I don't understand how this works.\"\nFOUNDING20 Programme \u2014 First 20 founding members get 3 months ScopeLock Pro free. No credit card required. One feedback session per week. Used across all channels as conversion mechanism.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43967936",
+      "projectId": "8e4b2b9c-9cd7-4e18-89a1-1620ea20c1e2",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-09T10:38:31.943Z",
+      "updatedAt": "2026-04-09T10:38:31.943Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

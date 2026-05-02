@@ -1,0 +1,196 @@
+{
+  "id": "5ded500c-a66f-4103-b7a3-4b669367bc4a",
+  "name": "Premium Steaks Online Shop",
+  "description": "MARMO STEAK \u2014 Premium Steak E-Commerce Platform\n\nMARMO STEAK is a full-stack business platform built for a premium steak delivery brand launching across Russia. The project covers everything from customer-facing commerce to internal operations, investor tools, and marketing \u2014 all built and running on Replit.\n\nWhat we built:\n\nE-Commerce Store \u2014 A polished online storefront for premium steak orders with product catalog, cart, and checkout flow integrated with T-Bank payment processing. The shop supports a loyalty system and is designed for conversion.\n\nTelegram Bot \u2014 A fully functional Telegram bot (@marmo_steak_bot) for customer orders, notifications, and internal admin commands. The bot auto-publishes branded content to a Telegram channel using Claude AI to generate posts, with a configurable daily schedule managed from an admin panel.\n\nSteak Label Editor \u2014 A browser-based label designer for 70\u00d7215mm product labels. Staff can customize cuts, weight, price, grade (Australian Wagyu, etc.), and preview the label in real time before printing. Built to exact print specifications.\n\nFinancial Dashboard \u2014 A dark-gold themed analytics dashboard with 8+ chart types (Recharts) showing 5-year financial projections: revenue, EBITDA, net profit, cash flow, unit economics, and a 13-city expansion roadmap across Russia. The dashboard is fully dynamic \u2014 data loads live from Google Sheets on every open.\n\nExcel Financial Model \u2192 Google Sheets Integration \u2014 A professional-grade Excel financial model with 1,231 working formulas across 7 sheets (P&L, Cash Flow, Balance Sheet, Unit Economics, KPI & ROI, Sales Plan, and City Expansion). We uploaded this directly to Google Sheets via the Drive API with automatic conversion, preserving all formulas. The financial dashboard reads live calculated values from the model \u2014 change an assumption in the spreadsheet, click refresh in the dashboard, and all charts update instantly.\n\nAPI Server \u2014 A Node.js/Express backend handling orders, user sessions",
+  "thumbnailUrl": "/objects/uploads/df981667-98b4-4b4f-8cc9-01adadf17e90",
+  "demoUrl": "https://marmo-steak.ru/",
+  "replitProjectUrl": "https://replit.com/@49848619/dm-studio",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49848619",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 0,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-10T03:49:50.537Z",
+  "updatedAt": "2026-04-10T04:03:29.812Z",
+  "tags": [],
+  "user": {
+    "id": "49848619",
+    "firstName": "Denis",
+    "lastName": null,
+    "displayName": "Denis",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "c3f93d1e-198a-4bb8-b9cf-92e9a64aa2c8",
+  "name": "Mapp - Revolutionalizing Local Event Discovery",
+  "description": "A map-based destination recommendation app. Our goal is to help users discover activities/events around them, curated or created by locals and their loved ones.\n\nProject overview\nI\u2019ve always struggled to find place/event recommendations and am in awe of how my friends find underground activities to do. This comes through a LOT of scrolling and curation. Either that, or we stick to what we always do.\n\nObjectives\nHere is my synthesis of activity and event recommendations with a community focus in India. I want people to see their area through the lens of their loved ones and connect with like-minded people.",
+  "thumbnailUrl": "/objects/uploads/5e915b32-62ed-4065-be9a-69ba4ec8c81a",
+  "demoUrl": "https://local-lens--sampynumpy.replit.app/",
+  "replitProjectUrl": "https://replit.com/@sampynumpy/Local-Lens",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40172850",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T04:43:34.443Z",
+  "updatedAt": "2026-04-09T15:43:00.015Z",
+  "tags": [
+    {
+      "id": "9797b3a8-c3e3-4c65-b7e6-54f754bdd36e",
+      "name": "maps"
+    },
+    {
+      "id": "dc1d9502-b6d3-4f5c-9915-e9ef47560256",
+      "name": "2 day build"
+    },
+    {
+      "id": "a3b931d2-5cfe-4fa5-82c1-29a72d3c380f",
+      "name": "recommendations"
+    },
+    {
+      "id": "ddaf1d9a-d7dc-4e85-89c7-1e4bbfcb0a9a",
+      "name": "events"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    }
+  ],
+  "user": {
+    "id": "40172850",
+    "firstName": "Sam",
+    "lastName": "J",
+    "displayName": "Sam J",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "7a43e2ce-190c-4bff-ab1a-63f9597e515c",
+      "title": "Trying to solve for discovering and creating relevant events around me - validated by my friends and community",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40172850",
+      "projectId": "c3f93d1e-198a-4bb8-b9cf-92e9a64aa2c8",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:51:04.049Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T14:51:04.087Z",
+      "updatedAt": "2026-03-26T14:51:04.087Z"
+    },
+    {
+      "id": "9a831c35-517a-4d7e-b745-1a364331cdd0",
+      "title": "Week 3 - Launch",
+      "description": "Posting on LinkedIn, asking potential beta testers to join my mailing list.\nhttps://local-lens--sampynumpy.replit.app/",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sampynumpy/Local-Lens",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40172850",
+      "projectId": "c3f93d1e-198a-4bb8-b9cf-92e9a64aa2c8",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:44:37.894Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:44:34.036Z",
+      "updatedAt": "2026-04-09T15:44:38.158Z"
+    },
+    {
+      "id": "e993921b-035c-44c3-b4c8-21334a3e56d3",
+      "title": "Week 2 - Build",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40172850",
+      "projectId": "c3f93d1e-198a-4bb8-b9cf-92e9a64aa2c8",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-09T15:44:50.274Z",
+      "updatedAt": "2026-04-09T15:44:55.628Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

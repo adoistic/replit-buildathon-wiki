@@ -1,0 +1,272 @@
+{
+  "id": "b2917e31-4607-40ed-986c-8202ea2ae69e",
+  "name": "Think Like Legends: Build Your Council. Change Your Life in 7 Days.",
+  "description": "1. Build Your Personal Council\nAssemble history\u2019s greatest minds to guide your real-life decisions.\n\n2. Change Your Life in 7 Days\nA structured reset for your thinking, direction, and execution.\n\n3. Discover Your Thinking Archetype\nA guided quiz that reveals how you think, and how to think better.\n\n4. Learn from Legendary Decisions\nStories, turning points, and hard-earned lessons from history\u2019s greatest minds.\n\nIn the future, the biggest advantage won\u2019t be access to information. It will be the ability to make better decisions, consistently.",
+  "thumbnailUrl": "/objects/uploads/fc4b3fe5-977e-47a8-a2ff-98d1eceb8ab3",
+  "demoUrl": "https://think-like-legends.replit.app/",
+  "replitProjectUrl": "https://replit.com/@katri27huang/Think-Like-Legends",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40338401",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 29,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T05:51:39.523Z",
+  "updatedAt": "2026-04-15T22:01:44.299Z",
+  "tags": [
+    {
+      "id": "7b5e89d5-b9e5-4678-a36a-7f4348244f2c",
+      "name": "strategy game"
+    },
+    {
+      "id": "bb77b8a4-e4a7-4275-b624-2ff9be2fa9a7",
+      "name": "ai agent"
+    },
+    {
+      "id": "d3cbdba7-0b44-4947-973f-a65582deef25",
+      "name": "mentor"
+    },
+    {
+      "id": "df6d05c6-11dd-4f55-95e1-b7b5b85a2d16",
+      "name": "leadership"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    }
+  ],
+  "user": {
+    "id": "40338401",
+    "firstName": "Katrina",
+    "lastName": "Huang",
+    "displayName": "Katrina Huang",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6a61dd11-f170-42b6-9e56-ccfce85b0569",
+      "title": "In a fast-changing world with AI, people can make better decisions by thinking alongside the wisdom and perspectives of history\u2019s greatest minds.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40338401",
+      "projectId": "b2917e31-4607-40ed-986c-8202ea2ae69e",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T09:44:05.544Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T15:25:38.092Z",
+      "updatedAt": "2026-03-26T10:14:06.951Z"
+    },
+    {
+      "id": "de3e5162-03df-46d3-a35a-c489ac02b504",
+      "title": "INFORMATION IS ABUNDANT. WISDOM IS SCARCE.  We live in the age of infinite information, yet people feel more directionless than ever.",
+      "description": "Yes, I shifted from cool \u201cAI experience\u201d to a structured transformation product for real life.\n\nOriginally, the focus was on interacting with historical figures, and creating advisory board where legends can discuss, combat and come to conclusions. User can also deep dive and discover profiles and learn about the legends timeline and how they succeed in life.\n\nBut over the week, I made a fundamental shift: \nI realized insight & information alone isn\u2019t enough, people want real transformation.\nSo I evolved it into an outcome-driven system centered on: \u201cChange Your Life in 7 Days.\u201d\n\nThe flow is simple:\n1. Define your challenge\n2. Get matched with relevant legends\n3. Follow a 7-day execution journey\n4. Build your personal advisory board in long run\n\nThis turns the product from interesting to truly useful, driving real behavior change, retention, and monetization.\nI also added:\n1. Quiz system for new comers that matches users with their \u201cthinking archetype\u201d\n2. Onboarding flow (unlock badges) + waitlist\n3. 7-day challenges for engagement (in different categories)\n4. SEO-driven historical stories \nPlus global language support (including Traditional Chinese) and light/dark mode.\n\nThink Like Legends is no longer just about thinking better, it\u2019s about acting better and transforming your life!",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40338401",
+      "projectId": "b2917e31-4607-40ed-986c-8202ea2ae69e",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T10:43:08.731Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T15:13:37.012Z",
+      "updatedAt": "2026-04-02T10:46:08.912Z"
+    },
+    {
+      "id": "a8258627-b813-4f12-a7d4-27ccd0e9c7bd",
+      "title": "Week 3 - Launch",
+      "description": "1. Social Media: short-form videos, creating highly engaging \u201cAsk a Legend\u201d scenarios to drive curiosity and clicks.\n2. Product-led virality: every output is designed to be shareable, turning users into distribution channels.\n3. SEO & content: publishing historical insights and decision frameworks to capture long-term organic traffic.\n4. KOL/Affiliates & Communities: the focus is not just traffic, but high-intent users seeking real transformation and long-term growth.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40338401",
+      "projectId": "b2917e31-4607-40ed-986c-8202ea2ae69e",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T10:46:36.216Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T05:58:46.086Z",
+      "updatedAt": "2026-04-09T15:59:29.410Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

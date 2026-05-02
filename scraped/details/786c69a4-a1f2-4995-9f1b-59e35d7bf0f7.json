@@ -1,0 +1,254 @@
+{
+  "id": "786c69a4-a1f2-4995-9f1b-59e35d7bf0f7",
+  "name": "Ai Mental Health bot by BCRJ",
+  "description": "Mental Health & Lifemap Assistant\nBCRJ AI is an all-in-one intelligent companion designed to support your mental well-being while helping you make better life decisions. Combining advanced AI guidance with practical wellness tools, the app empowers you to understand yourself, manage your emotions, and plan your future with clarity and confidence.\n\ud83e\udde0 Mental Health Support\nAccess a built-in AI therapy assistant that provides thoughtful, supportive conversations tailored to your emotional state. Whether you need daily encouragement, stress relief, or guidance through difficult moments,\n\ud83d\udcdd Personal Growth Tools\nTrack your mood, journal your thoughts, and build self-awareness through guided prompts and emotional insights. Stay consistent with gentle reminders and daily motivational quotes designed to keep you grounded and focused.\n\ud83d\udd2e Lifemap AI \u2013 Plan Your Future\nExplore possible life paths using predictive AI. Simulate decisions, understand potential outcomes, and even interact with a future version of yourself. BCRJ AI helps you align your actions today with the life you want tomorrow.\n\ud83d\udcc4 Exclusive Mental Health Content\nUnlock a professionally designed mental health guide that you can download and access offline, offering practical strategies for personal growth and emotional resilience.\n\ud83d\udcb0 Simple Access Model\nEnjoy core features for free, with the option to unlock the full experience through a one-time premium upgrade. Premium access removes ads and unlocks all advanced tools.\n\u2764\ufe0f Support Mental Health Initiatives\nUsers also have the option to contribute to mental health research through an integrated donation system, supporting meaningful causes while using the app.\n\ud83c\udf0d Why Choose BCRJ AI?\nPersonalized mental health support\nIntelligent life planning tools\nClean, easy-to-use interface\nOffline access to key features\nSecure and privately designed ",
+  "thumbnailUrl": "/objects/uploads/6109f28b-bc18-4b4e-b37a-7f6b4c1531e8",
+  "demoUrl": "https://511dedd8-9174-466d-83d3-6d206049095e-00-1spsfi2t1322n.riker.replit.dev/login",
+  "replitProjectUrl": "https://replit.com/@42399835/Mindful-Lifemapyour-mental-health-matters",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42399835",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-30T13:47:53.272Z",
+  "updatedAt": "2026-04-02T17:56:18.155Z",
+  "tags": [
+    {
+      "id": "5dfb0a2d-a8f6-463f-b3cf-11016e4bd3b9",
+      "name": "mental health"
+    },
+    {
+      "id": "5ba42929-efc8-42fc-9850-a9aaf59e9264",
+      "name": "innerself"
+    },
+    {
+      "id": "1472cbfe-1e27-41aa-ac7c-e0e8c83fe962",
+      "name": "mindfulness"
+    },
+    {
+      "id": "64f60cd0-e947-481b-a0b5-2bfc59ce7978",
+      "name": "ai agent health"
+    },
+    {
+      "id": "7d5b6060-6303-4a5f-aee7-124ff14f3b96",
+      "name": "depression"
+    }
+  ],
+  "user": {
+    "id": "42399835",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "User-42399835",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI6NWcSK1c8DBu92Je-FWudE2Zf8YQnbg7FTNPjGdYlTLBekA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e73f22bf-49f3-462a-9ae1-f49fdd840bb7",
+      "title": "I need open ai to respond as a companion",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@42399835/Mindful-Lifemapyour-mental-health-matters",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42399835",
+      "projectId": "786c69a4-a1f2-4995-9f1b-59e35d7bf0f7",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-30T14:16:34.414Z",
+      "isLate": true,
+      "createdAt": "2026-03-30T13:59:19.679Z",
+      "updatedAt": "2026-03-30T14:16:35.149Z"
+    },
+    {
+      "id": "fc5186a7-4ec4-4cdc-8c68-e638af317eaa",
+      "title": "I want it to become open ai so that it could respond to an individual as a therapist or a listening companion,detecting of emotion needs to be spot on",
+      "description": "I haven't changed anything this week",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@42399835/Mindful-Lifemapyour-mental-health-matters",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42399835",
+      "projectId": "786c69a4-a1f2-4995-9f1b-59e35d7bf0f7",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T14:12:31.143Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T14:12:27.928Z",
+      "updatedAt": "2026-03-30T14:12:31.407Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

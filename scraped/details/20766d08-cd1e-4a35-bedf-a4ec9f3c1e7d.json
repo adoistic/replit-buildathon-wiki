@@ -1,0 +1,254 @@
+{
+  "id": "20766d08-cd1e-4a35-bedf-a4ec9f3c1e7d",
+  "name": "TERRAWARE \u2014 Global Climate Intelligence Dashboard",
+  "description": "A real-time climate monitoring dashboard that visualizes Earth's most critical environmental signals in a high-fidelity \"Scientific Cyberpunk\" interface. Built with React, Three.js, and live data from NOAA and NASA, it presents an interactive 3D globe alongside continuously updated telemetry from the world's leading scientific observatories.",
+  "thumbnailUrl": "/objects/uploads/15c71890-2c0a-4e5f-ba87-216043a46cbb",
+  "demoUrl": "https://terra-ware.replit.app/",
+  "replitProjectUrl": "https://replit.com/@kumarbuildai/Climate-Globe",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56746975",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-01T15:43:52.041Z",
+  "updatedAt": "2026-04-09T17:26:09.623Z",
+  "tags": [
+    {
+      "id": "e58dbdb3-dc36-407a-82da-c7c03d6c3bc6",
+      "name": "climate"
+    },
+    {
+      "id": "07b5e0df-2d25-4295-9ca9-853d25c9fd4b",
+      "name": "sustainability"
+    },
+    {
+      "id": "4ccb9345-d25a-4238-9c5f-da201bf7d577",
+      "name": "earth day"
+    },
+    {
+      "id": "9a9169f1-1bd5-444d-b322-4b30f663034e",
+      "name": "nasa"
+    },
+    {
+      "id": "6c023e22-151e-4300-ac8d-433c11248f00",
+      "name": "solar"
+    }
+  ],
+  "user": {
+    "id": "56746975",
+    "firstName": "Vetri",
+    "lastName": null,
+    "displayName": "Vetri",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775148195854_7e865a6780fb20cbe17f367c9b0c0b58.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "002f5f2d-f1eb-4d23-b052-092e80dfcea8",
+      "title": "A real-time global climate intelligence dashboard that visualizes live CO\u2082, temperature, methane, and sea level data from NOAA and NASA on an interactive 3D Earth globe.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56746975",
+      "projectId": "20766d08-cd1e-4a35-bedf-a4ec9f3c1e7d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T15:17:31.513Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T15:17:27.718Z",
+      "updatedAt": "2026-04-02T15:17:31.772Z"
+    },
+    {
+      "id": "0f4ceb70-4f62-4a29-818c-17b491f945cd",
+      "title": "Critical climate data is scattered across hard-to-read scientific portals, making it difficult for anyone to quickly grasp how fast Earth's atmosphere is actually changing right now.",
+      "description": "Yes \u2014 the core idea stayed the same (make climate data accessible), but the execution sharpened significantly.\n\nThe original concept was a static dashboard with hardcoded numbers. This week it evolved into a fully live system: instead of mock arrays, every metric on screen \u2014 CO2, temperature, methane, sea level \u2014 now pulls from real NOAA and NASA endpoints on every load. That shift from \"simulated\" to \"actually scientific\" changed the character of the whole project.\n\nThe visual layer also expanded beyond what was initially planned. The 3D globe was always part of the concept, but adding location search with real-time weather, togglable overlays (thermal heatmap, rainfall ripples, carbon markers), and the live scrolling ticker were additions that emerged from wanting the dashboard to feel like a genuine instrument rather than a design exercise.\n\nSo \u2014 not a pivot, but a meaningful upgrade in ambition and technical depth.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56746975",
+      "projectId": "20766d08-cd1e-4a35-bedf-a4ec9f3c1e7d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:32:45.925Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:32:41.819Z",
+      "updatedAt": "2026-04-02T15:32:46.192Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,254 @@
+{
+  "id": "ec421a59-a9ca-47df-b2f7-f232dbd2b00b",
+  "name": "Colombo Circuit",
+  "description": "Colombo Circuit is designed as a delegate digital experience app, its primary goal is to bridge the gap between the physical event environment and the digital needs of a modern MICE (Meetings, Incentives, Conferences, and Exhibitions) attendee.",
+  "thumbnailUrl": "/objects/uploads/a44e57d2-8b05-4a06-8729-51f9248fbca8",
+  "demoUrl": "https://colombocircuit.com/",
+  "replitProjectUrl": "https://replit.com/@54646960/Colombo-Circuit",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54646960",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 2,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-06T17:09:10.627Z",
+  "updatedAt": "2026-04-09T17:42:45.480Z",
+  "tags": [
+    {
+      "id": "fe851d3d-0be3-40cb-ba9d-9ea8973e52af",
+      "name": "event management"
+    },
+    {
+      "id": "e3ed7f58-9b35-46a7-a26c-694673ccc38b",
+      "name": "delegate managem"
+    },
+    {
+      "id": "3855ac11-aba8-46ec-8c39-bf39cc9b7cc5",
+      "name": "exhibition"
+    },
+    {
+      "id": "b3e4536d-f12c-4e89-9889-2dbc379dec09",
+      "name": "conference"
+    },
+    {
+      "id": "70d307bb-a544-45a7-8a9c-281b551e1e98",
+      "name": "gamification"
+    }
+  ],
+  "user": {
+    "id": "54646960",
+    "firstName": "Prageeth",
+    "lastName": "Hewage",
+    "displayName": "Prageeth Hewage",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLq_58DF5F7X-MI9lEMed3XUFKCyKJwJudlJmr1j-45_kOI_w=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "19e75d9b-4a27-4215-8c03-f234c75079b0",
+      "title": "Conferences are boring and delegates need a way to connect with these events more actively. We turn Dry Conferences Into Electric Experiences.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@54646960/Colombo-Circuit",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54646960",
+      "projectId": "ec421a59-a9ca-47df-b2f7-f232dbd2b00b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-06T18:23:30.246Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T18:23:25.061Z",
+      "updatedAt": "2026-04-06T18:23:30.506Z"
+    },
+    {
+      "id": "4f8f0f54-ba16-4665-bdf9-63cce1d7773c",
+      "title": "Conferences are boring and delegates need a way to connect with these events more actively and we turn Dry Conferences Into Electric Experiences.",
+      "description": "No, but I made it more interesting by adding more challenges with AI",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@54646960/Colombo-Circuit",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54646960",
+      "projectId": "ec421a59-a9ca-47df-b2f7-f232dbd2b00b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-06T18:39:59.977Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T18:39:56.151Z",
+      "updatedAt": "2026-04-06T18:40:00.237Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

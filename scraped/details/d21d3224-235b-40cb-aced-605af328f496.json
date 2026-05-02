@@ -1,0 +1,281 @@
+{
+  "id": "d21d3224-235b-40cb-aced-605af328f496",
+  "name": "SolMates",
+  "description": "We are NOT:\n\u2022 a dating app  \n\u2022 a social network  \n\u2022 a reputation system  \nWe\u2019re building: the trust layer for human connection. \nIn a world built on swipes, profiles, and surface-level interactions, people are left feeling unseen, uncertain, and disconnected. We\u2019ve been taught to present ourselves instead of be ourselves\u2014to guess instead of truly know.\n\nSolMates exists to change that.\n\nAt the heart of SolMates is the Connection Ledger\u2122\u2014a private, evolving system that reflects how you and others truly show up over time. Not what you say. Not what you post. But what you consistently do.\n\nBecause real connection isn\u2019t built in a moment\u2014\nit\u2019s revealed through patterns.\n\nInside the Connection Ledger are two powerful layers:\n\t\u2022\tTrust Layer \u2014 where reliability, consistency, and integrity take shape\n\t\u2022\tRelationship Layer \u2014 where depth, engagement, and shared experiences come to life\n\nTogether, they create something that has never existed before:\na way to see connection clearly.\n\nBut SolMates isn\u2019t just a system\u2014it\u2019s an experience.\n\nGuiding you through it is Sol, your personal connection mentor.\nSol is warm, intuitive, and uniquely yours\u2014designed to understand how you connect, what you value, and where you want to grow.\n\nNot to judge you.\nBut to guide you.\n\nSol helps you recognize patterns, strengthen what matters, and move with intention\u2014like a quiet voice reminding you that real connection is something you build, not chase.\n\nHere, there are no public scores.\nNo performative metrics.\nNo pressure to be anything other than who you are.\n\nEvery interaction is private, consent-based, and fully in your control\u2014creating a space where trust can grow naturally, safely, and honestly.\n\nSolMates is built for every kind of connection\u2014\nlove, friendship, mentorship, collaboration, and community\u2014because your life isn\u2019t one-dimensional, and your relationships shouldn\u2019t be either.\n\nThis isn\u2019t about matching faster.\nIt\u2019s about connecting with clarity, depth, and intention.\n\n",
+  "thumbnailUrl": "/objects/uploads/ebaf29d4-5169-4fe6-9236-e9e613115b18",
+  "demoUrl": "https://sol-mates-landing--rochelleyoung71.replit.app/",
+  "replitProjectUrl": "https://replit.com/@rochelleyoung71/SolMates-Landing",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Dreamers ",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49476649",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T21:28:55.416Z",
+  "updatedAt": "2026-04-10T15:50:15.723Z",
+  "tags": [
+    {
+      "id": "23567cdf-06d2-4a2f-b790-717dfccfed04",
+      "name": "purpose"
+    },
+    {
+      "id": "2d7eea15-efa3-484d-b667-62fe7720fbb2",
+      "name": "faith"
+    },
+    {
+      "id": "85dd159f-ffd1-4f2f-bc2a-29e06532de54",
+      "name": "alignment"
+    },
+    {
+      "id": "3e002b5c-d0a4-4bcd-947a-c2b351e8256a",
+      "name": "shared values"
+    },
+    {
+      "id": "7dcefdb5-3d45-400f-bb44-6e6bf3dc2f2f",
+      "name": "meaningful"
+    }
+  ],
+  "user": {
+    "id": "49476649",
+    "firstName": "Rochelle",
+    "lastName": "Young",
+    "displayName": "Rochelle Young",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJCdMQVJz1Te1VBHZuHExZwNthXqylL4Jd0AEnzfH7qw3O4G04f=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "5c611274-4a9f-4112-a4a5-30eae2c80d6d",
+      "title": "purpose-driven connections for meaningful relationships",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49476649",
+      "projectId": "d21d3224-235b-40cb-aced-605af328f496",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T23:23:46.717Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T23:23:46.752Z",
+      "updatedAt": "2026-03-25T23:23:46.752Z"
+    },
+    {
+      "id": "4d04dd78-576c-4fc5-b14f-b8d0dbbcbac8",
+      "title": "Profiles can be curated.   Reputation can be gamed.   Attention can be faked.    But how someone shows up over time?   That\u2019s real.    We\u2019re building the trust layer for human connection.    Connect. Grow. Thrive.",
+      "description": "Yes\u2014this week we refined our positioning and product focus to improve clarity and impact.\n\nWe consolidated our core concept under the Connection Ledger\u2122 as the primary feature, with trust and relationship insights now structured as internal layers rather than separate ideas. This simplifies the user experience and makes the value proposition easier to understand.\n\nWe also evolved our branding and messaging\u2014shifting from a more technical framing to a human-centered narrative, including updating our tagline to \u201cConnect. Grow. Thrive.\u201d to better reflect the full journey of users on the platform.\n\nAdditionally, we strengthened the role of Sol as a personalized guidance layer, positioning it less as a tool and more as a human-like connection mentor that helps users navigate relationships with intention.\n\nThese changes were driven by the need to make SolMates more intuitive, emotionally compelling, and accessible\u2014while maintaining the depth of the underlying innovation.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@rochelleyoung71/SolMates-Landing",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49476649",
+      "projectId": "d21d3224-235b-40cb-aced-605af328f496",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-05T23:35:13.362Z",
+      "isLate": true,
+      "createdAt": "2026-03-30T14:00:00.198Z",
+      "updatedAt": "2026-04-05T23:35:13.823Z"
+    },
+    {
+      "id": "b2831066-4177-4105-9b48-4ce7dc4bc81b",
+      "title": "Week 3 - Launch",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49476649",
+      "projectId": "d21d3224-235b-40cb-aced-605af328f496",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-07T17:31:29.846Z",
+      "updatedAt": "2026-04-07T17:31:29.846Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "29918642",
+      "firstName": null,
+      "lastName": null,
+      "displayName": "User-29918642",
+      "profileImageUrl": null,
+      "inviteId": "e665c692-ddb2-4c7a-a387-cb8f5164f240"
+    }
+  ],
+  "awards": []
+}

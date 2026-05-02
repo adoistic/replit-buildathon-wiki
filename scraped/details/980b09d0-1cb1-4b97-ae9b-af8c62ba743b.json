@@ -1,0 +1,348 @@
+{
+  "id": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+  "name": "The Hive (Previously Engineering Launchpad)",
+  "description": "The Hive is a platform for engineering students who actually build things. A place to document your projects, compete in real competitions, connect with other builders, and build a portfolio that matters to recruiters.\n\nCoding hackathons and developer platforms are everywhere. Hardware engineering students have almost nothing. No online competitions, no central place to showcase projects, no community built for them. The Hive changes that.\n\nThe Log: A project diary where students document builds as they happen. Weekly streaks keep them consistent.\n\nGroups: Create groups with friends or project teams. Leaderboards track who's actually building.\n\nProfiles: Every build, log entry, and competition result in one place. We're building this into a shareable portfolio site where students can track recruiter clicks. Your GitHub, but for real world projects.\n\nCompetitions: Sponsored buildathons across Mechanical, Electronic, and AIoT categories. Judged 70/30 by an engineer panel and community vote. Every competitor documents their build on social media.\n\nQ&A Events: Live sessions with experienced engineers. Next up: former CTO of Redwire.\n\nUniversity Chapters: 2 Chapters launching with more coming soon. The Hive on campuses with a global community behind them.\n\nTraction:\n- 4,700+ engineering students on Discord\n- 50,000+ combined social following\n- 500+ students waitlisted for Summer 2026 buildathon (May 18 - Aug 10)\n- PCBWay sponsorship finalizing, other sponsors in conversation\n- Won Week 1 of Replit Agent 4 Buildathon out of 4,000+ projects\n- Every dollar of that prize went back into The Hive",
+  "thumbnailUrl": "/objects/uploads/6f7344cb-bbb7-471a-a130-e11dcfaa9e40",
+  "demoUrl": "https://thehive.build",
+  "replitProjectUrl": "https://replit.com/@buildengineerin/The-Hive",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "The Hive",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38472671",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 81,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T16:20:03.772Z",
+  "updatedAt": "2026-04-17T17:19:15.152Z",
+  "tags": [
+    {
+      "id": "5760bc6c-37f7-4acd-9db0-9d12ba01d580",
+      "name": "buildathon"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "712e3b2d-ce92-46be-97f8-80b69252a1bf",
+      "name": "hardware"
+    },
+    {
+      "id": "5a478223-61de-4d7c-848e-71126e54133c",
+      "name": "engineering"
+    },
+    {
+      "id": "e1b5bc8e-d8c1-4542-a736-6a83e008a71d",
+      "name": "competition"
+    }
+  ],
+  "user": {
+    "id": "38472671",
+    "firstName": "Diego",
+    "lastName": "Renteria",
+    "displayName": "Diego Renteria",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocISAQgGCI_6RE5BJ_1R-8-rxqvDAY5KTZ6D68nM5keGPcRNKA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "75b5bb58-c8fc-4d3a-8d5f-0a5d2796cb54",
+      "title": "Engineering students building physical projects have no dedicated competition platform that combines community validation, high exposure, real prizes, and the opportunity for real resume credibility in one place, Engineering Launchpad aims to solve that problem.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38472671",
+      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:39:43.996Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:23:04.364Z",
+      "updatedAt": "2026-03-26T19:39:44.327Z"
+    },
+    {
+      "id": "e9a7370b-fc7f-4953-9bda-0cf0f0d84cd2",
+      "title": "Most engineering students have the talent, but not the platform to turn their work into real opportunities.",
+      "description": "No real pivot, but a grander vision.\n\nWe came in with an existing growing community, a track record of running real hardware buildathons, creating quality resources and a personal proof of concept. \n\nThis week was less about changing the idea and more about setting our vision in motion.\n\nThe buildathons will be our natural growth engine. Participants build real hardware projects, document their progress in short form content, attract sponsors like Bambu Lab, OnShape, and PCBWay who want authentic UGC, and the whole thing compounds. More builders, more university chapters, more content, more sponsors, better prize.\n\nBut that's just the start. Right now engineering students are scattered across Discord servers, TikTok feeds, LinkedIn pages, and random resource websites with no real home base. We want to be that home base, not by building every tool ourselves, but by becoming the trusted place it all converges. Resources vetted by engineers who've actually done it. Accountability built into the community like Strava built it into fitness. And a distribution layer where the tools, creators, and opportunities worth knowing about find the right people automatically.\n\nSomeone else could try to build this. But they'd be starting from zero. We're starting from 4,600 engineers who already showed up and nobody knows the problem better than the people that lived it.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@diegorent324/Engineering-Launchpad-Competition-Website",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55725259",
+      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:00:05.261Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T13:44:27.332Z",
+      "updatedAt": "2026-04-02T14:00:05.713Z"
+    },
+    {
+      "id": "6f2bea5e-a52c-4a8e-a0b7-ac1f5695730f",
+      "title": "Week 3 - Launch",
+      "description": "What do you think of this as body:\n\nWe distribute The Hive through organic content across TikTok, Instagram, X, and LinkedIn, posting about the platform, the problem it solves, and the community we are building. We are also activating our existing Discord community of 5,000+ engineering students through direct announcements.\n\nOn the creator side, starting next week engineering student creators on TikTok with established audiences will be promoting the buildathon to their followers.\n\nOn the ground, students at Purdue, UIUC, and UT Austin are starting campus chapters and driving signups within their engineering departments.\n\nWe also are in conversations with Split Social, a startup networking community, to collaborate and host in person events around Ohio.\n\nIn less than 48 hours of active marketing we reached 500+ waitlist signups, 115 active platform users, and over $1,000 in confirmed sponsorships from companies like PCBWay, Bambu Lab, Protolabs, and Mouser Electronics.\n\nhttps://www.tiktok.com/@gldnmean/video/7626574991320009997?is_from_webapp=1&sender_device=pc&web_id=7594198652126955022\nhttps://www.instagram.com/gldnmean/\nhttps://www.linkedin.com/in/dlnruv/\nhttps://www.linkedin.com/in/diego-renteria-104133305/\nhttps://www.linkedin.com/company/buildathive/\nhttps://x.com/thehiveplatform",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38472671",
+      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T12:33:37.447Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T12:33:33.406Z",
+      "updatedAt": "2026-04-09T14:04:31.596Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "55725259",
+      "firstName": "dhruv",
+      "lastName": null,
+      "displayName": "dhruv",
+      "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJy3DJHf3HQ2m1LjRXgKzFE2ae6xw5fbkhMt5DAMZWRZtaUeDE=s96-c",
+      "inviteId": "94926612-ad03-4461-9e18-622fa01f88d9"
+    },
+    {
+      "id": "56964695",
+      "firstName": "The Hive",
+      "lastName": "Platform",
+      "displayName": "Engineering Launchpad",
+      "profileImageUrl": "https://storage.googleapis.com/replit/images/1776310246848_4325d5cdb5e998ab9a30c12821cc7d4d.png",
+      "inviteId": "3ef7c992-5cd7-4ee4-aae3-d715e8144c59"
+    }
+  ],
+  "awards": [
+    {
+      "id": "cd6de5e9-d69b-4fb2-8f9c-1bb1f48e4b0b",
+      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+      "prizeId": "5460840d-b7d1-4be6-bf61-2cac66016bda",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:19:24.244Z",
+      "prize": {
+        "id": "5460840d-b7d1-4be6-bf61-2cac66016bda",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Overall Winner",
+        "description": "Cash Prize",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$10,000",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 4,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 0,
+        "createdAt": "2026-03-26T18:56:51.397Z"
+      }
+    },
+    {
+      "id": "47509413-7dcd-40f0-981f-055df5c77150",
+      "projectId": "980b09d0-1cb1-4b97-ae9b-af8c62ba743b",
+      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
+      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-03-28T18:01:13.044Z",
+      "prize": {
+        "id": "006f4aee-54d3-41e0-9237-33371287715e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 1st Place",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$3,500 Cash",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 11,
+        "createdAt": "2026-03-26T18:56:52.400Z"
+      }
+    }
+  ]
+}

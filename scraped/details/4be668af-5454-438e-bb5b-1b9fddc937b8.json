@@ -1,0 +1,250 @@
+{
+  "id": "4be668af-5454-438e-bb5b-1b9fddc937b8",
+  "name": "BEST EATS",
+  "description": "BEST EATS : Know the Best Dish Before You Order\n\nThe Problem\nEvery time you walk into a new restaurant/Cafe, you face the same frustrating ritual: stare at an overwhelming menu, scroll through dozens of reviews hoping someone mentions what's actually good, ask the waiter \"what do you recommend?\" and get a generic answer, then gamble your money on a dish you're not sure about \u2014 and sometimes walk out disappointed.\n\nAmericans eat out 5\u20136 times per week on average, spending over 4,000 USD/year on dining. Yet there's no quick way to know what a restaurant is actually famous for. Review apps show you star ratings. Menu apps show you prices. Nothing tells you the one dish you'd regret not ordering.\n\nThe Solution\nBest Eats is a smart web app that reveals what a restaurant is truly known for. Just search by restaurant name, and Best Eats does the rest.\nNo guessing. No scrolling through menu cards. No wading through 200 reviews hoping for a clue.\n\nWhy Best Eats stands out:\n\u2022\tIdentifies the most talked-about dishes across real reviews\n\u2022\tSaves time by skipping long menus and endless scrolling\n\u2022\tRanks dishes by real excitement and praise \u2014 not marketing hype\n\u2022\tHelps you order with confidence, every single time\n\nChoosing the right dish shouldn't be hard. Best Eats makes it instant.\n",
+  "thumbnailUrl": "/objects/uploads/04783636-d656-40b8-afa5-f06c66231441",
+  "demoUrl": "https://besteats.ai",
+  "replitProjectUrl": "https://replit.com/@ALEXANDER-369/BEST-EATS",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49730426",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-04T05:46:53.505Z",
+  "updatedAt": "2026-04-16T19:27:14.614Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    },
+    {
+      "id": "5a04190d-3599-434f-9cb5-e9ae7c3a68cc",
+      "name": "ai health"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    }
+  ],
+  "user": {
+    "id": "49730426",
+    "firstName": "ALEXANDER",
+    "lastName": null,
+    "displayName": "ALEXANDER",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "fbd96b56-84b3-469c-8e2f-3d9e4672de18",
+      "title": "Discover The Most Loved Dishes At Any Restaurant",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ALEXANDER-369/BEST-EATS",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49730426",
+      "projectId": "4be668af-5454-438e-bb5b-1b9fddc937b8",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-16T18:30:28.954Z",
+      "isLate": true,
+      "createdAt": "2026-04-16T18:30:25.571Z",
+      "updatedAt": "2026-04-16T18:30:29.214Z"
+    },
+    {
+      "id": "da6b3790-3ced-48e1-9269-68d5bba69824",
+      "title": "FIND WHAT PEOPLE LOVE TO EAT MOST AT ANY RESTAURANT",
+      "description": "Best Eats \u2013 Pitch Deck\n1. Title Slide\nBest Eats\nDiscover the Most Loved Dishes\nA smarter way to decide what to eat\n\ud83c\udf10 https://besteats.ai\n\n2. The Problem\nPeople don\u2019t search for restaurants \u2014 they search for great dishes\nReviews are noisy, biased, and long\nFood discovery apps focus on places, not what to order\nTourists and locals waste time guessing the best dish\n3. The Insight\nEvery restaurant has a few standout dishes \u2014 that\u2019s what people really want to know.\n\nFood decisions are dish-first, not restaurant-first.\n\n4. The Solution\nBest Eats is a dish discovery platform that shows:\n\nThe most loved dishes at cafes and restaurants\nWhat people actually recommend ordering\nClear, fast, decision-ready food discovery",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ALEXANDER-369/BEST-EATS",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49730426",
+      "projectId": "4be668af-5454-438e-bb5b-1b9fddc937b8",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-16T18:35:24.511Z",
+      "isLate": true,
+      "createdAt": "2026-04-16T18:35:19.479Z",
+      "updatedAt": "2026-04-16T18:35:24.770Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,268 @@
+{
+  "id": "fcc6fff6-d9d7-4e9d-bc6c-a7636d43610b",
+  "name": "SkinScreen scanner- Chimiq",
+  "description": "An AI scanner that detects dangerous ingredient combinations - before they damage your skin. Many common skincare ingredients are harmless alone - but when combined with other products, they can cause serious irritation, chemical burns, or long-term damage.\nThe problem: Women (and even teenagers) uses 4-7 skincare products daily which adds up to 400 ingredients on their skin. No consumer app today checks how these products interact with each other. Influencers online and the industry push more products > more spending > more skin problems. And then a new cream to adress that problem... The beauty-industry is valued $500 billions yearly. SkinScreen breaks that spiral and help women put less harmful chemicals on their skin.",
+  "thumbnailUrl": "/objects/uploads/a645c6e0-2ba3-45c8-a1d4-b9104b0c9452",
+  "demoUrl": "https://skin-screen-landing-page.replit.app/",
+  "replitProjectUrl": "https://replit.com/@vdy4wr5t8z/SkinScreen-Landing-Page",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54532404",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:22:39.903Z",
+  "updatedAt": "2026-04-07T09:21:25.622Z",
+  "tags": [
+    {
+      "id": "64f60cd0-e947-481b-a0b5-2bfc59ce7978",
+      "name": "ai agent health"
+    },
+    {
+      "id": "bd8e30f8-fe24-48f5-819e-4c626afc4040",
+      "name": "chemistry"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "b63e2c81-6e13-48e5-a5c3-770bec607ae6",
+      "name": "ai research"
+    }
+  ],
+  "user": {
+    "id": "54532404",
+    "firstName": "Pia",
+    "lastName": "Lobry",
+    "displayName": "Pia Lobry",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f516ace7-5c49-4313-b373-de0082f6d658",
+      "title": "Skincare industry push multiple products to women and teens. Some ingredients can be very dangerous when combined. But how would you know, unless you have our app and can scan the ingredients of all the products you use - and we tell you what could go wrong. Then maybe suggest a better solution.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54532404",
+      "projectId": "fcc6fff6-d9d7-4e9d-bc6c-a7636d43610b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:08:00.798Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T11:19:09.075Z",
+      "updatedAt": "2026-03-26T15:08:01.476Z"
+    },
+    {
+      "id": "fb7be45d-7028-4275-ad1c-9568fa5e24e5",
+      "title": "Ai skincare scanner that detects dangerous ingredients combinations - before they damage your skin",
+      "description": "A lot! Thanks to Agent4! I started asking her for feedforward and what else we could develop to reach her maximum potential :)\nAnd we reasoned around also doing make up and hair product scanner. Which we will do. And reasoned around potential legal issues, thus decided to not give advice, but instead list local dermatologists.    Here is a list of how we envolved the product this week. \nSkinScreen \u2014 Buildathon Week in Review\nWhat we set out to build\nA premium, mobile-first skincare safety app that lets users scan ingredient lists, detect dangerous ingredient combinations, and build a personal product shelf \u2014 positioned as both a consumer product and an investor showcase. Built as a Chimiq product by Seafari AB.\n\nThe Foundation (Day 1\u20132)\nLanding page & brand identity\n\nApple-inspired design: sage green (#7BAF7A), Playfair Display + Inter typography, no dark mode\nFull mobile-first layout with hero, feature sections, and waitlist CTA\n\"Coming Soon to iOS\" positioning\nIngredient Conflict Scanner\n\nPaste or type any ingredient list and get instant conflict analysis\nFlags dangerous combinations: retinol + AHAs, benzoyl peroxide + retinol, Vitamin C + Niacinamide at high concentrations, multiple exfoliants, AHAs without SPF\nSingle-product and multi-product comparison modes\nWaitlist & User Accounts\n\nEmail signup connected to Acumbamail mailing list (with their bracket-notation API quirk handled)\nReplit Auth (OpenID Connect) for full user accounts\nPostgreSQL database with Drizzle ORM\nMy Shelf (Day 2\u20133)\nAuthenticated users can save products with full ingredient lists\nShelf persists across sessions in the database\nRoutine-level conflict analysis across all saved products (not just one at a time)\nClean card UI with edit/delete, ingredient count, conflict badge\nAI & Smart Features (Day 3\u20134)\nAI Skincare Chat Assistant\n\nFloating chat bubble (bottom-right) available on every page\nPowered by Claude Sonnet via the backend\nInjects user's shelf context so it can reference your actual products\nStarter questions to reduce blank-slate friction\n\"Not medical advice\" disclaimer baked in\nIterated: added inline research citations from real journals (JAAD, British Journal of Dermatology, International Journal of Cosmetic Science, SCCS)\nBarcode Scanner\n\nUses the native browser BarcodeDetector API (no third-party library)\nCamera modal with scanning animation\nLooks up product by barcode via Open Beauty Facts\nAuto-populates the ingredient field \u2014 zero manual typing\nLanding Page Intelligence (Day 4)\nLive Stats Bar\n\nReal-time counters: analyses run, products in database, waitlist signups\n30-second server-side cache so it's fast but stays current\nPulls from the database on every page load\nFind a Dermatologist\n\nGeolocation-powered: detects your city automatically\nFalls back to manual city search if location is denied\nEmbeds a Google Maps search result (no API key required)\nReplaces the legally risky \"routine builder\" concept\nPremium Tier Positioning (Day 5)\nPDF Safety Report teaser\n\nLocked \"Premium\" card visible in My Shelf after running analysis\nClear value prop: \"Share with your dermatologist\"\nSets up the $4\u20138/mo paid tier conversion path\nWaitlist success state\n\nAfter signing up, users see a checklist of premium early-access perks: unlimited scans, full routine analysis, PDF report, iOS priority access\nHint line below the form: \"Early access \u00b7 PDF safety reports \u00b7 Unlimited scans\"",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@vdy4wr5t8z/SkinScreen-Landing-Page",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54532404",
+      "projectId": "fcc6fff6-d9d7-4e9d-bc6c-a7636d43610b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:59:45.430Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T08:52:50.257Z",
+      "updatedAt": "2026-04-02T14:59:45.763Z"
+    },
+    {
+      "id": "c6aa1b32-6513-4512-8d0a-72cce2513452",
+      "title": "Week 3 - Launch",
+      "description": "Bought the domain chimiq.com and set it up. \nReady for marketing. Our unfair advantage: we don't need to find our target audience \u2014 we are the target audience.\nThe product team includes Elin (21, chemistry student) and Sofie (19, UX lead). They are not hired influencers \u2014 they are co-founders of the distribution strategy, and their social networks are our first 1,000 users at zero acquisition cost. Elin's chemistry degree makes every TikTok peer-reviewed content. Sofie's design instincts come from living inside the problem. Their friends are the exact demographic we're targeting. Mother - me - is the only one who's skin needs the strong products :-)\n\nChannel strategy: seed Reddit communities (r/SkincareAddiction, r/AsianBeauty, r/tretinoin) with genuine problem posts. Run a \"chemistry of your skincare\" TikTok/Reels series. Launch on ProductHunt. Reach micro-influencers (5k\u201350k followers) reviewing SPF and actives \u2014 early access in exchange for honest mentions. Partner with dermatologists and aestheticians who actively look for tools to recommend to patients.\n\nThe highest-leverage single feature: a referral queue mechanic built into the waitlist. Every member gets a personal link; every friend they refer moves them up the launch queue. Historical benchmarks: 2\u20133\u00d7 signup multiplier with zero ad spend.\n\nNo paid advertising until organic conversion is proven. Consistent niche posting compounds. Virality is a bonus, not the plan.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54532404",
+      "projectId": "fcc6fff6-d9d7-4e9d-bc6c-a7636d43610b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-08T21:39:17.935Z",
+      "updatedAt": "2026-04-09T14:48:01.563Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

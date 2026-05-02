@@ -1,0 +1,264 @@
+{
+  "id": "39310528-0592-4a47-9fc3-d36dad6bab21",
+  "name": "Get Better Together",
+  "description": "Get Better Together is a social fitness app that helps you stay accountable with friends through shared challenges, streak tracking, and friendly competition \u2014 making it easier (and more fun) to stay consistent and finish strong.\n\nThe app is built around one core idea: consistency is easier when you\u2019re not doing it alone. Instead of tracking habits in isolation, users join private, time-bound challenges with friends, where progress is visible and everyone moves forward together.\n\nFeatures include:\n- Creating customizable challenges (pushups, pullups, squats, walking, running, reading, meditation, etc.) with daily targets and flexible durations\n- Inviting and joining via unique links or codes for seamless onboarding\n- Joining multiple challenges at once and managing them from a personal profile with stats\n- Smart progress tracking with quick logging, adaptive inputs, and automatic backfill for missed days\n- Optional variable routines and rest days to prevent plateaus and support sustainability\n- Visual day-by-day progress that clearly shows completed, missed, and upcoming days\n- Real-time leaderboards with streak-based ranking to keep motivation high without being discouraging\n- Streak tracking that reinforces daily consistency and builds momentum over time\n- A clean, mobile-first interface with intuitive navigation, fast logging, smooth interactions, and responsive design for daily use\n- Secure authentication with seamless sign-in and persistent user state across sessions\n\nRecent updates:\n- Added anonymous guest mode, allowing users to join and participate in challenges instantly without creating an account\n- Introduced a seamless guest-to-account upgrade flow so progress is preserved after sign-up\n- Launched an always-on demo challenge (\u201c10-Day Pushup Challenge\u201d) with seeded participants for immediate onboarding\n- Enabled guest join and logging flows to reduce friction in trying the product\n- Improved UI consistency with unified CTA/button sizing and aligned leader",
+  "thumbnailUrl": "/objects/uploads/e1340ef2-10e0-4b2c-95ea-3a4624a70770",
+  "demoUrl": "https://get-better-together.replit.app/",
+  "replitProjectUrl": "https://replit.com/@aarij-anwer/Better-Together",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "18801427",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 23,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-29T08:30:54.790Z",
+  "updatedAt": "2026-04-16T20:36:12.532Z",
+  "tags": [
+    {
+      "id": "f4988493-6b73-4879-874b-8b5568bf105d",
+      "name": "fitness"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "f23ff14d-5275-4b0d-a788-2a8c66970588",
+      "name": "habit tracker"
+    }
+  ],
+  "user": {
+    "id": "18801427",
+    "firstName": "Aarij",
+    "lastName": "Anwer",
+    "displayName": "Muhammad A Anwer",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJH1LwsOM-Pb4hcPQK73Oii5_eWj8aZEONG0YQRUGK43v4y=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d91489be-9d0b-49aa-b769-ef36140bcb17",
+      "title": "Most people struggle to stay consistent with fitness and habits because they lack structure, accountability, and a shared environment that motivates them to keep showing up.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@aarij-anwer/Better-Together",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "18801427",
+      "projectId": "39310528-0592-4a47-9fc3-d36dad6bab21",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T15:26:21.149Z",
+      "isLate": true,
+      "createdAt": "2026-04-01T05:06:42.663Z",
+      "updatedAt": "2026-04-02T15:26:21.479Z"
+    },
+    {
+      "id": "cfb50ea9-afcf-42ba-b4f6-70df087f6a87",
+      "title": "The biggest struggle in getting better is consistency. Get Better Together uses the power of friendly competition to solve this problem.",
+      "description": "No. I added more product features and UX improvements such as auto-scrolls to today (\"Now\") on page load, tapping any day smoothly scrolls it to center view and shows that day's detail.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@aarij-anwer/Better-Together",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "18801427",
+      "projectId": "39310528-0592-4a47-9fc3-d36dad6bab21",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:07:29.254Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T14:00:40.564Z",
+      "updatedAt": "2026-04-02T15:07:29.518Z"
+    },
+    {
+      "id": "92bad229-220e-4ef4-ab01-e9680f6b44c0",
+      "title": "Week 3 - Launch",
+      "description": "We started with high-trust networks (friends, family, WhatsApp groups) to seed initial challenges and drive early engagement. The product is inherently viral: each challenge generates a unique invite link, enabling users to bring others in seamlessly.\n\nTo reduce friction, we launch always-on, pre-seeded challenges (e.g., \u201c10-Day Pushup Challenge\u201d) so users can join instantly without setup. Guest mode further accelerates onboarding by removing signup barriers.\n\nWe amplify growth through:\n\n- Social sharing (LinkedIn, niche communities)\n- Built-in virality (invite flows, leaderboards, streaks)\n- Content loops (sharing progress, top performers, milestones)\n\nThis creates a flywheel where users \u2192 invite others \u2192 form new challenges \u2192 drive continued growth.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@aarij-anwer/Better-Together",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "18801427",
+      "projectId": "39310528-0592-4a47-9fc3-d36dad6bab21",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:52:19.648Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T22:37:03.962Z",
+      "updatedAt": "2026-04-09T15:52:19.985Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

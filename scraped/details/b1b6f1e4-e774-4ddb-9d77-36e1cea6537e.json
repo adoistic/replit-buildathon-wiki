@@ -1,0 +1,260 @@
+{
+  "id": "b1b6f1e4-e774-4ddb-9d77-36e1cea6537e",
+  "name": "Closure",
+  "description": "Giving people the space to confess the words they had left unsaid. Whether grateful or spiteful, you'll have Closure\n\nNothing is public. Nothing is shared unless the user chooses. It is not a memorial page or a social network. It is a quiet, private space built entirely around one human need: closure.\n\nThe problem it solves: A personal space to speak your mind. \n\nBuilt on: Replit Agent 4 across a multi-page architecture including a landing page, writing experience, and confirmation flow.\n\nPhase 2 of a larger vision that includes shared memorials, user accounts, and a documentary series exploring what people wish they had said.\n\nFor the conversation that didn't get to happen.",
+  "thumbnailUrl": "/objects/uploads/f04f2cb7-b6b7-4dac-9b17-2355865598bd",
+  "demoUrl": "https://landing-page-master--sydniedorleus.replit.app/closure/",
+  "replitProjectUrl": "https://replit.com/@sydniedorleus/Last-Words",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40413043",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:00:44.291Z",
+  "updatedAt": "2026-04-08T18:09:09.705Z",
+  "tags": [
+    {
+      "id": "696f588a-0bab-4675-99d0-ad14dab5ffdd",
+      "name": "reflection"
+    },
+    {
+      "id": "4f16aeab-6081-41dc-9d0c-92a1c8e7f917",
+      "name": "self reflection"
+    }
+  ],
+  "user": {
+    "id": "40413043",
+    "firstName": "Sydnie",
+    "lastName": "Dorleus",
+    "displayName": "Sydnie Dorleus",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKiRG-iHbYZSe1ShO-JL5LXkx77q7FCLGikIxgL0NLFaWyUrA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "727a0eb8-4c28-4cdf-bf68-18ac2ab97dbc",
+      "title": "People carry unfinished words after losing someone. Last Words gives them a place to finally say it.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40413043",
+      "projectId": "b1b6f1e4-e774-4ddb-9d77-36e1cea6537e",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:54:28.625Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T07:24:31.855Z",
+      "updatedAt": "2026-03-26T14:54:28.936Z"
+    },
+    {
+      "id": "a838046c-9291-4162-8aab-17957ce546d9",
+      "title": "Week 3 - Launch",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40413043",
+      "projectId": "b1b6f1e4-e774-4ddb-9d77-36e1cea6537e",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-08T08:40:41.503Z",
+      "updatedAt": "2026-04-08T08:40:41.503Z"
+    },
+    {
+      "id": "2011f81e-532a-42f0-9634-f15dd7376d90",
+      "title": "Giving people the space to confess the words they had left unsaid. Whether grateful or spiteful, you'll have Closure",
+      "description": "- Add more elements to make the website interactive. \n- Added a Sign In and removed the Waitlist since it didn't make sense with the web app. \n- Expanded the TAM to anyone who has something to say. Not just death, but old friends, exes, someone you're grateful for.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40413043",
+      "projectId": "b1b6f1e4-e774-4ddb-9d77-36e1cea6537e",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-08T08:42:29.355Z",
+      "updatedAt": "2026-04-09T08:29:48.034Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "6f8b7b32-7f91-4a38-a3e9-7110bcf6c4a8",
+  "name": "OperantHub - Your Businesses SOP's Platform for life",
+  "description": "The Problem: The Invisible Ceiling. Every business runs on knowledge that lives in someone's head. When that key person leaves\u2014or when a crisis hits\u2014the business doesn't just slow down; it stops. Today, 60% of small businesses have no documented processes. Why? Because manually creating Standard Operating Procedures (SOPs) takes weeks of interviews and drafting. It's a luxury only enterprises can afford. Until now.\nWhat is OperantHub?\nOperantHub is the ultimate Business Operating System that turns operational chaos into clear SOPs in minutes. We bridge the gap between complex enterprise frameworks and the agility of small teams, giving founders a living compliance and operations playbook.\nThe Magic: AI-Powered Authoring\nWe eliminated the \"blank page problem.\" Founders simply tell OperantHub what they do\u2014via voice memo, raw text, or screen recording. Our AI Co-Pilot instantly transforms that unstructured \"brain dump\" into a professional, step-by-step procedure that any new hire can follow.\nWhy We Win (Unique Value Proposition):\n\u2022 3 Weeks to 3 Minutes: We\u2019ve reduced the time it takes to document a business\u2019s operational DNA by 99%.\n\u2022 Universal Risk Guard: We don't just store documents. We link critical business hazards (from cyberattacks to key-person dependency) directly to the SOPs that mitigate them, using an institutional-grade risk matrix.\n\u2022 Accessible Scale: Unlike enterprise competitors that gate documentation behind expensive per-user tiers, OperantHub is purpose-built and priced for teams of 1\u201320 to scale without chaos.\nThe Replit Advantage\nOperantHub was conceived, designed, and deployed entirely within the Replit ecosystem. Replit gave us the velocity to go from an idea to a live, full-stack web application with real paying customers in mere weeks.\nWe aren't just building a document editor. We are building the operating system for every small business on earth.",
+  "thumbnailUrl": "/objects/uploads/41369d27-0f97-4be3-8bad-d334156edf9a",
+  "demoUrl": "https://operanthub.com",
+  "replitProjectUrl": "https://replit.com/@max894/Asset-Hub",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "46676233",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 23,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:42:01.213Z",
+  "updatedAt": "2026-04-15T22:01:08.175Z",
+  "tags": [
+    {
+      "id": "d39b0e51-f470-4f80-bf84-d17972a15459",
+      "name": "operating system"
+    },
+    {
+      "id": "57f2e73b-c971-4e4a-b64f-20f642a0c2bf",
+      "name": "organization"
+    },
+    {
+      "id": "d0c0faee-67c8-4dd0-988c-8e1b641e483b",
+      "name": "small business"
+    },
+    {
+      "id": "9c897488-7bba-498b-bfb1-2e5c70f567e0",
+      "name": "entrepreneurs"
+    },
+    {
+      "id": "bb77b8a4-e4a7-4275-b624-2ff9be2fa9a7",
+      "name": "ai agent"
+    }
+  ],
+  "user": {
+    "id": "46676233",
+    "firstName": "Max",
+    "lastName": "Pistone",
+    "displayName": "Max Pistone",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1771509022647_52a8bf40b32575f53ad28e19b0e5848b.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "12d862ea-3581-4e67-81d1-c2cce1999230",
+      "title": "Small businesses struggle to maintain operational consistency because their core processes are often undocumented or scattered across expensive, per-user platforms, leading to inefficiency and difficulty in scaling.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46676233",
+      "projectId": "6f8b7b32-7f91-4a38-a3e9-7110bcf6c4a8",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:33:51.750Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T08:59:10.844Z",
+      "updatedAt": "2026-03-26T13:33:52.013Z"
+    },
+    {
+      "id": "3d26551e-f1b5-4872-8e17-43564d56da9a",
+      "title": "OperantHub solves the critical problem of operational fragility in small businesses by transforming undocumented processes and tribal knowledge into structured, AI-powered Standard Operating Procedures (SOPs) that drive consistency and scalability.",
+      "description": "Our core idea remains focused on empowering small businesses through operational excellence. However, this week, we've significantly refined our approach and solidified the core features that deliver on this promise. The key updates and pivots include:\n\n1. Deepened AI Integration for SOP Creation: We've moved beyond simple documentation to a robust AI-assisted SOP creation suite. This includes the ability to ingest various forms of raw data (documents, voice recordings) and use AI to structure them into professional SOPs, as well as an AI Co-Pilot for interactive SOP development. This directly addresses the pain point of time-consuming manual documentation.\n\n2. Introduction of Risk Guard: A major addition is the introduction of Risk Guard, an institutional-grade risk register. This expands OperantHub's value proposition beyond just SOPs to comprehensive operational resilience, allowing businesses to identify, assess, and mitigate risks proactively. This ensures not only efficient operations but also secure and compliant ones.\n\n3. Refined Pricing Model: We've committed to a flat-rate pricing model, moving away from per-user fees. This is a direct response to feedback and market analysis, recognizing that small businesses are often deterred by unpredictable costs associated with growing teams. This model makes OperantHub more accessible and predictable for scaling businesses.\n\n4. Introducing Payment gateways !!!\n\nThese changes collectively strengthen OperantHub's position as a holistic solution for operational excellence, addressing both efficiency and resilience for small businesses.\n\nBoom....",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46676233",
+      "projectId": "6f8b7b32-7f91-4a38-a3e9-7110bcf6c4a8",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:10:02.899Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T08:36:38.227Z",
+      "updatedAt": "2026-04-02T15:10:03.163Z"
+    },
+    {
+      "id": "36faae80-bfee-4c7b-9768-2aab2d8caaae",
+      "title": "Week 3 - Launch",
+      "description": "Our distribution strategy is focused on both validation and scale. In the short term, we are giving a selected group of entrepreneurs and operators free access to the web app so they can use it in real situations, give us direct feedback, and help us refine the product through genuine user experience. This early access approach also helps us build trust, generate word of mouth, and create our first product advocates. In parallel, we are building a proper growth engine: a lead magnet, a call-based conversion funnel, and a paid acquisition strategy designed around our ideal customer profile, including business owners, small companies, HR teams, and operations leaders. On Meta, we follow a disciplined testing framework, experimenting with multiple audiences, creatives, headlines, and primary texts to identify the combinations that perform best. From there, we optimise and scale. Our focus is not just on distributing the product widely, but on creating a repeatable system that gets the product into the hands of the right people, collects meaningful feedback, and turns early traction into sustainable growth.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@max894/Asset-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46676233",
+      "projectId": "6f8b7b32-7f91-4a38-a3e9-7110bcf6c4a8",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T10:35:26.113Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T12:22:24.713Z",
+      "updatedAt": "2026-04-09T10:35:26.441Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

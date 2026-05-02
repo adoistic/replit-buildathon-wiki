@@ -1,0 +1,272 @@
+{
+  "id": "48ff3c49-ea3b-4efe-b850-684407313717",
+  "name": "Daily Skill up",
+  "description": "Daily Skill Up is a scenario-based learning app that helps people build real career judgment in short daily sessions. I\u2019m solving the gap between knowing about a field and being able to think through real situations\u2014especially in AI, where implementation, governance, risk, and human oversight matter as much as technical capability. My audience is overwhelmed self-learners, career pivoters, and busy people who want practical growth without sitting through long courses.\n\nWhat makes this different is that users do not just answer quiz questions or memorize concepts. They move through realistic decision scenarios, see the consequences of their choices, and get feedback from Professor Skiller, an alien robot guide who explains what they did well, what they missed, which concept was being tested, and why it matters. The goal is to teach pattern recognition, judgment, and confidence through consequence-based learning.\n\nFor Week 1, I used Replit to shape the brand, visual identity, mascot, landing page, validation polls, and interactive scenario previews that demonstrate the product loop. Going forward, I plan to expand this into a full app with richer branching scenarios, stronger daily progression, and broader career tracks starting with AI-focused real-world applications. From a marketability standpoint, I\u2019m building this to be highly shareable and visually memorable, with a strong mascot-led brand, webtoon based scenario content for social media, and a product concept that is easy to understand quickly: stop passively learning and start practicing how to think",
+  "thumbnailUrl": "/objects/uploads/99d75eab-6c67-4129-99cd-11a08b0985ea",
+  "demoUrl": "https://daily-skill-up.replit.app/landing-page/",
+  "replitProjectUrl": "https://replit.com/@Domillionaire/Daily-Skill-Up",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53291135",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 20,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T11:41:15.427Z",
+  "updatedAt": "2026-04-10T16:28:04.132Z",
+  "tags": [
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "98f680e0-097a-4df0-93d5-bab484f7803c",
+      "name": "ai skill"
+    },
+    {
+      "id": "1e8b0071-f8b0-408a-96e1-64f6d2253902",
+      "name": "learning"
+    },
+    {
+      "id": "93159819-ef98-4d61-a575-7490cb6c65f4",
+      "name": "mobileapp"
+    },
+    {
+      "id": "641acabe-6cee-41e4-afac-3ec7f1fcc2a3",
+      "name": "career"
+    }
+  ],
+  "user": {
+    "id": "53291135",
+    "firstName": "Dominique",
+    "lastName": "H",
+    "displayName": "Dominique H",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPenZioO0rta04b86r69fhPC0Eo80HIPM5-zbzlf5Uy7RqIDx8=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "122231c1-690d-4bb3-86d0-96261d95d767",
+      "title": "People trying to break into fast-changing fields like AI can consume endless content yet still lack the real-world judgment, feedback, and practice needed to make good decisions in realistic work situations.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Domillionaire/Daily-Skill-Up",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53291135",
+      "projectId": "48ff3c49-ea3b-4efe-b850-684407313717",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:52:30.058Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:52:30.093Z",
+      "updatedAt": "2026-03-26T15:52:30.093Z"
+    },
+    {
+      "id": "e12ba559-a3c8-4989-9de4-2109e2559d60",
+      "title": "Daily Skill Up is solving the gap between knowing concepts and acting well under pressure, it allows you to learn the concept by simulating how it might apply to a real workplace situation.",
+      "description": "I changed nearly everything except the core app idea which is a daily learning app. \n- I changed my mascot, before he was cute and cartoony, now he's more debonair and gives an air of sophistication and knowledge.\n- I kept my logo the same\n- Built out the app then completely changed the visual/design story\n- Focused on delivering as a webtoon scenario where the user a character. \n- Explicitly built new features around show AND tell, not just tell. \n- researched learning in notebooklm and found the best way to tell stories based on resources.\n- I had so many iterations of the mascot, the pitch deck, the messaging, the tagline. All of which are still in flux but  much better represent what I'm trying to do with this Brand. \n- And finally I built for the first time ever a commercial based on stills I generated based on a story line I came up with myself and used AI to help me solidify. It is built into the landing page.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Domillionaire/Daily-Skill-Up",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53291135",
+      "projectId": "48ff3c49-ea3b-4efe-b850-684407313717",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-03T14:15:58.401Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T00:34:52.542Z",
+      "updatedAt": "2026-04-03T14:15:58.666Z"
+    },
+    {
+      "id": "a6b6fef6-ad9f-4d25-8ed4-8732f3f01ce8",
+      "title": "Week 3 - Launch",
+      "description": "Right now, I'm working on short form content. I created a page for the app on Twitter/X and I'm posting on my personal youtube as well. I created an ad that I feel really captures what I'm trying to create. It's in my past pitch video and on my youtube.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Domillionaire/Daily-Skill-Up",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53291135",
+      "projectId": "48ff3c49-ea3b-4efe-b850-684407313717",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:27:16.338Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:26:59.101Z",
+      "updatedAt": "2026-04-09T15:27:16.664Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

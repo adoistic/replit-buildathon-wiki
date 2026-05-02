@@ -1,0 +1,272 @@
+{
+  "id": "3b0bace4-86d1-4fa1-b19c-1ad2a8df658c",
+  "name": "CargonIQ",
+  "description": "Welcome to CargonIQ \u2014 the autonomous freight intelligence platform built to make global logistics smarter, faster, and more profitable.\n\nCargonIQ brings your freight data, landed costs, supplier intelligence, customs visibility, and treasury exposure into one powerful operating system.\nInstead of working across disconnected spreadsheets, emails, and portals, your team gets one intelligent platform for better freight decisions.",
+  "thumbnailUrl": "/objects/uploads/6fb7d43d-f853-4385-8bb3-c3bd6111d4ea",
+  "demoUrl": "https://cargo-insight-robins14.replit.app/",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40620363",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-08T16:21:41.966Z",
+  "updatedAt": "2026-04-09T17:22:41.811Z",
+  "tags": [
+    {
+      "id": "07bbf0bd-351e-40b8-aec1-97bae6e08263",
+      "name": "logistics"
+    },
+    {
+      "id": "77c1a352-6836-425a-8d39-30c17bfa8d0b",
+      "name": "analytics"
+    },
+    {
+      "id": "0108dd0d-3571-46d8-92b4-11954686d368",
+      "name": "marketplace"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "23cf17b8-8648-4268-800a-d5f0b7a1c7e5",
+      "name": "innovation"
+    }
+  ],
+  "user": {
+    "id": "40620363",
+    "firstName": "Robin",
+    "lastName": "Schofield",
+    "displayName": "Robin Schofield",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c9a1e630-c942-43fd-9692-cb1f31ed3cb8",
+      "title": "Global trade data is fragmented across systems, documents, and providers, making it impossible for businesses to accurately understand true cost, risk, and performance in real time.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40620363",
+      "projectId": "3b0bace4-86d1-4fa1-b19c-1ad2a8df658c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-08T17:30:12.688Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T17:30:08.041Z",
+      "updatedAt": "2026-04-08T17:30:12.961Z"
+    },
+    {
+      "id": "c82aa926-145c-4316-b937-2c069c1a6f5b",
+      "title": "Global trade data is fragmented across systems, documents, and providers, making it impossible for businesses to accurately understand true cost, risk, and performance in real time.",
+      "description": "There were multiple pivots around potential API connectors to logistics, financial, ERP systems.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40620363",
+      "projectId": "3b0bace4-86d1-4fa1-b19c-1ad2a8df658c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T18:08:51.114Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T18:08:46.698Z",
+      "updatedAt": "2026-04-08T18:08:51.374Z"
+    },
+    {
+      "id": "11911947-1a7f-4eac-9bef-9bb1b84aca24",
+      "title": "Week 3 - Launch",
+      "description": "We are using a targeted B2B go-to-market strategy focused on logistics, freight, and supply chain teams. Our primary channels include direct outreach to import/export companies, partnerships with logistics providers, and showcasing the product through demo videos and live walkthroughs.\n\nWe are also leveraging LinkedIn and industry communities to share insights on shipment visibility, cost optimization, and compliance \u2014 positioning CargoIQ as a solution for real-world operational challenges.\n\nIn addition, we plan to onboard early design partners to validate the product, generate case studies, and drive word-of-mouth adoption within the logistics ecosystem.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40620363",
+      "projectId": "3b0bace4-86d1-4fa1-b19c-1ad2a8df658c",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:15:43.346Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:15:43.346Z",
+      "updatedAt": "2026-04-11T00:21:39.544Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

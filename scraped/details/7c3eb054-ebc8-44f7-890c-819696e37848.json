@@ -1,0 +1,272 @@
+{
+  "id": "7c3eb054-ebc8-44f7-890c-819696e37848",
+  "name": "CommentCatalyst",
+  "description": "CommentCatalyst turns casual scrolling into daily revenue \u2014 without ads or bots.\nAirbnb hosts and eco-brands are drowning in expensive ads but completely missing the free high-intent conversations happening right now on Facebook and Instagram. CommentCatalyst is the only tool that finds those conversations every day, analyses your brand DNA from your website, and delivers ready-to-paste, natural-sounding comments that feel 100% human.",
+  "thumbnailUrl": "/objects/uploads/af15bd68-6d38-4d55-9767-ba957178c5fe",
+  "demoUrl": "https://commentcatalyst.com",
+  "replitProjectUrl": "https://replit.com/@kondasviktor/Comment-Catalyst",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "46989929",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T13:54:47.081Z",
+  "updatedAt": "2026-04-10T16:24:44.184Z",
+  "tags": [
+    {
+      "id": "b7b08787-fda8-4efd-bd54-6f7808f50e8b",
+      "name": "social media"
+    },
+    {
+      "id": "3cbd0c71-2f2e-467c-bd26-dc5368d06453",
+      "name": "facebook"
+    },
+    {
+      "id": "9c38cb3e-47ea-4270-9b81-210cd48b875a",
+      "name": "instagram"
+    },
+    {
+      "id": "bdcc3287-cadd-411e-9401-d6b303fbc1f4",
+      "name": "comment"
+    },
+    {
+      "id": "90970939-1309-4a75-a201-7574f5c64992",
+      "name": "engagement"
+    }
+  ],
+  "user": {
+    "id": "46989929",
+    "firstName": "Viktor",
+    "lastName": "Kondas",
+    "displayName": "Viktor Kondas",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6b7b5106-93cd-43d1-a93d-2d1322a91d3c",
+      "title": "CommentCatalyst turns public social media conversations into free, high-intent leads \u2014 by using AI to find posts where your next customer is already asking the question you answer.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kondasviktor/Comment-Catalyst",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46989929",
+      "projectId": "7c3eb054-ebc8-44f7-890c-819696e37848",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T14:35:59.820Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T14:35:56.599Z",
+      "updatedAt": "2026-04-02T14:36:00.080Z"
+    },
+    {
+      "id": "161a5ff9-ecf5-4b53-a93e-84a3ba2f8c70",
+      "title": "CommentCatalyst turns public social media conversations into free, high-intent leads \u2014 by using AI to find posts where your next customer is already asking the question you answer.",
+      "description": "No other tool on the market is built from the ground up around comment engagement as a growth channel \u2014 CommentCatalyst is the first. While every other social media tool focuses on posts, ads, or scheduling, we focus on the one free, high-intent moment nobody else captures: the comments section where your ideal customers are already asking for exactly what you offer. Paste your website URL and our AI reads your Brand DNA in seconds \u2014 your values, tone, and niche keywords. From there, a daily pipeline email lands in your inbox each morning with curated Facebook and Instagram leads, relevance scores, and ready-to-post AI-drafted comment replies. It's built entirely on Replit using a TypeScript monorepo with Express, React, Stripe subscriptions, Resend for daily digests, and Apify for live social data \u2014 a production-grade SaaS that a solo founder can be live on in minutes, not months.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kondasviktor/Comment-Catalyst",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46989929",
+      "projectId": "7c3eb054-ebc8-44f7-890c-819696e37848",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:57:13.361Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T14:57:09.868Z",
+      "updatedAt": "2026-04-02T14:57:13.623Z"
+    },
+    {
+      "id": "67c98cd3-6824-4eaf-8636-94025ae4a253",
+      "title": "Week 3 - Launch",
+      "description": "CommentCatalyst targets social media managers, e-commerce brand owners, and cause-driven entrepreneurs who struggle to maintain consistent engagement across platforms. Distribution strategy: organic outreach through Instagram and Facebook groups focused on digital marketing and e-commerce, comment-based promotion in relevant communities, and an early-access waitlist to build a qualified lead list before full launch. Long-term, the product sells itself through the time it saves \u2014 the plan is to activate word-of-mouth by offering a generous free tier to early adopters.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kondasviktor/Comment-Catalyst",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46989929",
+      "projectId": "7c3eb054-ebc8-44f7-890c-819696e37848",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:54:29.610Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:54:26.554Z",
+      "updatedAt": "2026-04-09T14:54:29.936Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

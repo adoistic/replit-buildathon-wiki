@@ -1,0 +1,260 @@
+{
+  "id": "0c5d40c1-7497-4ce1-a6f0-73f517081d89",
+  "name": "The Capability Engine",
+  "description": "The Capability Engine is a behavioural capability-building platform for leaders. Rather than putting people through conventional training programmes that fade within days, it works through structured capability sprints \u2014 short, focused cycles of skill-building paired with real-world application and AI-powered feedback. Leaders practise the behaviours that matter most to their role, get critique on how they're applying them, and build genuine capability over time through repetition and reflection. The platform closes the gap between knowing what good leadership looks like and actually doing it consistently \u2014 turning intent into embedded behaviour.",
+  "thumbnailUrl": "/objects/uploads/86f6271f-52dc-4b4d-9df0-735bb3207983",
+  "demoUrl": "https://leadership-loop.replit.app/",
+  "replitProjectUrl": "https://replit.com/@amieduggan/Leadership-Loop",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48959387",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 12,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T13:02:39.815Z",
+  "updatedAt": "2026-04-09T15:53:39.903Z",
+  "tags": [
+    {
+      "id": "df6d05c6-11dd-4f55-95e1-b7b5b85a2d16",
+      "name": "leadership"
+    },
+    {
+      "id": "1e8b0071-f8b0-408a-96e1-64f6d2253902",
+      "name": "learning"
+    }
+  ],
+  "user": {
+    "id": "48959387",
+    "firstName": "Amie",
+    "lastName": "Lockwood",
+    "displayName": "Amie Lockwood",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b0d65509-740e-478f-a18c-4b99673c0cc7",
+      "title": "Most leaders know what good leadership looks like \u2014 they just can't make it stick under pressure, which is why Leadership Loop replaces one-off training with structured capability sprints that build real behavioural change through practice, repetition, and AI-powered feedback.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@amieduggan/Mission-Manager-Core",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48959387",
+      "projectId": "0c5d40c1-7497-4ce1-a6f0-73f517081d89",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T21:30:20.136Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T21:30:17.594Z",
+      "updatedAt": "2026-03-26T21:30:20.399Z"
+    },
+    {
+      "id": "75fdc604-bd94-4a4a-abc4-6dec07bbb443",
+      "title": "Leaders know what good leadership looks like, but without a structured way to repeatedly practise it under realistic pressure, that knowledge never becomes consistent behaviour.",
+      "description": "I changed the name from Leadership Loop to The Capability Engine. I reduced the number of skills from 10 to 6, so that I can focus on quality. I also increased the level of challenge so this product isn't focussed on new leaders. I tweaked the design to make it more accessible and spent a long time on the landing page, simplifying it and trying to focus on the benefits of the investment.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@amieduggan/Leadership-Loop",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48959387",
+      "projectId": "0c5d40c1-7497-4ce1-a6f0-73f517081d89",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T15:08:29.858Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T15:08:25.818Z",
+      "updatedAt": "2026-04-09T15:08:30.185Z"
+    },
+    {
+      "id": "152e67ca-9363-417b-8669-a59893c567af",
+      "title": "Week 3 - Launch",
+      "description": "My strategy is to build The Capability Engine in the open\u2014growing a highly engaged base of beta testers while actively collaborating with the Learning & Development community. This approach allows me to refine the product in real time, grounded in genuine user feedback and practical application.\n\nBy sharing the journey publicly, I\u2019m creating visibility, credibility, and momentum from day one. Once I\u2019ve established a strong core user base and demonstrated clear, measurable value, I will transition to a paid model\u2014confident that the product is proven, relevant, and ready to scale.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@amieduggan/Leadership-Loop",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48959387",
+      "projectId": "0c5d40c1-7497-4ce1-a6f0-73f517081d89",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:40:09.434Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:39:28.410Z",
+      "updatedAt": "2026-04-09T15:40:09.762Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

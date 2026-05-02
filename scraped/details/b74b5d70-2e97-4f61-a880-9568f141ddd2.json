@@ -1,0 +1,302 @@
+{
+  "id": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
+  "name": "Vaani",
+  "description": "An AI-powered speech therapy platform designed specifically for stroke patients to rebuild their communication skills. It enables structured, daily practice through interactive lessons, visual cues, and speaking exercises, helping patients improve speech, comprehension, and confidence from the comfort of their home.",
+  "thumbnailUrl": "/objects/uploads/8e24986f-8525-4b18-94fa-545e6d66eb3a",
+  "demoUrl": "https://speech-therapy-aid--shipram.replit.app/",
+  "replitProjectUrl": "https://replit.com/@52748441/Speech-Therapy-Aid",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "52748441",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 41,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T11:13:28.012Z",
+  "updatedAt": "2026-04-10T15:43:51.507Z",
+  "tags": [
+    {
+      "id": "6a1c9820-d6f9-4d63-b33c-58181b5e3f56",
+      "name": "medtech"
+    },
+    {
+      "id": "53a37133-5f4c-409f-b8da-e277d36bc055",
+      "name": "healthcare"
+    },
+    {
+      "id": "06c6ad27-1817-45a8-82c5-4cf4a472ae1c",
+      "name": "speech therapy"
+    },
+    {
+      "id": "e8eb6ad1-00b5-4a60-92d5-4cbfd1b03353",
+      "name": "stroke patient"
+    },
+    {
+      "id": "8fa132a7-5422-4a56-94f1-b4a0dcff070d",
+      "name": "rehabilitation"
+    }
+  ],
+  "user": {
+    "id": "52748441",
+    "firstName": "Shipra",
+    "lastName": "M",
+    "displayName": "Shipra M",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e381c44f-869b-424c-bd48-5e5148d32c9e",
+      "title": "Speech Therapy Aid Vanni \u2014 a structured, home-based speech therapy platform built specifically for stroke and brain injury recovery. It\u2019s bilingual in English and Hindi, powered by AI, and designed from the ground up to make recovery simple, consistent, and accessible.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@52748441/Speech-Therapy-Aid",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52748441",
+      "projectId": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T17:28:16.968Z",
+      "isLate": true,
+      "createdAt": "2026-03-27T11:29:38.471Z",
+      "updatedAt": "2026-03-27T17:28:17.640Z"
+    },
+    {
+      "id": "244efbac-5822-41a9-a61d-abd23aebfa4a",
+      "title": "I'm solving the lack of accessible, structured, and continuous speech practice for stroke patients by providing an AI-powered platform that enables daily, guided recovery at home.",
+      "description": "Yes,I refined the product to focus more on AI-driven speech therapy. Now patients can actively practice speaking and receive real-time feedback to improve their speech clarity and confidence. I introduced a tap-to-speak feature where tapping on any card automatically plays its content, making learning more interactive.\n\nI also added a detailed scoring system based on clarity, pronunciation, and completeness, along with personalized tips to help patients improve their scores. Patients can listen to their own recorded voice after speaking and also hear the correct pronunciation for better learning.\n\nAdditionally, enhanced the user experience with a better color theme and a more user-friendly landing page.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@52748441/Speech-Therapy-Aid",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52748441",
+      "projectId": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T05:53:27.821Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T05:53:24.256Z",
+      "updatedAt": "2026-04-01T05:53:28.147Z"
+    },
+    {
+      "id": "eb002330-e14f-4f45-af9d-2d460d7c8614",
+      "title": "Week 3 - Launch",
+      "description": "To distribute my product, I focus on a highly targeted and relationship-driven approach. I actively connect with patients and speech therapists to understand their needs and introduce my solution in a personalized way. By engaging directly with speech therapists, I encourage them to recommend and use the product as part of their therapy process, which helps build trust and real-world adoption.\n\nI also rely on direct outreach, word-of-mouth, and one-on-one interactions to spread awareness. This allows me to build strong relationships, gather real feedback, and continuously improve the product based on actual user needs.\n\nIn the future, I plan to create user-generated content (UGC) and educational content on platforms like Instagram and YouTube to showcase real use cases, success stories, and product value.\n\nThis approach helps me build trust and drive organic adoption of my product.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@52748441/Speech-Therapy-Aid",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52748441",
+      "projectId": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T13:27:22.350Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:27:17.685Z",
+      "updatedAt": "2026-04-09T13:27:22.668Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "842b7856-1ad4-46f2-9d2d-6d34c2ae91a9",
+      "projectId": "b74b5d70-2e97-4f61-a880-9568f141ddd2",
+      "prizeId": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:44:01.043Z",
+      "prize": {
+        "id": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Judges Favorite)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Judges Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 13,
+        "createdAt": "2026-03-26T18:56:52.754Z"
+      }
+    }
+  ]
+}

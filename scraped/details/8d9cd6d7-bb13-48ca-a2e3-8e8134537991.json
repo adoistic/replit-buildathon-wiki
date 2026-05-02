@@ -1,0 +1,183 @@
+{
+  "id": "8d9cd6d7-bb13-48ca-a2e3-8e8134537991",
+  "name": "MyMusic.FM",
+  "description": "MyMusic.FM \u2014 your music taste, made public.\n\nWe've all been there. You're at a birthday party, a backyard BBQ, or a house party, and someone hooks their phone up to the speaker and starts playing banger after banger off YouTube. You're shazaming, screenshotting, asking \"wait, who is this?!\" \u2014 and then the next morning\u2026 nothing. You can't remember a single artist or song name. \nThe vibe is gone, and so is the music.\n\nThat's exactly the problem MyMusic.FM solves. It's a site where you build a beautiful public profile of the music you actually love, and share it with one simple link: mymusic.fm/@yourname. \nSo next time you're the DJ at the party, instead of people fumbling for Shazam, you just say \"it's all on my MyMusic\" \u2014 and they've got the whole night's playlist in their pocket forever.\n\nThink of it like a digital record crate. You curate it, decorate it, and show it off.\n\nA few things that make it fun:\n1. Add tracks straight from YouTube. Paste a video or playlist link and it gets pulled into your collection in seconds. \n2. Organize your way. Make categories like \"Party Starters,\" \"Late Night Drives,\" or \"Birthday Vibes\" and give each one its own icon and color. Add tags for moods or genres so visitors can filter through your taste.\n3. Built-in player. Friends who visit your profile can hit play and listen right there on the page. No jumping to another app.\n4. Pin your favorites. Put your top tracks at the top of your profile so visitors see your absolute best picks first.\n5. Synthwave look. The whole site has this neon, retro-futuristic vibe \u2014 glowing cards, gradient backgrounds, the works. It actually feels like a place you want to hang out in, not just another boring playlist app.\n\nSo if you're tired of great songs disappearing into thin air the morning after, give it a try. Drop your profile link in the replies \u2014 I'd love to see what everyone's listening to.\n\n",
+  "thumbnailUrl": "/objects/uploads/58a1482c-012b-48a3-926f-73531a9176b2",
+  "demoUrl": "https://mymusic.fm/",
+  "replitProjectUrl": "https://replit.com/@38074926/Tube-Curator",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+  "userId": "38074926",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": "2026-05-02T14:40:26.709Z",
+  "createdAt": "2026-05-02T14:40:25.859Z",
+  "updatedAt": "2026-05-02T19:33:02.521Z",
+  "tags": [
+    {
+      "id": "aea726ac-7b44-411d-8e5b-460ad8d4ae60",
+      "name": "music"
+    },
+    {
+      "id": "a73b4ad9-87d7-4fb8-bbcf-c0c7393c5654",
+      "name": "music society"
+    },
+    {
+      "id": "2c372022-b862-4076-9bf4-407eeecd11eb",
+      "name": "youtube"
+    }
+  ],
+  "user": {
+    "id": "38074926",
+    "firstName": "Adrian",
+    "lastName": "Baussen",
+    "displayName": "Adrian Baussen",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1773924016972_05a697b6e6346efba5d029c806808538.png"
+  },
+  "buildathon": {
+    "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
+    "name": "Replit 10 Year Buildathon",
+    "slug": "replit-10-year-buildathon",
+    "headline": "Replit Agent is free on May 2nd",
+    "description": "Replit Agent is free for everyone to celebrate our 10th birthday \ud83c\udf89 Enter our 24-hour build-a-thon for a chance to win from over $100K in prizes.",
+    "heroImageUrl": "/objects/uploads/675e5726-8d8f-4179-aa3a-f6f21fd8a3a2",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=45PTD_q9r0w",
+    "startDate": "2026-05-02T12:00:00.000Z",
+    "endDate": "2026-05-03T12:00:00.000Z",
+    "isActive": true,
+    "isFeatured": true,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "finalist",
+      "winner",
+      "missing_checkpoint"
+    ],
+    "topQualifierStatuses": null,
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": null,
+    "heroCallouts": "[{\"icon\":\"Clock\",\"text\":\"24hrs to Build\"},{\"icon\":\"Trophy\",\"text\":\"$100k+ in Prizes\"},{\"icon\":\"Star\",\"text\":\"Community Voting\"},{\"icon\":\"Gift\",\"text\":\"Free Agent for All\"}]",
+    "teamsEnabled": false,
+    "enforceProjectEligibility": false,
+    "requireReplitProject": false,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 50,
+    "adminWeight": 30,
+    "crowdWeight": 20,
+    "communityTag": "replit10-buildathon",
+    "rulesContent": "<h2><strong>Eligibility:</strong></h2><p>The Contest is subject to all applicable federal, state, and local laws and regulations. Void where prohibited. Employees of Replit, Inc., (\u201cSponsor\u201d), their respective affiliates, subsidiaries, advertising and promotion agencies, suppliers and their immediate family and/or household members of each are not eligible.</p><h2><strong>Agreement to Rules:</strong></h2><p>By participating, you agree to be bound by these Rules, and you represent and warrant that you meet the eligibility requirements set forth herein. In addition, you agree to accept the decisions of Sponsor as final and binding as they relate to the contest and any winning or payment.</p><h2><strong>Contest Period:</strong></h2><p>Entries will be accepted online during the Contest Period or when Sponsor declares the Contest ended (via an update to the Contest Period), whichever occurs sooner.</p><h2><strong>Entry requirements:</strong></h2><p>The entry must fulfill all Contest requirements as specified to be eligible to win. Entries that are not complete or do not adhere to the rules may be disqualified at the sole discretion of Sponsor. You may not enter more times than indicated by using accounts, identities or devices in an attempt to circumvent the rules. If you use fraudulent methods or otherwise attempt to circumvent the rules your submission may be removed from eligibility at the sole discretion of Sponsor<strong>.</strong></p><h2><strong>Prizes; Odds:</strong> \u00a0</h2><p>The specifics of the prize shall be solely determined by the Sponsor. No cash or other prize substitution permitted except at Sponsor's discretion. The prize is non-transferable. Any and all prize related expenses, including without limitation any and all federal, state, and/or local taxes shall be the sole responsibility of the winner. Acceptance of prize constitutes permission for Sponsor to use the winner's name, likeness, and entry for purposes of advertising and trade without further compensation, unless prohibited by law. The odds of winning depend on the number of eligible entries received.</p><h2><strong>Winner selection and notification:</strong></h2><p>Winners of the Contest will be selected based on the specified criteria. Sponsor shall have no liability for a winner's failure to receive notices due to winners' spam, filter, or other settings or provision of incorrect or otherwise non-functioning contact information. If the selected winner cannot be contacted, is ineligible, fails to claim the prize within 15 days from the time award notification was sent, or fails to timely return a completed and executed declaration and releases as required, prize may be forfeited, and an alternate winner(s) selected.</p><p>The receipt by winner of the prize offered in this Contest is conditioned upon compliance with any and all federal and state laws and regulations. ANY VIOLATION OF THESE OFFICIAL RULES BY ANY WINNER (AT SPONSOR'S SOLE DISCRETION) WILL RESULT IN SUCH WINNER'S DISQUALIFICATION AS WINNER OF THE CONTEST AND ALL PRIVILEGES AS WINNER WILL BE IMMEDIATELY TERMINATED.</p><h2><strong>Rights Granted by you:</strong></h2><p>By entering this content you understand that Sponsor, anyone acting on behalf of Sponsor, or its respective licensees, successors and assigns will have the right, where permitted by law, without any further notice, review or consent to print, publish, broadcast, distribute, and use, worldwide in any media now known or hereafter in perpetuity and throughout the world, your entry, including, without limitation,\u00a0 its contents including images, and winner's name, portrait, picture, voice, likeness, image or statements as publicity or information and for trade, advertising, and PR purposes without any further compensation.</p><h2><strong>Terms:</strong></h2><p>Sponsor<strong> </strong>reserves the right, in its sole discretion to cancel, terminate, modify or suspend the Contest should (in its sole discretion) a virus, bug, non-authorized human intervention, fraud or other causes beyond its control corrupt or affect the administration, security, fairness or proper conduct of the Contest. In such case, Sponsor may select the recipients from all eligible entries received prior to and/or after (if appropriate) the action taken by Sponsor.\u00a0 Sponsor<strong> </strong>reserves the right at its sole discretion to disqualify any individual who tampers or attempts to tamper with the entry process or the operation of the Contest or violates these Terms &amp; Conditions.</p><p>Sponsor<strong> </strong>has the right, in its sole discretion, to maintain the integrity of the Contest, to void votes for any reason, including, but not limited to; multiple entries where the contest does not allow for multiple entries. Sponsor<strong> </strong>reserves the right to enjoin and seek damages from any person violating these rules or interfering with the Contest to the fullest extent permitted by law.</p><h2><strong>Limitation of Liability:</strong></h2><p>By entering you agree to release and hold harmless Sponsor<strong> </strong>and its subsidiaries, affiliates, advertising and promotion agencies, partners, representatives, agents, successors, assigns, employees, officers and directors from any liability, illness, injury, death, loss, litigation, claim or damage that may occur, directly or indirectly, whether caused by negligence or not, from (i) such entrant's participation in the Contest and/or his/her acceptance, possession, use, or misuse of any prize or any portion thereof, (ii) technical failures of any kind; (iii) the unavailability or inaccessibility of any Internet service; (iv) unauthorized human intervention in any part of the entry process; (v) electronic or human error which may occur in the administration of the Contest or the processing of entries.</p><h2><strong>Disputes:</strong></h2><p>THIS CONTEST IS GOVERNED BY THE LAWS OF CALIFORNIA, WITHOUT RESPECT TO CONFLICT OF LAW DOCTRINES. Any and all disputes which cannot be resolved between the parties and causes of action arising out of or connected with this Contest, shall be resolved individually, without resort to any form of class action, exclusively before a court located in San Francisco, California, having jurisdiction. Further, in any such dispute, under no circumstances will participant be permitted to obtain awards for, and hereby waives all rights to claim punitive, incidental, or consequential damages, including reasonable attorneys' fees, other than participant's actual out-of-pocket expenses (i.e. costs associated with entering this Contest), and participant further waives all rights to have damages multiplied or increased.</p><h2><strong>Privacy Notice</strong>:\u00a0</h2><p>Information submitted with an entry is subject to the Privacy Notice stated at<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://replit.com/site/privacy\"> https://replit.com/site/privacy</a> .</p><h2><strong>Winners List &amp; Sponsor:</strong></h2><p>To obtain a copy of the winner's name(s) or a copy of these Official Rules, mail your request along with a stamped, self-addressed envelope to: Replit, Inc. 1001 E. Hillsdale Blvd, Foster City, CA 94404. Requests must be received no later than thirty (30) days after the Contest Period closes.</p><p></p>",
+    "submissionGracePeriodMinutes": null,
+    "createdBy": "49930869",
+    "createdAt": "2026-04-28T20:46:54.980Z"
+  },
+  "submissions": [
+    {
+      "id": "f9bc3898-0932-46d2-a71e-65dcd0d77b5e",
+      "title": "Adrian",
+      "description": "Do you remember that frustrating moment when you hear a life-changing track at a party, only to realize the next morning you\u2019ve forgotten every single detail about it. \nMyMusicFM allows users to create a public, shareable music collection where their music taste is beautifully curated and accessible through a single, simple link.\n\nWhy It deserves the prize?\n- It ends the \"Shazam fumble\" at social events. Instead of guests frantically trying to identify songs, a host can provide one link that preserves the entire night's playlist for their audience forever.\n\n- Do you remember mixtapes back in the day? Create your own mixtapes, it moves away from the \"noise\" of infinite playlists and allows users to create rare and hard-to-find collections of awesome Youtube videos/music tracks.\n\n- Allow users to import tracks directly from YouTube and play them via a built-in player, it removes the \"app-switching\" barriers that usually kill music sharing.\n\nHope you enjoy it. \nHere is my mixtape \ud83d\ude09: https://mymusic.fm/@mooncake\n\nP.S I'm experimenting with Spotify and Soundcloud, MyMusic.FM might integrate new music providers in the future.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@38074926/Tube-Curator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "userId": "38074926",
+      "projectId": "8d9cd6d7-bb13-48ca-a2e3-8e8134537991",
+      "formId": "3d1c68f8-0438-478e-b687-eaaaad5a903d",
+      "submittedAt": "2026-05-02T19:33:00.404Z",
+      "isLate": false,
+      "createdAt": "2026-05-02T19:32:59.188Z",
+      "updatedAt": "2026-05-02T19:33:00.404Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "b7ffadbe-f8d0-408e-9607-be1466e676b5",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Progress in 24 hours",
+      "description": "How far did you get in 24 hours? Show us the before-and-after. We're looking at the difference between where you started and where you ended up.",
+      "maxScore": 10,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Little visible progress between start and end",
+        "No clear before/after to evaluate",
+        "Project appears to be a finished older work with no new development"
+      ],
+      "highIndicators": [
+        "Significant progress shown over the 24-hour window",
+        "Clear before-and-after demonstration",
+        "Ambitious scope tackled within the time limit"
+      ]
+    },
+    {
+      "id": "82f71eff-6ab8-445a-9df2-00fd8a195705",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Execution",
+      "description": "Does the project actually work? Is it polished? We're looking at functionality, design, and the overall craft of what you built.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "App crashes or has broken core features",
+        "Rough, incomplete UI",
+        "Critical bugs in main user flow"
+      ],
+      "highIndicators": [
+        "Stable, fully functional build",
+        "Polished, thoughtful design",
+        "Core features work end-to-end"
+      ]
+    },
+    {
+      "id": "0dfe8554-b102-4fd3-8ae8-4a21f9b51561",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Story",
+      "description": "Did your video and social post make us feel something? We want to see the human behind the build \u2014 what you were going for, why it matters, and how it came together.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "No narrative or context behind the build",
+        "Generic, faceless submission",
+        "No social post or video"
+      ],
+      "highIndicators": [
+        "Compelling story about what was built and why",
+        "Personality and authenticity come through",
+        "Strong video that shows the human and the work"
+      ]
+    },
+    {
+      "id": "598d9239-e176-461e-961f-db5cca287a5a",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Use of Agent",
+      "description": "Are you pushing what's possible with Replit Agent? We want to see creative, ambitious use of the tools \u2014 not just a default prompt.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "- Minimal or surface-level use of Agent",
+        "Default outputs with little iteration",
+        "No evidence of working with Agent's capabilities"
+      ],
+      "highIndicators": [
+        "Deep, iterative use of Agent throughout the build",
+        "Creative prompting or workflow choices",
+        "Clearly leveraged Agent to do more than would otherwise be possible"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

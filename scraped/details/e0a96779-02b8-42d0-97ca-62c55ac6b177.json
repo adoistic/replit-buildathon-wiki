@@ -1,0 +1,278 @@
+{
+  "id": "e0a96779-02b8-42d0-97ca-62c55ac6b177",
+  "name": "JoinVibez \u2013 Find Your People (Social App)",
+  "description": "Vibez is a social discovery platform that helps people connect with others who share their interests, energy, and lifestyle.\n\nInstead of endless scrolling or random connections, Vibez helps users match their vibe through shared activities, music tastes, and local events.\n\nUsers can:\n\u2022 Discover people with similar interests\n\u2022 Join or create groups around activities and hangouts\n\u2022 Find local events like concerts, festivals, workouts, or social meetups\n\u2022 Chat, connect, and plan real-world experiences\n\nThe platform is designed to bring back real social interaction, making it easier for people to find their community both online and in real life.\n\nBuilt using Replit Agent 4, Vibez demonstrates how AI-assisted development can rapidly create a full social platform with modern UI, responsive design, and real-time interaction features.",
+  "thumbnailUrl": "/objects/uploads/8558437d-688a-4fb5-8dc8-dedd5fbf3bc5",
+  "demoUrl": "https://joinvibez.com",
+  "replitProjectUrl": "https://replit.com/@baquerocar023/Vibez-Find-Your-People",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "47786835",
+  "legacyTags": [
+    "social-network",
+    "community",
+    "events",
+    "groups",
+    "real-world-connections"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 20,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:29:58.237Z",
+  "updatedAt": "2026-04-15T22:09:03.078Z",
+  "tags": [
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    },
+    {
+      "id": "760780fc-b0bb-4c50-97e6-dbec378309a2",
+      "name": "travel"
+    },
+    {
+      "id": "afed3dcb-09d9-4670-b3f0-d1f64777b45e",
+      "name": "discovery"
+    }
+  ],
+  "user": {
+    "id": "47786835",
+    "firstName": "Carlos A.",
+    "lastName": "Baquero",
+    "displayName": "Carlos A. Baquero",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1767383922199_bcd45bb90616a95dcd8d86da4ac365d8.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d6f2be51-ab43-4440-9a04-be7e09ae3ece",
+      "title": "The problem I\u2019m trying to solve is that it\u2019s surprisingly hard to find your people. Most platforms today focus on followers, dating, or just listing events, but none really help you connect with people who share your vibe.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@baquerocar023/joinvibez",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47786835",
+      "projectId": "e0a96779-02b8-42d0-97ca-62c55ac6b177",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T08:30:01.182Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T08:30:01.217Z",
+      "updatedAt": "2026-03-26T08:30:01.217Z"
+    },
+    {
+      "id": "a40638f3-5812-4690-86d3-fafdf5f3d2cb",
+      "title": "People struggle to form real-life connections because current social and dating apps prioritize paid visibility and superficial matching over authentic, fair, and safe interactions.",
+      "description": "PART 2 Link: https://www.loom.com/share/c657bfb504cc4a77989fcba2e172d347\n\nYes, it was a major shift focused on making the product real instead of simulated.\n\n-Rebuilt the landing page to shift from a SaaS feel to a real social experience\n-Removed demo content and made Discover fully live with real users and events\n-Added dynamic radius expansion so the app always feels active\n-Implemented live feedback immediately (fixed clickable boxes and scroll issues)\n-Doubled down on \u201cFair for Everyone\u201d after identifying decline in subscription-based models, and began exploring alternative monetization through partnerships, gifts, and profile upgrades\n-Continued building safety-first systems (verification, reporting, moderation)\n\nThis wasn\u2019t just iteration, it was aligning the product with how people actually use social apps in real life.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47786835",
+      "projectId": "e0a96779-02b8-42d0-97ca-62c55ac6b177",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:21:19.313Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T14:21:14.014Z",
+      "updatedAt": "2026-04-02T14:26:55.667Z"
+    },
+    {
+      "id": "baee4c3a-cf0d-4566-8a26-de7b0719a488",
+      "title": "Week 3 - Launch",
+      "description": "We\u2019re focusing on a mix of organic growth, community, and real-world distribution.\n\nOn the digital side, we\u2019re sharing consistent short-form content (Reels, TikTok, Instagram) showing real product progress, features, and use cases. We\u2019re also building a waitlist to create early demand and onboarding a small, high-quality founding user base.\n\nOn the ground, we\u2019re actively testing in real environments: handing out QR code cards at high-traffic events (like local markets and college-heavy areas) to get live user feedback, validate interest, and capture real interactions for marketing content.\n\nWe\u2019re also exploring partnerships in the events and entertainment space to connect users directly to real-world experiences.\n\nThe goal is to grow through authentic usage, real interactions, and word-of-mouth.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@baquerocar023/Vibez-Find-Your-People",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47786835",
+      "projectId": "e0a96779-02b8-42d0-97ca-62c55ac6b177",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:05:35.431Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:05:30.341Z",
+      "updatedAt": "2026-04-09T15:05:35.756Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

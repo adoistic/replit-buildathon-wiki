@@ -1,0 +1,260 @@
+{
+  "id": "56d6e0b2-c3bb-4e40-92e0-ee3c2586a6ef",
+  "name": "A Revenue Leak Finder",
+  "description": "Find hidden revenue in your business in 60 seconds!\n",
+  "thumbnailUrl": "/objects/uploads/c2835f60-c93f-4a73-8633-ea9eeb093338",
+  "demoUrl": "https://revenue-leak-finder.replit.app",
+  "replitProjectUrl": "https://replit.com/@michael1140/Revenue-Leak-Finder",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40314041",
+  "legacyTags": [
+    "automation",
+    "revenue",
+    "analytics",
+    "creator tools",
+    "money management"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:59:38.641Z",
+  "updatedAt": "2026-03-31T16:50:33.200Z",
+  "tags": [
+    {
+      "id": "425bb43f-5b6c-4fd7-a817-70240b96aa36",
+      "name": "creator tools"
+    },
+    {
+      "id": "c852b0d1-48ae-4244-82b6-bdff7e01c1c6",
+      "name": "money management"
+    },
+    {
+      "id": "6e725c5d-eda4-4c23-a6c4-bdabdd5419bc",
+      "name": "revenue"
+    },
+    {
+      "id": "ba2e91f7-3b74-4cbc-9931-69eec9d32df7",
+      "name": "automation"
+    },
+    {
+      "id": "77c1a352-6836-425a-8d39-30c17bfa8d0b",
+      "name": "analytics"
+    }
+  ],
+  "user": {
+    "id": "40314041",
+    "firstName": "Michael",
+    "lastName": "Pierce",
+    "displayName": "Michael Pierce",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL25oFPsWd7TZ5go2Iw4Pr4hv-AG9hmqioGgX_moDm2HQdqvQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d2ce06a3-659b-4123-ab3c-36cb6312f753",
+      "title": "The sharp, low-key operator who quickly spots where you\u2019re losing money, explains it in plain language, and shows you exactly how to fix it \u2014 without making a big deal about it.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40314041",
+      "projectId": "56d6e0b2-c3bb-4e40-92e0-ee3c2586a6ef",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:08.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T23:35:11.703Z",
+      "updatedAt": "2026-03-26T20:38:08.700Z"
+    },
+    {
+      "id": "bc131cad-e8de-4bc8-b080-10d48b2c0f1e",
+      "title": "Creators, musicians, influencers, and small business owners lose thousands of dollars each month from unclaimed royalties, disabled platform features, and missed monetization opportunities they don't even know about - Revenue Leak Finder uses AI to scan their profile and show them exactly where the money is hiding and how to recover it.",
+      "description": "No major pivot. The core idea stayed the same from day one: an AI-powered audit engine that helps creators discover hidden monetization gaps. What evolved was the depth \u2014 we started with a simple scan and progressively layered on niche-specific follow-up questions (music distributors, PRO registration, sync licensing for musicians; posting frequency and repurposing for content creators), social sharing with Open Graph previews, an admin dashboard, and a polished pitch deck. The vision sharpened, but it never changed direction. Podcast on this app https://www.spreaker.com/episode/i-built-an-ai-that-finds-hidden-revenue-in-your-business-test-it-live--71024779",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40314041",
+      "projectId": "56d6e0b2-c3bb-4e40-92e0-ee3c2586a6ef",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T18:42:03.597Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T18:41:59.857Z",
+      "updatedAt": "2026-04-01T21:46:20.825Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

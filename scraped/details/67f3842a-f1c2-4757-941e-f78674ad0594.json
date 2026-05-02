@@ -1,0 +1,272 @@
+{
+  "id": "67f3842a-f1c2-4757-941e-f78674ad0594",
+  "name": "Wardian - Release Management Intelligence",
+  "description": "Wardian is a release management intelligence platform built for IT and software teams. Its core purpose is to automate the painful, manual process of assessing how software vendor updates affect a company or individual. Wardian provides summaries of releases, impact assessments to your systems, and suggestions of features to add to your software",
+  "thumbnailUrl": "/objects/uploads/df21ece1-4de5-49fc-aa5c-88762d8ad5fc",
+  "demoUrl": "https://life-science-ai-workforce.replit.app/wardian-app",
+  "replitProjectUrl": "https://replit.com/@ryan1720/Life-Science-AI-Workforce",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51108739",
+  "legacyTags": [
+    "lifesciences",
+    "workforce",
+    "b2b"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:45:02.948Z",
+  "updatedAt": "2026-04-09T20:01:07.037Z",
+  "tags": [
+    {
+      "id": "305fea62-27df-4deb-85d6-548fcc69ce68",
+      "name": "release mgmt"
+    },
+    {
+      "id": "6440a7cb-c87b-4c54-874f-f3d3fea01c60",
+      "name": "b2b"
+    },
+    {
+      "id": "491dfd06-e81a-4495-94f8-abbdc1fdd8de",
+      "name": "lifesciences"
+    },
+    {
+      "id": "6e126b48-6ad6-4ecd-88a6-ad005595781d",
+      "name": "workforce"
+    }
+  ],
+  "user": {
+    "id": "51108739",
+    "firstName": "Ryan",
+    "lastName": "Hoffman",
+    "displayName": "Ryan Hoffman",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI8v_RTbztkLTQ58uu3s-CQ8Acu7ux6TBgyuRDtRy4Y5-9oLw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "373992a3-0d11-4549-8ddb-41c1fbdff17b",
+      "title": "Life sciences companies spend hundreds of hours manually documenting the compliance impact of vendor software updates, and Wardian uses AI to automatically analyze, classify, and generate that documentation in minutes instead of days.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ryan1720/Life-Science-AI-Workforce",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51108739",
+      "projectId": "67f3842a-f1c2-4757-941e-f78674ad0594",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:24:20.550Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T14:35:17.086Z",
+      "updatedAt": "2026-03-26T15:24:20.818Z"
+    },
+    {
+      "id": "1d337e89-e71a-407c-880f-42770f4e23e7",
+      "title": "Wardian automates the compliance documentation that life sciences companies are required to produce every time a vendor updates a validated software system, turning what used to be 30\u201340 hours of manual work into a five-minute, AI-generated analysis.",
+      "description": "There was a meaningful shift however it was more of a focusing than a full pivot. Wardian went from being positioned as a general \"compliance intelligence\" product to having a specific market category: Release & Upgrade Management Platform. Compliance intelligence is now the differentiator underneath that category, not the category itself. Additionally the workforce metaphor was locked in. The copy shifted from \"Wardian analyzes your releases\" to \"your Wardian team analyzes your releases.\" This reframes the product from a software tool to a dedicated team you bring in. That distinction matters a lot for how a pharma IT buyer justifies the purchase, because they're used to staffing compliance work not licensing software for it.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ryan1720/Life-Science-AI-Workforce",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51108739",
+      "projectId": "67f3842a-f1c2-4757-941e-f78674ad0594",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:08:16.768Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:08:13.183Z",
+      "updatedAt": "2026-04-02T15:08:17.030Z"
+    },
+    {
+      "id": "8e12b800-4b7d-4f5d-a14f-9ac0c8b269bf",
+      "title": "Week 3 - Launch",
+      "description": "We're going direct first \u2014 targeting Validation Leads and Quality Directors at mid-size pharma and biotech companies. We have a warm pipeline from industry relationships, an active contracting conversation underway, and a public launch scheduled for late April. Our beachhead is companies running 3\u201310 validated systems who are already paying consultants to do this work manually.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ryan1720/Life-Science-AI-Workforce",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51108739",
+      "projectId": "67f3842a-f1c2-4757-941e-f78674ad0594",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:48:49.344Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:46:51.357Z",
+      "updatedAt": "2026-04-09T15:48:49.615Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

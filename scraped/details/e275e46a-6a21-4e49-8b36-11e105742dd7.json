@@ -1,0 +1,268 @@
+{
+  "id": "e275e46a-6a21-4e49-8b36-11e105742dd7",
+  "name": "Relio CRM",
+  "description": "Relio CRM is a flexible, low-friction CRM for teams that have outgrown spreadsheets but don\u2019t want the complexity of enterprise platforms. Users can create their own objects, custom fields, and configurable record pages to match the way their business actually works.",
+  "thumbnailUrl": "/objects/uploads/bc84fc9e-2c6b-4048-b4f4-a41c8c7fb1f2",
+  "demoUrl": "https://relio-crm.replit.app/",
+  "replitProjectUrl": "https://replit.com/@Wim-van-dervan/Relio-Core-Builder",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Growteq Team",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "22854445",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-28T16:00:14.928Z",
+  "updatedAt": "2026-04-09T23:26:20.166Z",
+  "tags": [
+    {
+      "id": "6d7cad8e-efcb-4aa9-89eb-abd1c5eae635",
+      "name": "crm"
+    },
+    {
+      "id": "d5a5418e-aa26-4d87-9897-7a92221778fa",
+      "name": "b2b saas"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "a6b3bf99-715b-42e5-93d2-59cab70422c5",
+      "name": "business tools"
+    }
+  ],
+  "user": {
+    "id": "22854445",
+    "firstName": "Wim van der",
+    "lastName": "Giessen",
+    "displayName": "Wim van der Giessen",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775822500553_132df365589bb860fe8d5f2b5ee7ed42.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c8754a0b-8b9a-46e1-af4d-8f901a6a8de3",
+      "title": "Teams are forced into rigid, overly complex CRM systems that don\u2019t adapt to their unique processes, making customization slow, expensive, and frustrating.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "22854445",
+      "projectId": "e275e46a-6a21-4e49-8b36-11e105742dd7",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-28T21:25:46.397Z",
+      "isLate": true,
+      "createdAt": "2026-03-28T21:25:43.904Z",
+      "updatedAt": "2026-03-28T21:25:46.664Z"
+    },
+    {
+      "id": "f7454385-f3d2-45e5-88de-a101b740eca0",
+      "title": "Most CRM systems force businesses to adapt to a rigid, predefined data structure instead of letting them model their own data the way their business actually works.",
+      "description": "Looking at the project, Relio CRM is fundamentally about flexible customization - users can create custom objects and fields. The core idea has stayed consistent, but this week we're extending it with richer field types like picklists and lookups, plus a page builder. These are enhancements rather than pivots.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "22854445",
+      "projectId": "e275e46a-6a21-4e49-8b36-11e105742dd7",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-07T17:24:59.600Z",
+      "isLate": true,
+      "createdAt": "2026-04-07T16:28:35.265Z",
+      "updatedAt": "2026-04-07T17:24:59.927Z"
+    },
+    {
+      "id": "47e1bc61-cd2a-4975-8bf4-773dcd9c2016",
+      "title": "Week 3 - Launch",
+      "description": "Relio CRM is being distributed through a combination of direct outreach and content-led growth. We're targeting operations and revenue teams at startups and scale-ups in non-standard verticals \u2014 real estate, logistics, specialty services \u2014 who've outgrown spreadsheets but don't fit into traditional CRM molds. Distribution channels include:\n (1) a public landing page with a self-serve free tier, \n (2) developer communities and API-first SaaS forums where the \"instant REST API per object\" resonates strongly, \n (3) short-form video demos on LinkedIn and X showing the custom object builder in action, and \n (4) a productized pitch to early design partners who get white-glove onboarding in exchange for case studies.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Wim-van-dervan/Relio-Core-Builder",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "22854445",
+      "projectId": "e275e46a-6a21-4e49-8b36-11e105742dd7",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T09:05:43.394Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T09:05:39.364Z",
+      "updatedAt": "2026-04-08T09:05:43.946Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

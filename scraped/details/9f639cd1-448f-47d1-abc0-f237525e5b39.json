@@ -1,0 +1,272 @@
+{
+  "id": "9f639cd1-448f-47d1-abc0-f237525e5b39",
+  "name": "BuyerBolt",
+  "description": "BuyerBolt helps car shoppers instantly spot good deals, pricing risk, and negotiation opportunities from online listings.",
+  "thumbnailUrl": "/objects/uploads/a15cff0c-9435-4f8a-b320-e33e4056d115",
+  "demoUrl": "https://buyerbolt.replit.app/",
+  "replitProjectUrl": "https://replit.com/@chemaou/BuyerBolt",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39845261",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 18,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-04T14:00:04.702Z",
+  "updatedAt": "2026-04-09T08:40:56.051Z",
+  "tags": [
+    {
+      "id": "975c647d-3215-4f26-967f-400317acf1cd",
+      "name": "webapp"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "731d7dd6-e984-4555-b1f8-33320832c841",
+      "name": "analysis"
+    },
+    {
+      "id": "7e3ff850-3c75-475a-b985-75fe8d9c811d",
+      "name": "automobile"
+    },
+    {
+      "id": "8bbbd8fd-c07a-47aa-9624-67c3c1d84697",
+      "name": "ai productivity"
+    }
+  ],
+  "user": {
+    "id": "39845261",
+    "firstName": "Abdel",
+    "lastName": "Chemaou",
+    "displayName": "Abdel Chemaou",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d3d5dcdb-5d16-4e6b-80ab-6a0e4fddfb74",
+      "title": "BuyerBolt helps car shoppers instantly spot good deals, pricing risk, and negotiation opportunities from online listings.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@chemaou/BuyerBolt",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39845261",
+      "projectId": "9f639cd1-448f-47d1-abc0-f237525e5b39",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-08T06:46:19.246Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T06:46:15.351Z",
+      "updatedAt": "2026-04-08T06:46:19.511Z"
+    },
+    {
+      "id": "e713f4b1-290e-4d5f-9d22-84397040f129",
+      "title": "Buying a used car is confusing and risky because most buyers don\u2019t have a quick, reliable way to know if a listing is a good deal or not.",
+      "description": "Yes \u2014 I refined the idea by narrowing the focus from a broader all-in-one car buying platform to a more specific and practical solution: analyzing used car listings and providing clear deal insights.\n\nThis helped simplify the product, improve usability, and focus on solving one core problem effectively.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@chemaou/BuyerBolt",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39845261",
+      "projectId": "9f639cd1-448f-47d1-abc0-f237525e5b39",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T09:09:36.703Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T08:45:25.331Z",
+      "updatedAt": "2026-04-08T09:09:36.965Z"
+    },
+    {
+      "id": "4c3663e0-6206-466c-b524-ee164b2b2cea",
+      "title": "Week 3 - Launch",
+      "description": "I started by sharing BuyerBolt with friends and family to get early feedback and validate the experience. I\u2019m also using short demo videos (YouTube) to showcase how the product works and make it easy for others to understand it quickly.\nIn parallel, I\u2019ve integrated a newsletter to begin building an audience interested in used car buying tips and product updates. My focus right now is on organic growth and continuous product improvements",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39845261",
+      "projectId": "9f639cd1-448f-47d1-abc0-f237525e5b39",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T06:55:18.495Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T04:37:41.186Z",
+      "updatedAt": "2026-04-09T06:55:57.966Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

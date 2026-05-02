@@ -1,0 +1,254 @@
+{
+  "id": "7c97533a-e5dd-463c-a11d-3682822f5870",
+  "name": "Skincare Scanner",
+  "description": "The Problem\nThe skincare industry is a $150 billion maze of complex chemical names, misleading marketing, and trial-and-error spending. Consumers are overwhelmed, often buying products that clash with their skin type or contain hidden allergens, leading to frustration, wasted money, and damaged skin barriers.\n\nThe Solution\nMeet Skincare Scanner, an intelligent, vision-enabled application that demystifies skincare routines. Built for the modern consumer, Skincare Scanner leverages advanced optical character recognition (OCR) and machine learning to instantly analyze product ingredient lists and match them against a user\u2019s unique dermatological profile. It is the ultimate bridge between complex cosmetic chemistry and consumer confidence.\n\nKey Features\nSnap & Decode (Smart OCR): Users simply take a photo of an ingredient label or scan a barcode. The app instantly translates complex INCI (International Nomenclature of Cosmetic Ingredients) names into plain English, explaining what each ingredient does and its safety rating.\n\nPersonalized Profile Matching: Users input their skin type, concerns (e.g., acne, hyperpigmentation, rosacea), and known sensitivities. The app flags potential irritants, pore-cloggers, or allergens in real-time with a simple \"Safe,\" \"Caution,\" or \"Avoid\" metric.\n\nRoutine Conflict Detection: Not all active ingredients play nicely together. Skincare Scanner alerts users if they are mixing incompatible products (like Retinol and AHA/BHAs) to prevent chemical burns and irritation.\n\nCommunity & AI Alternatives: If a scanned product is a mismatch, the AI instantly recommends highly-rated, budget-friendly alternatives that fit the user\u2019s exact skin profile.\n\nWelcome to the Skincare Scanner!",
+  "thumbnailUrl": "/objects/uploads/527bf278-6d0f-490e-9fc0-f946e18315ba",
+  "demoUrl": "https://skincare-scanner-491035355682.us-west1.run.app/",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51258062",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T02:34:36.589Z",
+  "updatedAt": "2026-04-10T15:45:08.876Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "f3ad4bc2-33df-40b9-90c0-2d1ea18ea3ad",
+      "name": "skin"
+    },
+    {
+      "id": "9616b758-8087-4881-ab3f-b88989019178",
+      "name": "skincare"
+    },
+    {
+      "id": "bf8c0345-ec59-49db-80f6-584e134489a7",
+      "name": "market scan"
+    },
+    {
+      "id": "7ba21221-0bfe-4713-b673-b79647a74502",
+      "name": "scanner"
+    }
+  ],
+  "user": {
+    "id": "51258062",
+    "firstName": "thanoes",
+    "lastName": null,
+    "displayName": "thanoes",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIsg7oVzZVfx7wmwMVAe7ODVUEUhKJhaa4_MaJufGz1BtMuTe0M=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "5c934a5b-8cac-47c5-88d4-55469c6d478e",
+      "title": "Consumers are overwhelmed by complex cosmetic chemistry, leading to frustrating, trial-and-error purchases that waste money and risk damaging their unique skin barrier.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51258062",
+      "projectId": "7c97533a-e5dd-463c-a11d-3682822f5870",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T06:20:40.470Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T06:20:40.506Z",
+      "updatedAt": "2026-03-26T06:20:40.506Z"
+    },
+    {
+      "id": "bfc027aa-23f0-4d06-9f15-1c99909c8a68",
+      "title": "This app solves the problem of consumer uncertainty by providing instant, transparent insights into a product's health impacts and safety history, empowering users to avoid harmful ingredients and past recalls.",
+      "description": "Yes\u2014I actually made a meaningful pivot this week.\n\nOriginally, I was building more of a utility app focused on helping people read and understand ingredient lists. But after talking with friends and family, I realized the real problem isn\u2019t just complexity\u2014it\u2019s trust. People feel like companies use vague terms, marketing language, and loopholes to hide what\u2019s actually in their products.\n\nSo I shifted the idea from just an \u201cinformation tool\u201d to more of a consumer truth and transparency platform.\n\nNow, the core concept is an AI-powered app that:\n\nScans products and translates ingredient lists into plain English\nBreaks down marketing claims like \u201cnatural\u201d or \u201cdermatologist tested\u201d\nProvides evidence-based context (not just good/bad labels)\nShows regulatory differences and confidence levels\n\nThe goal isn\u2019t to be alarmist or opinion-based\u2014it\u2019s to give people clear, sourced, and unbiased explanations so they can make informed decisions without relying on brand messaging.\n\nSo the pivot was really from \u201chelp people understand labels\u201d \u2192 \u201chelp people verify and trust what they\u2019re being told.\u201d\n\nThat shift gave the product a much stronger purpose and direction.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51258062",
+      "projectId": "7c97533a-e5dd-463c-a11d-3682822f5870",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-03-31T19:51:34.154Z",
+      "updatedAt": "2026-03-31T19:51:34.154Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

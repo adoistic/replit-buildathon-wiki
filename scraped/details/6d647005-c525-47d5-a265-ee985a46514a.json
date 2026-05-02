@@ -1,0 +1,272 @@
+{
+  "id": "6d647005-c525-47d5-a265-ee985a46514a",
+  "name": "The High Maintenance Traveler",
+  "description": "All your travel finds. One command center.\n\nYou save restaurants from Instagram. You screenshot hotel recommendations from TikTok. Booking confirmations pile up in your inbox. Your friend texts you a bar name. By the time the trip comes, everything is scattered across ten different apps and you can't find any of it.\nThe High Maintenance Traveler pulls it all together.\nSend us anything. Forward a confirmation email, text a restaurant name, paste a link, or just type \"that rooftop place near the Duomo.\" We figure out what it is, fill in the details, and add it to your trip. No forms. No manual entry. Just send it the way you already share things with your friends.\n\nWhat you get:\n\nA day-by-day itinerary built from everything you send us. \nAll your dining in one place, from reservations to that reel you saved at 2 AM. \nFlights, trains, and transfers with terminals, gates, and booking references. \nA real cost tracker showing what you've paid, what's pending, and how much is left. \nAn interactive map so you can see where everything is. \nA wishlist for the \"maybe\" places. \nA packing list and task checklist so nothing falls through the cracks. \nAll your bookings parsed straight from confirmation emails so you never dig through your inbox again.\n\nPlanning with other people:\n\nGroup planning so everyone can add finds. \nDecision polls when you can't agree on the hotel.\nReviews and ratings so the group knows what's worth it. \nA shareable link your travel companions can open without downloading anything.\n\nWorks everywhere:\n\nOffline access so your itinerary works without Wi-Fi. Push notifications for flight reminders, reservations, and group updates.\n\nWho it's for:\n\nThe over-planner. The spreadsheet person. The one who screenshots 200 restaurant reels before a trip. The friend everyone relies on to \"send the itinerary.\" You do the research. We make sure none of it gets lost.",
+  "thumbnailUrl": "/objects/uploads/9eeb678f-b9e2-4043-9822-a9601e06045b",
+  "demoUrl": "https://the-high-maintenance-traveler.replit.app/",
+  "replitProjectUrl": "https://replit.com/@shawna15/The-High-Maintenance-Traveler",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56322004",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:07:02.575Z",
+  "updatedAt": "2026-04-10T18:23:07.698Z",
+  "tags": [
+    {
+      "id": "a50bd172-ec4b-4146-ab3c-8b0a707e86be",
+      "name": "womenintech"
+    },
+    {
+      "id": "49638fca-51af-4713-81fd-8464aee1dd5b",
+      "name": "group trips"
+    },
+    {
+      "id": "760780fc-b0bb-4c50-97e6-dbec378309a2",
+      "name": "travel"
+    },
+    {
+      "id": "c7d62c23-78c9-492c-a645-4b6ae837809a",
+      "name": "travel assistant"
+    },
+    {
+      "id": "bbab4356-f419-4312-a195-0d366cdabe3c",
+      "name": "travelplanner"
+    }
+  ],
+  "user": {
+    "id": "56322004",
+    "firstName": "Shawna",
+    "lastName": "Kovach",
+    "displayName": "Shawna Kovach",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775694801837_0eefcd2712130334cda32495e3aea471.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b02674f8-6f18-4824-a780-e6f187747d8d",
+      "title": "I spend hours researching every detail of a trip and then lose half of it across screenshots, emails, and group chats.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56322004",
+      "projectId": "6d647005-c525-47d5-a265-ee985a46514a",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T16:12:32.544Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T16:12:32.581Z",
+      "updatedAt": "2026-03-26T16:23:45.369Z"
+    },
+    {
+      "id": "2880dd5b-fbc1-49bb-ac5f-6505e5df56f5",
+      "title": "People spend months researching the perfect trip but organizing all those details \u2014 the confirmations, the reservations, the screenshots, the finds \u2014 is tedious and scattered, and while there are tons of travel apps out there, none of them let you just send your stuff however is easiest in the moment (text it, email it, brain dump it in-app) and have it all organized for you automatically",
+      "description": "No major pivot \u2014 the core idea stayed the same. I refined the positioning to make it clear this is NOT another AI trip planner. It's specifically for people who want to do their own research but need a single organized home for everything they find. I also solidified the multi-channel intake approach (text, email, in-app) as the key differentiator, and built out the landing site to communicate the full vision",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56322004",
+      "projectId": "6d647005-c525-47d5-a265-ee985a46514a",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-02T16:00:36.876Z",
+      "updatedAt": "2026-04-02T16:00:36.876Z"
+    },
+    {
+      "id": "ceb70470-e14e-49fb-b579-b3664b3a205a",
+      "title": "Week 3 - Launch",
+      "description": "Phase 1 \u2014 Waitlist & Founding Members (now)\nBuild the early community. Everyone who signs up gets Early Access perks. When we open polls, voters automatically become Founding Members with lifetime rates. This creates a core group that's invested in the product before it even launches.\nPhase 2 \u2014 Social media where trip planners already live\nShort-form content on TikTok and Instagram Reels showing the magic moment \u2014 messy text in, organized itinerary out. \"Send me your worst screenshot and watch what happens.\" The before/after is the content. Trip planners are already scrolling these platforms for inspo \u2014 we meet them there.\nPhase 3 \u2014 The group trip viral loop\nThis is the real engine. One person plans a trip on HMT \u2192 shares it with 4 friends \u2192 those friends see how clean it is \u2192 they start their own trip. Every shared itinerary is a product demo. Guest access (no signup required) lowers the barrier, and the experience sells itself.\nPhase 4 \u2014 Creator & travel blogger partnerships\nPartner with travel creators who actually plan obsessively \u2014 not influencers who get comped trips, but the ones whose followers ask \"how do you organize all this?\" They're our people. Give them Founding Member status and let them show their real workflow.\nPhase 5 \u2014 Community-driven growth\nFeature voting and polls keep users engaged between trips. When people feel like they're building the app with us, they talk about it. Word of mouth from someone who says \"I literally voted on this feature and they built it\" is stronger than any ad.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56322004",
+      "projectId": "6d647005-c525-47d5-a265-ee985a46514a",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:56:43.860Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:45:49.354Z",
+      "updatedAt": "2026-04-09T15:57:52.652Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

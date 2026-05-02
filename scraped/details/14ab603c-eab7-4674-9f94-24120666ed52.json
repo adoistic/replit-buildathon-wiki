@@ -1,0 +1,254 @@
+{
+  "id": "14ab603c-eab7-4674-9f94-24120666ed52",
+  "name": "Hisaab - Finance Tracker",
+  "description": "\"Hisaab\" (\u0939\u093f\u0938\u093e\u092c) is the Hindi word for accounts \u2014 and keeping hisaab of your money has never been this effortless.\nHisaab is a privacy-focused AI personal finance tracker built for Indian users who are tired of manually typing every expense. Simply tap the microphone, speak naturally in English, Hindi, or Hinglish \u2014 and Hisaab logs it instantly. Say \"Swiggy ke liye 350 diya\" or \"Spent 200 on chai\" and the AI understands, categorizes, and saves it automatically.\nWhat makes Hisaab different:\nVoice-first logging means your expenses are recorded in seconds \u2014 not minutes. The app understands the way Indians actually speak \u2014 code-switching, Hindi numbers, casual phrasing and all.\nThe debt ledger solves a problem every Indian faces \u2014 remembering who owes you money. Add informal loans by voice or manually, track person-wise balances, and send WhatsApp reminders with one tap. No more awkward \"bhai paise?\" conversations \u2014 just a clean, organized ledger.\nYour data stays yours. Audio is processed and deleted immediately. Only structured transaction data ever reaches the cloud.\nCore features:\n\nVoice expense logging in English, Hindi & Hinglish\nManual transaction entry with category selection\nPersonal debt & lending ledger with WhatsApp reminders\nSpending dashboard with category breakdown\nTransaction history with search and filters\nAI-powered spending insights and charts\nTrack smarter. Spend wiser. Rakh apna hisaab.",
+  "thumbnailUrl": "/objects/uploads/01436b81-d961-46c5-b3fe-bdc6ed3b95bf",
+  "demoUrl": "https://hisaab-mobile--24f3001877.replit.app/",
+  "replitProjectUrl": "https://replit.com/@24f3001877/Hisaab-Mobile",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38913879",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T05:41:29.790Z",
+  "updatedAt": "2026-03-27T12:23:06.440Z",
+  "tags": [
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "57eacd05-d92c-4e12-bc7a-4b4b01ba9ae4",
+      "name": "finance track"
+    },
+    {
+      "id": "bd5ace2e-ab88-4325-9934-bb67c5085efa",
+      "name": "ai powered"
+    },
+    {
+      "id": "765ba809-299e-48d4-8c1d-493607e40fb3",
+      "name": "personal finance"
+    },
+    {
+      "id": "0a5c0d59-441b-4c99-a8b4-7d26fe3b26a2",
+      "name": "essential"
+    }
+  ],
+  "user": {
+    "id": "38913879",
+    "firstName": "PRANAY",
+    "lastName": "JENA",
+    "displayName": "PRANAY JENA",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIJ6MDH1IQZWpau1BbDsMXb0c1BCEBPEHwIQcHt9S-jDkeMLpqO=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d109361c-3da9-4bf5-b768-dd0b2710548e",
+      "title": "Eliminating manual financial data entry friction through automated voice, SMS, and AI-driven transaction parsing.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@24f3001877/Hisaab-Mobile",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38913879",
+      "projectId": "14ab603c-eab7-4674-9f94-24120666ed52",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T11:24:16.551Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T08:51:17.591Z",
+      "updatedAt": "2026-03-27T11:24:17.247Z"
+    },
+    {
+      "id": "93a6f9f9-15bb-40fc-a0ae-1743ad1c5246",
+      "title": "Eliminating manual financial data entry friction through automated voice, SMS, and AI-driven transaction parsing.",
+      "description": "Added login page,Profile page , Voice recording feature is stable , UI updated",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@24f3001877/Hisaab-Mobile",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38913879",
+      "projectId": "14ab603c-eab7-4674-9f94-24120666ed52",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:57:58.227Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:57:54.106Z",
+      "updatedAt": "2026-04-02T15:57:58.501Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

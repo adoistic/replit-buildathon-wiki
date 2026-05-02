@@ -1,0 +1,272 @@
+{
+  "id": "bba83c73-a14a-42d2-98c7-9c46b22b3870",
+  "name": "Styleswipper",
+  "description": "You know that moment when an AI tool asks \"describe what you want\" and you freeze? You're not alone. Most people can't put their design taste into words. That's why every AI-built app looks the same.\n\nStyle Swiper fixes this. Instead of typing a prompt, you swipe. Like Tinder, but for design styles.\n\nWe show you 125 real design aesthetics \u2014 Art Deco, Vaporwave, Neumorphism, Brutalism, you name it. Each one comes with a live preview you can tweak with color pickers and sliders. Swipe right on what you like, left on what you don't.\n\nWhen you're done, AI analyzes your picks and generates a fully styled single-page HTML prototype that blends your favorite aesthetics into one cohesive design. Not a mood board. Not a color palette. A real web page you can download, edit, or open directly in Replit and keep building.\n\nNo design skills needed. No prompt engineering. Just your taste.\n\nBuilt with Replit Agent 4.",
+  "thumbnailUrl": "/objects/uploads/a6ee3f81-685b-4aae-8329-d8c7e3e4e26f",
+  "demoUrl": "https://styleswiper.ynkstudios.tech/",
+  "replitProjectUrl": "https://replit.com/@56992337/Styleswipper",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56992337",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-02T12:49:58.878Z",
+  "updatedAt": "2026-04-09T18:20:05.579Z",
+  "tags": [
+    {
+      "id": "a087e408-384c-41c7-990a-9800bfb4f40c",
+      "name": "creativeprompts"
+    },
+    {
+      "id": "41bf13ca-a4bb-49f7-963c-716c246974ab",
+      "name": "ai website"
+    },
+    {
+      "id": "caddf178-30fa-4e76-9558-71f54e6a94e3",
+      "name": "design tools"
+    },
+    {
+      "id": "d4d433e3-4404-419b-a9e6-b42fdf562edd",
+      "name": "design system"
+    },
+    {
+      "id": "d445b63f-da02-49e2-8bdd-65fc6002e2ab",
+      "name": "designthinking"
+    }
+  ],
+  "user": {
+    "id": "56992337",
+    "firstName": "Nyangoma",
+    "lastName": "Borg",
+    "displayName": "Nyangoma Borg",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIZx1MNE5etkD8FfNeGITA6Zxd2B7jq0hxVyCgV3q73jRjLbjpS=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "5fd7f402-269f-4bd2-86c1-8d72b2354fc7",
+      "title": "Most people can't articulate their design taste in words, so AI design tools force them to prompt-engineer their way to something that still looks generic.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56992337/Styleswipper",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56992337",
+      "projectId": "bba83c73-a14a-42d2-98c7-9c46b22b3870",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-08T23:34:07.211Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T23:33:59.363Z",
+      "updatedAt": "2026-04-08T23:34:07.506Z"
+    },
+    {
+      "id": "1627b74b-e650-4474-9bdd-3f9dab35afe4",
+      "title": "Most people can't articulate their design taste in words, so AI design tools force them to prompt-engineer their way to something that still looks generic.",
+      "description": "We decided to add a new feature called projects: \n\nSave the prototypes, remix them and generate pages following the visual identity of a prototype you like.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56992337/Styleswipper",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56992337",
+      "projectId": "bba83c73-a14a-42d2-98c7-9c46b22b3870",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T00:06:39.213Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T00:06:35.185Z",
+      "updatedAt": "2026-04-09T00:06:39.472Z"
+    },
+    {
+      "id": "026739aa-0c70-4e18-9e75-0f5116dee1b6",
+      "title": "Week 3 - Launch",
+      "description": "Sharing the project arround in our immediate circle. Posting videos on youtube and planning a marketing campaign through our agency.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56992337/Styleswipper",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56992337",
+      "projectId": "bba83c73-a14a-42d2-98c7-9c46b22b3870",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T00:12:30.461Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T00:12:26.438Z",
+      "updatedAt": "2026-04-09T00:12:30.720Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "9b18c1bc-4608-4cfa-8f1f-c23b718fc209",
+  "name": "The Agency",
+  "description": "In the Vibe Coding era, most developers don't have one project; they have at least a dozen. The Agency is designed to act as a centralized headquarters for your entire Replit account. \n\nInstead of jumping between projects to remember where you left off, The Agency reads your project to provide a unified view of your progress, technical debt, and next steps acting as an agent over your entire ecosystem to organize, market, and audit your applications in parallel. Stop managing your projects in silos; lead your Agency and scale your vision with a unified executive team.",
+  "thumbnailUrl": "/objects/uploads/0bc3c8f3-fb3c-4ff3-855b-1f47a28fcdee",
+  "demoUrl": "https://the-agency.replit.app/",
+  "replitProjectUrl": "https://replit.com/@FerasKhatib1985/The-Agency",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53508099",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 37,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T06:04:22.421Z",
+  "updatedAt": "2026-04-10T12:07:15.325Z",
+  "tags": [
+    {
+      "id": "d6ce3a31-7631-496b-8e3f-476c4caf2bda",
+      "name": "agent4"
+    },
+    {
+      "id": "388c2f0f-6c26-43af-8ea6-28d6032467fd",
+      "name": "executive team"
+    },
+    {
+      "id": "aa4dec71-56c9-46a0-90b5-2f0ecebe84f4",
+      "name": "vibe coding"
+    },
+    {
+      "id": "be95a47a-f03b-48e3-a7d1-aeba5c8ee988",
+      "name": "replit"
+    },
+    {
+      "id": "e8abfd97-7b55-445d-958a-8b3504d35476",
+      "name": "notion"
+    }
+  ],
+  "user": {
+    "id": "53508099",
+    "firstName": "Feras",
+    "lastName": "Khatib",
+    "displayName": "Feras Khatib - The Agency",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "dcb0fde9-6feb-43ed-b187-0c9f5f6ce0fa",
+      "title": "In the vibe coding era, most developers don't have one project; they have at least a dozen. The Agency is designed to act as a centralized \"Mission Control\" for your entire application portfolio.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@FerasKhatib1985/Agency-Command-Center",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53508099",
+      "projectId": "9b18c1bc-4608-4cfa-8f1f-c23b718fc209",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:08:21.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:08:21.736Z",
+      "updatedAt": "2026-03-26T15:08:21.736Z"
+    },
+    {
+      "id": "355d62ab-65ee-455d-a98a-b82de5583a3a",
+      "title": "In the vibe coding era, most developers don't have one project; they have at least a dozen. The Agency is designed to act as a centralized \"Mission Control\" for your entire application portfolio.",
+      "description": "The idea was originally centered around the AI agents that would help update the projects because I was thinking of it from an Agent 5 functionality perspective. This is still the dream, but without a full Replit integration to sync the code and have the context this is very hard to do. As I have been thinking about it more, the mission control aspect is the most important part. The notion integration helps to manage tasks and keep track of all of the projects. The Github integration makes it so that it is not dependent on only Replit projects and it provides a more natural flow to sync code with Github doing what it is intended to do and being the main source of project updates.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@FerasKhatib1985/Agency-Command-Center",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53508099",
+      "projectId": "9b18c1bc-4608-4cfa-8f1f-c23b718fc209",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T12:43:52.183Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T12:43:47.864Z",
+      "updatedAt": "2026-04-02T12:43:52.513Z"
+    },
+    {
+      "id": "7e09da27-013b-4e2b-8a57-3b58b8291aad",
+      "title": "Week 3 - Launch",
+      "description": "My main marketing push is within the Replit builder community. I have found the next most efficient spot is LinkedIn. My product is targeted towards builders, especially vibe coders who have many projects and need a place to manage them. Specific vibe coding communities and groups are going to be the most efficient place to market.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@FerasKhatib1985/The-Agency",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53508099",
+      "projectId": "9b18c1bc-4608-4cfa-8f1f-c23b718fc209",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:05:09.890Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:05:05.612Z",
+      "updatedAt": "2026-04-09T15:05:10.281Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

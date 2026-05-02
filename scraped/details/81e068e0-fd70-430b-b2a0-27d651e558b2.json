@@ -1,0 +1,281 @@
+{
+  "id": "81e068e0-fd70-430b-b2a0-27d651e558b2",
+  "name": "QBreak : Kill the wait",
+  "description": "The Problem: Long queues at amusement park, restaurants, event venues often lead to frustrated customers, abandoned lines, and lost sales.\n\nThe Solution: Meet Q-Break, the ultimate queue game-changer that transforms idle waiting into a marketing opportunity. It turns bored, waiting people into engaged customers using instant, interactive play.\n\nHow it Works:\n1. Display: Place beautifully designed, branded QR posters at your queue entry points.\n2. Scan & Play: Customers scan the code to instantly access the game in their browser. There is no hardware to manage, no app downloads required, and absolutely no ads.\n3. Engage: Customers stay entertained, share their experiences on social media, and arrive at the counter much happier.\n\nKey Features:\nA. Instant Multiplayer Fun: Built for speed and scale, WebSockets enable seamless real-time online multiplayer or pass-and-play modes. Customers can enjoy a variety of action, social, brain, and reflex games like Space Wars, Trivia Battle, Mini Pictionary, and Reaction Race.\nB. Immersive Brand Integration: Whitelabeling and custom themes let you seamlessly match the games to your business style. Each organisation has a separate subdomain for their game. \nC. Gamified Loyalty: Turn players into loyalists by offering gamified coupons and host offers to high scorers. Players earn XP, unlock titles like \"Wait Warrior,\" and track their stats to encourage return play.\nD. Automated & Secure: A self-driving system with server-side authority prevents cheating, meaning your team can focus entirely on hospitality rather than tech support.\n\nWhy Businesses Love Q-Break:\n1. Queue Retention: Engaged customers stay in line, significantly reducing walk-aways.\n2. Reduced Perceived Wait: Gamifying the wait leads to happier customers and higher satisfaction.\n3. Data & Marketing Insights: Benefit from custom branding, built-in social sharing, and optional data collection on customer behavior.",
+  "thumbnailUrl": "/objects/uploads/110f1c3a-6c15-4b04-abc2-86389122529c",
+  "demoUrl": "https://imagicaa.qbreak.in/",
+  "replitProjectUrl": "https://replit.com/@shubhtrillion/Queue-Killer",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Uno",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53100347",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 20,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-30T18:23:38.118Z",
+  "updatedAt": "2026-04-09T18:37:44.007Z",
+  "tags": [
+    {
+      "id": "cde41162-c4ef-445e-943f-9e8fdfa8d3ce",
+      "name": "online game"
+    },
+    {
+      "id": "ec53dff5-2fcd-412f-89e7-a5c0231f1f95",
+      "name": "2d game"
+    },
+    {
+      "id": "d5a5418e-aa26-4d87-9897-7a92221778fa",
+      "name": "b2b saas"
+    },
+    {
+      "id": "b7598b44-b9f7-469b-8f2c-dfc5ecace863",
+      "name": "genz"
+    },
+    {
+      "id": "d258f9de-f1a3-4a2c-85bc-9734636ff295",
+      "name": "web app"
+    }
+  ],
+  "user": {
+    "id": "53100347",
+    "firstName": "Shubham",
+    "lastName": null,
+    "displayName": "Shubham",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIJ-bXx8Hj8KRT4pqTorhaqmNGHd61KaNCcXzwwSwpqEc93EA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "1118bb24-4d03-4a3f-b2e1-d3f8eae7bc14",
+      "title": "Kill the wait and keep the customer engaged! Q-Break turns boring queues into instant, multiplayer fun via QR code. No apps, no ads - just scan, play, and win!",
+      "description": "We started it sometime back, while standing in a queue of an amusement park and finding ourselves bored and nothing to do meaningful. Currently we are iterating with games, that are fun, customisable, and engaging for GenZ. We may add more layers to it as we grow.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53100347",
+      "projectId": "81e068e0-fd70-430b-b2a0-27d651e558b2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T20:36:07.414Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T20:27:27.143Z",
+      "updatedAt": "2026-03-31T20:36:07.747Z"
+    },
+    {
+      "id": "1e3b4a42-b99c-4722-a92e-f7310ec486d3",
+      "title": "Kill the wait and keep the customer! Q-Break turns boring queues into instant, multiplayer fun via QR code. No apps, no ads - just scan, play, and win",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53100347",
+      "projectId": "81e068e0-fd70-430b-b2a0-27d651e558b2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-31T20:38:06.316Z",
+      "isLate": true,
+      "createdAt": "2026-03-31T20:38:02.568Z",
+      "updatedAt": "2026-03-31T20:38:06.647Z"
+    },
+    {
+      "id": "92ff974f-ea03-4ec7-a7d1-b4df815c37c7",
+      "title": "Week 3 - Launch",
+      "description": "We\u2019re taking a very hands-on, ground-level approach to distribution right now. Since QBreak works best when experienced live, we\u2019ve started by placing QR posters in real environments, like 2-3 small cafes in Delhi NCR to observe actual user behavior and iterate quickly. That\u2019s already giving us meaningful traction and real feedback loops.\n\nOn the partnerships side, we\u2019re currently in conversations with three restaurant chains in India that operate across 5+ cities. These kinds of multi-location partners are ideal for us because once the system works in one outlet, it scales seamlessly across their network. We are also talking with the CEO of India's biggest Amusement Park to get ourselves empanelled. We already had one round of discussion with them, and next steps are awaited.\n\nFrom a marketing standpoint, we\u2019ve been fairly experimental. We built and customized both the games and website using AI tools (including Nano Banana Pro and others), which allowed us to move fast and test multiple directions. Alongside that, we\u2019ve worked on SEO and GEO optimization through targeted keywords so that businesses actively searching for engagement or queue solutions can discover us organically.\n\nWe\u2019re also primarily exploring outbound, reaching out to restaurant operators and experience-led venues directly because once someone sees it working in a real queue, the value becomes instantly obvious.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@shubhtrillion/Queue-Killer",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53100347",
+      "projectId": "81e068e0-fd70-430b-b2a0-27d651e558b2",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:58:50.312Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:52:15.569Z",
+      "updatedAt": "2026-04-09T15:58:50.633Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "53852839",
+      "firstName": "Unnati",
+      "lastName": "Jain",
+      "displayName": "Unnati Jain",
+      "profileImageUrl": null,
+      "inviteId": "3949e398-77e1-41c3-aee4-bb2c99b0e42d"
+    }
+  ],
+  "awards": []
+}

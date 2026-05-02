@@ -1,0 +1,254 @@
+{
+  "id": "43d12967-8a11-484c-a7db-b29bdb91fc25",
+  "name": "ExcelaTrack - automatically matches real-world receipts to bank transactions",
+  "description": "ExcelaTrack is an AI-powered personal finance platform that doesn\u2019t just track your money \u2014 it proves it.\n\nBy combining real-time bank data (via Plaid) with OCR-powered receipt matching, ExcelaTrack automatically links purchases to their real-world evidence, creating a verified financial timeline.\n\nUsers can:\n\nSync bank accounts and credit cards\nUpload receipts that auto-match to transactions\nDetect missing receipts and anomalies\nView intelligent insights into spending behavior\n\nBuilt as a full-stack SaaS with a unified backend, ExcelaTrack runs seamlessly across web and mobile, ensuring real-time synchronization and secure, isolated user data.\n\nIn a world of financial noise, ExcelaTrack creates clarity, accuracy, and trust.",
+  "thumbnailUrl": "/objects/uploads/eafa01da-0271-4980-9a9f-7de43c57137b",
+  "demoUrl": "https://excelatrack.replit.app/",
+  "replitProjectUrl": "https://replit.com/@aliattari/FinTrack-Pro",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "769369",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 5,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:02:08.114Z",
+  "updatedAt": "2026-04-10T16:59:21.665Z",
+  "tags": [
+    {
+      "id": "d7bbec9b-9961-473d-9075-65aa89732f45",
+      "name": "personalfinance"
+    },
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "8d15c432-9752-45de-b705-dd3e5b8ebb4a",
+      "name": "expensetracking"
+    },
+    {
+      "id": "c852b0d1-48ae-4244-82b6-bdff7e01c1c6",
+      "name": "money management"
+    },
+    {
+      "id": "d3a23e62-55b3-48d3-86d3-60a3a6f5d9b0",
+      "name": "ocr"
+    }
+  ],
+  "user": {
+    "id": "769369",
+    "firstName": "ali",
+    "lastName": "attari",
+    "displayName": "ali attari",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "81bafd8d-d77b-46f3-b129-6a4ff656f9d1",
+      "title": "A smart daily expense tracking app that automatically matches receipts to transactions, creating a unified and verifiable record for both personal and business spending.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@aliattari/FinTrack-Pro",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "769369",
+      "projectId": "43d12967-8a11-484c-a7db-b29bdb91fc25",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T04:30:02.989Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T04:29:59.532Z",
+      "updatedAt": "2026-04-02T04:30:03.259Z"
+    },
+    {
+      "id": "407f5a0a-17ed-4367-bb73-1b84613cfb43",
+      "title": "A smart daily expense tracking app that automatically matches receipts to transactions, creating a unified and verifiable record for both personal and business spending.",
+      "description": "Just built the basic functions of the app and added the Plaid sandbox account.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@aliattari/FinTrack-Pro",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "769369",
+      "projectId": "43d12967-8a11-484c-a7db-b29bdb91fc25",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T05:34:01.504Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T05:33:57.929Z",
+      "updatedAt": "2026-04-02T05:34:01.768Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

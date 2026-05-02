@@ -1,0 +1,254 @@
+{
+  "id": "389fc255-28df-4cc2-a819-e49d7faa5e52",
+  "name": "MacroKMV-XX: Next-Generation Financial Risk Intelligence Platform",
+  "description": "MacroKMV-XX is an advanced financial platform that redefines how option pricing and credit risk are modeled by integrating real-time macroeconomic conditions into traditional frameworks. Classical models developed by Fischer Black, Myron Scholes, and Robert C. Merton assume stable markets and constant parameters, making them inadequate during periods of economic stress.\n\nMacroKMV-XX overcomes this limitation through the MacroKMV-X Model, which incorporates key macroeconomic variables\u2014such as GDP growth, inflation, credit spreads, and exchange rate pressures\u2014directly into asset pricing and risk evaluation. It also introduces dynamic volatility adjustment and fat-tailed risk modeling, enabling more realistic representation of extreme market events.\n\nThe platform combines multiple analytical capabilities, including real-time pricing comparisons, enhanced Greeks with macro-sensitivity measures, structural credit risk estimation, crisis validation using historical data, and forward-looking stress testing. Its integrated AI layer translates complex quantitative outputs into clear, actionable insights for decision-makers.\n\nPowered by live data from global institutions like the International Monetary Fund, World Bank, and Bank for International Settlements, MacroKMV-XX ensures all analyses reflect current economic realities.\n\nOverall, it represents a transformative shift toward macro-aware, intelligent financial modeling\u2014enabling more accurate pricing, stronger risk management, and improved global financial stability.",
+  "thumbnailUrl": "/objects/uploads/e41499cd-6c43-4c97-b9ef-9faa256a2292",
+  "demoUrl": "https://macrokmvxx.com/",
+  "replitProjectUrl": "https://replit.com/@whitehorseconsu/Market-Insights-Engine",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "37197908",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:15:57.992Z",
+  "updatedAt": "2026-04-02T23:16:16.167Z",
+  "tags": [
+    {
+      "id": "e1582e8a-3116-481f-9449-7eee84451c37",
+      "name": "https macrokmv"
+    },
+    {
+      "id": "04a100c2-e02a-4749-a37f-56ada830b455",
+      "name": "nextoptionprice"
+    },
+    {
+      "id": "36f06c16-4bd2-4c8e-9909-ed32bdd0b2cf",
+      "name": "systemicrisk"
+    },
+    {
+      "id": "01b716f8-d75f-4440-a950-6afe59b20bdb",
+      "name": "aiquantfinance"
+    },
+    {
+      "id": "d039eb1f-29a7-422d-8c12-e8bd92630ec3",
+      "name": "crisismodeling"
+    }
+  ],
+  "user": {
+    "id": "37197908",
+    "firstName": "Jamilu",
+    "lastName": "Adamu",
+    "displayName": "Jamilu Adamu",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f7e8614f-5e97-45d7-b919-09ba542890ae",
+      "title": "MacroKMV-XX addresses the critical failure of traditional financial models\u2014pioneered by Fischer Black, Myron Scholes, and Robert C. Merton\u2014which ignore real-time macroeconomic forces, leading to dangerously mispriced risk during periods of global financial stress.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@whitehorseconsu/Market-Insights-Engine",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "37197908",
+      "projectId": "389fc255-28df-4cc2-a819-e49d7faa5e52",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-28T18:12:47.293Z",
+      "isLate": true,
+      "createdAt": "2026-03-28T18:12:44.099Z",
+      "updatedAt": "2026-03-28T18:12:47.565Z"
+    },
+    {
+      "id": "00095b2a-00e5-49dd-a374-cf1fe29f73cc",
+      "title": "Every time a financial crisis strikes, traditional models stay silent \u2014 MacroKMV-XX is the first platform that speaks before the storm.",
+      "description": "WHAT changed:\n\nA full 8-slide investor pitch deck launched as its own separate artifact\nAI-generated cinematic hero backgrounds were created and embedded\nA real app screenshot appears inside the deck\nA competitive matrix was built showing MacroKMV-XX beating Bloomberg, Refinitiv, FactSet, Moody's, and MSCI on every single capability\nThe entire deck is PPTX export-ready\n\n\nWHY it matters:\nInvestors and institutions don't read code \u2014 they read narratives. The pitch deck translates the platform's stochastic models, 8-layer framework, and 5-crisis validation into language that any CFO, fund manager, or regulator can act on \u2014 while the main app itself remained completely untouched.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "37197908",
+      "projectId": "389fc255-28df-4cc2-a819-e49d7faa5e52",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-02T16:33:03.508Z",
+      "updatedAt": "2026-04-02T16:33:03.508Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

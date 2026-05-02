@@ -1,0 +1,256 @@
+{
+  "id": "cd4aa1d7-dc79-4cbf-926c-9ec1e75879ca",
+  "name": "EchoGuard AI - Digital Pattern of Life Insights",
+  "description": "Data is a weapon. We teach you self defense.\n\nEchoGuard AI is a proprietary defensive intelligence system built by an Active Duty Special Operations Veteran.\n\nI was targeted overseas using nothing more than publicly available data. I\u2019d be foolish to believe it isn\u2019t happening here today \u2014 and it could happen to any of us. That\u2019s exactly why I built EchoGuard: to give Sailors, their families, tech professionals, high-net-worth individuals, and everyday people the same professional insight a foreign adversary or sophisticated doxxer would use \u2014 but turned into a clear, actionable tool for protection.\n\nEnter a person\u2019s name and any known public identifiers (usernames, email, phone, base, etc.) \u2014 or add anything else you want the tool to consider. In seconds you receive a complete, unified Intelligence Report built exclusively from publicly available sources and licensed enrichment.\n\nYou\u2019ll get: \u2022 Executive Summary with Vulnerability Level (Low / Medium / High) and a powerful 3-sentence takeaway\n\n\u2022 Detailed OSINT Findings (usernames, emails, phones, addresses, family info \u2014 all cited)\n\u2022 Pattern-of-Life Profile with an interactive life map (home/work locations, routines, travel patterns, relationship mapping)\n\u2022 Vulnerability Assessment with specific exploitable OPSEC lapses\n\u2022 Interactive Visual Map showing the web of probable locations plus nearby everyday spots\n\u2022 Highest-Probability Weekly Schedule (clean colored morning/midday/evening table)\n\u2022 Spiderweb Sociogram of publicly visible family, coworker, and friend connections\n\u2022 Actionable Mitigation Steps prioritized for you and your immediate family\n\nThe full professional report appears immediately and remains visible for exactly 10 minutes for privacy (it then auto-deletes \u2014 nothing is ever stored). If you want a permanent copy, simply click \u201cDownload Full Report (Optional Donation)\u201d to save it as PDF or HTML and optionally support the project.\n\nEverything is processed ethically, transparently, and ephemerally. Cheers!",
+  "thumbnailUrl": "/objects/uploads/8906b706-1cba-4c2f-913a-bb16284382f0",
+  "demoUrl": "https://echoguard.org",
+  "replitProjectUrl": "https://replit.com/@matthewthomasgi/EchoGuard-AI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39946135",
+  "legacyTags": [
+    "#ai"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 5,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:00:03.037Z",
+  "updatedAt": "2026-04-10T16:58:05.493Z",
+  "tags": [
+    {
+      "id": "66103b69-d790-4455-bc4f-374bc553b10e",
+      "name": "cyber security"
+    },
+    {
+      "id": "77c1a352-6836-425a-8d39-30c17bfa8d0b",
+      "name": "analytics"
+    },
+    {
+      "id": "43b6c2bf-f7b2-424b-ae7f-9a5ecc094879",
+      "name": "intelligence"
+    },
+    {
+      "id": "9e502ad2-9fc8-472b-9a8d-eb951c20eee2",
+      "name": "digital security"
+    },
+    {
+      "id": "06cd4d68-846d-4046-9350-edecbd44d70d",
+      "name": "opsec"
+    }
+  ],
+  "user": {
+    "id": "39946135",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "MG - EchoGuard",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJKPtVD4MOgQEuOXzTAdQppHvN3lZ4PKtWGtwZJwBAgnkiafg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "15a1e6aa-c622-43db-9bee-221f0814629c",
+      "title": "Most people unknowingly create a detailed, predictable parttern of life through their public photos, social media activity, and metadata, making them easily targetable by foreign entities, stalkers, or data brokers - with no simple, private way to see those risks or reduce them.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39946135",
+      "projectId": "cd4aa1d7-dc79-4cbf-926c-9ec1e75879ca",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T17:24:15.357Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T03:42:03.788Z",
+      "updatedAt": "2026-03-25T17:24:15.357Z"
+    },
+    {
+      "id": "ab45457d-3ba4-4ff4-9954-ec3b191c0395",
+      "title": "I want to prevent people from being targeted by foreign intelligence agencies. It happened to me.",
+      "description": "Yes, really had to deep dive....",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39946135",
+      "projectId": "cd4aa1d7-dc79-4cbf-926c-9ec1e75879ca",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-03-31T01:00:26.555Z",
+      "updatedAt": "2026-03-31T01:00:26.555Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

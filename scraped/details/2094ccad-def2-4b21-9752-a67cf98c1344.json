@@ -1,0 +1,272 @@
+{
+  "id": "2094ccad-def2-4b21-9752-a67cf98c1344",
+  "name": "New in City",
+  "description": "Language community based social network for newcomers moving into new cities, and residents. Find familiar businesses that cater to your needs, find friends speaking your language, arrange events, get support through Q&A, buy/sell goods in Xchange, find jobs through fellow nationals and alike. Public Landing page link is provided for competition, replit project is not shared.",
+  "thumbnailUrl": "/objects/uploads/f03b3920-010d-47f4-af3c-7882b7daf8bc",
+  "demoUrl": "https://newincity.co.uk/",
+  "replitProjectUrl": "https://replit.com/@bgunduz/Social-Connect",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "57074309",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-04T09:11:34.274Z",
+  "updatedAt": "2026-04-09T17:59:21.124Z",
+  "tags": [
+    {
+      "id": "933a2039-b959-4fcb-b7d2-2705656ba95e",
+      "name": "games"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "7b7d0685-5e2e-430d-89d0-39b80a7a8a62",
+      "name": "social network"
+    },
+    {
+      "id": "ff8fa954-ca62-4d6c-852f-f173ca41a5f6",
+      "name": "chat"
+    },
+    {
+      "id": "88dd9598-c69d-4d90-9d04-a713b3297e3a",
+      "name": "global community"
+    }
+  ],
+  "user": {
+    "id": "57074309",
+    "firstName": "B",
+    "lastName": "Gunduz",
+    "displayName": "B Gunduz",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "fcf9208c-6987-46f7-9e05-acc21c1e8b95",
+      "title": "No good online place for expats and migrants away from homeland, Enhance their life through friendship, supportive, trade and fun activities.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@bgunduz/Social-Connect",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57074309",
+      "projectId": "2094ccad-def2-4b21-9752-a67cf98c1344",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-09T15:33:59.073Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T15:33:54.945Z",
+      "updatedAt": "2026-04-09T15:33:59.336Z"
+    },
+    {
+      "id": "216155e9-dca3-4b8e-aade-d75222e0d8b2",
+      "title": "No good online place for expats and migrants away from homeland, Enhance their life through friendship, supportive, trading/shopping  and fun activities.",
+      "description": "Actually mentally I started few months ago, but not coding until second week of buildAthlon, actually the core idea didn\u2019t change but segmentation, features, monetization ideas clarified and embedded to the code.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@bgunduz/Social-Connect",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57074309",
+      "projectId": "2094ccad-def2-4b21-9752-a67cf98c1344",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T15:41:07.173Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T15:41:03.114Z",
+      "updatedAt": "2026-04-09T15:41:07.434Z"
+    },
+    {
+      "id": "af50484f-4188-4573-ac07-b197d862befb",
+      "title": "Week 3 - Launch",
+      "description": "Started to share on social media, next is to use influencers or AI videos, organize events, reaching customers through physical and online channels, also use some advertisement on adsense.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@bgunduz/Social-Connect",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57074309",
+      "projectId": "2094ccad-def2-4b21-9752-a67cf98c1344",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:44:13.334Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:44:10.052Z",
+      "updatedAt": "2026-04-09T15:44:13.600Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

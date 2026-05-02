@@ -1,0 +1,272 @@
+{
+  "id": "2b38a544-c7d9-42f1-ba53-ba8a9dacc473",
+  "name": "RESmartAgent AI",
+  "description": "agents, teams, brokerages, and real estate-focused agencies.\n\nRegister as a new user at the sales page:\nhttps://RESmartAgentAI.com\n\nor Try logging into the Demo account that has live DATA in it;\n\nDemo: demo@resmartagent.ai / Demo1234!\n\nDEMO VIDEO AT PLAYLIST:\nhttps://www.youtube.com/watch?v=ACb-n4oeAAo&list=PLMFnKNlip7vQWYp2Cr2P8MJNoxbyVrzN3\n\n\n\nIt brings CRM, marketing, and analytics into one unified system\u2014allowing users to generate leads, automate follow-ups, and track performance across both online and offline channels.\n\nAt its core is RESmart CRM AI, a smart CRM that manages contacts, tracks lead sources, automates communication, and uses AI to improve engagement and conversions.\n\nThe platform also includes REAnalytics, a centralized analytics engine that tracks the full customer journey\u2014While providing insights into campaign performance, attribution, and ROI.\n\nRE-Smart QR AI connects offline marketing to digital funnels by enabling dynamic QR codes with scan tracking, lead capture, and campaign attribution, turning postcards, flyers, and signage into measurable assets.\n\nFuture modules will expand the platform into a complete marketing ecosystem, including:\n\nA Single Property Website Builder for listing-specific lead generation (COMPLETED AHEAD OF SCHEDULE)\nA Postcard Mailer Module with integrated tracking and targeting\nAn Online Flyer Module for digital promotions and lead capture\nAn AI-powered Social Post Creator for consistent content marketing\n\nTogether, these modules create a connected system where every interaction\u2014from mail to mobile\u2014feeds into one platform.\n\nRESmart CRM AI is not just a CRM\u2014it\u2019s a complete real estate marketing and conversion engine.",
+  "thumbnailUrl": "/objects/uploads/97fa8a63-78ef-478d-acc2-7f8ae9e8a99c",
+  "demoUrl": "https://resmartagentai.com",
+  "replitProjectUrl": "https://replit.com/@leon270/File-Organizer",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "50379501",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T21:49:12.761Z",
+  "updatedAt": "2026-04-15T22:11:50.749Z",
+  "tags": [
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "ba2e91f7-3b74-4cbc-9931-69eec9d32df7",
+      "name": "automation"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    }
+  ],
+  "user": {
+    "id": "50379501",
+    "firstName": "Leon",
+    "lastName": "Williams",
+    "displayName": "Leon Williams",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a784d279-48c1-4e21-bc94-a50452be0b45",
+      "title": "Real estate professionals lose deals because their marketing, lead capture, follow-up, and tracking systems are disconnected and manual.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@leon270/File-Organizer",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50379501",
+      "projectId": "2b38a544-c7d9-42f1-ba53-ba8a9dacc473",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-28T02:10:42.609Z",
+      "isLate": true,
+      "createdAt": "2026-03-28T02:10:40.195Z",
+      "updatedAt": "2026-03-28T02:10:42.871Z"
+    },
+    {
+      "id": "4642d0f2-b5bd-440a-9c15-15faa254533d",
+      "title": "RESmartAgent AI is a multi-source real estate lead operating system that captures, attributes, nurtures, scores, and converts leads across QR, websites, mail, flyers, social, and future mobile capture into one analytics-connected CRM.",
+      "description": "I did not have a pivot this week. Everything is still the same as far as what I am building.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50379501",
+      "projectId": "2b38a544-c7d9-42f1-ba53-ba8a9dacc473",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T08:15:24.516Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T06:36:24.890Z",
+      "updatedAt": "2026-04-02T08:17:02.585Z"
+    },
+    {
+      "id": "5aa21815-6fce-48f7-a5a7-99818aa0bbf6",
+      "title": "Week 3 - Launch",
+      "description": "Distribution Strategy\nOur distribution strategy is focused on validated growth, real user feedback, and scalable expansion within the real estate industry.\n1. Initial Beta Testing (Controlled Environment)\nWe are starting with a highly targeted beta group to validate product-market fit:\n\u2022\tOur internal real estate brokerage (fewer than 10 agents) will serve as the first wave of beta testers, providing hands-on usage and immediate feedback. \n\u2022\tAs active members of the Sacramento Association of Realtors, we will recruit an additional 15\u201320 agents and brokers to participate in beta testing. \nThis approach ensures we are working directly with active professionals in the field, allowing us to refine workflows, usability, and performance based on real-world use.\n________________________________________\n2. Organic Expansion & Community Outreach\nTo expand beyond our initial network, we will:\n\u2022\tPromote beta access in real estate-focused communities, including Facebook groups, forums, and professional networks. \n\u2022\tAttract agents who are actively seeking better marketing and lead generation solutions. \nThis phase allows us to build early demand and awareness while continuing to gather diverse user feedback.\n________________________________________\n3. Waitlist & Early Access Monetization\nOnce we reach our target number of beta users:\n\u2022\tWe will transition to a waitlist model, capturing inbound interest. \n\u2022\tEarly adopters will be offered exclusive introductory pricing. \nThis creates:\n\u2022\turgency \n\u2022\tperceived value \n\u2022\ta pipeline of qualified users ready for onboarding \n________________________________________\n4. Product-Led Growth via Built-In Marketing Tools\nA key differentiator is that RESmartAgent AI is itself a marketing platform.\nWe will leverage our own system to:\n\u2022\tRun email campaigns targeting agents and brokers \n\u2022\tDemonstrate real use cases of the platform in action \n\u2022\tGenerate inbound interest through the same tools users will adopt \nThis creates a self-reinforcing growth loop where the product markets itself.\n________________________________________\n5. Strategic Partnerships & Association Channels\nAfter incorporating beta feedback and refining the platform:\n\u2022\tWe will partner with real estate associations and organizations as distribution channels. \n\u2022\tOffer affiliate or revenue-sharing opportunities to incentivize promotion to their member base. \nThis provides access to:\n\u2022\thighly targeted audiences \n\u2022\ttrusted industry networks \n\u2022\tscalable distribution channels \n________________________________________\n6. Paid Acquisition (Post-Revenue)\nOnce initial revenue and conversion data are established:\n\u2022\tWe will invest in paid advertising campaigns (e.g., social media, search). \n\u2022\tCampaigns will be optimized using proven messaging and validated use cases from beta users. \nThis ensures paid growth is:\n\u2022\tefficient \n\u2022\tdata-driven \n\u2022\tscalable \n________________________________________\nStrategic Advantage\nThis phased approach allows us to:\n\u2022\tValidate with real users before scaling \n\u2022\tBuild credibility within the real estate community \n\u2022\tLeverage both product-led growth and industry partnerships \n\u2022\tScale efficiently with proven demand \n________________________________________\nPositioning Statement\nRESmartAgent AI is not just another CRM \u2014 it is a complete marketing system built specifically for real estate professionals, and our distribution strategy reflects that by focusing on real users, real feedback, and real results first.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@leon270/File-Organizer",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50379501",
+      "projectId": "2b38a544-c7d9-42f1-ba53-ba8a9dacc473",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T13:07:04.460Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T11:48:39.285Z",
+      "updatedAt": "2026-04-09T13:07:04.859Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

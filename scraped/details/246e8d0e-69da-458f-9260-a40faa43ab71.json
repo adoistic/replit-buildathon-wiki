@@ -1,0 +1,268 @@
+{
+  "id": "246e8d0e-69da-458f-9260-a40faa43ab71",
+  "name": "CalorieWallet",
+  "description": "CalorieWallet tracks your calories like your finances - a simple, intuitive \u201cwallet\u201d system. \n\nInstead of complex diet plans or rigid fitness coaching, CalorieWallet focuses on awareness, consistency, and accountability. It transforms calories into a budgeting experience: food becomes \u201cspending,\u201d activity becomes \u201cearning,\u201d and staying in a calorie deficit becomes \u201csaving.\u201d\n\nThe app begins with a smart onboarding process that understands the user\u2019s daily routine \u2014 wake-up time, work schedule, meal timings, activity levels, and habits. Based on this, it creates a personalized daily flow with intelligent reminders and check-ins.\n\nUsers interact with the app conversationally. They can log meals in natural language (e.g., \u201cI had grilled chicken and rice\u201d), and the AI estimates calorie intake. Similarly, activities like walking or workouts are translated into approximate calorie output. The system continuously updates the user\u2019s \u201cdaily budget,\u201d \u201cspending,\u201d and \u201cremaining balance.\u201d\n\nCalorieWallet is not a fitness coach \u2014 it does not prescribe workouts or strict diets. Instead, it acts as a smart companion that helps users stay aligned with their own plan through timely nudges, simple insights, and a clean dashboard.\n\nKey features include:\n\n- AI-based meal and activity tracking\n- Personalized reminders based on daily routine\n- Wallet-style dashboard (budget, spend, balance, savings)\n- Daily summaries and habit insights\n- Lightweight, non-intrusive user experience\n\nBy combining behavioral psychology with AI, CalorieWallet makes calorie tracking more relatable, less stressful, and easier to sustain \u2014 especially for busy professionals.",
+  "thumbnailUrl": "/objects/uploads/e9a4c344-dbee-4264-9331-12c83d1820df",
+  "demoUrl": "https://ai-web-builder-idrismaric.replit.app/landing/",
+  "replitProjectUrl": "https://replit.com/@idrismaric/CalorieWallet",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44302891",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T15:54:05.878Z",
+  "updatedAt": "2026-04-14T05:47:12.974Z",
+  "tags": [
+    {
+      "id": "85a7d27e-c095-4840-bd7b-ac2a798d394c",
+      "name": "ai wallet"
+    },
+    {
+      "id": "f4988493-6b73-4879-874b-8b5568bf105d",
+      "name": "fitness"
+    },
+    {
+      "id": "66c60551-000c-4f92-9cb9-f1788c4b1bc4",
+      "name": "ai assistant"
+    },
+    {
+      "id": "201d9159-0fe8-4ab1-bb9b-13541113de55",
+      "name": "calorie counter"
+    }
+  ],
+  "user": {
+    "id": "44302891",
+    "firstName": "Mohamed Idris",
+    "lastName": "Maricar",
+    "displayName": "Mohamed Idris Maricar",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "1b6b2d9a-2f36-4ad8-a0f0-ee75513c48bb",
+      "title": "An AI calorie tracker where eating is \"spending\" and exercise is \"earning\" \u2014 stay within your daily calorie budget.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@idrismaric/CalorieWallet",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44302891",
+      "projectId": "246e8d0e-69da-458f-9260-a40faa43ab71",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-01T07:45:09.850Z",
+      "isLate": true,
+      "createdAt": "2026-04-01T07:05:43.970Z",
+      "updatedAt": "2026-04-01T07:45:10.118Z"
+    },
+    {
+      "id": "590e1427-1a0c-4714-8d84-7920a025254c",
+      "title": "Busy desk workers rarely track what they eat - CalorieWallet makes it effortless to stay aware of your daily calorie balance so a sedentary workday doesn't silently derail your health.",
+      "description": "No pivot \u2014 the core concept stayed the same, but we went significantly deeper. CalorieWallet launched as a calorie deficit tracker with a financial wallet metaphor (eating = spending, exercise = earning, deficit = savings). This week we added:\n\nAI meal recognition accuracy fixes \u2014 the GPT-powered meal parser now correctly handles all response formats and returns accurate calorie estimates\n\nFull web push notification pipeline \u2014 8 reminder categories (meal times, low budget alerts, weigh-in reminders, weekly summaries) with VAPID keys and a smart deduplication scheduler\n\nSettings screen overhaul \u2014 body metrics, BMR-calibrated daily targets, notification preferences, and unit system toggle\nThe financial metaphor proved to be a strong differentiator, so we doubled down on it rather than changing direction.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@idrismaric/CalorieWallet",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44302891",
+      "projectId": "246e8d0e-69da-458f-9260-a40faa43ab71",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:52:42.538Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T14:42:48.197Z",
+      "updatedAt": "2026-04-02T15:52:42.958Z"
+    },
+    {
+      "id": "d9594eef-4353-45ab-b3c6-b47d09617a8c",
+      "title": "Week 3 - Launch",
+      "description": "\ud83d\ude80 CalorieWallet \u2014 Track Calories Like Money\n\nWhat if managing your health felt as simple as managing your money?\n\nMost people quit calorie tracking within weeks \u2014 not because they don\u2019t care, but because it\u2019s confusing, tedious, and hard to stay consistent.\n\nCalorieWallet changes that.\n\nInstead of counting calories, you spend and save them like a daily budget.\n\n\ud83c\udf73 Ate breakfast? That\u2019s a withdrawal\n\ud83c\udfc3 Went for a walk? That\u2019s income\n\ud83c\udf54 Had a Big Mac? Logged instantly with AI \u2014 no manual entry\n\ud83d\udcca Your balance updates in real time, just like a bank account\n\nNo more guessing numbers. No more boring tracking.\n\nJust a simple question:\n\ud83d\udc49 \u201cCan I afford this meal today?\u201d\n\n\ud83d\udca1 Why it works\nBecause everyone understands money.\n\nBy turning calories into a daily wallet, you make better decisions naturally \u2014 without overthinking.\n\n\u26a1 Built for real life\nWorks instantly in your browser (no download needed)\nAI logs your meals in seconds\nDesigned for busy people who don\u2019t want another complicated app\n\n\ud83e\uddea Still early \u2014 your feedback matters\nI\u2019ve built this as an indie project and I\u2019m actively improving it based on real user feedback.\n\n\ud83d\udc49 Try it here:\nhttps://ai-web-builder-idrismaric.replit.app/landing/\n\n\ud83c\udfaf Simple idea. Powerful shift.\nStop counting calories. Start managing your balance.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44302891",
+      "projectId": "246e8d0e-69da-458f-9260-a40faa43ab71",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T01:23:03.686Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T01:22:59.189Z",
+      "updatedAt": "2026-04-09T01:24:24.359Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

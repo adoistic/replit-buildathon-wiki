@@ -1,0 +1,308 @@
+{
+  "id": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
+  "name": "Levelyze",
+  "description": "You launched. Now tap 340M+ influencers to get users who actually stick.\n\nI know it sounds too good to be true, but I've tested the influencers.club's api that I built against my app and it's working! It's intelligently matching the apps within the niche markets that I was looking for, and then it sends email invites to the influencers to claim their accounts on levelyze, set there terms, sign your agreements, launch your products together and see the signups start rolling in. \nFor all of you that signs up on the waitlist, I'm going to run targeted pilot programs and slowly roll this app out, so I can catch any bugs that pop up early, make the needed changes per your feedback and make sure everything is buttoned up tight before releasing it on the world. so add your email to the waitlist if you want to be apart of the early stages of this app development! I might even add in some discounts and incentives that make it super cheap for the beta users!!",
+  "thumbnailUrl": "/objects/uploads/90e1c96a-c3f3-4f88-a3cf-d23cfa13e88c",
+  "demoUrl": "https://levelyze.com",
+  "replitProjectUrl": "https://replit.com/@ShaunWillis/Levelyzecom",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "21748974",
+  "legacyTags": [
+    "#ai",
+    "#buildinpublic",
+    "#builder",
+    "creator",
+    "influencers"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 46,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:24:06.210Z",
+  "updatedAt": "2026-04-17T17:00:49.505Z",
+  "tags": [
+    {
+      "id": "ca65968a-3d47-4cf3-8d65-589fbaf35577",
+      "name": "launch platform"
+    },
+    {
+      "id": "8c13656a-63de-43fd-a3d6-40bd5d0f55e2",
+      "name": "builder"
+    },
+    {
+      "id": "d7cbeae6-8170-4d1b-8b68-60331e2f7fc5",
+      "name": "buildinpublic"
+    },
+    {
+      "id": "0417fb94-8e7d-49c7-8f5b-a1993622aed5",
+      "name": "creator"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    }
+  ],
+  "user": {
+    "id": "21748974",
+    "firstName": "Shaun",
+    "lastName": "Willis",
+    "displayName": "Shaun Willis",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1776691948311_1bf14b99e37fe7e449ac598b1e208852.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f259da46-21aa-475d-8f88-9b9f2a896c95",
+      "title": "The influencer economy is the distribution layer. Vibe Coder Shipped. He posted. Crickets. Imagine his product in front of hundreds even thousands of buyers by pairing up with the right influencer. Thats where Levelyze comes in. We bridge the gap between Vibe Coders and Influencers to launch products successfully.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ShaunWillis/Levelyzecom",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21748974",
+      "projectId": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:26:43.875Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T21:42:34.763Z",
+      "updatedAt": "2026-03-26T13:26:44.211Z"
+    },
+    {
+      "id": "46a0b79c-6a0d-446f-8462-fd1e0c52dd93",
+      "title": "Vibe coders can build anything, but most don\u2019t know how to get it seen.",
+      "description": "I expounded on the idea, for sure. I added a ton of features and I updated the homepage to now include screenshots of the app UI to give more insights to the experience.\n\nHere's the full feature set:\n\nLanding page\n\nAnimated 3D globe hero section\nA/B tested headline variants (tracking which converts best)\nSeparate waitlist signup flows for Builders (vibe coders) and Creators (influencers)\nEarnings estimator for influencers based on audience size\nMagic link login form (activates when Launch Mode is on)\n\n\nOnboarding flow\n\nRole selection \u2014 Builder or Creator\nQualification gates that filter out idea-stage builders and small audiences\nMatch simulation showing a live preview of the match experience\nClick-to-text and click-to-call the matched person via Twilio\n\n\nLaunchpad (Builder dashboard)\n\nCreate new launches with app name, niche, and CPM payout terms\nFull campaign lifecycle tracking: Offered \u2192 Accepted \u2192 Briefed \u2192 Live \u2192 Tracking\nAuto-refresh view counts from TikTok, YouTube, and Instagram\nMilestone payout tracking at 100K, 250K, 500K, and 1M views\n\"Push Winning Format\" \u2014 broadcasts a successful content brief to all other influencers on a campaign\n\n\nMission Control (Influencer dashboard)\n\nGamified XP system with level progression and streak rewards\nAccept or decline partnership deals\nView AI-generated content briefs per deal (hook format, demo angle, dos/don'ts)\nMark a campaign live by submitting a video URL\nReal-time earnings and XP tracking\n\n\nContract Builder\n\nUpload your own PDF or generate a contract from scratch using GPT-4o based on the deal terms\nDrag-and-drop signature, date, and text fields anywhere on the document\nSend to both parties for e-signature via email\n\n\nContract signing page\n\nAccessible via a unique link sent to each signer\nDraw or type a signature\nSignature is overlaid directly on the PDF using pdf-lib\nFull execution flow once both parties have signed\nAuthentication\n\nPasswordless magic link login via email \u2014 no passwords required\nSession cookies with role-based access (Builder, Creator, Admin)\n\n\nAdmin panel\n\nInfluencer discovery search across Instagram, TikTok, and YouTube (powered by Apify)\nBatch outreach email sending\nLaunch Mode toggle \u2014 switches the landing page into invite-only mode\nBatch waitlist invites\nProject review queue \u2014 approve or reject Builder launches before they go live to influencers\nA/B test results dashboard showing conversion rates per headline variant",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21748974",
+      "projectId": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T13:39:30.429Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T13:39:25.924Z",
+      "updatedAt": "2026-04-02T14:01:23.742Z"
+    },
+    {
+      "id": "c7e58be2-c77b-432c-bdc1-ba5d809c9c4f",
+      "title": "Week 3 - Launch",
+      "description": "Winning this competition. \n\nIt'd be an amazing story to see this app become a billion dollar app and it all started here at the buildathon.\n\nI believe with my partnership at Influencer.club, I've solved the hardest part about distribution layer... and thats making the connections needed in order to succeed at launching a product. It was the bridge that was missing in the distribution layer this whole time and I plan on capitalizing on that gap.\n\nThis win is more about helping vibe coders like myself launch products successfully in the marketplace. This app has the potential to do that for every vibe coder. The magic sauce is the partnership with over 340M influencers at Influencer.club, we have a real chance to make a difference and change vibe coders lives for the better. Every vibe coder will now have a fighting chance in the marketplace to be self sustaining and become entrepreneurs and not just hobbyist that can build cool things but don't generate real revenue.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21748974",
+      "projectId": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:11:30.168Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:11:25.383Z",
+      "updatedAt": "2026-04-09T15:36:51.350Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "afc4b256-5235-43c2-bace-598df1e3b9ff",
+      "projectId": "dbe92823-2e51-4d54-a39a-7bf2d60381b4",
+      "prizeId": "e9fd9c5a-5aea-4e98-a1c7-77696b9d9d3e",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:01:00.173Z",
+      "prize": {
+        "id": "e9fd9c5a-5aea-4e98-a1c7-77696b9d9d3e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - At Large",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "At Large",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 3,
+        "createdAt": "2026-03-26T18:56:51.600Z"
+      }
+    }
+  ]
+}

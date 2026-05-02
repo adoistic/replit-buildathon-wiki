@@ -1,0 +1,275 @@
+{
+  "id": "0e6f131d-1c29-4423-9d43-94df8e214bc8",
+  "name": "The Care Ratings",
+  "description": "TheCareRatings.com is a free, unbiased nursing home and senior care search platform powered entirely by government CMS data. No paid listings, no sponsored results, no fake reviews. Just transparent, data-driven ratings that help families make one of the hardest decisions of their lives.",
+  "thumbnailUrl": "/objects/uploads/9e239e3b-4437-4b46-9e52-f510727b9c54",
+  "demoUrl": "https://thecareratings.com",
+  "replitProjectUrl": "https://replit.com/@watchdigital/careratings",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44703264",
+  "legacyTags": [
+    "care",
+    "caredirectory"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 21,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:03:11.961Z",
+  "updatedAt": "2026-04-16T13:37:08.357Z",
+  "tags": [
+    {
+      "id": "873acee1-01b9-47f1-b192-d2d6f8b96b2e",
+      "name": "geolocation"
+    },
+    {
+      "id": "adf4a8e9-42f9-48f9-8b57-02680e985832",
+      "name": "care"
+    },
+    {
+      "id": "e365de0a-8013-446c-b640-4a6d2cb5b402",
+      "name": "caredirectory"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "f6317ba5-e055-40f9-af3d-129d6cd5a843",
+      "name": "data"
+    }
+  ],
+  "user": {
+    "id": "44703264",
+    "firstName": "Dave",
+    "lastName": "Tiatun",
+    "displayName": "Dave Tiatun",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "5b225a29-342a-4476-a5b0-59d8a09c9751",
+      "title": "54 Million Americans Need Senior Care. Most Families Are Flying Blind.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44703264",
+      "projectId": "0e6f131d-1c29-4423-9d43-94df8e214bc8",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:55:27.118Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:55:27.155Z",
+      "updatedAt": "2026-03-26T15:55:27.155Z"
+    },
+    {
+      "id": "e63a64ca-a2e9-4e89-8ae6-8f4a04cfd8c0",
+      "title": "54 million Americans are making the most consequential care decisions of their lives blind, relying on fragmented, biased, and inaccessible data.",
+      "description": "No.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@watchdigital/careratings",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44703264",
+      "projectId": "0e6f131d-1c29-4423-9d43-94df8e214bc8",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T17:57:02.602Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T17:56:54.799Z",
+      "updatedAt": "2026-04-02T17:57:02.931Z"
+    },
+    {
+      "id": "32a16438-c80a-4e07-9274-069c78111704",
+      "title": "Week 3 - Launch",
+      "description": "I am primarily focused on SEO-led distribution. My near-term strategy is to build authority and rankings quickly through an aggressive backlink campaign, and I am actively reaching out to hundreds of high-authority sites with strong domain ratings. On the consumer side, the goal is to dominate search for care-facility discovery and comparison. On the business side, TheCareRatings.com already has more than 30,000 facilities listed, and I plan to monetize that supply by encouraging facilities to claim their profiles for $300 per year. I also have a partnership roadmap in place, including a plan to work with Homes.com to display relevant property listings once the platform reaches 100,000 monthly visits.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@watchdigital/careratings",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44703264",
+      "projectId": "0e6f131d-1c29-4423-9d43-94df8e214bc8",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:26:05.908Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:26:01.965Z",
+      "updatedAt": "2026-04-09T15:26:06.231Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

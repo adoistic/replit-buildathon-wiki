@@ -1,0 +1,268 @@
+{
+  "id": "3502a771-3dbb-481f-971f-5a2d642a6190",
+  "name": "Thread Fundraising Toolkit - free expert fundraising tools for the small charities that need them most",
+  "description": "Thread Toolkit is a free suite of AI-powered fundraising tools built by fundraisers, for fundraisers. Have built 6 Modules so far:\n\n1. Fundraising copywriter - to help write appeals across mail, email and social media. Built using proven frameworks and copywriting techniques from the charity and commercial world.\n\n2. Fundraising strategist - guiding smaller charities through a 6-step strategic process from impact and external environment through strategic choices and portfolio analysis. Uses Socratic prompting techniques to gather the information needed.\n\n3. Donor wow designer. Based on Chip and Dan Heath's book \"Power of Moments\", and how charities can create memorable experiences using the EPIC framework. \n\n4. Legacy fundraising -  helping fundraisers generate a compelling legacy proposition, audit a web page, plan a stewardship programme, all grounded in the latest neuroscience and evidence from across the sector.\n\n5. Supporter journey designer - plan the structure, timing, and strategy of a supporter journey, the touchpoints, the channels, the logic etc. All grounded in my own experience and training.\n\n6. Case for support builder - helps talk people through how to create a compelling, evidence-led case for support for a project or a campaign, built with the AI Socratic coaching included.\n\nThe aim is to give sole fundraisers access to the same quality of strategic thinking and creative output that larger charities get from agencies and consultants.\n\nThis is not a generic AI writing tool with a charity skin. Every app is powered by deep fundraising expertise: proven frameworks, behavioural science, sector benchmarks, and twenty years of practitioner knowledge codified into specialist systems.\n\nThread Toolkit is Thread Fundraising\u2019s gift to the sector. It is completely free for small charities, who've seen free support resources close and need help based on proven results more than ever.\n\n",
+  "thumbnailUrl": "/objects/uploads/b0b9330a-f698-4173-b195-0ce7d50dc64d",
+  "demoUrl": "https://toolkit.threadfundraising.com",
+  "replitProjectUrl": "https://replit.com/@craig185/Fundraiser-Toolkit",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42490006",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 18,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T15:59:36.724Z",
+  "updatedAt": "2026-04-10T15:14:36.182Z",
+  "tags": [
+    {
+      "id": "db5d1901-cd53-426d-ac2e-20754ecca227",
+      "name": "charity"
+    },
+    {
+      "id": "acc69020-1bd5-4318-bb88-12e390405e9d",
+      "name": "non profit tech"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "fac5889e-86d9-4c90-8ee1-3e37eb2da516",
+      "name": "consulting"
+    }
+  ],
+  "user": {
+    "id": "42490006",
+    "firstName": "Craig",
+    "lastName": "Linton",
+    "displayName": "Craig Linton",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a4a58e73-c718-4293-9b8b-81a3087d0411",
+      "title": "Small charities can't afford consultancy and fundraising support, this platform a free suite of AI-powered fundraising tools to give sole fundraisers access to the same quality of strategic thinking and creative output that larger charities get from agencies and consultants.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42490006",
+      "projectId": "3502a771-3dbb-481f-971f-5a2d642a6190",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:27:16.312Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T19:27:13.686Z",
+      "updatedAt": "2026-03-26T19:27:16.578Z"
+    },
+    {
+      "id": "15d7797a-446a-45c9-b383-ff765298a06e",
+      "title": "Small charities can't afford consultancy and fundraising support, so we've created a suite of AI-powered fundraising tools to give fundraisers access to high quality consultancy tools.",
+      "description": "Felt the site needed some personality, so used the Replit canvas to create a mascot and give it a bit warmer look and feel. I think I can do more of that this week, maybe even a video and some explainers in there as well.\n\nI changed some of the tools within the app based on feedback that I got from people on LinkedIn and through my email list. I pivoted away from some compliance advice which had a few potential issues around usability and reliability, and built some other tools that are practical and can help on a day-to-day basis.\n\nOverall, I've just being a bit more ambitious with the scope of it. It now has six apps - all built using skills i've created using my 25 years of experience, deep research and practical knowledge. These are not generic apps - these are high quality, consultant level outputs that I'd put my reputation against. \n\nWe are going down the same route with the same creative vision, but just tweaked at the edges and still looking at how we can make it more appealing and add to it. We'll get some feedback from users in the next few days and make some tweaking improvements from there.\n\nPS Loved the pitch the agent created!",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@craig185/Fundraiser-Toolkit",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42490006",
+      "projectId": "3502a771-3dbb-481f-971f-5a2d642a6190",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T19:07:45.675Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T18:55:12.527Z",
+      "updatedAt": "2026-03-31T19:07:46.065Z"
+    },
+    {
+      "id": "3b239cec-e542-4938-90c6-65608474df63",
+      "title": "Week 3 - Launch",
+      "description": "Posted on Linked In to get test users.\nReached out to two umbrella organisations working with small charities to aid distribution. \nSent email invite to my 700+ mailing list.\nGot sector interviews and press releases lined up to send.\nHope to get 50 users before end of April.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@craig185/Fundraiser-Toolkit",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42490006",
+      "projectId": "3502a771-3dbb-481f-971f-5a2d642a6190",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T15:39:53.538Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T15:39:50.188Z",
+      "updatedAt": "2026-04-08T15:39:53.868Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

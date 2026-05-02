@@ -1,0 +1,272 @@
+{
+  "id": "b460d508-bc8a-498e-9eeb-6f5dedb97cd4",
+  "name": "Drift",
+  "description": "Most people don't lose their friendships, habits, or goals all at once. They drift from them \u2014 slowly, quietly, until the gap is too wide to ignore.\nDrift is a lightweight check-in app that catches the slip before it becomes a gap. Behavioral nudges that meet you where you are. No complexity, no friction \u2014 just a gentle, science-backed signal that something you care about needs attention. See your patterns clearly, catch the drift early, and get back to the life you actually want to be living.",
+  "thumbnailUrl": "/objects/uploads/4b7c1a2a-1e58-4185-8c8c-9e22bccf36f5",
+  "demoUrl": "https://drift-flow.replit.app/",
+  "replitProjectUrl": "https://replit.com/@michellejess01/Drift",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "47832347",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 58,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T04:22:48.166Z",
+  "updatedAt": "2026-04-09T23:22:54.314Z",
+  "tags": [
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "5fd47ce8-6e63-4a93-a2f9-0798bd6f3291",
+      "name": "self improvement"
+    },
+    {
+      "id": "4f16aeab-6081-41dc-9d0c-92a1c8e7f917",
+      "name": "self reflection"
+    },
+    {
+      "id": "f23ff14d-5275-4b0d-a788-2a8c66970588",
+      "name": "habit tracker"
+    },
+    {
+      "id": "5dfb0a2d-a8f6-463f-b3cf-11016e4bd3b9",
+      "name": "mental health"
+    }
+  ],
+  "user": {
+    "id": "47832347",
+    "firstName": "Jessica",
+    "lastName": "L",
+    "displayName": "Jessica L",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJrWgsJJ-nIzMQ_i2ehFOaILsL_3QpNbL9LqiSq5F_wQIz2LT0=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4311fd2a-0ec8-41e0-a6ed-835c40d69128",
+      "title": "The hardest problems to fix are the ones you don't notice until they're already broken, so I'm trying to help users identify  and understand the drift away from healthy habits..",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47832347",
+      "projectId": "b460d508-bc8a-498e-9eeb-6f5dedb97cd4",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T06:21:05.787Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T06:21:02.951Z",
+      "updatedAt": "2026-03-27T06:21:06.049Z"
+    },
+    {
+      "id": "ef11c4c7-13cc-47e2-a1c0-96cfec68a3b0",
+      "title": "Life sometimes pulls you away from the person you're trying to become \u2014 Drift pulls you back in.",
+      "description": "In five days, Drift went from zero (literally just a distant thought) to a fully functional, AI-powered behavioral health app. I shipped an AI coach, voice reflections, photo check-ins, behavioral experiments, push notifications, a Drift Score engine, a guided onboarding flow, Google authentication, and a full Supabase backend \u2014 then wrapped it all in a branded marketing site with an interactive demo. Drift isn't a concept anymore. It's live :)",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@michellejess01/Drift",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47832347",
+      "projectId": "b460d508-bc8a-498e-9eeb-6f5dedb97cd4",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:35:50.070Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T10:18:50.812Z",
+      "updatedAt": "2026-04-02T14:35:50.392Z"
+    },
+    {
+      "id": "dad2e54b-0b37-44b5-94b3-87a85dfb227a",
+      "title": "Week 3 - Launch",
+      "description": "Drift is starting from zero, so the strategy is simple and focused > get the first 100 users manually. That means posting in Reddit communities like r/selfimprovement and r/habittracking, sharing in productivity-focused Discord servers, and reaching out directly to people who'd genuinely find it useful. From there, the goal is to let the product do the talking; Drift is the kind of app people naturally mention when someone says they've been bad at keeping in touch or falling off their habits, so word of mouth is the most realistic early growth engine. Once there's real user feedback and some traction, the behavioral science angle gives Drift a credible content hook for short-form social that doesn't feel like ads. I also plan to reach out to very micro influencers who are personally invested in their personal growth stories, and see if there is traction for them to test and promote in exchange for premium access.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@michellejess01/Drift",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47832347",
+      "projectId": "b460d508-bc8a-498e-9eeb-6f5dedb97cd4",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T10:45:21.778Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T18:03:48.068Z",
+      "updatedAt": "2026-04-09T10:45:22.165Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

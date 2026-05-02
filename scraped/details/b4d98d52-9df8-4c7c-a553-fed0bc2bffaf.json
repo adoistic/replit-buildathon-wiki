@@ -1,0 +1,236 @@
+{
+  "id": "b4d98d52-9df8-4c7c-a553-fed0bc2bffaf",
+  "name": "Story Whispers",
+  "description": "Every street corner holds a secret. Every park bench has witnessed something unforgettable. Most people walk right past them.\n\nWhisper Walk is a location-aware storytelling app that turns the world around you into a living anthology of atmospheric short fiction. As you move through a city, a neighborhood, a coastline \u2014 the app senses where you are and surfaces original stories rooted in that exact place. Not generic content. Not a map overlay. Stories written about the ground beneath your feet: the history buried there, the strange thing that might have happened, the feeling a place carries after dark.\n\nWhat makes it different:\n\nThe stories aren't pre-written and filed away. Whisper Walk uses Claude to generate original fiction in real time, pulling in actual location data \u2014 street names, landmarks, neighborhood history from Nominatim and Wikipedia \u2014 and weaving it into a 300-word narrative you've never read before and no one else will read in quite the same way. Mystery, folklore, horror, romance, history, science fiction: the genre shifts with your mood.\n\nUsers aren't just readers. They're contributors. Anyone can pin a story to a place they know \u2014 the haunted-feeling alley they pass every morning, the caf\u00e9 where something went wrong \u2014 and the community votes the best ones to the top. The app becomes a living, crowdsourced ghost tour of everywhere.\n\nThe technical story:\n\nBuilt in two days as a full-stack mobile app: Expo (iOS + Android), Express API, PostgreSQL, JWT auth, real-time GPS tracking, custom dark-mode map with animated story pins, and a Claude Sonnet integration that generates location-specific fiction in under five seconds. Every piece was written by an AI agent, working alone, from a single brief.\n\nThe idea behind it:\n\nWe spend our lives walking through stories we don't know exist. Whisper Walk gives those stories a voice.",
+  "thumbnailUrl": "/objects/uploads/23e41bfd-bad4-4061-a7fe-04e7a078088a",
+  "demoUrl": "https://whisper-mobile--happysisyphus.replit.app",
+  "replitProjectUrl": "https://replit.com/@happysisyphus/Whisper-Mobile",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54154934",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T09:35:10.345Z",
+  "updatedAt": "2026-04-10T16:30:29.156Z",
+  "tags": [
+    {
+      "id": "edb9fe51-5cb5-4f8d-8166-df736d99e4fb",
+      "name": "narrative"
+    },
+    {
+      "id": "873acee1-01b9-47f1-b192-d2d6f8b96b2e",
+      "name": "geolocation"
+    },
+    {
+      "id": "f5b7627f-b194-41ad-b74d-b5443336868a",
+      "name": "location based"
+    },
+    {
+      "id": "8fb46b98-201b-4894-875d-a419e87834b5",
+      "name": "sharing"
+    },
+    {
+      "id": "c9a46910-b9e4-4bc2-88f7-33e1db252d00",
+      "name": "story"
+    }
+  ],
+  "user": {
+    "id": "54154934",
+    "firstName": "Happy",
+    "lastName": "Sisyphus",
+    "displayName": "Happy Sisyphus",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e2b71701-16bd-4eec-aa5a-97ac384ee32b",
+      "title": "We spend our lives walking through stories we don't know exist. Whisper Walk gives those stories a voice.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@happysisyphus/Whisper-Mobile",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54154934",
+      "projectId": "b4d98d52-9df8-4c7c-a553-fed0bc2bffaf",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T11:15:36.839Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T11:15:34.258Z",
+      "updatedAt": "2026-03-27T11:15:37.121Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

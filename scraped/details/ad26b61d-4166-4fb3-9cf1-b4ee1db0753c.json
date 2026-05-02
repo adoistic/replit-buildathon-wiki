@@ -1,0 +1,272 @@
+{
+  "id": "ad26b61d-4166-4fb3-9cf1-b4ee1db0753c",
+  "name": "Jardinly Live: Gardening AI Companion Botanist that sees and speaks",
+  "description": "The Vision: > Home plant care is currently a fragmented, high-friction experience. Existing apps rely on static \"Snap-and-Wait\" flows that fail to engage users or provide real-time guidance. Garden AI Live is a zero-friction, voice-first ecosystem designed for the modern plant lover. It turns plant care into a living conversation.\n\nProprietary Tech: The Cognitive Vision Framework\nWe have engineered a low-latency Multi-Layered Intelligence Engine that provides a seamless \"Expert-in-the-Room\" experience:\n\nLive Voice-Stream: Uninterrupted, human-like dialogue that stays grounded in the visual context of the plant.\n\nAR Glassmorphism HUD: Real-time visual overlays provide instant health scores and \"Fast Guess\" identification without the user having to press a single button.\n\nConsensus Intelligence: An asynchronous background process that validates visual data against professional botanical benchmarks to ensure 99% diagnostic accuracy.\n\nBusiness Strategy & CBDO Perspective:\nAs an IT Co-founder and CBDO, I\u2019ve designed Garden AI Live for high retention and viral growth. The 3-tier Stripe model (Free/Standard/Premium) scales with the user\u2019s plant collection. My unique advantage? I combine years of building IT startups with a 2-year Professional Degree in Gardening & Floristry from Tenerife. We aren't just building an app; we are creating a new category in lifestyle tech.",
+  "thumbnailUrl": "/objects/uploads/d126e5b0-8f30-4def-affc-c02e38373029",
+  "demoUrl": "https://garden-ai-live.replit.app/landing/",
+  "replitProjectUrl": "https://replit.com/@ilkulebyakin/Garden-AI-Live",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48707244",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 35,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T07:44:16.633Z",
+  "updatedAt": "2026-04-14T04:48:54.658Z",
+  "tags": [
+    {
+      "id": "36869c8d-b83b-405f-95bd-d36c646b26f6",
+      "name": "gardening"
+    },
+    {
+      "id": "d66bf106-e423-4a2c-be1a-be20e0d38c8e",
+      "name": "agrotech"
+    },
+    {
+      "id": "ee97501d-7ea6-4bbf-8570-d5097907e70b",
+      "name": "plant care"
+    },
+    {
+      "id": "eafaf981-b943-4984-b2fd-384c52519212",
+      "name": "plants"
+    },
+    {
+      "id": "90c90c3d-3790-4997-b548-df7797f95a6c",
+      "name": "smart assistant"
+    }
+  ],
+  "user": {
+    "id": "48707244",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Jardinly OS",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLno53OA60t0a9XoaDl0wVAJvLnbIQJWALyDtfQhh77TzH-hA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e9c95f5c-635e-400f-899a-bcb9b24c1c45",
+      "title": "Existing plant care apps rely on high-friction, static photo analysis that fails to detect dynamic health issues or provide the real-time, conversational expertise required for professional-grade plant management.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ilkulebyakin/Garden-AI-Live",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48707244",
+      "projectId": "ad26b61d-4166-4fb3-9cf1-b4ee1db0753c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:33:03.481Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:33:03.521Z",
+      "updatedAt": "2026-03-26T15:33:03.521Z"
+    },
+    {
+      "id": "7ae26b6d-d1fa-490e-b680-d115827cc410",
+      "title": "Jardinly Live solves the global 'black thumb' crisis by replacing slow, static plant-care apps with an instant, conversational intelligence that bridges the communication gap between humans and nature.",
+      "description": "Yes, we evolved from a simple diagnostic tool into a full-scale Agronomy OS.\n\nWe pivoted the core user experience to be conversational and real-time, moving away from the \"snap-and-wait\" loop of traditional apps to an \"always-on\" intelligent bridge between the user and their plants. We also updated the architectural vision to a Triple-Tier Intelligence system\u2014balancing instant background recognition with deep forensic diagnostics\u2014and shifted to a premium Apple-inspired PWA design to ensure zero-friction onboarding and high-margin scalability.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ilkulebyakin/Garden-AI-Live",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48707244",
+      "projectId": "ad26b61d-4166-4fb3-9cf1-b4ee1db0753c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:59:11.585Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:59:07.708Z",
+      "updatedAt": "2026-04-02T15:59:12.469Z"
+    },
+    {
+      "id": "0e89651a-fa39-45ae-9dae-1ccae2426337",
+      "title": "Week 3 - Launch",
+      "description": "I am following a 1:3 distribution-to-build ratio, focusing on my unique Founder-Market Fit as a professional gardener in Tenerife. My strategy includes:\n\nAuthentic Video Storytelling: I\u2019m creating high-hook short-form content for Instagram and LinkedIn, documenting my transition from IT BizDev to a pro-gardener. By filming 'in the field' at the largest garden in South Tenerife, I\u2019m building trust and showing the app solving real-world problems in real-time (not just static photos).\n\nCommunity-Driven Validation: I am leveraging the Replit Buildathon Hub and internal ReplitCash to boost visibility among peers. I\u2019m also engaging with gardening communities on Reddit and Discord to gather feedback from both hobbyists and professionals.\n\nLocal Alpha Testing: I am distributing the app to my network of professional gardeners and students here in Tenerife to gather hard data on accuracy and usability before a wider public launch.\n\nOrganic CTA Strategy: Instead of 'hard selling,' I am using the 'Silk method'\u2014focusing on the pain point of 'plant-blindness' and offering the AI Companion as the immediate solution to save plants in 48 hours.\"",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ilkulebyakin/Garden-AI-Live",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48707244",
+      "projectId": "ad26b61d-4166-4fb3-9cf1-b4ee1db0753c",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:51:04.664Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:51:00.630Z",
+      "updatedAt": "2026-04-09T15:51:04.996Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

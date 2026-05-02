@@ -1,0 +1,278 @@
+{
+  "id": "10610b1a-f97f-4d79-8ab8-54afc65b2f3c",
+  "name": "KITCH",
+  "description": "KITCH: Smart Cooking, Simplified. \ud83c\udf73\nTired of \"What\u2019s for dinner?\" KITCH is your kitchen\u2019s command center. A minimalist, bilingual experience designed to turn meal planning and grocery runs into a breeze.\n\nWhy you\u2019ll love KITCH: \u2728\n\ud83d\udcc5 Smart Planning: Drag, drop, and build your weekly menu in seconds. Your plan automatically syncs with your shopping list.\n\n\ud83d\uded2 One-Tap Grocery List: Ingredients jump from recipe to basket. Check them off in real-time as you walk the aisles.\n\n\ud83d\udccf Precise Portions: Cook for 1 or 10. KITCH recalculates everything instantly. Toggle between Grams & Ounces with one click.\n\n\ud83c\udf0d English & Spanish: Seamlessly switch languages anytime. Perfect for bilingual homes.\n\n\ud83c\udf71 Gourmet Design: Beautiful categories (Classic, Healthy, Asian) in a clutter-free interface.\n\nChoose Your Experience \u2728\nKITCH Free: Essential recipes & basic list. Always free.\n\nKITCH Premium ($0.99/mo): Full Smart Planner & seamless syncing.\n\nKITCH Lifetime ($9.99): All current & future features. One-time payment.\n\nPlan your week. Shop smarter. Enjoy the flavor. \ud83d\udc69\u200d\ud83c\udf73",
+  "thumbnailUrl": "/objects/uploads/2a6c4447-d295-4c6b-8ea9-5a3334fc309f",
+  "demoUrl": "https://movil-app-maker--albapereztomas.replit.app/recetas-web/",
+  "replitProjectUrl": "https://replit.com/@albapereztomas/Kitch",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53731906",
+  "legacyTags": [
+    "#ai",
+    "#food",
+    "#organization",
+    "#cooking",
+    "#foodplanner"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 21,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:40:52.791Z",
+  "updatedAt": "2026-04-16T13:27:37.879Z",
+  "tags": [
+    {
+      "id": "d2e8c095-afac-4779-ac9d-05ded9ecd68c",
+      "name": "cooking"
+    },
+    {
+      "id": "475da6a9-b0ef-4686-b984-794a82e75e7f",
+      "name": "food"
+    },
+    {
+      "id": "0109d692-4af0-4334-8fcc-cbcded9a0b30",
+      "name": "foodplanner"
+    },
+    {
+      "id": "57f2e73b-c971-4e4a-b64f-20f642a0c2bf",
+      "name": "organization"
+    },
+    {
+      "id": "5760bc6c-37f7-4acd-9db0-9d12ba01d580",
+      "name": "buildathon"
+    }
+  ],
+  "user": {
+    "id": "53731906",
+    "firstName": "RiverSong",
+    "lastName": null,
+    "displayName": "RiverSong",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKzteYAHJjuT0xShe0ayyFHO3fRL2u8jkIiikym_ovaAtLn3nk=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c673ca29-5a77-4c6e-adaa-29d89f4c9000",
+      "title": "KITCH eliminates the daily stress of meal planning by replacing kitchen chaos with a minimalist, color-coded digital organizer.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53731906",
+      "projectId": "10610b1a-f97f-4d79-8ab8-54afc65b2f3c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T18:05:31.067Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T18:05:31.103Z",
+      "updatedAt": "2026-03-25T18:05:31.103Z"
+    },
+    {
+      "id": "ea611cef-06da-4b9a-96c8-a297a56880bf",
+      "title": "Manual recipe scaling and fragmented grocery lists make healthy home cooking feel like a chore instead of a joy.",
+      "description": "This week, we pivoted from a simple recipe viewer to a comprehensive planning ecosystem, significantly upgrading our UI/UX to ensure seamless recipe scaling and instant grocery list generation.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53731906",
+      "projectId": "10610b1a-f97f-4d79-8ab8-54afc65b2f3c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:44:18.328Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:44:14.913Z",
+      "updatedAt": "2026-04-02T15:48:54.842Z"
+    },
+    {
+      "id": "10022757-3f45-44ba-ac54-636c03bf135f",
+      "title": "Week 3 - Launch",
+      "description": "KITCH is designed to be a global kitchen companion, available on both the Apple App Store and Google Play Store. My distribution focuses on solving a universal problem: 'What do I cook with what I have?'. Beyond the stores, I am building a grassroots community by sharing the app with friends, family, and early adopters to gather real-world feedback. This 'Word-of-Mouth' strategy, combined with App Store Optimization (ASO), ensures KITCH grows as a trusted tool for sustainable, stress-free home cooking.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@albapereztomas/Kitch",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53731906",
+      "projectId": "10610b1a-f97f-4d79-8ab8-54afc65b2f3c",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:12:06.587Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T06:43:49.729Z",
+      "updatedAt": "2026-04-09T15:12:06.972Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,251 @@
+{
+  "id": "dbf97133-1bff-4114-9af9-4833b927bc34",
+  "name": "BRAIN-FIREBASE-RUNTIME: The Autonomous Code Architect",
+  "description": "The Problem:\nMost AI coding tools are static and reactive. They require constant human prompting and lose context between sessions. They are also limited by local hardware (especially on mobile/tablets) or restricted to a single LLM provider.\n\nThe Solution:\nBRAIN-FIREBASE-RUNTIME is an Autonomous Repository Mutation Framework. It uses a Stateful Firebase Backend to maintain a persistent 'Brain DNA' and 'Death Registry' across sessions. It solves hardware limitations through a Hybrid LLM Strategy: executing lightweight inference via Local WebGPU (MLC-LLM) and offloading heavy reasoning to a Server-Side GPU Bridge (DeepSeek/Anthropic/RunPod).\n\nKey Features:\nSelf-Evolution Loop: Automatically scans, analyzes, and mutates its own repository to improve performance and fix bugs.\nHybrid Mind: Seamlessly switches between Local WebGPU, Direct Cloud APIs (Gemini/Grok/Cerebras), and High-Performance GPU Offloading.\n\nDeath Registry: A persistent memory of system failures that allows the Brain to learn from its \"deaths\" and avoid repeating errors.\n\nReal-Time Neural Dashboard: Visualizes entropy, complexity, and coherence metrics alongside AI-generated \"thought\" projections.\nZero-Text Policy: Optional AES-256-GCM encryption for all mutations, ensuring the code is only readable by the Brain itself.\n\nTech Stack:\nReact, Vite, TypeScript, Firebase (Firestore/Auth), WebGPU (MLC-LLM), Express (GPU Bridge), Tailwind CSS, Motion.\n\nCreated on a s22 only.\n",
+  "thumbnailUrl": "/objects/uploads/a832e2ca-0095-4d42-9bf3-4092030524dd",
+  "demoUrl": "https://builderathon-stack--craighckby.replit.app/",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48357644",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-06T21:57:31.918Z",
+  "updatedAt": "2026-04-10T20:27:22.347Z",
+  "tags": [],
+  "user": {
+    "id": "48357644",
+    "firstName": "Craig ",
+    "lastName": "Huckerby ",
+    "displayName": "Craig  Huckerby ",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIqSiN58mx3xEE-wgq8B53MsP5Ccx0nZqDeg999jpqC4A4ejw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "67ae118a-301e-4396-8fed-7986bb3febf7",
+      "title": "Squizzing a lm into a 1gb firebase file that's full",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48357644",
+      "projectId": "dbf97133-1bff-4114-9af9-4833b927bc34",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-10T20:14:53.599Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T02:03:25.622Z",
+      "updatedAt": "2026-04-10T20:14:53.599Z"
+    },
+    {
+      "id": "4e86ff8e-1a0c-4887-a1ed-6685a7b9bf04",
+      "title": "Free tire api limits",
+      "description": "No,",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48357644",
+      "projectId": "dbf97133-1bff-4114-9af9-4833b927bc34",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-07T02:05:47.337Z",
+      "updatedAt": "2026-04-07T02:05:47.337Z"
+    },
+    {
+      "id": "44ceb772-791c-4cf0-8457-22cebeea0e6b",
+      "title": "Week 3 - Launch",
+      "description": "Atm i built published on github hopefully you or someone finds it interesting enough to run with",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48357644",
+      "projectId": "dbf97133-1bff-4114-9af9-4833b927bc34",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T02:08:26.463Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T02:08:26.463Z",
+      "updatedAt": "2026-04-11T00:21:39.544Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

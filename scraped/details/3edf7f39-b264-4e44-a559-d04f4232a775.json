@@ -1,0 +1,264 @@
+{
+  "id": "3edf7f39-b264-4e44-a559-d04f4232a775",
+  "name": "Redfeet - The travelers community",
+  "description": "Modern social media was built for fast consumption, not deep connection. Travel photos are compressed, stories are chopped into 10-second clips, and the authentic human experience of exploring the world gets lost in an endless, noisy feed. As a result, travelers lack a dedicated space where they can genuinely share the emotion, scale, and narrative of their journeys without competing against viral trends and algorithmic doomscrolling.\n\nI created this project for travelers who to share their adventures to some fellow travelers. I believe travelers deserve their own community to share their travels. Travelers can also share blogs, suggest bookings and everything about traveling kit. Instead of exploring the web about travel ideas why put it all in one website to make everything on the go. And the best part? it feels comfort because the ideas and advises comes from fellow travelers.\n\nI use vercel for this project my apologies. I got hit my quota in replit and will gonna comeback next month, and I can't afford the subscription. I hope by participating using external links such as vercel is counted. Thanks guys I  appreciate your help\ud83d\ude4f \n",
+  "thumbnailUrl": "/objects/uploads/188c7f88-bb63-42d8-9e49-d5b29a5ee68f",
+  "demoUrl": "https://redfeet.vercel.app",
+  "replitProjectUrl": "https://replit.com/@noaguinang/redfeet-for-buildathon",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "57067096",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-04T19:22:43.615Z",
+  "updatedAt": "2026-04-09T17:57:55.035Z",
+  "tags": [
+    {
+      "id": "1ce6230e-a176-4d4c-8007-d6fd77a30802",
+      "name": "newvibecoder"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "41bf13ca-a4bb-49f7-963c-716c246974ab",
+      "name": "ai website"
+    }
+  ],
+  "user": {
+    "id": "57067096",
+    "firstName": "noa",
+    "lastName": "ignacio",
+    "displayName": "noa ignacio",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIDd9hSaDdXQA9EK36ob9Spq8khzzOXSziGTHhU0FCgRFb49w=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "ae6ca3b2-b4cf-43b2-9dbb-efcd5f58c4b5",
+      "title": "Travelers needs a wonderful community",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57067096",
+      "projectId": "3edf7f39-b264-4e44-a559-d04f4232a775",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-05T03:58:03.388Z",
+      "isLate": true,
+      "createdAt": "2026-04-05T03:57:59.820Z",
+      "updatedAt": "2026-04-05T03:58:03.651Z"
+    },
+    {
+      "id": "87535e10-9667-4a7e-b585-05ad960a9ec7",
+      "title": "Solving the ux and making that users can go in multidimensional areas directed to database.",
+      "description": "I put a guest/user button for demo purpose. This web app is for modern nomads to have their own healthy community. They sell gears, find high rated bookings, updated to wordwide upcoming events, and also see suggestions to fancy restaurants. \n\nI also added mental health features for community to maintain a global healthy relationships. This website can build trust to people who loves to travel to different places because the ideas are also from travelers. \n\nI also put a blogging sections which users can share and tell stories about  how their adventures went to specific countries. \n\nIn my future works: I will integrate this web app a (badword filter) which system can detect inappropriate chats. I also integrate it to database using supabase to make this come to life. I also ask for help guys soon please feel free to sign up and post your travels so I can fully test my web app. :) :)\n\nNeed to sleep guys been vibe coding for more 24 hours no sleep\ud83d\ude4f",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57067096",
+      "projectId": "3edf7f39-b264-4e44-a559-d04f4232a775",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-06T05:53:56.817Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T05:53:52.439Z",
+      "updatedAt": "2026-04-06T05:53:57.081Z"
+    },
+    {
+      "id": "580302e4-b52c-4c43-aa26-9359c65372d2",
+      "title": "Week 3 - Launch",
+      "description": "Lots of improvements need to be impleted, but gear listings, affeliate bookings such  as hotels, flights are is a future of this website.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@noaguinang/redfeet-for-buildathon",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57067096",
+      "projectId": "3edf7f39-b264-4e44-a559-d04f4232a775",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:59:44.252Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:59:36.056Z",
+      "updatedAt": "2026-04-09T15:59:44.583Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

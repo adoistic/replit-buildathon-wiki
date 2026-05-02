@@ -1,0 +1,272 @@
+{
+  "id": "531cca0c-5997-412a-a814-bdcf820e16b1",
+  "name": "Voice Persona AI",
+  "description": "Voice Persona AI transforms any text into speech that sounds like you \u2014 your tone, your style, your voice, if Eleven Labs API key given, otherwise Voice Persona AI transforms text into speech using built in speech engine.\n\nRecord a short voice sample, pick a persona mode, and generate broadcast-quality audio in seconds. Powered by ElevenLabs voice cloning and an AI script engine with a 6-model OpenRouter fallback chain, it works even without an API key using the built-in system voice.\n\nKey features:\n\n\ud83c\udf99 Voice Cloning \u2014 Record 15s of your voice; ElevenLabs clones it instantly\n\ud83c\udfad 3 Persona Modes \u2014 Natural, News Anchor, and Storytelling styles\n\ud83c\udf9b Emotion Engine \u2014 Calm, Energetic, Serious, or Happy delivery\n\u26a1 Creator Mode \u2014 Enter any topic, choose a content type (Reel, News, Speech, Podcast) and tone, and get an AI-written script converted to your cloned voice in 3 steps\n\ud83e\udd16 AI Script Refiner \u2014 Enhance your own writing or generate ready-to-speak content via AI\n\ud83d\udcdc History \u2014 Every generation saved locally, filterable by Studio, Creator, or audio clips\n\ud83d\udcf1 PWA-first \u2014 Installable on any device, works fully in the browser\n\nTravel Talk:\n\nTranslation engine \u2014 A new /ai/translate endpoint on the API server uses the same OpenRouter free-model chain to do professional-quality translation between any two languages.\n\n\ud83c\udf0d 18 language pairs with flags \u2014 English, Spanish, French, German, Japanese, Chinese, Korean, Arabic, Hindi, and more\nSwap button \u2014 instantly flip source and target languages\nSpeak Out / Listen Back mode toggle \u2014 clearly separates your voice from theirs\nPulsing mic button \u2014 push-to-talk using the browser's built-in Speech Recognition API (works in Chrome on Android and Safari on iOS)\nReal-time status feedback: Listening \u2192 Translating \u2192 Tap to speak\nOriginal + Translation displayed side by side with a \"Speak Translation\" button (uses system TTS in the correct language voice)\nQuick Travel Phrases panel \u2014 8 common phrases that auto-translate in one tap.\n",
+  "thumbnailUrl": "/objects/uploads/63163058-2634-4a4a-8764-77515ecfdb66",
+  "demoUrl": "https://voice-persona-gen.replit.app/",
+  "replitProjectUrl": "https://replit.com/@kkandregula/Voice-Persona-Gen",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49559547",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 29,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:10:40.507Z",
+  "updatedAt": "2026-04-15T21:44:49.584Z",
+  "tags": [
+    {
+      "id": "ae7f2ef8-1030-470f-ac8d-9d2e82a23a83",
+      "name": "voice capture"
+    },
+    {
+      "id": "74293eef-35b2-4d70-a37c-5e97c5f1e9b1",
+      "name": "ai voice"
+    },
+    {
+      "id": "18c07a92-c881-4989-b14f-d51c5169abde",
+      "name": "voice agent"
+    },
+    {
+      "id": "87ee7ec2-0e6d-4f9c-9fb7-6d2511a95a0f",
+      "name": "voice over"
+    },
+    {
+      "id": "aeb54421-db86-4e1c-af56-f10801db1d5b",
+      "name": "text to speech"
+    }
+  ],
+  "user": {
+    "id": "49559547",
+    "firstName": "Krishnamurthy",
+    "lastName": "Kandregula V S S V P",
+    "displayName": "Krishnamurthy Kandregula V S S V P",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9Yxbeh0-TlCnw-gjWdcKzDFK6BIqSUAci1STSXeRNW3BNRAg8RA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "7b51e478-dae3-46dd-a8f0-e5e6715d6967",
+      "title": "This app  uploads your voice sample \u2192 ElevenLabs clones it \u2192 generates speech \u2192 plays audio",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49559547",
+      "projectId": "531cca0c-5997-412a-a814-bdcf820e16b1",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T08:30:46.597Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T08:30:46.633Z",
+      "updatedAt": "2026-03-26T08:30:46.633Z"
+    },
+    {
+      "id": "79a95d0e-dd37-4f0a-b5ac-6586ed7cb3dd",
+      "title": "Users cannot easily turn their voice into scalable content or real-time communication because current solutions lack a unified platform for voice creation, AI content generation, emotional control, and instant translation.",
+      "description": "Not a pivot \u2014 a discovery.\"\n\nThe core idea stayed the same: use AI to give people a professional voice and unlimited personas. But this week we discovered a second powerful use case hiding inside the same product.\n\nWhen we built the voice input and real-time speech features for the Studio, we realized the same infrastructure \u2014 mic access, language detection, AI processing, audio output \u2014 could solve a completely different problem: language barriers for travelers.\n\nSo we didn't abandon the idea. We expanded it. Travel Talk is essentially the same voice AI engine, applied to real-time translation across 18 languages. It fits the same core mission: your voice shouldn't be a limitation.\n\nWhat stayed the same:\n\nVoice cloning with ElevenLabs\nPersona modes and Emotion Engine\nAI Reel Generator\nThe \"your voice, amplified\" thesis\nWhat we added this week:\n\nTravel Talk \u2014 a full translation tab with voice input, text input, and auto-spoken output\n18 languages with AI-quality translations\n\"Show to them\" card for silent communication\n\nThe honest pivot, if any: We realized this isn't just a tool for content creators. It's for anyone whose voice needs to cross a barrier \u2014 creative or geographic. That made the product bigger, not different.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49559547",
+      "projectId": "531cca0c-5997-412a-a814-bdcf820e16b1",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T08:25:46.463Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T07:58:30.059Z",
+      "updatedAt": "2026-04-01T02:47:07.815Z"
+    },
+    {
+      "id": "587249ff-a88e-400b-9360-215fc489107d",
+      "title": "Week 3 - Launch",
+      "description": "Our distribution strategy is built around zero-friction access. Because Voice Persona AI is a PWA \u2014 a Progressive Web App \u2014 anyone can start using it immediately by visiting voice-persona-gen.replit.app from their phone browser. No app store download, no account sign-up required. That alone dramatically lowers the barrier to first use.\n\nOur go-to-market channels are:\n\n1. Creator communities first. We're targeting Instagram Reels creators, YouTubers, and podcast hosts where voice content is already core to their workflow. Short demo videos showing voice cloning in action are naturally shareable content \u2014 the product sells itself in a 30-second clip.\n\n2. Travel and language communities. Forums like Reddit's r/travel, language learning Discord servers, and expat Facebook groups are natural homes for Travel Talk and the Live Interpreter. These communities actively seek tools that solve the language barrier problem.\n\n3. Indian language communities. With 30+ languages including Telugu, Tamil, Hindi, Kannada, and Bengali, we have a strong product-market fit with multilingual Indian families and professionals \u2014 a massively underserved audience in the voice AI space.\n\n4. Product Hunt launch. A structured launch on Product Hunt for discovery among early adopters and tech enthusiasts, timed alongside our Buildathon submission.\n\n5. Expo + App Stores. The app is built on Expo, so publishing to the Apple App Store and Google Play is our next step \u2014 adding a native install option alongside the PWA for users who prefer it.\n\n6. GitHub / open community. Publishing the source code invites developers to contribute, fork, and extend the app \u2014 turning distribution into a community-driven effort.\"\n\nThe key message to land: the PWA approach means distribution starts the moment someone shares the link \u2014 no gatekeepers, no downloads, just instant access.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49559547",
+      "projectId": "531cca0c-5997-412a-a814-bdcf820e16b1",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T05:58:03.039Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T05:50:55.367Z",
+      "updatedAt": "2026-04-09T14:50:54.655Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

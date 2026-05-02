@@ -1,0 +1,236 @@
+{
+  "id": "c6040eaa-de42-4d91-86ec-c01f51adaf44",
+  "name": "MARGARITA GO RIDE",
+  "description": "Margarita Go Ride \u00d7 A.L.M.A. es un innovador mercado de alquiler de veh\u00edculos en la Isla de Margarita, respaldado por un asistente conversacional inteligente. Dise\u00f1ado para resolver problemas como la fricci\u00f3n digital, la falta de resiliencia operativa y la desconexi\u00f3n contextual, permite a los usuarios realizar reservas en solo 90 segundos. Con una infraestructura de 5 capas que opera incluso durante apagones, ofrece asistencia hiperlocal 24/7, un dise\u00f1o accesible y una experiencia personalizada tanto para turistas como para agencias locales. Es tecnolog\u00eda caribe\u00f1a para problemas caribe\u00f1os.",
+  "thumbnailUrl": "/objects/uploads/3ef59547-f7ab-44d8-849c-930d4f2ab868",
+  "demoUrl": "https://margarita-go-ride-build.replit.app/landing/",
+  "replitProjectUrl": "https://replit.com/@JBDR84/Margarita-GO-Rid3-Build",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56341050",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T19:39:06.752Z",
+  "updatedAt": "2026-03-27T20:51:46.885Z",
+  "tags": [
+    {
+      "id": "7ab68941-3c66-4e0f-97a8-71a4bfa422e9",
+      "name": "tourism"
+    },
+    {
+      "id": "075139b4-daac-496a-bad9-37ee44736f45",
+      "name": "rental car"
+    },
+    {
+      "id": "40e1d2c4-285c-4ee6-b614-1aee53e30e3c",
+      "name": "caribean"
+    },
+    {
+      "id": "0108dd0d-3571-46d8-92b4-11954686d368",
+      "name": "marketplace"
+    },
+    {
+      "id": "ffc7840e-5e67-4d5c-9976-b3fd3afda1da",
+      "name": "vacation"
+    }
+  ],
+  "user": {
+    "id": "56341050",
+    "firstName": "JB",
+    "lastName": "DR",
+    "displayName": "JB DR",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK6cY8FDxb4wQe-G97hP3dtcgzTnhhQhQWKBRMZx8RCvNj_5Q=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "ae2221e2-3eca-4e86-969e-93e1a2a7826f",
+      "title": "\"Tourists in Margarita Island face digital friction (20+ WhatsApp chats),  operational failures (no response after 8 PM), and blackout disruptions  when trying to rent vehicles from local agencies.\"",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@JBDR84/Buildathom-Starter",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56341050",
+      "projectId": "c6040eaa-de42-4d91-86ec-c01f51adaf44",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:14:41.520Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:14:41.557Z",
+      "updatedAt": "2026-03-26T15:14:41.557Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

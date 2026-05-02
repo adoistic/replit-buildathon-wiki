@@ -1,0 +1,254 @@
+{
+  "id": "0f87a68a-7611-4d83-bf7a-bf18ced0dc34",
+  "name": "Soft Sensory",
+  "description": "Tagline: Heavyweight Comfort. High-Voltage Art. Inspired by Damon.\n\nThe Vision\nSoft Sensory is a premium streetwear ecosystem built for the neurodivergent community and those who find peace in a \"wearable hug.\" Inspired by my 6-year-old nephew, Damon, who is largely non-verbal, our brand replaces clinical aesthetics with high-energy Neon Punk design and elite tactile quality.\n\nFounded by myself and my sister (Damon\u2019s mother), Soft Sensory is a family-led mission to prove that comfort should be bold, and identity should be celebrated.\n\nThe Seven Pillars of Soft Sensory\nThe Heavyweight Standard: Our signature line features 500\u2013600 GSM unisex hoodies for kids and adults. These ultra-thick garments provide grounding sensory input and are available as matching sets. One exclusive collection features sculpted bear ears on the hood for a playful, tactile silhouette.\n\nCustom Personalization: Every piece can be personalized with initials, ensuring that every \"Soft Sensory\" garment is a one-of-a-kind possession.\n\nDual-Aesthetic Artistry: we celebrate the spectrum of the mind with custom Neon Punk artwork\u2014ranging from soft, soothing abstractions to intense, vibrant \"neuro-spark\" visuals.\n\nThe Damon Collection: A flagship line featuring original abstract prints designed by Damon himself, turning the non-verbal experience into a vivid, visual language.\n\nThe \"Anonymous Hug\" Initiative: A built-in gifting platform where users can purchase sets to be sent anonymously to nominated individuals in the community or gifted directly to friends and coworkers.\n\nKindness-First Community & Blog: A moderated \"digital cozy corner\" and Knowledge Hub featuring valuable insights into the autistic world. This space is personally moderated by my sister, ensuring a supportive, lived-experience perspective in every conversation.\n\nCo-Creation Lab: A feature allowing parents to upload their own child\u2019s work to be custom-printed onto our heavyweight hoodies, turning personal creativity into wearable art",
+  "thumbnailUrl": "/objects/uploads/4a7b8816-4edd-43f7-b108-f1f258207274",
+  "demoUrl": "https://soft-sensory.replit.app",
+  "replitProjectUrl": "https://replit.com/@3IRIS/Soft-Sensory",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54440937",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T03:06:47.456Z",
+  "updatedAt": "2026-04-14T04:04:36.884Z",
+  "tags": [
+    {
+      "id": "a5624f21-1d20-4474-bec0-50cbf6374a2c",
+      "name": "neurodivergent"
+    },
+    {
+      "id": "7ff4728f-32d2-4e55-9962-7a99fc684d01",
+      "name": "customization"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "d4d433e3-4404-419b-a9e6-b42fdf562edd",
+      "name": "design system"
+    },
+    {
+      "id": "6d5382f6-e5bf-4422-b3a8-1e6361f6e6a4",
+      "name": "fashiontech"
+    }
+  ],
+  "user": {
+    "id": "54440937",
+    "firstName": "Shant\u00e9",
+    "lastName": "Renee",
+    "displayName": "Shant\u00e9 Renee",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1771377572690_90398bd425b77d2a672c97870c1f7761.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "33ee7578-7be9-42da-ba1f-7e553413450d",
+      "title": "A neuro-inclusive ecosystem featuring sensory-adaptive UI, community-driven gifting, and ultra-heavyweight apparel that turns sensory needs into a badge of pride.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@3IRIS/Soft-Sensory",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54440937",
+      "projectId": "0f87a68a-7611-4d83-bf7a-bf18ced0dc34",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T14:57:02.743Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T14:56:59.297Z",
+      "updatedAt": "2026-04-02T14:57:03.015Z"
+    },
+    {
+      "id": "32b1125d-145e-418e-98cd-ae6613d9a557",
+      "title": "Merging a sensory-adaptive digital hub with 600 GSM streetwear to create a world where neurodivergent pride is both felt and seen. \u274c_\u274c",
+      "description": "Progress Update: Engineering the Sensory Silhouette \u274c_\u274c\nStatus: Sensory Architecture & Hero Product Integration.\n\nThe Week\u2019s Evolution:\nThis week, we moved from a static interface to a Dual-Layer User Experience and finalized the design for our tactical hero accessory: the Noise-Cancelling Ultra-Soft Beanie.\n\nTechnical & Empathy-Driven Ideation-\nThe Sensory Toggle: We have implemented a frontend \"state-switch\" that allows the user to define their own digital environment.\n\nCalm Mode: A low-stimulus, muted-tone interface for sensory-avoidant moments.\n\nSpark Mode: A high-contrast, \"Neon Punk\" interface that celebrates vibrant, neurodivergent creativity.\n\nThe Value: This isn't just a theme switcher; it\u2019s User Agency. It acknowledges that neurodivergent experiences are vast and fluid. A platform should adapt to the user\u2019s internal state, not the other way around.\n\nNew Hero Product: The Sensory Beanie\nWe\u2019ve expanded our physical lineup with a specialized Noise-Cancelling Beanie. * Tactile: Made from our signature ultra-soft heavyweight knit, with additional internal layer for extra cancelling.\n\nFunctional: Integrated with discreet, pressure-free dampening layers to reduce environmental decibels.\n\nAesthetic: Features the \"X_X\" Neon Punk bear, proving that managing auditory input can be a statement of style rather than a medical necessity.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@3IRIS/Soft-Sensory",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54440937",
+      "projectId": "0f87a68a-7611-4d83-bf7a-bf18ced0dc34",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:27:18.102Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:27:15.184Z",
+      "updatedAt": "2026-04-02T15:27:18.365Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,268 @@
+{
+  "id": "bc5364cc-64c1-418f-9b4b-1954f222f7d8",
+  "name": "Speqify",
+  "description": "Speqify turns the painful, time-consuming process of gathering software requirements into a guided 15-minute conversation and outputs a professional Software Requirements Specification (SRS) document instantly.\n\nSales engineers waste hours in unstructured client discovery. Non-technical founders spend thousands on developers before they can clearly describe what they want to build. Speqify fixes both.\n\nPowered by Claude Haiku for the intake session (real-time contradiction detection, gap probing, confidence scoring) and Claude Sonnet for synthesis (standards-compliant SRS generation), Speqify produces output professional enough to hand directly to a developer without the user needing to know what an SRS is.\n\nTarget users: pre-sales consultants, solutions engineers, SMEs, and non-technical founders.\n\nBuilt on Replit using React + Vite, Node.js + Express, Neon Postgres, Inngest, Stripe, and Cloudflare R2.",
+  "thumbnailUrl": "/objects/uploads/37dd698a-289e-4eb4-abe6-7b79dd6c4518",
+  "demoUrl": "https://speqify.site",
+  "replitProjectUrl": "https://replit.com/@anyiofala/Speqify-AI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Towers",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44322071",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 12,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T11:58:31.058Z",
+  "updatedAt": "2026-04-10T15:30:55.755Z",
+  "tags": [
+    {
+      "id": "d1627661-2611-48e8-832c-d3c13c276baf",
+      "name": "srs"
+    },
+    {
+      "id": "273608e9-a03d-4985-ae7e-8b92cb783ba1",
+      "name": "software require"
+    },
+    {
+      "id": "d5a5418e-aa26-4d87-9897-7a92221778fa",
+      "name": "b2b saas"
+    },
+    {
+      "id": "9322a307-f7be-4408-ac07-d8bc60a53c05",
+      "name": "b2c saas"
+    }
+  ],
+  "user": {
+    "id": "44322071",
+    "firstName": "ifeanyi",
+    "lastName": "Orakwue",
+    "displayName": "ifeanyi Orakwue",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLgVGgkyUoO30jyUWTNTD2X2nV9cNPUe9KhXFO79y1tqqeXd4QlOg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "186081a0-1df8-4bbb-9ddd-ec531911f112",
+      "title": "Speqify turns the painful, time-consuming process of gathering software requirements into a guided 15-minute conversation and outputs a professional Software Requirements Specification (SRS) document instantly.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44322071",
+      "projectId": "bc5364cc-64c1-418f-9b4b-1954f222f7d8",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-29T13:09:55.860Z",
+      "isLate": true,
+      "createdAt": "2026-03-27T00:43:13.118Z",
+      "updatedAt": "2026-03-29T13:09:56.123Z"
+    },
+    {
+      "id": "67cdd067-2649-43d0-85ed-701ee60142ab",
+      "title": "Non-technical founders and sales engineers waste weeks  in unstructured meetings trying to specify software -Speqify turns that process into a 15-minute guided AI  interview that outputs a professional, developer-ready  Software Requirements Specification document instantly.",
+      "description": "We did not pivot. The core concept held firm throughout the build week. The key refinements made during Week 2:\n\nWe eplaced a generic form-based approach with a branching question tree (20 nodes, eCommerce vertical) where each answer determines the next question -making the session feel like a consultant interview, not a form.\n\nAdded real-time AI contradiction detection and gap probing via Claude Haiku -the system flags tensions between answers live during the session (e.g. flagging that integrating 5 systems in 3 months on a sub-$10K budget is very ambitious).\n\nConfidence scoring on every captured requirement (High / Medium / Low) feeds directly into the generated SRS, where low-confidence items are marked [NEEDS REVIEW] -making the output trustworthy enough to hand directly to a developer.\n\nAdded back-navigation so users can edit any previous answer before generating their document.\n\nThe output quality exceeded expectations: the first test SRS for \"Shortlet Central Nigeria\" produced an 11-page, IEEE-formatted document with numbered requirements, constraints, assumptions, and stakeholder review notes -without the user writing a single line.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@anyiofala/Speqify-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44322071",
+      "projectId": "bc5364cc-64c1-418f-9b4b-1954f222f7d8",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:58:47.054Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T09:46:57.707Z",
+      "updatedAt": "2026-04-02T15:58:47.327Z"
+    },
+    {
+      "id": "93f38cd0-9a45-4625-b532-6429bdb4eb56",
+      "title": "Week 3 - Launch",
+      "description": "1. Content-led acquisition: one long-form piece targeting high-intent searches: \"How to write a software requirements document\", \"SRS template for non-technical founder\", \"what to ask in a requirements meeting.\" Each article ends with a CTA to the free Starter tier at speqify.site.\n\n2. LinkedIn outreach: direct messages to 20 pre-identified sales engineers and solutions consultants. Offer a free session in exchange for a 15-minute feedback call. This persona uses requirements documents weekly and has budget authority.\n\n3. Community seeding: active in r/startups, r/entrepreneurs, and Indie Hackers. Answering requirements-related questions as a genuine contributor before mentioning the product.\n\n4. Replit Buildathon visibility: the platform is live at speqify.site and speqify-ai.replit.app. Submitted to the Buildathon gallery for community exposure.\n\n5. Word of mouth through output quality: every generated SRS PDF carries Speqify branding. When a founder shares their spec with a developer or agency, that document is a marketing touchpoint.\n\nTarget: first paying customer within Week 3 via Stripe pay-per-project ($149). Waitlist building via speqify.site email capture.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@anyiofala/Speqify-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44322071",
+      "projectId": "bc5364cc-64c1-418f-9b4b-1954f222f7d8",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:41:45.673Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T12:42:59.311Z",
+      "updatedAt": "2026-04-09T14:41:46.017Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

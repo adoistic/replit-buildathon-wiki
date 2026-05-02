@@ -1,0 +1,238 @@
+{
+  "id": "e647c29a-b809-4336-ad27-5c24a16e5bf2",
+  "name": "Nexfuel",
+  "description": "\ud83d\ude9b\ud83d\udd25 NexFuel\n\nSmart Fuel Intelligence & Route Optimization System\n\n\n---\n\n\ud83d\udccc Overview\n\nNexFuel is a smart fuel intelligence platform designed for truck drivers, fleet operators, and logistics companies.\n\nIt goes beyond basic fuel tracking by introducing decision intelligence, helping users make smarter, data-driven refueling and routing decisions.\n\n> \ud83d\udca1 NexFuel transforms fuel from a cost variable into an intelligent decision system.\n\n\n\n\n---\n\n\u2753 Problem Statement\n\n> Logistics fuel usage is inefficient and unpredictable, leading to increased costs, delays, and operational uncertainty.\n\n\n\n\ud83d\udea8 Key Challenges:\n\nLack of fuel availability awareness\n\nNo structured refueling guidance\n\nFuel wastage due to poor routing\n\nUndetected fuel theft or leakage\n\nIncreased operational costs and delays\n\n\n\n---\n\n\ud83d\udca1 Solution\n\nNexFuel provides an integrated system that combines:\n\nRoute planning\n\nFuel estimation\n\nAvailability prediction\n\nSmart decision alerts\n\n\n\ud83d\udc49 Result: Reduced fuel waste, optimized routes, and better operational efficiency\n\n\n---\n\n\u2699\ufe0f Core Features\n\n\ud83d\uddfa\ufe0f Smart Route Planning\n\nInput source and destination\n\nCalculates optimized route, distance, and time\n\n\n\n---\n\n\u26fd Fuel Requirement Calculator\n\nMileage-based fuel estimation\n\nCost prediction for trips\n\n\n\n---\n\n\ud83e\udde0 Fuel Availability Prediction (Core Feature)\n\nSimulates fuel availability across routes\n\nDisplays:\n\n\ud83d\udfe2 High\n\n\ud83d\udfe1 Medium\n\n\ud83d\udd34 Low\n\n\n\n\n---\n\n\ud83d\udea8 Smart Refueling Alerts\n\nReal-time decision suggestions\n\nExample:\n\n> \u201c\u26a0\ufe0f Low fuel availability ahead. Refuel within 40km.\u201d\n\n\n\n\n\n---\n\n\ud83d\udcca Fuel Monitoring Dashboard\n\nFuel usage per trip\n\nCost breakdown\n\nEfficiency insights\n\n\n\n---\n\n\ud83d\udd10 Fuel Risk Detection\n\nDetects abnormal fuel consumption\n\nFlags potential theft or leakage\n\n\n\n---\n\n\ud83d\udd25 What Makes NexFuel Unique\n\nUnlike traditional systems, NexFuel focuses on:\n\n\u2705 Fuel availability prediction\n\n\u2705 Decision intelligence (not just tracking)\n\n\u2705 Smart alert system\n\n\u2705 Integrated route + fuel optimization\n\n\n> \ud83d\ude80 This is the core innovation of NexFuel.",
+  "thumbnailUrl": "/objects/uploads/07642e27-651d-4b61-abd6-7c799e0098cd",
+  "demoUrl": "https://dpwh-052-nexfuel-s6gm-c4vr1saqi-24bk1a0584-3853s-projects.vercel.app",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "57249643",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-06T18:12:58.066Z",
+  "updatedAt": "2026-04-09T17:42:11.102Z",
+  "tags": [
+    {
+      "id": "07bbf0bd-351e-40b8-aec1-97bae6e08263",
+      "name": "logistics"
+    }
+  ],
+  "user": {
+    "id": "57249643",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "User-57249643",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKVkKU74W_e9g2mqVLhIUfsSx5zhrP74Iy-5z-uKWLr9g2akg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "84352650-3946-41f1-bd2e-73867f9eca31",
+      "title": "Fuel optimization",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57249643",
+      "projectId": "e647c29a-b809-4336-ad27-5c24a16e5bf2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-06T18:35:50.632Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T18:35:46.109Z",
+      "updatedAt": "2026-04-06T18:35:50.958Z"
+    },
+    {
+      "id": "c60edf67-2069-4452-988e-2405fc6b6076",
+      "title": "Fuel optimization",
+      "description": "1. Smart Ride Assignment\nBased on:\nDistance\nFuel efficiency\nDriver availability\n\ud83d\udc49 Less empty runs = more profit\n2. Fuel Intelligence \nSuggest best fuel stops\nPredict shortages\nReduce fuel waste\n3. Earnings Optimization\nSystem ensures:\nDrivers hit monthly targets\nNo under-utilization\n\ud83d\udc49 This is your UNIQUE selling point\n4. Route Optimization\nAvoid traffic\nReduce delays\nSave time + fuel\n\u201cNexFuel is a driver-first logistics platform that guarantees income while optimizing fuel, routes, and fleet efficiency.\u201d",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "57249643",
+      "projectId": "e647c29a-b809-4336-ad27-5c24a16e5bf2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-06T18:45:04.764Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T18:45:00.477Z",
+      "updatedAt": "2026-04-06T18:45:05.091Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

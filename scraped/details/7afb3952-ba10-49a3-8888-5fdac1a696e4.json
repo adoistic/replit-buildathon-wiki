@@ -1,0 +1,272 @@
+{
+  "id": "7afb3952-ba10-49a3-8888-5fdac1a696e4",
+  "name": "r5Revenue.com",
+  "description": "r5Revenue is an AI-native revenue operating system for service businesses. Instead of juggling 5-7 disconnected marketing tools, businesses get one platform where 5 AI agents orchestrate a closed loop: Content \u2192 Engagement \u2192 Lead \u2192 Conversion \u2192 Revenue \u2192 Insight \u2192 Better Content. Every piece of content is tracked to the revenue it generates.\n\nFunctionality & Features\n\n4 AI providers (Claude, GPT-4o, Gemini, Grok) power 5 autonomous agents \u2014 Scout (market intelligence), Compose (content creation), Track (attribution), Convert (lead management), Grow (revenue analysis). Each task routes to the best model automatically.\n\nAI content generation with brand-voice training publishes to 12 platforms (LinkedIn, Facebook, Instagram, TikTok, X, YouTube, Discord, Slack, WhatsApp, Google Ads, Google Analytics, Meta Ads). Includes batch generation, scheduling, and AI-tagged media library. SEO module with keyword research, SERP gap analysis, and AI content generation.\n\n8-stage Kanban lead pipeline with AI nurture sequences, autonomous follow-up, and email/SMS drip campaigns. Closed-loop attribution links every post to leads and revenue. Revenue Intelligence surfaces content ROI, Content DNA analysis, AI recommendations, and weekly briefings.\n\nGoogle/Microsoft OAuth, optional 2FA, Stripe subscriptions (Pro $59/mo, Team $149/mo), Founding Members ($250/2yr), Agency waitlist ($199-$499/mo). Production-deployed.\n\nMarketing & Distribution\n\nr5Revenue markets itself using itself \u2014 content is created, published, tracked, and attributed through the platform.\n\nPhase 1: Founder-led content on LinkedIn/X, SEO inbound, Founding Member evangelists. Phase 2: Agency tier ($199-$499/mo) turns agencies into distribution \u2014 each brings 10-50 clients. Phase 3: Trade association and franchise partnerships.\n\n\"Everyone is building better AI. We're building better outcomes using AI.\"\n\nhttps://youtu.be/LsH7vCwiW7E founding member offer\n",
+  "thumbnailUrl": "/objects/uploads/acbc9f63-1bfa-4a0b-b4e5-09c6aa138e2b",
+  "demoUrl": "https://r5revenue.com/",
+  "replitProjectUrl": "https://replit.com/@davidjameskenny/r5Revenue",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49855072",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 26,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T00:29:34.468Z",
+  "updatedAt": "2026-04-16T13:13:21.146Z",
+  "tags": [
+    {
+      "id": "231a8b35-8203-4215-ac60-81201c9a3b76",
+      "name": "agentic ai"
+    },
+    {
+      "id": "c16d48a7-363a-4765-af70-69575a2a0b8f",
+      "name": "social platforms"
+    },
+    {
+      "id": "a5d3e414-45ed-43ab-b8cb-9ed4c241e3f9",
+      "name": "sales pipeline"
+    },
+    {
+      "id": "8e527cc9-fa9a-4424-bd7f-486735e9f1a3",
+      "name": "leads"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    }
+  ],
+  "user": {
+    "id": "49855072",
+    "firstName": "David",
+    "lastName": "Kenny",
+    "displayName": "David Kenny",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "ee45aebd-117a-4f13-be53-5aab6a9c15bf",
+      "title": "Founders lose leads and revenue because their socials and marketing is fragmented across disconnected tools and outsourced providers with no way to connect content to customers and customers to revenue",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49855072",
+      "projectId": "7afb3952-ba10-49a3-8888-5fdac1a696e4",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:08.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T05:45:14.529Z",
+      "updatedAt": "2026-03-26T20:38:08.700Z"
+    },
+    {
+      "id": "780e972c-30eb-4286-a0d3-473484b05196",
+      "title": "Help Founders and business owners get more leads and revenue, Fix ineffective socials, fragmented marketing and disconnection of their tools, outsourced providers, and paid investments.   We want to help connect content to customers and customers to revenue",
+      "description": "The building out of connection to social platforms was going to take a weeks work (for me any way),  so built our content enabled AI research and creation, to managaing distribution and assets, this fragmentation conecting with a easy to use CRM. We think a shipping of a minumum lovable product (MLP). With SEO and Platform integration soon.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49855072",
+      "projectId": "7afb3952-ba10-49a3-8888-5fdac1a696e4",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T03:49:12.813Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T07:15:43.704Z",
+      "updatedAt": "2026-04-01T07:28:52.904Z"
+    },
+    {
+      "id": "071b1195-bff7-46cd-867d-2693aa00db99",
+      "title": "Week 3 - Launch",
+      "description": "I am eating my own dogfood! I will be using the app I've built to connect to all my socials, generate a campaign using the ai agents, then kick off Week 1. to engage founding members x 30. Week 2 stories and promotion of the fouding member wins parallel with awareness content (using the platform) week 3. Use cases end to end niche solutions. Week 4 Reflect and consolidate proir weeks, plan the next phase including a decisions for marketing investement (from platform info) and serious growth to revenue.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@davidjameskenny/r5Revenue",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49855072",
+      "projectId": "7afb3952-ba10-49a3-8888-5fdac1a696e4",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T12:29:44.510Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T11:56:05.836Z",
+      "updatedAt": "2026-04-09T12:29:45.292Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "12e5ce1c-5445-455f-855b-03c3e393b777",
+  "name": "RouTik - Turn TikTok travel videos into real navigable routes",
+  "description": "Routik uses AI to extract every location mentioned in TikTok travel videos and places them as pins on an interactive map. Paste a link, get a route, open it in Google Maps. That simple.\n\nThe problem: You're scrolling TikTok and find an amazing travel video showing 5 incredible spots in Portugal. You screenshot it, try to remember the names, google each place one by one... and eventually give up.\n\nThe solution: Routik turns any TikTok travel video into a ready-to-navigate route in seconds.\n\nHow it works:\n\nFind a travel video on TikTok and copy the link\nPaste it into Routik\nOur AI (powered by Google Gemini) analyzes the video description and extracts every location mentioned \u2014 with GPS coordinates\nAll locations appear as numbered pins on an interactive map, connected by a route line\nOne click opens the entire route in Google Maps for real navigation",
+  "thumbnailUrl": "/objects/uploads/8008cf33-7066-4344-af02-f722d05ae209",
+  "demoUrl": "https://www.routik.app",
+  "replitProjectUrl": "https://replit.com/@quechuano/TikTok-Route-Mapper",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51798245",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 12,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T21:08:01.789Z",
+  "updatedAt": "2026-04-15T21:40:27.872Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "c7d62c23-78c9-492c-a645-4b6ae837809a",
+      "name": "travel assistant"
+    },
+    {
+      "id": "fa016f1c-53d9-4d4f-958e-6503fe90a4cc",
+      "name": "tiktok"
+    },
+    {
+      "id": "760780fc-b0bb-4c50-97e6-dbec378309a2",
+      "name": "travel"
+    },
+    {
+      "id": "5024f9d7-8dbd-4e49-9869-6e9d76158b08",
+      "name": "travel planner"
+    }
+  ],
+  "user": {
+    "id": "51798245",
+    "firstName": "Angel",
+    "lastName": null,
+    "displayName": "Angel",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK-K1qI961LLxYyWh4l33AYM-xN8Ek58U2b3UPB6hgpVhFZ4_vw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "9f3b3b07-ba28-45b8-8e24-1f9ec0cef84a",
+      "title": "Millions of people in LATAM need to learn AI, but quality education is out of reach and free options are just gurus selling dreams. IA.MBA is the real alternative: live workshops, recorded courses, and a community that actually helps you apply it.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@quechuano/IA-MBA-Web",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51798245",
+      "projectId": "12e5ce1c-5445-455f-855b-03c3e393b777",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:22:25.810Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:19:43.905Z",
+      "updatedAt": "2026-03-26T15:22:26.131Z"
+    },
+    {
+      "id": "5bfbd3f2-7f37-4df7-a51d-0aa4e777b1db",
+      "title": "We are making accesible for every professional and entrepreneur in Latam start learning about AI.",
+      "description": "A bit pivot, we are including a Micro AI MBA paid.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@quechuano/IA-MBA-Web",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51798245",
+      "projectId": "12e5ce1c-5445-455f-855b-03c3e393b777",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:51:39.007Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:51:35.021Z",
+      "updatedAt": "2026-04-02T15:51:39.330Z"
+    },
+    {
+      "id": "c3bfead1-1738-47f4-a4af-18a0f2900b6f",
+      "title": "Week 3 - Launch",
+      "description": "Target: Gen Z & Millennial travelers who discover destinations on TikTok.\n\nChannels: TikTok (native demo videos showing paste-to-route flow), Instagram Reels (travel route reveals), and SEO targeting \"TikTok travel planner.\"\n\nLaunch: Product Hunt launch with 7-asset kit already prepared. Leverage buildathon visibility.\n\nGrowth Loop: Every shared route is a free acquisition channel \u2014 recipients discover Routik organically. Encourage \"plan with me\" UGC by travel creators.\n\nPositioning: \"Turn TikTok travel inspo into real trips in seconds.\"\n\nMonetization path: Freemium \u2014 free routes, premium for unlimited saves and collaborative planning.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@quechuano/TikTok-Route-Mapper",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51798245",
+      "projectId": "12e5ce1c-5445-455f-855b-03c3e393b777",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T07:15:45.060Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T07:14:02.377Z",
+      "updatedAt": "2026-04-09T07:15:45.453Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

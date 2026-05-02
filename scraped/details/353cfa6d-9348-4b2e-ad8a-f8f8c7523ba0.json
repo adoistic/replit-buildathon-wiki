@@ -1,0 +1,272 @@
+{
+  "id": "353cfa6d-9348-4b2e-ad8a-f8f8c7523ba0",
+  "name": "Content Strategist",
+  "description": "LAVA Content Strategist is an AI-powered Instagram strategy engine built for agencies, strategists, and content teams.\n\nIt transforms a simple brief, a public Instagram account, and competitor inputs into a full strategic workflow: audit, audience analysis, competitor analysis, strategic direction, content pillars, a 14-day plan, and per-post scoring.\n\nInstead of relying on scattered docs, spreadsheets, and generic prompting, teams use LAVA to get one connected strategy output that shows what is broken, where growth opportunities are, what to publish, and why each post matters.\n\nBuilt on real agency logic, LAVA helps teams create faster, sharper, and more commercially useful Instagram strategy.",
+  "thumbnailUrl": "/objects/uploads/c74bbc07-993c-46b6-b6ff-9452f30b79d5",
+  "demoUrl": "https://lavai.replit.app/",
+  "replitProjectUrl": "https://replit.com/@revkoiv1/Premium-Landing-Page",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38592610",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 31,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:02:46.379Z",
+  "updatedAt": "2026-04-15T21:28:40.112Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    },
+    {
+      "id": "9c38cb3e-47ea-4270-9b81-210cd48b875a",
+      "name": "instagram"
+    },
+    {
+      "id": "b7b08787-fda8-4efd-bd54-6f7808f50e8b",
+      "name": "social media"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    }
+  ],
+  "user": {
+    "id": "38592610",
+    "firstName": "Ivan",
+    "lastName": "Revkov",
+    "displayName": "Ivan Revkov",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIQRkAhXTr1jMfYv02nlF2vanu4BSnmeK3tnqstEqBlJhcqH6Wk=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4b5cb110-9755-4ed2-b6b8-2be7527b2a8a",
+      "title": "Agencies waste hours building content strategies manually across messy briefs, spreadsheets, and competitor research, with results that are hard to explain to clients and difficult to scale across teams.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38592610",
+      "projectId": "353cfa6d-9348-4b2e-ad8a-f8f8c7523ba0",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T00:54:18.145Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T00:54:18.180Z",
+      "updatedAt": "2026-03-26T00:54:18.180Z"
+    },
+    {
+      "id": "f20e161e-b58e-46c9-b029-ed5ae7d29253",
+      "title": "Instagram strategy is still too manual, slow, and dependent on senior specialists, so we are building an AI system that turns a brief plus public account data into a structured, agency-grade strategy workflow in minutes.",
+      "description": "No major pivot. We stayed on the same core product direction and focused on deeper execution.\n\nLAVA Content Strategist is based on 7 years of real agency practice in social media strategy, and this week we pushed that expertise into a much stronger working system. We improved the multi-step analysis pipeline, scoring reliability, planning logic, visual and strategic reasoning, English output, and runtime stability.\n\nThe system now works end-to-end and is already being used internally in our agency as a real strategy tool.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@revkoiv1/Premium-Landing-Page",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38592610",
+      "projectId": "353cfa6d-9348-4b2e-ad8a-f8f8c7523ba0",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:26:35.623Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T12:45:38.548Z",
+      "updatedAt": "2026-04-02T14:26:35.961Z"
+    },
+    {
+      "id": "946a23ff-1936-4de7-9c46-00566e6d5707",
+      "title": "Week 3 - Launch",
+      "description": "We're running a multi-channel distribution strategy focused on getting real users to try LAVA:\n\n1. Direct outreach to SMM managers, freelance content strategists, and small agency founders \u2014 the people who actually do Instagram strategy work manually today. We've already spoken to 5 users who validated the pain point and shaped the product based on their feedback.\n\n2. Open beta with low-friction pricing ($5 for a single account analysis) \u2014 designed to remove the payment barrier and let people experience the full strategy output before committing to larger packs.\n\n3. Landing page optimized for cold traffic \u2014 clear value proposition, transparent deliverables list, and live product access. No waitlist, no \"coming soon\" \u2014 people can use it right now.\n\n4. Community seeding \u2014 sharing the product in relevant Telegram and Discord communities where Instagram marketers and content creators hang out.\n\n5. Content marketing \u2014 preparing case studies based on real beta analyses to show before/after comparisons of manual vs. LAVA-powered strategy work.\n\nOur core thesis: the best distribution for a strategy tool is proving it delivers a better result, faster. Every user who gets a useful output becomes a potential referral.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@revkoiv1/Premium-Landing-Page",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38592610",
+      "projectId": "353cfa6d-9348-4b2e-ad8a-f8f8c7523ba0",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:23:15.540Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:23:10.923Z",
+      "updatedAt": "2026-04-15T21:24:24.915Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

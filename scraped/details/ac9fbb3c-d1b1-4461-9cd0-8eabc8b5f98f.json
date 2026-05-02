@@ -1,0 +1,272 @@
+{
+  "id": "ac9fbb3c-d1b1-4461-9cd0-8eabc8b5f98f",
+  "name": "OutQuest",
+  "description": "My daughters are great kids. Smart, funny, full of energy.\n\nAnd they would spend 10 hours a day on a screen if I let them.\n\nI built OutQuest because I kept running into the same wall every parent I know hits: you take the device away and they have nothing to do, or you give it back and they disappear into it. Neither option actually wins.\n\nOutQuest is a third option.\n\nIt's a family challenge platform where the phone is the starting gun, not the destination. Families get a rotating feed of real-world missions -- outdoor adventures, social challenges, creative builds -- and kids snap a photo to prove they actually did it. \n\nThe Anthropic Claude vision API judges every photo submission in seconds. No parent approval required, no arguing about whether it counts. The AI sees what happened and calls it.\n\nEvery approved completion awards XP to three leaderboards at once: the household (who in your family is crushing it this week), the family score (your family vs. connected friends), and the friends list (a social graph built on parent-to-parent connections). Families can Dare each other -- pick a preset challenge from our curated list, send it with a 48-hour clock, and earn 1.5x XP when it's completed.\n\nOver time, every neighborhood where your family completes a challenge warms up on a Mapbox heat map. You can see exactly where your friends' families have been active too.\n\nThe business model is clean: free tier gets families hooked on the core loop, and a $19.99 lifetime unlock removes every limit permanently. No subscription, no monthly guilt. Just pay once and play forever. Business partnerships -- local sponsors, branded challenge packs, community org events -- are the second revenue channel.\n\nI am building this in three weeks on Replit Agent 4, starting from a blank project on March 25th. \n\nThe whole thing started because I wanted something I could actually use with my own kids.\n\nThat's still the best reason to build anything.",
+  "thumbnailUrl": "/objects/uploads/f7531eba-9bd9-4690-952d-2b758f46c5b8",
+  "demoUrl": "https://outquestgame.com",
+  "replitProjectUrl": "https://replit.com/@warren55/Out-Quest",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "43314269",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 53,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T23:39:00.288Z",
+  "updatedAt": "2026-04-16T19:57:59.980Z",
+  "tags": [
+    {
+      "id": "5330bc7e-80a8-4810-a6e7-a57f0f9ee5d1",
+      "name": "family"
+    },
+    {
+      "id": "1a122ab0-adda-406a-b595-0acc0a33b857",
+      "name": "gamified"
+    },
+    {
+      "id": "02107d9e-af8a-4e04-841f-978123456b03",
+      "name": "adventure"
+    },
+    {
+      "id": "80be003f-12a5-41f5-b0dc-39a4089c1f50",
+      "name": "connections"
+    },
+    {
+      "id": "93b0f390-0542-426e-aec3-9856e2fdd618",
+      "name": "interactive"
+    }
+  ],
+  "user": {
+    "id": "43314269",
+    "firstName": "Warren",
+    "lastName": "Schuitema",
+    "displayName": "Warren Schuitema",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKBWB6Iq28bqbc8B7zsAIURaGnh12ScuSD3_B02PXtxP_v1mw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c1e4cf29-ec75-4fc5-8b45-0ebc7dc367a8",
+      "title": "As a father, my children are constantly glued to their screens, and I know they're not the only ones, so I build OutQuest to challenge families to get away from their screens in fun, interactive missions where they can compete against each other, their friends, and the world.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43314269",
+      "projectId": "ac9fbb3c-d1b1-4461-9cd0-8eabc8b5f98f",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:49:34.854Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T13:49:34.933Z",
+      "updatedAt": "2026-03-26T13:50:38.938Z"
+    },
+    {
+      "id": "5c5baecb-db71-4a36-b937-949c1f74597e",
+      "title": "Too much screen time has become an epidemic in our world, and OutQuest was built as a game with the intention of getting your kids, and your family out of their screens and into the real-world with Daily Challenges and Dares to earn points and bragging rights against your friends and the World.",
+      "description": "There were not many pivots made this week, but I did update my idea this week by adding in more additional features, such as being able to Invite Friends without needing a Facebook account, added a Demo video to the home landing page, and created additional Challenges for each day.\nI also added in some of the Premium upgrades for paying customers, and a Promotion code \"EARLY\" for the first 60 early adopters that sign-up for LIFETIME Access.\nThe domain outquestgame.com was also purchased by me and connected to the project.\nInvestor Deck link without video - https://outquest.replit.app/investor-deck/",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@warren55/Out-Quest",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43314269",
+      "projectId": "ac9fbb3c-d1b1-4461-9cd0-8eabc8b5f98f",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T12:52:22.494Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T12:52:19.264Z",
+      "updatedAt": "2026-04-02T12:52:22.943Z"
+    },
+    {
+      "id": "009eac0d-0332-4fd7-b412-65720eed5018",
+      "title": "Week 3 - Launch",
+      "description": "I have been sharing my game through Social Media on my profiles (Facebook, LinkedIn, and X), and in Parenting and Teaching Groups, as well as sharing it on my weekly newsletter called \"From Screen Time to Family Time\" for parent entrepreneurs, and parents curious about AI. \n\nI have also been sending it out to Family and Friends in text messages, emails, and word of mouth when talking to them in person.\n\nAnother avenue that I have been using to distribute my product is through organizations that I am volunteering with and know people that are part of such as the Local School District where I'm speaking at the upcoming Career Day and will be sharing my game with all of the students and teachers there.  I have also spoken to a few local Youth Group Pastors and churches to help spread the word of the game.\n\nSoon I will be presenting the game to businesses and organizations to see if they would join as Sponsors for missions that would help distribute the game as well to their audience.\n\nI also created an advertisement using only AI tools like Claude, Higgsfield, and Gemini: https://youtu.be/mkgCgfpxpCk",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43314269",
+      "projectId": "ac9fbb3c-d1b1-4461-9cd0-8eabc8b5f98f",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T13:38:08.319Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:38:04.259Z",
+      "updatedAt": "2026-04-09T15:48:51.888Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

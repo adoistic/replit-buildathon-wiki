@@ -1,0 +1,268 @@
+{
+  "id": "7613ed86-96bd-4af8-b2c0-9d4a10a352c6",
+  "name": "CalledIt",
+  "description": "Turn arguments into accountability. CalledIt is a platform for structured 1v1 prediction challenges \u2013 challenge someone to a public bet on the future, both sides publish their reasoning, and Elo ratings track who's actually good at forecasting vs. who's just loud.\n\nThink chess.com meets prediction markets meets Twitter beef.\n\nThe problem: people argue about the future constantly \u2014 on Twitter, podcasts, group chats \u2014 but there's zero accountability. Someone predicts the economy will crash, it doesn't, and they quietly move on. CalledIt makes predictions personal, tracked, and consequential.\n\nEvery duel is a shareable social object: two people, opposing views, public reasoning, skin in the game. The platform turns idle speculation into competitive forecasting \u2014 and aims to move users from impulsive betting toward well-researched, publicly-reasoned predictions.",
+  "thumbnailUrl": "/objects/uploads/ce872884-8178-4bc5-aa2e-9098d316d7fc",
+  "demoUrl": "https://calledit.wtf",
+  "replitProjectUrl": "https://replit.com/@dan314/Belief-Duel",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "36495644",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 12,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T10:08:09.038Z",
+  "updatedAt": "2026-04-10T15:37:05.635Z",
+  "tags": [
+    {
+      "id": "8192dfce-f0bc-4895-86d3-561d569e9697",
+      "name": "predictions"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "e9ca6c57-6bbf-4137-b822-41e0d6ad5c47",
+      "name": "elo"
+    },
+    {
+      "id": "ebf1a59f-9ea9-4496-b84d-522df9d00b09",
+      "name": "debates"
+    }
+  ],
+  "user": {
+    "id": "36495644",
+    "firstName": "Dan",
+    "lastName": "Reitman",
+    "displayName": "Dan Reitman",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJoft54DoIi8gbhrU2Gio1101Wy2566KqKyvhVA_S2mjLv6ndc=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e8fc52ef-0cde-4cf4-bf9a-af81b4549ab0",
+      "title": "People argue about the future online every day, but there's zero accountability \u2013 no tracking, no stakes, no way to prove who actually called it right.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "36495644",
+      "projectId": "7613ed86-96bd-4af8-b2c0-9d4a10a352c6",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:52:28.258Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T13:16:57.798Z",
+      "updatedAt": "2026-03-26T15:52:28.517Z"
+    },
+    {
+      "id": "34ae0853-7143-4eb5-a45d-a9dc70fd2fd0",
+      "title": "Online arguments have zero accountability \u2013 people make bold predictions, ghost when they're wrong, and there's no score to show who actually knows what they're talking about.",
+      "description": "Week 1 built the core: duel creation, Elo ratings, basic auth on Replit. Week 2 we shipped in two directions. \n\nFirst, prediction market integration: users can now link Polymarket, Manifold Markets, or Futuur markets to any duel, with Manifold search-as-you-type and live probability enrichment right in the creation form. The section is called \"Put Your Money Where Your Mouth Is\" \u2013 bridging opinion accountability (Elo) with financial accountability (markets). \n\nSecond, we pivoted from \"standalone webapp\" to multi-platform distribution infrastructure. \n\nWe secured calledit.wtf as the permanent domain, built fight card PNG generation (1200\u00d7630, auto-generated for social sharing), an embeddable widget (one iframe tag), a Telegram inline bot (@clditbot \u2013 search & share duels as Mini App cards in any chat), and a Chrome extension (\"Duel This\" context menu + quick-create popup, submitted to Web Store). \n\nWe also overhauled auth: 4 methods (Google OIDC, Telegram Login Widget, Telegram Mini App, Replit Auth) all feeding into one identity via account linking with auto-merge. \n\nIn parallel, Replit Agent handled visual polish \u2013 mobile-responsive navbar with hamburger menu, skeleton loaders, provider icons on the Settings page, scannable duel cards with position badges, and a branded footer.\n\nThe insight: nobody opens a new app to start an argument \u2013 you meet people where arguments already happen.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "36495644",
+      "projectId": "7613ed86-96bd-4af8-b2c0-9d4a10a352c6",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:30:12.141Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T13:25:37.517Z",
+      "updatedAt": "2026-04-02T15:42:34.917Z"
+    },
+    {
+      "id": "61673520-1d87-4a6c-a70a-5f944de6f132",
+      "title": "Week 3 - Launch",
+      "description": "CalledIt's distribution is built into the product: every duel is a shareable social object \u2014 two avatars, two positions, two arguments, one resolution. \n\nI'm focusing on 3 directions more or less in parallel:\n \n(1) KOL activation: some of my friends didn't maintain their social media hygiene and became X/Telegram influencers \u2013 they'll be pushing public challenges via the app\n\n(2) Native-audience seeding: the forecasting niche (ACX, LessWrong, Manifold, r/slatestarcodex) already has \"predictions should be accountable\" as a value \u2013 we're giving them a cleaner ritual, not teaching them a new one. \n\n(3) Pipe into real markets: CalledIt already integrates with six prediction-market platforms (Polymarket, Kalshi, Metaculus, Manifold, Futuur, PredictIt) and lets users graduate to real stakes when they're ready. This keeps CalledIt free and frictionless \u2013 we're not selling a product, we're being the social/competitive layer the prediction-market industry lacks. \n\nSurfaces beyond the web app: Telegram bot (@clditbot), Chrome extension (shipped), Twitter/Discord bots, Telegram mini-app \u2013 everything leads to duels happening where arguments already happen.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@dan314/Belief-Duel",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "36495644",
+      "projectId": "7613ed86-96bd-4af8-b2c0-9d4a10a352c6",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:58:59.249Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:52:23.214Z",
+      "updatedAt": "2026-04-09T15:59:00.622Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

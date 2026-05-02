@@ -1,0 +1,278 @@
+{
+  "id": "24182c5a-79b5-4cd2-a215-40c97510b783",
+  "name": "Itinerarium - Speak to Kai our AI Travel Specialist.",
+  "description": "On Itinerarium you share your dreams, And Our AI Agent Kai we will craft the perfect experience, built on a single, radical premise: no traveler - solo adventurer, family, or enterprise road warrior - should ever have to stitch together ten apps, three browsers, and a folder of PDFs just to take a trip. Everything lives in one place, and an AI runs quietly underneath it all, making things work before you even notice a problem.",
+  "thumbnailUrl": "/objects/uploads/a60fe38e-4244-4e95-b835-46d2ceb63b08",
+  "demoUrl": "https://Itinerarium.replit.app",
+  "replitProjectUrl": "https://replit.com/@goldquest/Itinerarium-the-modern-total-travel-platform",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55904501",
+  "legacyTags": [
+    "travel",
+    "accomodation",
+    "destination",
+    "flights",
+    "adventure"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:00:06.126Z",
+  "updatedAt": "2026-04-16T13:02:49.459Z",
+  "tags": [
+    {
+      "id": "614548d1-5095-4cfa-bd94-180af58bc654",
+      "name": "accomodation"
+    },
+    {
+      "id": "02107d9e-af8a-4e04-841f-978123456b03",
+      "name": "adventure"
+    },
+    {
+      "id": "155a9045-1ef7-49c3-bc69-44af4a06123d",
+      "name": "destination"
+    },
+    {
+      "id": "71742ac2-7884-43aa-846a-a6b2a0e56163",
+      "name": "flights"
+    },
+    {
+      "id": "760780fc-b0bb-4c50-97e6-dbec378309a2",
+      "name": "travel"
+    }
+  ],
+  "user": {
+    "id": "55904501",
+    "firstName": "Goldquest",
+    "lastName": "Advisory",
+    "displayName": "Goldquest Advisory",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a1df0ed0-c8c8-4e75-8a9d-fbfb30fc8e46",
+      "title": "We\u2019re solving the problem that conference attendees can\u2019t truly experience or emotionally connect with travel destinations before booking, which makes it hard for advisors to convert interest into confirmed trips on the spot.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@goldquest/Elite-Travel-Partner",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55904501",
+      "projectId": "24182c5a-79b5-4cd2-a215-40c97510b783",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T04:41:34.495Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T04:41:32.269Z",
+      "updatedAt": "2026-03-27T04:41:35.149Z"
+    },
+    {
+      "id": "4f6deab8-9017-4cfd-af61-e8f12760540a",
+      "title": "The unnecessary friction planning complex, high-quality travel experiences that should be seamless, personalized, and expertly managed.",
+      "description": "We\u2019ve recently refined our positioning by pivoting both our market segment and target audience.\n\nWhile Itinerarium was initially designed primarily for high-net-worth individuals, we are now expanding to serve a broader segment of time-constrained professionals, growing families, and modern executives who value efficiency, personalization, and seamless experiences\u2014regardless of traditional wealth brackets.\n\nThis shift allows us to maintain our white-glove standards while unlocking a larger, underserved market that still demands high-quality, intelligently managed travel without the friction of traditional planning.\n\nIn essence, we\u2019re evolving from a niche luxury service into a scalable, premium travel advisory platform for high-performing individuals across different stages of wealth and lifestyle.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@goldquest/Itinerarium-the-modern-total-travel-platform",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55904501",
+      "projectId": "24182c5a-79b5-4cd2-a215-40c97510b783",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T19:50:23.598Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T19:50:18.515Z",
+      "updatedAt": "2026-04-08T19:50:23.919Z"
+    },
+    {
+      "id": "8309db70-a69d-4b0d-8ea8-8bc8ad978854",
+      "title": "Week 3 - Launch",
+      "description": "We\u2019re executing a high-trust, network-driven distribution strategy anchored in premium client acquisition.\n\nOur primary channel is warm introductions and referrals through the GoldQuest Advisory ecosystem\u2014leveraging relationships with executives, founders, and high-income professionals who naturally value white-glove services.\n\nIn parallel, we\u2019re building strategic partnerships with:\n\t\u2022\tLuxury hospitality groups\n\t\u2022\tPrivate aviation providers\n\t\u2022\tWealth managers and family offices\n\nThese partners act as distribution multipliers, embedding Itinerarium into existing client experiences.\n\nWe also deploy thought leadership and digital positioning-through curated content, private events, and targeted outreach\u2014to attract modern professionals who prioritize time efficiency and elevated experiences.\n\nOver time, this evolves into a membership and referral flywheel, where satisfied clients become our strongest acquisition channel.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@goldquest/Itinerarium-the-modern-total-travel-platform",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55904501",
+      "projectId": "24182c5a-79b5-4cd2-a215-40c97510b783",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T19:55:19.338Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T19:55:16.364Z",
+      "updatedAt": "2026-04-08T19:55:19.672Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

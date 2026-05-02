@@ -1,0 +1,272 @@
+{
+  "id": "6ed3f17b-e32c-4059-86bb-0b72f1676867",
+  "name": "Tap2Win",
+  "description": "Tap2Win is a skill-based competitive gaming platform on Solana where players compete in culturally themed mini-games for real USDC prizes. Think DraftKings, but for casual skill games built for the 600M+ young people across Africa and emerging markets who are completely locked out of existing prize competition platforms.\nThe problem is simple. Millions of young, mobile-first, competitive people have zero legitimate infrastructure to compete for real money based on skill. What exists is either outright gambling, shady betting apps, or platforms geo-blocked to Western audiences. Tap2Win changes that.\nPlayers enter competitions starting at $0.25, pick from 20+ mini-games like Lagos Traffic Tap, Pidgin Type Race, Naira Counter, and Generator Chronicles, and go head-to-head where the outcome is 100% determined by performance. No randomness, no luck \u2014 pure skill. All entry fees, escrow, and payouts are handled on-chain through Solana smart contracts, giving players full transparency over every dollar.\nThe platform is live today. The devnet version at tap2win.app is accessible to everyone worldwide. The mainnet version at tap2win.win is in production \u2014 due to geo-blocking, some locations may be restricted from mainnet, but devnet is fully open to explore the complete experience.\nTap2Win is launching with a concentrated campus ambassador program at the University of Lagos, then expanding across Nigeria and into five international markets: the Philippines, India, Indonesia, Vietnam, and Kenya. The goal is to become the default skill-based competition platform for emerging markets.\n\nProgram account : https://explorer.solana.com/address/54GUA4ntayKc5L8n8U88ZDnR41ngDbB8X8qcp1cdq8VN",
+  "thumbnailUrl": "/objects/uploads/fbd288a0-6b39-42d5-a44c-c45f60a9bbb0",
+  "demoUrl": "https://tap2win.app/",
+  "replitProjectUrl": "https://replit.com/@sigmoai2025/tap2win",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49480462",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T16:55:29.784Z",
+  "updatedAt": "2026-04-10T15:11:08.424Z",
+  "tags": [
+    {
+      "id": "debcab47-5d12-42f9-8de2-0040b5843f0d",
+      "name": "solana"
+    },
+    {
+      "id": "5701a61f-facf-4a70-a8f6-661e6d7427ab",
+      "name": "blockchain"
+    },
+    {
+      "id": "76cfebaa-6f3c-4979-9955-80900255724f",
+      "name": "react"
+    },
+    {
+      "id": "e061155b-af64-4477-b0f3-2d1ff47d940c",
+      "name": "web3"
+    },
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    }
+  ],
+  "user": {
+    "id": "49480462",
+    "firstName": "Oluwamayowa",
+    "lastName": "Okeyoyin",
+    "displayName": "Oluwamayowa Okeyoyin",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIlSPtbMUo56cYIWZPNIMh4hZ2a4VqXC8wXho0uWHSP7St7Mg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "37c35857-f177-413b-8ebe-8e90299367f7",
+      "title": "Millions of gamers in emerging markets like Nigeria have no trusted platform to compete in skill-based games for real money without the fraud,         rigged odds, and withdrawal issues plaguing existing options.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sigmoai2025/tap2win",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49480462",
+      "projectId": "6ed3f17b-e32c-4059-86bb-0b72f1676867",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-05T07:33:28.664Z",
+      "isLate": true,
+      "createdAt": "2026-04-05T07:33:24.802Z",
+      "updatedAt": "2026-04-05T07:33:28.939Z"
+    },
+    {
+      "id": "f1eed0cb-0c37-4179-82df-9212704e5a8a",
+      "title": "Gamers in emerging markets lack a transparent, skill-based platform where they can compete for real prizes without rigged odds, hidden fees, or        withdrawal scams \u2014 so we built Tap2Win on Solana where every entry fee, prize payout, and score is verifiable on-chain.",
+      "description": "No pivot \u2014 the core idea has stayed the same: skill-based competitive gaming on Solana for emerging markets. This week we shipped several production\n   features to our live mainnet deployment: a platform notice system for maintenance announcements, wired up referral commission payouts on first paid \n  competition, fixed the pause/resume flow across all 16 games, and added a devnet theme override for testing our 7-country localization",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sigmoai2025/tap2win",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49480462",
+      "projectId": "6ed3f17b-e32c-4059-86bb-0b72f1676867",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-05T07:44:46.351Z",
+      "isLate": true,
+      "createdAt": "2026-04-05T07:44:42.363Z",
+      "updatedAt": "2026-04-05T07:44:46.612Z"
+    },
+    {
+      "id": "9ee1475a-c297-4a65-a9ef-8813b0b3da6c",
+      "title": "Week 3 - Launch",
+      "description": "Tap2Win's distribution strategy is built on concentrated campus penetration before broad expansion.\nCampus Ambassador Program (Primary Channel)\nWe're launching with 10 ambassadors concentrated entirely at the University of Lagos \u2014 not spread thin across multiple campuses. The goal is to hit viral critical mass at one school before expanding. Ambassadors are structured into specialized roles: Crypto/Web3 Leads, Gaming Community Leads, Faculty Reps, and Content Creators. We're partnering with Solana Students Africa (UNILAG chapter) and SuperteamNG for direct access to crypto-native students who can onboard others.\nClubhouse Live Competitions\nWe're running live Clubhouse rooms where listeners compete in real-time Tap2Win games during the session. The host counts down, everyone plays simultaneously, and winners share their scores live on stage. It turns every room into a live acquisition event \u2014 listeners become players on the spot, and the social proof of people winning real USDC in a voice room drives organic invites and word-of-mouth.\nSocial Media & Community\nActive across Instagram (@tap2win_ng), X (@tap2win_ng), and TikTok (@tap2win_ng), with community channels on Telegram, Discord, and WhatsApp. We're also running a multilingual ad campaign localizing a promotional video into Tagalog, Hindi, Bahasa, Vietnamese, and Swahili for Instagram and Facebook across five international markets.\nExpansion Playbook\nGrowth is gated on metrics, not timelines. We expand from UNILAG to the next campus only after hitting 2,000 MAU with LTV:CAC above 2:1. The sequence: UNILAG \u2192 UNN \u2192 UI \u2192 OAU \u2192 FUTO, then international markets \u2014 Philippines, India, Indonesia, Vietnam, and Kenya",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49480462",
+      "projectId": "6ed3f17b-e32c-4059-86bb-0b72f1676867",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T06:34:17.284Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T06:33:55.482Z",
+      "updatedAt": "2026-04-09T15:54:16.405Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

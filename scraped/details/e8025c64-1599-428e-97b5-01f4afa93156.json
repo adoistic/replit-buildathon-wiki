@@ -1,0 +1,232 @@
+{
+  "id": "e8025c64-1599-428e-97b5-01f4afa93156",
+  "name": "Hwork",
+  "description": "Hwork: The AI Cognitive OS for High-Stakes Leadership\nHwork is an adaptive, AI-driven ecosystem designed for leaders who manage high-complexity environments. It bridges the gap between massive data inflow and decisive action, acting as a \"Cognitive Leverage\" layer that evolves with the user to eliminate administrative friction.\n\nCore Capabilities\nStrategic Intelligence (The Morning Brief): Hwork scans news, RSS, and X links tailored to your professional interests. During your commute, it delivers an AI-synthesized audio briefing of critical insights, ensuring you arrive at the office fully briefed on global and local trends.\n\nAutonomous Executive Triage: Reclaim your \"Critical Morning Hour.\" Hwork connects to business emails, calendars, and social feeds to prioritize messages, summarize complex threads, draft responses, and manage schedules\u2014triaging friction before you even open your laptop.\n\nThe Dynamic Command Center: A centralized KPI dashboard that updates automatically by reading daily/monthly reports from specific emails or Excel uploads. It offers real-time business health monitoring and live data integration without manual entry.\n\nOperational Oversight: Track team performance and task completion in real-time, allowing for data-driven interventions and seamless project management.\n\nRecursive Evolution: Built on a self-refining engine, Hwork updates its own logic and codebase based on user feedback. It develops a \"long-term memory\" of your business logic, making its assistance increasingly precise and predictive.\n\nThe Visionary Advantage\nHwork is led by a seasoned industrial executive with a track record of managing large-scale manufacturing and delivering high-volume outputs (1M+ units). It is a solution forged from the necessity of managing complex KPIs and human capital at scale\u2014not just a tool for productivity, but a digital manifestation of industrial-grade leadership.\n\nAudience: Founders and Industrial Leaders.\nVoice: Visionary, and Efficient",
+  "thumbnailUrl": "/objects/uploads/bbe8f34d-aef7-4507-a3a9-3b3823ac71af",
+  "demoUrl": "https://hworksaya.replit.app/",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51971601",
+  "legacyTags": [
+    "productive",
+    "cohelp",
+    "management"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:06:10.145Z",
+  "updatedAt": "2026-03-27T10:39:00.909Z",
+  "tags": [
+    {
+      "id": "175beec3-5ebc-4f2c-bd55-e3f12c0967e3",
+      "name": "cohelp"
+    },
+    {
+      "id": "3a3dbc91-0772-4bea-ad27-c5c3763f201e",
+      "name": "management"
+    },
+    {
+      "id": "da73b877-c424-435f-82a0-f494a66325d0",
+      "name": "productive"
+    }
+  ],
+  "user": {
+    "id": "51971601",
+    "firstName": "Muhammad",
+    "lastName": "Hamayun",
+    "displayName": "Muhammad Hamayun",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "62d4588b-c90d-4cec-b52c-215ac59a0ebe",
+      "title": "Modern leaders are overwhelmed by fragmented data streams and administrative friction, creating a critical bottleneck that prevents them from converting high-volume information into the real-time strategic clarity required for high-stakes decision-making.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51971601",
+      "projectId": "e8025c64-1599-428e-97b5-01f4afa93156",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:15:35.631Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T13:15:35.665Z",
+      "updatedAt": "2026-03-26T14:12:15.736Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

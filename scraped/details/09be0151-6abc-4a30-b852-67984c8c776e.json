@@ -1,0 +1,272 @@
+{
+  "id": "09be0151-6abc-4a30-b852-67984c8c776e",
+  "name": "Vridhin - Emotional Intelligence for Kids | Scenario-based Learning",
+  "description": "Vridhin is a child-focused learning app that uses interactive stories and real-life scenarios to help kids build confidence, make better decisions, and develop essential life skills in a safe, engaging environment.",
+  "thumbnailUrl": "/objects/uploads/66be9818-f0dc-4d3d-b472-a19ff8bac656",
+  "demoUrl": "https://vridh.in/",
+  "replitProjectUrl": "https://replit.com/@56959130/Vridhin",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56959130",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 30,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-07T14:37:00.550Z",
+  "updatedAt": "2026-04-16T13:39:54.240Z",
+  "tags": [
+    {
+      "id": "db4c6e50-2ce7-416e-aa90-fabce9c97364",
+      "name": "kids"
+    },
+    {
+      "id": "34b4f017-c961-410d-b6de-aae003c68b10",
+      "name": "kidsafe"
+    },
+    {
+      "id": "f48ae25d-d494-4623-9733-16f531cf29dc",
+      "name": "kidseducation"
+    },
+    {
+      "id": "408a6bf9-7aff-452b-8795-7bb96d59064f",
+      "name": "parenting"
+    },
+    {
+      "id": "4cf323e3-4e93-41b0-a151-0aa76075ac59",
+      "name": "storytelling"
+    }
+  ],
+  "user": {
+    "id": "56959130",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Soumyajit Dasgupta",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLXDBf9dheno6HJ93U7xOzBKIsuKscH-Ggp5uI1ubMPENOwyGU=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "be5a3812-4996-4b9d-bc50-0eb71f66b71d",
+      "title": "Children are often not taught how to think, make decisions, and handle difficult situations, leaving them unprepared for real-life challenges.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56959130/Vridhin",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56959130",
+      "projectId": "09be0151-6abc-4a30-b852-67984c8c776e",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-08T22:43:03.152Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T22:42:59.121Z",
+      "updatedAt": "2026-04-08T22:43:03.410Z"
+    },
+    {
+      "id": "4c4f7cb6-35a2-4243-9689-b53ffcf6bf42",
+      "title": "Children are often not taught how to think, make decisions, and handle difficult situations, leaving them unprepared for real-life challenges.",
+      "description": "No",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56959130/Vridhin",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56959130",
+      "projectId": "09be0151-6abc-4a30-b852-67984c8c776e",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T22:43:47.348Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T22:43:43.389Z",
+      "updatedAt": "2026-04-08T22:43:47.606Z"
+    },
+    {
+      "id": "374c3656-8408-46b8-9198-b3cb218601d5",
+      "title": "Week 3 - Launch",
+      "description": "Asking parents to try out the Demo mode, and later sign up for a free account",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56959130/Vridhin",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56959130",
+      "projectId": "09be0151-6abc-4a30-b852-67984c8c776e",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:58:00.613Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T22:53:57.957Z",
+      "updatedAt": "2026-04-09T15:58:00.984Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

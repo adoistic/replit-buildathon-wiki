@@ -1,0 +1,264 @@
+{
+  "id": "4735d38c-77f9-4344-b602-b29b771415e2",
+  "name": "Vote2Eat",
+  "description": "Voting where to eat with the Squad. Foodie Democracy!\n\nCreate a session (no login req) to run a quick vote with your friends. Login to make a Squad (or Couple!) to build a persistent restaurant bank and space to see your past votes and reviews...\n\nOr fly solo! Let the app tell you where you should eat and build a bank for just yourself. Dig in.\n\nSee progress updates @ https://vote2eat.com/changelog",
+  "thumbnailUrl": "/objects/uploads/cbc49489-ad8a-413c-b1a1-cdda97319c21",
+  "demoUrl": "https://vote2eat.replit.app/",
+  "replitProjectUrl": "https://replit.com/@gtechs/Vote2Eat",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55642421",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:56:11.175Z",
+  "updatedAt": "2026-04-09T20:01:31.562Z",
+  "tags": [
+    {
+      "id": "475da6a9-b0ef-4686-b984-794a82e75e7f",
+      "name": "food"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "9ea425da-b5d9-4492-be79-e59ad6cdafe8",
+      "name": "decision making"
+    }
+  ],
+  "user": {
+    "id": "55642421",
+    "firstName": "Graeme",
+    "lastName": "Carey",
+    "displayName": "Graeme Carey",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKrYmixL281P6msvcRDz7mq9idJtwup7YV-KNUaCsaMRKmYpB3E-w=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "1c3bed04-b208-438a-90f7-28ae5a3fae2d",
+      "title": "If you and your friends struggle to choose the next spot to eat....or just want 2 level up the process! use Vote2Eat.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@gtechs/Vote2Eat",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55642421",
+      "projectId": "4735d38c-77f9-4344-b602-b29b771415e2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:33:58.551Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T18:44:29.059Z",
+      "updatedAt": "2026-03-26T14:33:58.924Z"
+    },
+    {
+      "id": "5a3cd93a-0bfd-49b5-a85b-aa251e3ad227",
+      "title": "Help resolve the endless debate about where to eat in the group chat or just level up the decision making with some fun!",
+      "description": "A little, mostly feature depth and the \"Food Court\" activity feed.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@gtechs/Vote2Eat",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55642421",
+      "projectId": "4735d38c-77f9-4344-b602-b29b771415e2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:59:37.322Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:59:32.447Z",
+      "updatedAt": "2026-04-02T15:59:37.627Z"
+    },
+    {
+      "id": "f01867ea-94f5-4ec9-99d1-036c48f67e8d",
+      "title": "Week 3 - Launch",
+      "description": "We're vibe coders so, I'm leaning into the vibes! The eating out with friends/date night angle lends itself well to promo content cause it can just show you doing those things. \n\nContent of nights out with the squad, trying a new date night spot with wifey...or a \"solo mission\" of a \"spot that didn't get pick but I just had to checkout.\" Easy way to promote new features and share dev progress organically. Food review channel with a software angle!",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@gtechs/Vote2Eat",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55642421",
+      "projectId": "4735d38c-77f9-4344-b602-b29b771415e2",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:39:40.708Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T16:26:50.966Z",
+      "updatedAt": "2026-04-09T15:39:41.101Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

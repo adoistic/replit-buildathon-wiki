@@ -1,0 +1,264 @@
+{
+  "id": "d3a379d1-da4b-4448-8384-3ccf8155ab86",
+  "name": "NFARI - National Fire AI Reporting Intelligence",
+  "description": "NFARI (National Fire AI Reporting Intelligence) is an AI-powered investigation platform that transforms raw, on-scene evidence into structured, NFPA 921-compliant fire reports in minutes instead of hours.\n\nFire investigators currently spend 10\u201320 hours per case manually writing reports from scattered notes, audio recordings, photos, and video\u2014introducing inconsistencies, delays, and legal risk. NFARI solves this by acting as a real-time AI investigation assistant.\n\nBuilt on Replit, NFARI ingests audio, video, images, and documents, then uses AI to:\n\nTranscribe field recordings\nAnalyze video for fire behavior and timelines\nExtract and structure evidence into NFPA 921 categories\nGenerate complete, court-ready reports with full investigator approval controls\n\nThe platform supports 12+ report templates, including origin & cause, hazmat, vehicle fires, and more\u2014allowing instant regeneration of reports based on incident type.\n\nNFARI isn\u2019t just automation\u2014it\u2019s augmentation. Investigators stay in control while AI handles the heavy lifting of documentation, ensuring reports are:\n\nFaster (up to 75% time reduction)\nMore consistent and defensible\nFully grounded in real evidence\n\nWhy this matters:\nIn fire investigation, documentation quality can determine legal outcomes, insurance decisions, and public safety insights. NFARI gives investigators a tool that matches the complexity and importance of their work.\n\nBuilt with: AI (GPT + Whisper + Vision), secure case management, structured data pipelines, and real-time report generation\u2014deployed as a scalable web app on Replit.",
+  "thumbnailUrl": "/objects/uploads/a16e77d2-e79b-43e7-bb9a-eac54b44d8fe",
+  "demoUrl": "https://nfari.com/login",
+  "replitProjectUrl": "https://replit.com/@jevans801/NFARI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "47784534",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 16,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T18:46:35.671Z",
+  "updatedAt": "2026-04-09T23:25:42.296Z",
+  "tags": [
+    {
+      "id": "1e277fe5-351e-443f-a7a5-bfe8c0ee03e1",
+      "name": "investigation"
+    },
+    {
+      "id": "8cd4a646-461c-4a5a-a545-1cb672daf322",
+      "name": "fire"
+    },
+    {
+      "id": "8b0a8bdb-a1bf-4d0c-bdfb-c2753fc86829",
+      "name": "arson"
+    }
+  ],
+  "user": {
+    "id": "47784534",
+    "firstName": "Jamie",
+    "lastName": "Evans",
+    "displayName": "Jamie Evans",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2c1a894c-6bcc-48e7-9b01-2e0e28077b5c",
+      "title": "Fire investigators spend too much time turning on-scene observations into manual reports and NFIRS data. Watch DEMO",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@47784534/Fire-Investigator-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47784534",
+      "projectId": "d3a379d1-da4b-4448-8384-3ccf8155ab86",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T23:08:55.487Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T23:08:52.799Z",
+      "updatedAt": "2026-03-26T23:08:55.752Z"
+    },
+    {
+      "id": "cf3f8b07-769b-49e7-bb81-ec6cf4eba2bd",
+      "title": "We built this app to turn raw on-scene audio, video, and data into accurate, standards-compliant fire investigation reports instantly, eliminating manual documentation and speeding up critical decision-making.",
+      "description": "Yes\u2014we made a strategic pivot this week by introducing Merlin, a real-time AI-powered investigation assistant, into the Fire AI platform. This shift moves us from a post-incident reporting tool to an on-scene, guided investigation solution. We also expanded the product with 15 new report templates, enabling standards-driven guidance and structured data capture\u2014significantly reducing documentation time while improving accuracy, consistency, and compliance.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47784534",
+      "projectId": "d3a379d1-da4b-4448-8384-3ccf8155ab86",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T05:55:08.116Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T05:55:04.535Z",
+      "updatedAt": "2026-04-02T06:40:28.551Z"
+    },
+    {
+      "id": "10ceec66-3d1b-4874-902a-de0da7166aaa",
+      "title": "Week 3 - Launch",
+      "description": "We are executing a targeted, relationship-driven go-to-market strategy focused on fire departments and investigation units, where trust, credibility, and proven outcomes matter most.\nOur primary approach is direct, research-driven outreach to Fire Chiefs, Fire Marshals, and investigators. We identify high-potential departments through structured searches of state and county fire department directories, official public safety rosters, and regional fire service associations. This is supported by a high-impact demo video that clearly demonstrates how NFARI slashes investigation report writing time from 10\u201320 hours down to under 30 minutes \u2014 while fully maintaining NFPA 921 compliance.\nTo lower barriers to adoption, we\u2019re offering no-risk pilot programs that let early departments use NFARI on real investigations, generate professional reports, and measure the results themselves. We also provide a free 24-hour trial on our website so anyone can quickly test the platform with their own data. In addition, we plan to offer NFARI at cost to volunteer fire departments to support their critical work and broaden access.\nIn parallel, we\u2019re systematically building credibility by documenting pilot outcomes \u2014 time saved, investigator feedback, and improvements in report quality and consistency. These real-world results are being turned into compelling case studies and testimonials.\nThese assets will power broader reach through our website (nfari.com), targeted outbound campaigns, and presence at key fire service conferences and associations.\nWe\u2019re also leveraging Merlin, our AI assistant, to accelerate GTM execution by automating outreach sequences, generating content, analyzing market signals, and continuously optimizing messaging and engagement.\nOur clear focus is to secure a small number of high-quality pilot departments, successfully convert them into long-term paying customers, and use their proven success as powerful proof to drive broader adoption across fire agencies nationwide.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47784534",
+      "projectId": "d3a379d1-da4b-4448-8384-3ccf8155ab86",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T05:21:01.783Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T04:32:59.493Z",
+      "updatedAt": "2026-04-09T06:40:51.763Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

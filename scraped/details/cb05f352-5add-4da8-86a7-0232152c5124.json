@@ -1,0 +1,254 @@
+{
+  "id": "cb05f352-5add-4da8-86a7-0232152c5124",
+  "name": "AI Resume & Portfolio Builder",
+  "description": "\ud83d\ude80 AI Resume & Portfolio Builder  \nBuild professional resumes & portfolios in seconds using AI.\n--\n\ud83d\udca1 Problem  \nCreating a high-quality resume is time-consuming, confusing, and difficult \u2014 especially for students and job seekers.\n---\n\u2728 Solution  \nAn AI-powered platform that instantly generates, improves, and optimizes resumes while also creating a shareable portfolio.\n---\n\ud83d\udd25 Key Features  \n\ud83e\udd16 AI Content Generation  \n\u2022 Auto-generate summaries, bullet points, and skills  \n\ud83c\udfaf Tailor to Job Description  \n\u2022 Paste a job post \u2192 AI optimizes your resume  \n\ud83d\udcc4 PDF Upload & Extraction  \n\u2022 Upload resume \u2192 AI extracts & improves content  \n\n\ud83d\udd17 LinkedIn Import  \n\u2022 Convert LinkedIn profile into a professional resume  \n\n\ud83c\udf10 27+ Language Support  \n\u2022 Create resumes in multiple languages instantly  \n\ud83c\uddef\ud83c\uddf5 Japan Resume Templates  \n\u2022 Part-time (\u30a2\u30eb\u30d0\u30a4\u30c8) & Full-time (\u6b63\u793e\u54e1) formats  \n\ud83c\udf0d International Resume  \n\u2022 ATS-friendly modern global template  \n\ud83d\udcbc Portfolio Builder  \n\u2022 Create & share your portfolio with one link  \n\ud83d\udcca Live Analytics  \n\u2022 Track usage, feedback, and engagement  \n---\n\u26a1 Why This Matters  \n\u2022 Saves time \u23f1\ufe0f  \n\u2022 Improves quality \ud83d\udcc8  \n\u2022 Increases job chances \ud83c\udfaf  \n---\n\ud83c\udfaf Perfect For  \n\u2022 Students \ud83c\udf93  \n\u2022 Job Seekers \ud83d\udcbc  \n\u2022 Beginners \ud83d\ude80  \n*************\n\ud83d\udc49 Live Demo  https://ai-resume-and-portfolio-builder.replit.app/?fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNDM3NjI2MzE2OTczNzg4AAEebZ8QIv2sb-zWFWIrs36N2Vo2Dr1hAPVWSZY8eLzNSS7NxbJLzWUBf3SL6Ng_aem_yoA7_iClYS601_wLIOUz1Q\n\ud83d\udcac Open to feedback & suggestions",
+  "thumbnailUrl": "/objects/uploads/925fc729-62c3-4055-a676-1621d3b3c839",
+  "demoUrl": "https://ai-resume-and-portfolio-builder.replit.app/",
+  "replitProjectUrl": "https://replit.com/@ramkumarmandal9/AI-Resume-and-Portfolio-Builder",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42150534",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 9,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T19:15:14.218Z",
+  "updatedAt": "2026-04-10T17:09:11.913Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "e557e0ac-71a4-4dd1-9b05-65067690d133",
+      "name": "resume"
+    },
+    {
+      "id": "287fc9ad-e4e6-4205-a8b5-3b56934b516d",
+      "name": "portfolio"
+    },
+    {
+      "id": "0349f4d7-21a3-49ce-90d5-62ca322f7af2",
+      "name": "jobsearch"
+    },
+    {
+      "id": "975c647d-3215-4f26-967f-400317acf1cd",
+      "name": "webapp"
+    }
+  ],
+  "user": {
+    "id": "42150534",
+    "firstName": "Ram kumar ",
+    "lastName": "Mandal",
+    "displayName": "Ram kumar  Mandal",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLefH-NcbYlwAdDC6thEEzS3wP1cSB3pFFFjKXUVKcc8Vef-Pw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "862b8306-a2d2-455a-88d2-ed342e36fbf7",
+      "title": "Many students and job seekers struggle to create professional resumes and portfolios due to lack of guidance, structure, and easy-to-use tools.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ramkumarmandal9/AI-Resume-and-Portfolio-Builder",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42150534",
+      "projectId": "cb05f352-5add-4da8-86a7-0232152c5124",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:14:00.151Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T10:49:26.207Z",
+      "updatedAt": "2026-03-26T13:14:00.410Z"
+    },
+    {
+      "id": "1ca31cb5-efac-4744-817b-fbe56eb36892",
+      "title": "Creating a professional resume and portfolio is time-consuming and difficult; this AI Resume & Portfolio Builder enables users to generate polished resumes and shareable portfolios in minutes using AI.",
+      "description": "No pivot. I stayed focused on the original vision.\n\nWhat I Changed & Why:\nWhat Changed:\nUI/UX Polish - Enhanced dark mode, added Quick Start section with visual animations\nPerformance - Implemented code splitting & lazy loading for faster startup\nUser Experience - Added sample resume data so users see real examples immediately\nQuality - Fixed Dashboard readability, removed PDF footers, optimized print styles\nWhy I Made These Changes:\n\ud83c\udfaf Users needed guidance \u2192 Quick Start buttons show main features upfront\n\u26a1 Slow startup was an issue \u2192 Optimized loading with code splitting\n\ud83c\udf19 Dark mode wasn't working properly \u2192 Fixed across all pages\n\ud83d\udcca Dashboard text invisible in light mode \u2192 Forced dark mode for readability\n\ud83d\udcc4 PDF footers looked unprofessional \u2192 Removed for clean exports\nCore Vision (Unchanged):\n\u2705 AI-powered resume builder with multiple templates\n\u2705 PDF + portfolio export\n\u2705 AI content generation (GPT-4.1 & GPT-5.2)\n\u2705 9-language translation\n\u2705 Real analytics dashboard\nWeek 2 was refinement & optimization, not pivoting. We executed the original plan better.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42150534",
+      "projectId": "cb05f352-5add-4da8-86a7-0232152c5124",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T12:29:33.364Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T12:03:12.002Z",
+      "updatedAt": "2026-04-02T12:31:23.149Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

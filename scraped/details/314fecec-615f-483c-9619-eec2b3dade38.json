@@ -1,0 +1,272 @@
+{
+  "id": "314fecec-615f-483c-9619-eec2b3dade38",
+  "name": "GR Agent - AI-Powered Google Review Management Agent for Local Businesses",
+  "description": "The core problem is staggering: 97% of consumers read business responses to reviews, yet the majority of\nlocal businesses fail to respond due to time constraints and lack of expertise. Each unanswered review\ndirectly damages local SEO rankings (reviews contribute 15% to Google Local Pack rankings) and erodes\ncustomer trust. This creates an urgent, emotionally-charged pain point that businesses are already spending\n$29-$150/month to address through fragmented tools.\nThe Opportunity: Build an AI agent that connects to a business's Google Business Profile, monitors for new\nreviews in real-time, and automatically generates contextually appropriate, brand-voice-matched replies\nwithin minutes. The product requires minimal onboarding (authenticate with Google, set brand tone, go live),\ndelivers instant value (first auto-reply within hours), and can achieve first-month revenue through a\nfreemium-to-paid conversion model targeting the 200+ million Google Business Profiles worldwide.",
+  "thumbnailUrl": "/objects/uploads/fb2072f9-b9bd-4341-be3e-481caf4375cd",
+  "demoUrl": "https://agent-orchestrator-ehabkhedrfathy.replit.app/",
+  "replitProjectUrl": "https://replit.com/@ehabkhedrfathy/Agent-Orchestrator",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38810746",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T13:45:53.041Z",
+  "updatedAt": "2026-04-10T15:23:18.460Z",
+  "tags": [
+    {
+      "id": "2bc0f795-8502-4ee0-b47d-3ff3848a0697",
+      "name": "workflow ai"
+    },
+    {
+      "id": "d0c0faee-67c8-4dd0-988c-8e1b641e483b",
+      "name": "small business"
+    },
+    {
+      "id": "c4bf9df4-226c-44fc-b1c1-bbc6d73ec10b",
+      "name": "reviews"
+    },
+    {
+      "id": "a761a8c0-ec37-4bc2-b592-968908ecfe13",
+      "name": "google ads"
+    },
+    {
+      "id": "a67300d3-5abd-4470-886f-9829411c3b71",
+      "name": "customer success"
+    }
+  ],
+  "user": {
+    "id": "38810746",
+    "firstName": "Ehab",
+    "lastName": "Fathy",
+    "displayName": "Ehab Fathy",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJrAuHE26RBHCsN1ItIizliCaBiNajsZ9LRwG5zF6xuEHs8Wg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d32ec9a1-2737-4821-aced-89d2ca6bfbb4",
+      "title": "we are solving agentic system building for small business",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38810746",
+      "projectId": "314fecec-615f-483c-9619-eec2b3dade38",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T22:38:01.200Z",
+      "isLate": true,
+      "createdAt": "2026-03-27T22:37:57.252Z",
+      "updatedAt": "2026-03-27T22:38:01.532Z"
+    },
+    {
+      "id": "d29ec9a4-0218-4179-b89d-aa71c9a6e11e",
+      "title": "AgentFlow Reviews is an AI-powered agent that automatically monitors, analyzes, and responds to Google Business Profile reviews on behalf of local businesses.",
+      "description": "Yes, I will make my app focus on just one specific job is to reply to Gooogle Review for small business and manage these review in a pro way, and the app considered in MVP stage and will be in Beta soon.\nthank you",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ehabkhedrfathy/Agent-Orchestrator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38810746",
+      "projectId": "314fecec-615f-483c-9619-eec2b3dade38",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T19:56:22.137Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T19:56:17.821Z",
+      "updatedAt": "2026-04-01T19:56:22.397Z"
+    },
+    {
+      "id": "9185b24a-868d-4b6c-9e87-9cc6a0f1dd65",
+      "title": "Week 3 - Launch",
+      "description": "Free plan is the distribution engine. Instead of spending heavily on ads early on, GR Agent uses the free tier (25 replies/mo) as the primary acquisition tool. Users experience value immediately, then hit a natural usage wall that drives upgrades to the $29 Starter plan. This keeps CAC extremely low ($5) while building a large funnel of qualified leads.\n\nThe biggest unlock is the agency partnership channel \u2014 a single agency managing 30 clients can bring in dozens of paying accounts through one relationship.\n\n\nAlso\nWe will go through many channels. LinkedIn and X will be majors and then facebook, threats, whatapp and others where our customers there. Also through ads in the future when we get enough early users and out of beta. Youtube also will be a primary channel for us (the most important)\n\nYou can find the whole plan in our pitch deck",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ehabkhedrfathy/Agent-Orchestrator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38810746",
+      "projectId": "314fecec-615f-483c-9619-eec2b3dade38",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T23:56:18.843Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T21:37:07.209Z",
+      "updatedAt": "2026-04-08T23:56:19.178Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

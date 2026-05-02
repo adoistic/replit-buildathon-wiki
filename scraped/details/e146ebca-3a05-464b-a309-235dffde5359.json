@@ -1,0 +1,268 @@
+{
+  "id": "e146ebca-3a05-464b-a309-235dffde5359",
+  "name": "Offline Files Vault",
+  "description": "Please read the warnings and notes carefully before use.\n\nWARNING:\nI've changed the website's URL, which means that if you simply opened the app from here, all your previous files will be lost. So, if you have stored some files on it, please go to https://d34d4222-599b-474a-897a-469cbb87eba7-00-1dsnk1nktnlt5.spock.replit.dev/ , download all your stored files and re-upload them on the new URL. If it requests you to re-launch the project, please give me a shoutout about that and I'll run it for you, then give you a shoutout in your project to tell you when I do so.\n\nDescription:\nThis is the first offline website that works as a vault for your files! You can access it even without internet connection if you visited it at least once with internet connection and didn't clear the website's data or your browser's cache.\nIt stores all your sensitive files in a secure place where you can upload files and view/watch/listen to them or download them later if you want. You can also download it as a web app for app-like experience.\nSo, what are you waiting for? Try the app right now!",
+  "thumbnailUrl": "/objects/uploads/cb7119e7-0703-4eb8-aaf5-5a32f02dbecc",
+  "demoUrl": "https://secret-cache-vault--agentreplitcom.replit.app/",
+  "replitProjectUrl": "https://replit.com/@agentreplitcom/Secret-Cache-Vault",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49666563",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 20,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-31T03:26:46.501Z",
+  "updatedAt": "2026-04-18T03:22:43.427Z",
+  "tags": [
+    {
+      "id": "9fcd4640-535a-4e9b-be21-742d24ab4c43",
+      "name": "personal vault"
+    },
+    {
+      "id": "5d8d9a21-262f-4ff0-8674-3b53f4dae1b1",
+      "name": "privacy"
+    },
+    {
+      "id": "7548a4a1-21f7-4c15-9e2a-7c44426f7be3",
+      "name": "hide files"
+    },
+    {
+      "id": "9df9ab86-171b-460b-bca0-5318289923a0",
+      "name": "vault"
+    }
+  ],
+  "user": {
+    "id": "49666563",
+    "firstName": "Ahmed",
+    "lastName": null,
+    "displayName": "Ahmed Saleh",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocITrVmgY67KC1cxTOJ7MktJFZ4PGAnC1zU7Qf5xmDwYyvJxSg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "22b4250d-707b-45d9-ba0b-5d58f33699b9",
+      "title": "Hiding files privately in an unexpected place.",
+      "description": "No because the project just started.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49666563",
+      "projectId": "e146ebca-3a05-464b-a309-235dffde5359",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T07:44:15.391Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T07:36:53.662Z",
+      "updatedAt": "2026-04-01T00:02:23.281Z"
+    },
+    {
+      "id": "026cba4e-1c2d-43f0-b741-25eb5b0cb85e",
+      "title": "Hiding sensitive files privately in an unexpected place.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@49666563/Secret-Cache-Vault",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49666563",
+      "projectId": "e146ebca-3a05-464b-a309-235dffde5359",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-31T18:56:05.485Z",
+      "isLate": true,
+      "createdAt": "2026-03-31T18:56:01.936Z",
+      "updatedAt": "2026-03-31T18:56:05.750Z"
+    },
+    {
+      "id": "8f685973-1fd8-4231-a699-1c013df8c31b",
+      "title": "Week 3 - Launch",
+      "description": "I use the Gallery Spotlight whenever I could to make it visible to other users, and I carefully plan the project's name and cover. For example, I chose the name \"Offline Files Vault\" because it highlights the site's job and highlighting feature (offline usage), and it's concise so all features it conveys are visible, even in bad-padded parts or on phone. Also, I focused on featuring a unique idea (storing sensitive files on a website) to catch the user's attention.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@49666563/Secret-Cache-Vault",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49666563",
+      "projectId": "e146ebca-3a05-464b-a309-235dffde5359",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T02:49:35.709Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T02:44:35.859Z",
+      "updatedAt": "2026-04-07T02:49:36.039Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

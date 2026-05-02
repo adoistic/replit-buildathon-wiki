@@ -1,0 +1,272 @@
+{
+  "id": "60bcac2c-3849-45ec-971e-a972a6621f4d",
+  "name": "HomeHub",
+  "description": "Stop juggling five different apps to run your household. HomeHub brings shared calendar, shopping, medications, maintenance, and bills into one place \u2014 for families, flatmates, and caregivers alike.\n\n**Enrol in the beta program and get 60 days free access to HomeHub Pro!**",
+  "thumbnailUrl": "/objects/uploads/4b86cd0a-0d93-4348-904a-68175bc2f02f",
+  "demoUrl": "https://our-homehub.com/",
+  "replitProjectUrl": "https://replit.com/@Brao0572/Home-Hub-Assist",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51089270",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 39,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T07:23:34.493Z",
+  "updatedAt": "2026-04-16T13:03:13.505Z",
+  "tags": [
+    {
+      "id": "2c64a02e-95ee-4cec-9ca8-b90f1d7837d4",
+      "name": "multi generation"
+    },
+    {
+      "id": "71de047f-e706-4970-b7ae-fbc7b369cc11",
+      "name": "flatmates"
+    },
+    {
+      "id": "113aa56b-aba3-46b6-967f-73e455b56c25",
+      "name": "home hub"
+    },
+    {
+      "id": "1c9ff056-dcd7-4a1f-9dd6-6976bcf4258a",
+      "name": "homemanagement"
+    },
+    {
+      "id": "5330bc7e-80a8-4810-a6e7-a57f0f9ee5d1",
+      "name": "family"
+    }
+  ],
+  "user": {
+    "id": "51089270",
+    "firstName": "Bhanu",
+    "lastName": "Rao",
+    "displayName": "Bhanu Rao",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b02764d3-5faf-4e16-8fea-e09b76b058f1",
+      "title": "A unified household management app for multi-generational families \u2014 shared calendar, medications, shopping, maintenance, and bills in one place.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Brao0572/Home-Hub-Assist",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51089270",
+      "projectId": "60bcac2c-3849-45ec-971e-a972a6621f4d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T08:52:16.447Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T09:23:02.998Z",
+      "updatedAt": "2026-03-26T08:52:17.109Z"
+    },
+    {
+      "id": "d3ca09f5-7fab-4308-92d7-a528400d1016",
+      "title": "Managing a multi-generational home is a high-stakes team effort currently running on low-tech tools, which is why we built HomeHub\u2014a dedicated platform that turns household coordination from a source of family friction into a streamlined, shared reality.",
+      "description": "No pivot \u2014 but a deliberate sharpening of the product.\n\nThe core idea stayed consistent: a unified household management app for multi-generational families. What evolved was our understanding of the users and how we build toward real adoption.\n\nWe invested heavily in iterative refinement across every module \u2014 recurring events, overdue awareness with snooze, voice input, caregiver health snapshots, and regional locale support. These improvements were driven by our own ongoing product thinking as the app took shape, making it measurably more capable with each cycle.\n\nTo carry that momentum forward with real users, we launched a 60-day Beta Access Programme giving every early registrant full, unrestricted app access from day one \u2014 paired with a dedicated Admin panel to capture and manage all incoming feedback and bug reports. The programme is now open, and the feedback we gather from it will directly shape what gets refined next.\n\nLooking ahead to Week 3, we are integrating RevenueCat to activate the Pro plan with real payments, firming up our pricing strategy, and targeting an App Store submission \u2014 moving HomeHub from a working prototype to a publicly available product.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Brao0572/Home-Hub-Assist",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51089270",
+      "projectId": "60bcac2c-3849-45ec-971e-a972a6621f4d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T09:31:38.665Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T14:28:25.078Z",
+      "updatedAt": "2026-04-02T09:31:38.926Z"
+    },
+    {
+      "id": "8ff14090-ad60-4e81-8f6c-dd806cd40602",
+      "title": "Week 3 - Launch",
+      "description": "10 Quick Marketing Wins We\u2019re Executing in 20 Days (Buildathon Sprint)\n\n1) Turn Profiles into Landing Pages\nOptimizing LinkedIn + X bios with a clear beta CTA and link \u2192 every visit = potential signup.\n\n2) Show the Problem, Not Just the Product\nPosting \u201cHousehold Chaos vs. Calm\u201d carousels to make the pain instantly relatable.\n\n3) Activate the Personal Network First\nReaching out to 50+ warm contacts for early beta users and honest feedback.\n\n4) Tell a Story in Threads (X)\nCreating high-relatability threads around missed tasks, mental load, and daily chaos.\n\n5) Ship Micro-Demos, Not Big Announcements\nPosting short feature clips (30 sec) every 1\u20132 days to prove value quickly.\n\n6) Steal Attention via Smart Engagement\nCommenting daily on relevant posts (productivity, parenting, caregiving) to drive visibility.\n\n7) Build in Public (Lightly)\nSharing progress, small wins, and lessons to create momentum and credibility.\n\n8) Launch a \u201cNotify Me\u201d Funnel (Product Hunt)\nCapturing early interest before the actual launch day.\n\n9) Anchor on a Big Idea (Thought Leadership)\nTalking about the \u201cinvisible load of managing a household\u201d \u2014 not just the app.\n\n10) Create Urgency with a Countdown\nFinal 5 days = daily reminders to drive FOMO and conversions.\n\n**Example for a X / Linkedin post**\n\n*X*\n\n15 days. $0 budget. 1 mission: End household chaos. \ud83c\udfe0\u26a1\ufe0f\n\nWe\u2019re sprinting to 5,000 beta signups for HomeHub Assist and we aren't over-complicating it. Here is our 20-day \"marketing quick win\" checklist:\n\n1/ Optimized bios \u2192 Every profile view = a lead.\n2/ Relatable Chaos Threads \u2192 If you've ever missed a dentist appt, you'll feel this.\n3/ Micro-Demos \u2192 Showing, not telling, how we kill the \"5-app shuffle.\"\n4/ The \"Founding Member\" FOMO \u2192 60 days of Pro for the early birds.\n\nBuilding in public is about speed. We\u2019re moving from \"I thought you handled it\" to total household sync.\n\nJoin the beta before the 30th April 2026 deadline: <a href=\"https://home-hub-assist.replit.app/\">Visit HomeHub&lt/a> \ud83d\ude80\n\n#BuildInPublic #Replit #Productivity #HomeHub\n\n*Linkedin Post*\n\nThe \"Invisible Load\" of managing a household is a silent productivity killer. \ud83d\udcc9\n\nMost modern families are juggling 4+ separate apps just to run their lives: a calendar for events, a notes app for groceries, a specialty app for meds, and a spreadsheet for bills.\n\nThe result? The \"I thought you were handling it\" argument and missed tasks.\n\nFor this month's Buildathon, I\u2019m focused on a 20-day sprint to launch HomeHub\u2014the single source of truth for everyone under one roof. No more app-switching; just one synced platform for families, flatmates, and caregivers.\n\nOur Quick-Win Strategy for the next 2 weeks:\n\nConsolidation: Proving how 1 app replaces 5.\nAccessibility: Highlighting our 'Elder Mode' for multi-generational homes.\nCommunity: Onboarding our first 5,000 founding beta members.\n\nWe are officially open for Beta Enrollment until April 30th 2026. Early adopters get 60 days of Pro access for free.\n\nStop the chaos here: <a href=\"https://home-hub-assist.replit.app/\">Visit HomeHub&lt/a>\n\n#Productivity #WorkLifeBalance #Entrepreneurship #HomeHub #BetaLaunch #BuildInPublic #Replit",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Brao0572/Home-Hub-Assist",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51089270",
+      "projectId": "60bcac2c-3849-45ec-971e-a972a6621f4d",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:15:24.610Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T21:24:57.625Z",
+      "updatedAt": "2026-04-09T14:15:25.002Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

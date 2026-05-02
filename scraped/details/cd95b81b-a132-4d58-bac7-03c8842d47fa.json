@@ -1,0 +1,242 @@
+{
+  "id": "cd95b81b-a132-4d58-bac7-03c8842d47fa",
+  "name": "GoNoGo.site. Stop Guessing. Start Gating.",
+  "description": "The \"Instinct\" Trap\n\nIn property development, \"gut feel\" is a liability. Every year, thousands of SME developers fall in love with a site\u2019s \"potential\" before they ever run the numbers. They spend weeks on manual appraisals and thousands on consultants, only to realize\u2014too late\u2014that the site offers a measly 5% margin. In a high-interest, high-cost environment, a 5% margin isn't a business; it\u2019s a catastrophe.\n\nThe Binary Decision Gate\n\nGoNoGo.site is not another clunky spreadsheet or a generic property portal. It is a high-speed Vertical SaaS Decision Engine designed to act as a professional \"Gate Keeper.\"\n\nWe\u2019ve stripped away the noise of legacy PropTech to deliver a binary verdict: Buy or Walk. Using a \"Mastra-inspired\" dark-mode interface, GoNoGo provides land agents and originators with an industrial-grade workspace to stress-test deals in sixty seconds.\n\nThe 20% Rule\n\nThe platform is built on a single, uncompromising principle: The Gate only opens at 20% profit. By hardcoding the Residual Land Value logic into a high-performance \"Vibe Coded\" UI, we empower users to:\n\nRun Instant Appraisals: Input GDV, Purchase, Build, and Finance costs to get a real-time margin check.\n\nKill Bad Deals Fast: If the math doesn't clear the 20% threshold, the screen flashes NO-GO. No negotiations. No \"maybe.\"\n\nBuild a Ground Crew: Transition from a \"Go\" verdict to execution by linking vetted architects, planners, and surveyors directly to the mission.\n\nPushing Agent 4 to the Limit\n\nGoNoGo.site leverages the full Multi-Artifact power of Replit Agent 4:\n\nThe Command Center (Web): A premium, data-rich dashboard for deep financial stress-testing.\n\nThe Field Scanner (Mobile Native): A high-speed UI for land agents to run \"Go/No-Go\" checks while standing on the plot.\n\nThe Investor Brief (Artifact): Automated, high-fidelity PDF \"Verdict Reports\" generated instantly to secure JV funding.\n\nStop guessing. Start gating. Clear the gate at GoNoGo.site.",
+  "thumbnailUrl": "/objects/uploads/d318ac78-64e5-4daf-ab85-ef3bf57c8753",
+  "demoUrl": "https://gonogo.site/",
+  "replitProjectUrl": "https://replit.com/@RockingLobster/Decision-Gate",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "46405832",
+  "legacyTags": [
+    "#proptech",
+    "#saas",
+    "#residualvalue",
+    "#decisionengine",
+    "#multiartifact"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 2,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:20:16.785Z",
+  "updatedAt": "2026-03-27T10:07:52.056Z",
+  "tags": [
+    {
+      "id": "d1d7ce81-1025-4453-b7e2-5ca82cecd0f5",
+      "name": "decisionengine"
+    },
+    {
+      "id": "90546fc1-bc44-4c63-afa8-3eedc956fd95",
+      "name": "multiartifact"
+    },
+    {
+      "id": "12bd9205-bf20-4d03-9f12-fd300f9a6ec9",
+      "name": "proptech"
+    },
+    {
+      "id": "baf1896f-bd4c-4956-9800-e03f1ca30215",
+      "name": "residualvalue"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    }
+  ],
+  "user": {
+    "id": "46405832",
+    "firstName": "Gary",
+    "lastName": "Pine",
+    "displayName": "Gary Pine",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2e200f3d-7e3b-4f95-bca8-70cc6a2aca42",
+      "title": "Property developers waste weeks of time and thousands in fees chasing \"instinct-led\" projects, only to realise too late that the site fails to meet a viable 20% profit margin.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46405832",
+      "projectId": "cd95b81b-a132-4d58-bac7-03c8842d47fa",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T11:32:45.035Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T11:32:45.071Z",
+      "updatedAt": "2026-03-26T11:33:14.453Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

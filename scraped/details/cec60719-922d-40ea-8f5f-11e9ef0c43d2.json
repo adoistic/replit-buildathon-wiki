@@ -1,0 +1,272 @@
+{
+  "id": "cec60719-922d-40ea-8f5f-11e9ef0c43d2",
+  "name": "Somewhere",
+  "description": "UK Day Trip Planner: Tell it where you are and how much time you have \u2014 it generates a complete, routed day trip with hidden gems, food stops, and perfect timing.\n\nProblem: People want to explore on weekends but waste 30-60 minutes googling, opening tabs, and trying to stitch together a coherent day out. Most give up from decision paralysis and either stay home or go to the same places. This is worse for people without cars who need public transport routing \u2014 no existing app generates day trips optimised for trains and buses.\n\nTarget user: UK adults 30-55 who want to explore on weekends. Particularly: couples without cars, families looking for fresh ideas, travel photographers wanting new spots, and anyone who's bored of their usual haunts. Public transport users are the most underserved.",
+  "thumbnailUrl": "/objects/uploads/992542e8-355f-4705-a915-ce07ba4005fb",
+  "demoUrl": "https://somewhere.weevolve.app/",
+  "replitProjectUrl": "https://replit.com/@jobs13/Somewhere",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "45778890",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 20,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:17:30.784Z",
+  "updatedAt": "2026-04-15T22:04:06.560Z",
+  "tags": [
+    {
+      "id": "49914d30-f3e3-4d81-a74e-97140abd3ae1",
+      "name": "uk"
+    },
+    {
+      "id": "760780fc-b0bb-4c50-97e6-dbec378309a2",
+      "name": "travel"
+    },
+    {
+      "id": "98c99f58-8686-4177-94b5-76c2d525a844",
+      "name": "holidayplanner"
+    },
+    {
+      "id": "1a0bf9c2-6392-4601-bff8-30afe3416008",
+      "name": "trips"
+    },
+    {
+      "id": "d793cff6-2a88-43ea-84e8-85970c2b36d1",
+      "name": "dayout"
+    }
+  ],
+  "user": {
+    "id": "45778890",
+    "firstName": "Tom",
+    "lastName": "Murton",
+    "displayName": "Tom Murton",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6c19de56-f9f1-4af8-bac6-63e49def48d5",
+      "title": "Planning a great day out is surprisingly hard. Somewhere generates a complete, routed day trip with stops, directions, and lunch sorted, in one tap.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jobs13/Somewhere",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45778890",
+      "projectId": "cec60719-922d-40ea-8f5f-11e9ef0c43d2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T11:40:30.377Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T10:44:21.471Z",
+      "updatedAt": "2026-03-26T11:40:30.645Z"
+    },
+    {
+      "id": "6cb35a1d-c293-4885-b8a1-cbdc8918d777",
+      "title": "People waste 30-60 minutes googling and tab-hopping to plan a day out, most give up from decision paralysis and it's even worse for public transport users since no app generates complete, routed single-day trips optimised for trains, buses, and walking.",
+      "description": "Yes, we made significant UX changes this week. We redesigned the landing page into a two-path experience (Quiz for casual users, Plan for intentional users) and rebuilt trip planning as a multi-stage wizard instead of a single form. We also added a destination suggestion stage (Stage 1) where AI suggests destinations with real travel times before generating the full itinerary, reducing wasted generations. Other additions: trip saving, My Trips page, OS Maps tiles replacing plain OpenStreetMap, and local transport routing. The core concept stayed the same but the UX flow evolved substantially based on what felt right during building.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jobs13/Somewhere",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45778890",
+      "projectId": "cec60719-922d-40ea-8f5f-11e9ef0c43d2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T11:20:58.141Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T11:20:54.963Z",
+      "updatedAt": "2026-04-02T11:20:58.402Z"
+    },
+    {
+      "id": "593bdd73-f8fa-4418-90ac-af0c3f321504",
+      "title": "Week 3 - Launch",
+      "description": "Somewhere's distribution strategy targets the UK's largest online day-trip communities where our exact audience already congregates. We're seeding in r/CasualUK (1.5M members) and r/AskUK (1M members), subreddits where \"day trip recommendations\" threads regularly hit the front page. The quiz mode is our viral hook: no sign-up, under 60 seconds, instantly shareable results. The freemium model (2 free trips/month, \u00a34.99/mo premium via Stripe) means every free user is a potential converter. Trip sharing links will drive organic word-of-mouth, each generated itinerary becomes a distribution asset. We're also exploring content marketing via short-form video showing real AI-generated trips in action.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jobs13/Somewhere",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45778890",
+      "projectId": "cec60719-922d-40ea-8f5f-11e9ef0c43d2",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:30:42.349Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:30:38.944Z",
+      "updatedAt": "2026-04-09T15:30:42.611Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

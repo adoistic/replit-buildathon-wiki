@@ -1,0 +1,209 @@
+{
+  "id": "78c0d5a7-b24d-4bdb-8d99-61e16c0f7799",
+  "name": "SkillSwap \u2013 Help Neighbors'. Build Trust. Earn Credits",
+  "description": "About this project:\nSkillSwap is a Mobile app & web-based local economy platform where neighbors trade services using \"Credits\" instead of money. It formalizes the \"I'll scratch your back, you scratch mine\" concept for the modern era.\n\n\nThe Problem:\nMany people need help with small, infrequent tasks (fixing a leaky faucet, hem a pair of pants, 30 minutes of conversational Spanish practice) but cannot afford to hire a professional. Conversely, many people have valuable skills but no easy way to monetize them locally.\n\n\nWhat it Does:\nUsers create a profile listing what they can offer and what they need (Platform divides them \"what they can offer\" & \"what they need\" into sections). The platform uses a this system: if you spend any hour helping a neighbor fix their Wi-Fi, you earn Credit just as you would earn the money, e.g. If you weave hair and someone booked you, you visit their place, do the job and get paid for 15$, that amount he paid you he also needs to put that on the software for your deliverance into credits, as 15$ to present the actual money you were paid, so you get money & credits from the system. You can then spend that  15$ Credit to have another neighbor walk your dog. The AI acts as the matchmaker and ledger.\n\nThe core idea is about exchanging services using Credits, which will improve your ranking, more credit more ranking. And users' can tip one another with .\n\nHere's how SkillSwap allows users to get real-world value:\n\nThe platform should primarily use a credit-based system. Credits earned from completing tasks should boost a user's profile visibility within their local area, enhancing trust. emphasizing \"Time Credits\" as a trust and reputation score, focusing on building reliable local networks.\n\nCredits are great for fostering community and sharing, some tasks require materials (like plumbing parts or art supplies) or highly specialized skills that people expect to be paid for in cash, so you are paid in cash and also on credits. A hybrid system",
+  "thumbnailUrl": "/objects/uploads/e39cbbfa-273e-4a0e-8f41-db0c699e7cd4",
+  "demoUrl": null,
+  "replitProjectUrl": "https://replit.com/@isayaamos123/Skill-Swap",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40649011",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T06:11:06.756Z",
+  "updatedAt": "2026-03-27T06:17:45.357Z",
+  "tags": [
+    {
+      "id": "bb7bdc50-c915-453c-bcbb-fe96602349e8",
+      "name": "jobs"
+    },
+    {
+      "id": "d0c0faee-67c8-4dd0-988c-8e1b641e483b",
+      "name": "small business"
+    },
+    {
+      "id": "ce9db5dd-0734-4e62-ba5f-1c89a954ab4e",
+      "name": "credit recovery"
+    }
+  ],
+  "user": {
+    "id": "40649011",
+    "firstName": "Isaya",
+    "lastName": "Amos",
+    "displayName": "Isaya Amos",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIy6ZbDDeuCbfEXPkr_o-5kLot2pZa190iQFTcJC24w9wix2eVY=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

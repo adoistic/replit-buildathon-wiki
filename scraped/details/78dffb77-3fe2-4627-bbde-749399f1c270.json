@@ -1,0 +1,228 @@
+{
+  "id": "78dffb77-3fe2-4627-bbde-749399f1c270",
+  "name": "Morpheus",
+  "description": "Morpheus: Gamified Dating. Love is a path of discovery.\nThe Problem: \"Swipe Fatigue\"\nDating apps are boring catalogs. Infinite scrolling generates empty chats, ghosting, and wasted time. People meet without knowing each other, only to discover fundamental dealbreakers in person.\n\nThe Solution: Morpheus\nMorpheus turns connection into a collaborative game. We pair visual attraction with deep Myers-Briggs psychological compatibility. Instead of giving away the full profile upfront, users \"scratch\" it off step-by-step on a shared journey.\n\nHow It Works: The User Experience\n\nThe Encrypted Showcase (The Hook): No endless bios. Users see high-quality photos with three enigmatic clues (e.g., INTJ + Leo + \"Netflix all-nighter\") to spark mystery.\n\nThe Shared Map (The Journey): Matches get a board game-style map instead of an anxiety-inducing blank chat. Two avatars start at opposite ends and must converge.\n\nThe \"Scratch Card\" (Progressive Unlock): Interacting via mini-games and targeted questions literally unlocks hidden profile sections, giving value to effort.\n\nThe Minefield (Dealbreakers): Pre-set lifestyle incompatibilities (e.g., \"Smoker\") act as \"mines.\" Stepping on one forces the couple to discuss critical topics before wasting weeks chatting.\n\nOur \"Killer Feature\": The AI Wingman\nAn invisible \"Cupid\" AI guides users without ever speaking for them (anti-catfish).\n\nTailored Icebreakers: Suggests perfect conversation starters based on both Myers-Briggs types.\n\nQuicksand Alarm: Injects provocative prompts to revive dying or boring chats.\n\nThe Goal: The Safe Meetup\nThe map's center is a real-world date, unlocked via a Double-Key Safe. Both users must secretly press \"I'm ready to go out,\" ensuring zero pressure and eliminating the fear of direct rejection.\n\nIn summary: Morpheus transforms the superficiality of modern dating into a safe, fun, and deep psychological adventure.",
+  "thumbnailUrl": "/objects/uploads/91587198-2166-4bf7-9805-83a5f7262f6d",
+  "demoUrl": "https://morpheus-love-path--DamianoDeSimone.replit.app",
+  "replitProjectUrl": "https://replit.com/@DamianoDeSimone/Dating-Gamified",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51676022",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 0,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T08:38:53.834Z",
+  "updatedAt": "2026-04-09T17:35:42.613Z",
+  "tags": [
+    {
+      "id": "df592fd3-2791-4b5e-a4b7-ec80ca112a29",
+      "name": "dating"
+    },
+    {
+      "id": "b759b0c5-06a9-4c4c-b3e0-ebc17974167e",
+      "name": "love"
+    },
+    {
+      "id": "fa24d8ef-81c3-43a8-8736-24ba9cc5bdbb",
+      "name": "romance"
+    }
+  ],
+  "user": {
+    "id": "51676022",
+    "firstName": "Damiano",
+    "lastName": "De Simone",
+    "displayName": "Damiano De Simone",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "443687c9-0585-4063-979a-ee456ea005e3",
+      "title": "Morpheus is solving the problem of \"swipe fatigue\" and superficial connections caused by current dating apps that prioritize endless, mindless scrolling over genuine compatibility and discovery.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@DamianoDeSimone/Dating-Gamified",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51676022",
+      "projectId": "78dffb77-3fe2-4627-bbde-749399f1c270",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T09:19:13.862Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T09:19:09.879Z",
+      "updatedAt": "2026-03-27T09:19:14.127Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

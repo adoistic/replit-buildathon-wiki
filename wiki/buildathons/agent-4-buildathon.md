@@ -1,0 +1,1455 @@
+# Agent 4 Buildathon
+
+- **slug:** `agent-4-buildathon`
+- **id:** `c137b0d5-81b0-424e-9f61-7bf583bee433`
+- **headline:** Bring Your Creative Ideas to Life
+- **window:** 2026-03-24 → 2026-04-18
+- **active:** True
+- **scraped projects:** 1410
+
+## Description
+
+> Three weeks from idea-to-launch. Explore. Build. Ship.
+
+## Theme distribution within this buildathon
+
+| Theme | Projects |
+|---|--:|
+| [AI Agents & Agentic Systems](../themes/ai-agents-and-agentic-systems.md) | 207 |
+| [Developer Tools](../themes/developer-tools.md) | 43 |
+| [Education & Learning](../themes/education-and-learning.md) | 132 |
+| [Health & Wellness](../themes/health-and-wellness.md) | 130 |
+| [Accessibility & Inclusion](../themes/accessibility-and-inclusion.md) | 27 |
+| [Creative & Design Tools](../themes/creative-and-design-tools.md) | 55 |
+| [Games & Entertainment](../themes/games-and-entertainment.md) | 67 |
+| [Finance & Fintech](../themes/finance-and-fintech.md) | 82 |
+| [B2B SaaS & Business](../themes/b2b-saas-and-business.md) | 140 |
+| [Marketing & Content](../themes/marketing-and-content.md) | 50 |
+| [Productivity & Personal Tools](../themes/productivity-and-personal-tools.md) | 65 |
+| [Family, Kids & Parenting](../themes/family-kids-and-parenting.md) | 20 |
+| [Travel & Local](../themes/travel-and-local.md) | 31 |
+| [Food & Cooking](../themes/food-and-cooking.md) | 17 |
+| [Real Estate & Home](../themes/real-estate-and-home.md) | 13 |
+| [Sports](../themes/sports.md) | 18 |
+| [Civic, Government & Compliance](../themes/civic-government-and-compliance.md) | 10 |
+| [Privacy, Security & Trust](../themes/privacy-security-and-trust.md) | 12 |
+| [Crypto, Web3 & Blockchain](../themes/crypto-web3-and-blockchain.md) | 13 |
+| [Climate, Sustainability & Energy](../themes/climate-sustainability-and-energy.md) | 4 |
+| [Hardware, IoT & Robotics](../themes/hardware-iot-and-robotics.md) | 4 |
+| [Social & Community](../themes/social-and-community.md) | 41 |
+| [General / Uncategorized](../themes/general.md) | 229 |
+
+## All projects (alphabetical)
+
+Each entry links to its primary theme page where the full description lives.
+
+- **"Golden" Wellness Companion** → [health-and-wellness](../themes/health-and-wellness.md#c5718953) — by Wen Chen
+- **1000 Ways To Become A Better Human** → [finance-and-fintech](../themes/finance-and-fintech.md#a64f6fbd) — by Lucru Inc.
+- **1v1** → [general](../themes/general.md#c78f8c34) — by User-39578096
+- **309 system** → [health-and-wellness](../themes/health-and-wellness.md#dc07ff72) — by User-56968511
+- **3AiD - Name may change** → [hardware-iot-and-robotics](../themes/hardware-iot-and-robotics.md#156354e9) — by User-48763862
+- **3D Entry Door Designer** → [general](../themes/general.md#bc008b1a) — by Vito Smolenski
+- **404 GLITCH** → [finance-and-fintech](../themes/finance-and-fintech.md#5dc8e3be) — by xstarlight
+- **A 3D interactive virtual living  Room** → [general](../themes/general.md#6a3933df) — by kl
+- **A mile away** → [health-and-wellness](../themes/health-and-wellness.md#e04e4e1e) — by Christopher Maduka
+- **A Pocket Doctor** → [education-and-learning](../themes/education-and-learning.md#37d75405) — by Adam Raines
+- **A Revenue Leak Finder** → [finance-and-fintech](../themes/finance-and-fintech.md#56d6e0b2) — by Michael Pierce
+- **A1.ai** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8c8ad0fb) — by Erick Lopez
+- **AATOR SENTINEL** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#80742f62) — by ATL
+- **Academic Research** → [general](../themes/general.md#d2af718d) — by Academicresearch037
+- **AccesNow** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#8c469c4f) — by saucy
+- **AccSim Pro: The 30-Day Virtual Financial Accounting Internship.** → [education-and-learning](../themes/education-and-learning.md#1e7bed35) — by jackson mbazima
+- **AchievAI** → [education-and-learning](../themes/education-and-learning.md#d9a3de72) — by Pedro Delgadillo
+- **Actual Intelligence (AI)** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#a495eb69) — by Monit Gupta
+- **AdaptLearn** → [education-and-learning](../themes/education-and-learning.md#922053bb) — by captain price
+- **ADHD Accountability App** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#bac04b12) — by Shateara Davis
+- **AdPilot** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#6e1ac968) — by AdPilot
+- **Advisory in a Box: The Business Brain for African Founders** → [finance-and-fintech](../themes/finance-and-fintech.md#af8fe8af) — by Renaldo van Heerden
+- **Aegis Health AI** → [health-and-wellness](../themes/health-and-wellness.md#b4a92b9d) — by Christian Alstrup
+- **Aero Farm Simulator** → [developer-tools](../themes/developer-tools.md#886a8366) — by Aditya Kumar
+- **AetherForm.io - 2D to 3D Asset Pipeline** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e5c9ca12) — by Prince  Eppakayal 
+- **Aevra (before Project Schesende)** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#9d6930b0) — by Manuel Marcus
+- **AfriMedi** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#dd1822cc) — by Drew Ryder
+- **After Life** → [real-estate-and-home](../themes/real-estate-and-home.md#60cfd284) — by Nasser Al Ali
+- **Aga Bai** → [travel-and-local](../themes/travel-and-local.md#311945bd) — by Bhargavij Work
+- **AgendaPilot.ai** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#f394c489) — by neelank tiwari
+- **Agent Engine** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b13ea50a) — by Justin Harris
+- **agent hq** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#489bfbbd) — by sebastian Perez
+- **Agent Medic** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c6d16b9f) — by Eugene  mcmillian
+- **Agent Shield** → [health-and-wellness](../themes/health-and-wellness.md#586c903a) — by Vasu Patel
+- **AgentMart** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#0fb3dffd) — by shanto mathew
+- **AgentOS** → [food-and-cooking](../themes/food-and-cooking.md#5d09b572) — by Ken Goyarola
+- **AgentScrumMaster** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b75f6bbe) — by ABHISHEK KUMAR
+- **AGORA: The AI debate forum** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#599c2dd3) — by Mccoffeeee
+- **AI Agentcy** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#feff07f5) — by Kieran Barnard
+- **Ai camera** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#7f18956d) — by Nbajosh
+- **AI Client Hunter** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#9b67f1d6) — by Mujahid Ali
+- **AI Crypto Decision Assistant** → [finance-and-fintech](../themes/finance-and-fintech.md#a0d79549) — by SaharNoori
+- **AI CX Design** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#8081a4eb) — by Joan Kelly
+- **AI Family Sanctuary** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c3988ba8) — by Arthur Delossantos
+- **AI Health Symptom Checker** → [general](../themes/general.md#68a09d3e) — by Bala Ram
+- **AI Hotel Voice Booking Assitant** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#add90e83) — by NIRMALA NAYAGAM
+- **AI Italy Trip Planner** → [travel-and-local](../themes/travel-and-local.md#9865566a) — by Franco Rea
+- **AI Life Copilot** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#e0e97c43) — by Heba Abuodeh
+- **AI Ma Dość** → [general](../themes/general.md#fb0fe1a3) — by AR
+- **Ai Memory Bridge** → [general](../themes/general.md#ec0a75cd) — by Jeffrey Halfon
+- **Ai Mental Health bot by BCRJ** → [health-and-wellness](../themes/health-and-wellness.md#786c69a4) — by User-42399835
+- **AI Ops for Manufacturing** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#9eb08306) — by Hien Nguyen
+- **AI Powered operated Website Demo** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#7befc05e) — by jeeva Sanjeevi
+- **AI Reading Companion - ARC** → [general](../themes/general.md#bf16b6ab) — by Varun Chakravarthi
+- **AI Resume & Portfolio Builder** → [education-and-learning](../themes/education-and-learning.md#cb05f352) — by Ram kumar  Mandal
+- **AI SKILL ANALYZER** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#68b8ff6d) — by User-49866047
+- **AI Skill File Builder** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#f5ba62f6) — by Ron Pondiscio
+- **Ai'M BORED** → [games-and-entertainment](../themes/games-and-entertainment.md#273eff93) — by Masai Zebe-Chaka
+- **AI-Augmented Strategy Navigator** → [general](../themes/general.md#acac940f) — by Jonas Debrulle
+- **AI-Powered and Operated Website** → [developer-tools](../themes/developer-tools.md#31ad158a) — by jeeva sanjeevi
+- **AI-Powered Carousel Generation** → [social-and-community](../themes/social-and-community.md#4fb09b5f) — by Marcel Müller
+- **AI-Powered Job Search Engine** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#42b7a6b8) — by Ahamed Kaleemullah
+- **AIActive – AI Fitness Trainer & Exercise Library** → [health-and-wellness](../themes/health-and-wellness.md#1766ff43) — by Dariusz Wendołowski
+- **Aidenic** → [developer-tools](../themes/developer-tools.md#9ac4b009) — by Chris Santander
+- **aiGIGsearch** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#f83de5dd) — by Rick Hilleary 
+- **Aithlete** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#70c1669c) — by Milad Papoli
+- **AjoWealth** → [general](../themes/general.md#67c4171b) — by Grace Odenigbo
+- **Akili - African Higher Education Platform** → [education-and-learning](../themes/education-and-learning.md#55645c24) — by Fredy Ngono
+- **Akkam - Afaan Oromo for Little Learners** → [education-and-learning](../themes/education-and-learning.md#7222e093) — by Yasin Mohammed
+- **Akryba Studio** → [education-and-learning](../themes/education-and-learning.md#2689639d) — by Mohamed Jendoubi
+- **Aldus** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#fa368d4f) — by Daniel Kempe
+- **Algo App MentorsWorld.** → [finance-and-fintech](../themes/finance-and-fintech.md#68bcd3d0) — by MentorsWorld Ventures Pvt. Ltd.
+- **All My News** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#fc26b36f) — by Ezekiel Amazigo
+- **AllDocu.ai** → [finance-and-fintech](../themes/finance-and-fintech.md#e7e3e677) — by Sai Preetham
+- **Alzheimer Pro** → [health-and-wellness](../themes/health-and-wellness.md#ad27a68a) — by Pablo Meier
+- **Amanah** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1c11508a) — by Jillian David
+- **Anam** → [health-and-wellness](../themes/health-and-wellness.md#6c0d35ae) — by Zara
+- **ANAS Platform** → [social-and-community](../themes/social-and-community.md#301d2b23) — by Anas Ali
+- **ANPR Pro** → [general](../themes/general.md#5dba7ac2) — by Sebastian Marian Balog
+- **APEX - cycling computer** → [developer-tools](../themes/developer-tools.md#ebf21993) — by CRL Cyril
+- **Apex Feed** → [general](../themes/general.md#4b9e042a) — by Miha
+- **API Key Vault** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#a7e5564f) — by Irene Pelayo
+- **Api Vault** → [general](../themes/general.md#a8135c44) — by Iris
+- **App a Day** → [marketing-and-content](../themes/marketing-and-content.md#73d09f64) — by Isabelle Buncab
+- **App Gestor Eduacacional** → [education-and-learning](../themes/education-and-learning.md#658f6cf3) — by Elias
+- **ApplyPilot** → [general](../themes/general.md#cf3334e9) — by Mounir
+- **Approval Twin by Halozen** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#5b117e29) — by Sambit Mahapatra
+- **AppSeeds** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b293440c) — by Alex Garcia
+- **Appsolutely Canadian** → [general](../themes/general.md#420dd3e5) — by Sherry Colbourne
+- **Archbrain** → [general](../themes/general.md#66e9e44f) — by Juan
+- **Architectural AI Collective** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8bcc54d5) — by Daniel Battams
+- **Architecture Walkthrough** → [education-and-learning](../themes/education-and-learning.md#e67556c7) — by Ziyang He
+- **Arena Of Ascension** → [health-and-wellness](../themes/health-and-wellness.md#84338307) — by Robert Kozak
+- **ARGUS — Global Intelligence Platform** → [general](../themes/general.md#26afbaae) — by Saailverse
+- **Arlo Media** → [marketing-and-content](../themes/marketing-and-content.md#31873f13) — by Arlo Dobbie
+- **Articular** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#448e5169) — by Abe Han
+- **Ascend AI** → [health-and-wellness](../themes/health-and-wellness.md#a4ee14f8) — by Masoom Choudhury
+- **asil parla** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#45d702c6) — by https://ttnet.speedtestcustom.com/result/4b117780-2732-11f1-b7dd-c310ae38e5d8
+- **AsilParla** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#f8833bd0) — by Muhammed Kulay
+- **Asthraa** → [general](../themes/general.md#c87d39ad) — by Akshara Tarikere
+- **Astravin: AI-Powered Exam Coach.** → [education-and-learning](../themes/education-and-learning.md#16ceb0c5) — by Havin
+- **Astrelia** → [education-and-learning](../themes/education-and-learning.md#f70bc35e) — by Laura
+- **Aura financial** → [finance-and-fintech](../themes/finance-and-fintech.md#1b066a56) — by User-49873068
+- **Auraa** → [general](../themes/general.md#1f1127ce) — by Kenneth K
+- **Authentic Data Source: Secure & Accurate Data Verification Platform for Businesses** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#49f7d65e) — by Sambaran Chakraborty
+- **Autograph (fingerpic sign)** → [general](../themes/general.md#39c27054) — by User-914
+- **AutonomyCoach** → [education-and-learning](../themes/education-and-learning.md#ea509514) — by Pam Black
+- **AutoPilot HQ** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ea8285e9) — by Paula Johnson
+- **AutoPilot Ops** → [developer-tools](../themes/developer-tools.md#1b960bda) — by Nihar Bhatt
+- **AutoRoute** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#02a216c1) — by Sean Thompson
+- **Ava ai - AI Chief of Staff for solopreneurs.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#2608b58a) — by Tebs
+- **AvocatTime – Automatisation des tâches répétitives pour cabinets d’avocats** → [general](../themes/general.md#14175c2d) — by nicolas klOSka
+- **AWESOME PEOPLE List** → [marketing-and-content](../themes/marketing-and-content.md#e2ce414e) — by Lee Graham
+- **Ayat video India** → [general](../themes/general.md#733c2fca) — by Sk Miran
+- **AZ-OS (Aqua-Zonics Operating System)** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1ecb6818) — by Andrew Nelson
+- **B2C Legal Workspace for Pro Se (i.e. Self-Represented) Litigants** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#aab61379) — by Matt Canzer
+- **BAAS project** → [finance-and-fintech](../themes/finance-and-fintech.md#8afaa3d2) — by Jason Taylor
+- **BabelFlow** → [education-and-learning](../themes/education-and-learning.md#7426482b) — by David Amaral
+- **BabiRide: ride‑sharing app with advance booking** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#bef59c32) — by Jibhar Kroman
+- **BACK Online** → [social-and-community](../themes/social-and-community.md#7ef74536) — by User-38241808
+- **Backpacker** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#dcc73868) — by E
+- **BaitShield > Call Agent > Scambaiting Defense > anti-Vishing > anti-Voice-Cloning > Call-Filtering** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#d320018e) — by Matteo G
+- **Balanced lock-in** → [general](../themes/general.md#6b3a2588) — by Bram Lauwers
+- **Barcode Blaster** → [education-and-learning](../themes/education-and-learning.md#bdc73aff) — by Ruchir Kale
+- **Batla AI** → [games-and-entertainment](../themes/games-and-entertainment.md#3be70c83) — by Wafrika Technologies 
+- **Beat Haven** → [health-and-wellness](../themes/health-and-wellness.md#6c0ff802) — by Samuel  Knight
+- **Behavioral Endpoint Protection Platform (EPP + AI Risk Intelligence)** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#1141c4cb) — by cyber
+- **BeMyEyesPlus** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#a46b5485) — by Amr
+- **Beside** → [health-and-wellness](../themes/health-and-wellness.md#bc6506de) — by Jodyl Gonsalves
+- **BEST EATS** → [health-and-wellness](../themes/health-and-wellness.md#4be668af) — by ALEXANDER
+- **BetaBloom** → [developer-tools](../themes/developer-tools.md#7e65a935) — by Tommy McGlynn
+- **BetLens Insights** → [general](../themes/general.md#4f5ffa21) — by Eric Pannell
+- **Betoch** → [real-estate-and-home](../themes/real-estate-and-home.md#f1fbcf84) — by Lakachew Tadesse Lakew
+- **Biblios** → [games-and-entertainment](../themes/games-and-entertainment.md#6c9c599b) — by LeoHMoraes-Floripa
+- **Bidex Ai** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#01781b08) — by User-46235658
+- **BIFURCA** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#19ff30bc) — by Yanelli Navarro
+- **Biographica.Life** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#9d24bd13) — by MH Rubin
+- **Biorbixx** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#a2631ffe) — by Bede Nnodi
+- **Bioverse** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#fd6c155b) — by Mythical
+- **Bishy Chess Coach** → [games-and-entertainment](../themes/games-and-entertainment.md#d17aeb01) — by Ivan Muñiz
+- **BizFlow** → [general](../themes/general.md#a4cf0549) — by User-33766402
+- **BlindSpot** → [finance-and-fintech](../themes/finance-and-fintech.md#bf57fd26) — by Robert Young
+- **BloomSocials (Your AI Content Atomization Engine)** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#615a0b8e) — by Jules
+- **Bluetooth 433.92Mhz** → [general](../themes/general.md#cc5f09f3) — by User-55511502
+- **blunno.app** → [health-and-wellness](../themes/health-and-wellness.md#52128c71) — by Natalia
+- **BoAppetit** → [finance-and-fintech](../themes/finance-and-fintech.md#1619cc60) — by Elias Reyes
+- **BoardForge** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#d82f76b3) — by Sharon Klardie
+- **Boardroom Briefs** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a989d559) — by Luke Thompson
+- **BoatDNA** → [general](../themes/general.md#d9b81781) — by User-54573868
+- **Book Club** → [games-and-entertainment](../themes/games-and-entertainment.md#20dee9df) — by Sigourney
+- **Book Exchange** → [education-and-learning](../themes/education-and-learning.md#a64f13e2) — by Marwa AlSharif
+- **Bookistan** → [social-and-community](../themes/social-and-community.md#53ca0d16) — by Burcu Y
+- **BoriCollective** → [general](../themes/general.md#57476d7c) — by Jared Bernhart
+- **Borrowly** → [climate-sustainability-and-energy](../themes/climate-sustainability-and-energy.md#ea4235db) — by Trishita Dhara
+- **Botswana public transport route adviser** → [education-and-learning](../themes/education-and-learning.md#b14747a5) — by Lyndon Otlogetswe
+- **Bouquetly - Create & order personalized Flower Bouquets** → [general](../themes/general.md#845acd3d) — by Roland Fauster
+- **Braai Now - Making hosting a bring-and-share meal or BBQ easy!** → [health-and-wellness](../themes/health-and-wellness.md#c465a7d0) — by Ashley Tuttle
+- **Brag Sheet** → [general](../themes/general.md#eadb76a4) — by Raymmar Tirado
+- **BragSheet — AI Career Page Builder** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#63a63ac8) — by Jrani549
+- **BRAHMA TATVA OS** → [developer-tools](../themes/developer-tools.md#a8d67bf5) — by Harsh Bardhan
+- **Brain Spark Ai Game** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#81a7394f) — by Hammad Ali
+- **BRAIN-FIREBASE-RUNTIME: The Autonomous Code Architect** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#dbf97133) — by Craig  Huckerby 
+- **BrainLatch** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#2b9ab8cf) — by RUAN THOMAS
+- **Brand Baskt** → [general](../themes/general.md#e001369e) — by Rish Minocha
+- **Branddisk™** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b2a496a0) — by Chris Joannou
+- **Brandmaven** → [marketing-and-content](../themes/marketing-and-content.md#54516623) — by Jason Anthony
+- **BreakReady** → [general](../themes/general.md#4f462e34) — by FREDRIC JOHN WAHLSTROM
+- **BreathGhost-AR pollution Horror** → [general](../themes/general.md#1fca02c9) — by Bhanu varsh tej
+- **Bridge** → [general](../themes/general.md#3d6cc5fc) — by User-7758867
+- **Bridge** → [general](../themes/general.md#b2e3dea7) — by BENJAMIN VICTOR
+- **BridgeBasket** → [social-and-community](../themes/social-and-community.md#c0e881ca) — by Trevor Jackson
+- **Briefly** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#407b1b0a) — by kork
+- **BrightPath: AI-powered adaptive learning platform** → [education-and-learning](../themes/education-and-learning.md#2080f786) — by Carl Benbow
+- **Brix AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d6878877) — by Wally Saunders
+- **BrutalAI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ae87cf8b) — by aadi v patil
+- **btg arbitrage** → [general](../themes/general.md#46382222) — by Btgarbitrage
+- **Budget Simply** → [finance-and-fintech](../themes/finance-and-fintech.md#82f8e7f5) — by Eilleen Lee
+- **Buildable** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c4ce0d0d) — by Shreya Pagaria
+- **Buildathon Vision** → [general](../themes/general.md#487e96d2) — by ak jm
+- **Building.** → [hardware-iot-and-robotics](../themes/hardware-iot-and-robotics.md#509afff8) — by kml
+- **BuildingID** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ef67fcc3) — by STEICE RIBEIRO
+- **Bullhorn IQ** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#4483d274) — by Alex Roberts
+- **Bush Doctor** → [health-and-wellness](../themes/health-and-wellness.md#8f1144c3) — by Godwin Abaniwo
+- **Business Audit** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#557e4027) — by Broderick
+- **ButterCup AI DApp Creator** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#20299bf8) — by cresbabiera
+- **Buy Digital Shares of Curaçao Real World Assets.** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#166a5afb) — by SteveB Cano
+- **BuyerBolt** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#9f639cd1) — by Abdel Chemaou
+- **Buzzerboard** → [sports](../themes/sports.md#a117cbaa) — by Tarifi
+- **bVisible** → [marketing-and-content](../themes/marketing-and-content.md#37868f3f) — by Piotr Wasiluk
+- **C-Construct** → [general](../themes/general.md#1b9e4af6) — by Todd J Sullivan
+- **Call Someone** → [health-and-wellness](../themes/health-and-wellness.md#270e2a88) — by Vincent Tam
+- **Call the Game** → [sports](../themes/sports.md#37b5ff44) — by Eric Ancker
+- **CalledIt** → [social-and-community](../themes/social-and-community.md#7613ed86) — by Dan Reitman
+- **CallMind AI – Never Miss a Call Again** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#9072a000) — by Hernandez Avelino
+- **CalorieWallet** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#246e8d0e) — by Mohamed Idris Maricar
+- **CampaignPilot** → [marketing-and-content](../themes/marketing-and-content.md#48676c8f) — by Mohsin Lakhani
+- **canter-health-solutions** → [health-and-wellness](../themes/health-and-wellness.md#8c0559b2) — by Said Velasquez
+- **Capabryx** → [general](../themes/general.md#ffcdb76a) — by Cesar Ulloa
+- **Car Buying Bouncer – Automotive Consumer Defense System helps detect, fight, and expose dealership scams.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#04a1b3af) — by Russell Nomer (russellnomerconsulting.com) (russellnomermusic.com)
+- **Car game** → [games-and-entertainment](../themes/games-and-entertainment.md#718feef6) — by Mahaburrhman247
+- **Carbon Credit For Indian Farmers** → [general](../themes/general.md#99c3b448) — by User-56553462
+- **CardGenius** → [education-and-learning](../themes/education-and-learning.md#b82e89c3) — by Luis Gomez
+- **Cardvault** → [general](../themes/general.md#ea06a907) — by User-38749179
+- **Careboard** → [health-and-wellness](../themes/health-and-wellness.md#c3be663b) — by Hodo Elmi Aden
+- **CareLens** → [health-and-wellness](../themes/health-and-wellness.md#d92e4070) — by Jesse Fishman
+- **CargonIQ** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#3b0bace4) — by Robin Schofield
+- **Cartific — The Gamified Car Assistant App** → [general](../themes/general.md#933196f6) — by Muhammed Ahmedov
+- **CartRevive** → [marketing-and-content](../themes/marketing-and-content.md#2da0cbd0) — by sagar alamuri
+- **CassetteAI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#fbaf601d) — by amansaklanii
+- **CastLog** → [social-and-community](../themes/social-and-community.md#a3d85439) — by Radoslav Petrzel
+- **Cataliza — The Psychometric Assessment Platform Built for Latin American SMBs** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a4886fe2) — by Jens Meyer
+- **Catapult** → [finance-and-fintech](../themes/finance-and-fintech.md#fb2556eb) — by Tenita Strand
+- **Catch-A-Cloud** → [creative-and-design-tools](../themes/creative-and-design-tools.md#53fa5be7) — by Pawel Podgorski
+- **Cendre** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#0bc36fc4) — by Olivier B
+- **ChaiLedger** → [finance-and-fintech](../themes/finance-and-fintech.md#215dbfd0) — by Mitesh Solanki
+- **Chaos Calendar** → [travel-and-local](../themes/travel-and-local.md#e51041c6) — by paco
+- **ChartStop** → [health-and-wellness](../themes/health-and-wellness.md#5c8a8087) — by Zaid Siddiqui
+- **Chat of Chats** → [social-and-community](../themes/social-and-community.md#b4dbf91b) — by Kathy Chavez
+- **Checkmyvibecode.com** → [marketing-and-content](../themes/marketing-and-content.md#a80aec3a) — by mihailo lalic
+- **Cheer App** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#4a3e1a93) — by VE are The Artist
+- **Chess Picture to Digital (ChessPic)** → [developer-tools](../themes/developer-tools.md#64659bc4) — by Eran Bucai
+- **Chinampa game** → [games-and-entertainment](../themes/games-and-entertainment.md#cec1503d) — by Luis Gerardo Yanes Fal
+- **Chunky Munster - The Ultimate Dev Toolset** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b0182d55) — by Chunky Munster
+- **CHUNKY MUNSTER APPS AND TOOLS** → [developer-tools](../themes/developer-tools.md#83eec4d8) — by Smeee Innit
+- **Circles: Make plans. Break the awkwardness** → [social-and-community](../themes/social-and-community.md#a2859efd) — by shiv (Circles App- Break the awkwardness)
+- **CircleTrack** → [general](../themes/general.md#741546fd) — by preeti dave
+- **Circulapp Platform** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#224c5af5) — by Jhon Miranda
+- **Civic Ledger** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#cefc58c2) — by Charles Kuchlenz
+- **ClaimCheck** → [health-and-wellness](../themes/health-and-wellness.md#6decab7a) — by Maria Carbajal
+- **ClaimDefend MAS** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#16d9f130) — by Zeid Hashem
+- **ClaimWatch Australia** → [general](../themes/general.md#e095dc53) — by Chris Rayner
+- **Claricare** → [health-and-wellness](../themes/health-and-wellness.md#c5628d43) — by Divine ewhrudjakpor
+- **ClarifAI - Cut through the AI noise** → [finance-and-fintech](../themes/finance-and-fintech.md#b9609d6b) — by Chi Hoang
+- **Clarion Health** → [health-and-wellness](../themes/health-and-wellness.md#b5946034) — by Emmanuel A
+- **ClarusAI** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#1da89877) — by Shaheer Kochai
+- **CLAVE GTM** → [marketing-and-content](../themes/marketing-and-content.md#3f8a902a) — by User-42730309
+- **Clavro|CFO Copilot** → [finance-and-fintech](../themes/finance-and-fintech.md#8eb1a6ed) — by India Felder
+- **Clear <Code>** → [developer-tools](../themes/developer-tools.md#a7ea03af) — by Craig Isaia
+- **ClearBillAI** → [health-and-wellness](../themes/health-and-wellness.md#eafb3d54) — by User-39134773
+- **ClearHeart Jr.** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#218ac8d8) — by Cathy N
+- **Clearng** → [health-and-wellness](../themes/health-and-wellness.md#e08d8ecf) — by TPB
+- **cleia** → [general](../themes/general.md#48efac11) — by xlnd
+- **CLINICAL REASONING COPILOT** → [health-and-wellness](../themes/health-and-wellness.md#3ee71ae8) — by sami bahig
+- **Clok** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#11536c60) — by John_Yin
+- **Closa** → [games-and-entertainment](../themes/games-and-entertainment.md#a0e0a6a7) — by Dale Harris
+- **CloseFlow** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ead23522) — by Alejandro Guerrosky
+- **Closure** → [social-and-community](../themes/social-and-community.md#b1b6f1e4) — by Sydnie Dorleus
+- **ClubForge** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#727daadd) — by Joshua Robb
+- **Cluely AI** → [education-and-learning](../themes/education-and-learning.md#fe9c3bf8) — by KU
+- **Clutter Clear** → [general](../themes/general.md#2788447c) — by Derick  Scott 
+- **co-lock** → [social-and-community](../themes/social-and-community.md#35f10e98) — by charles o.
+- **Coach Daxie (Formerly GYDE)** → [health-and-wellness](../themes/health-and-wellness.md#9a2e4938) — by Maner Puyawan
+- **Coachiful** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#9c5b7ccc) — by Christian Peterson
+- **CoachOS** → [health-and-wellness](../themes/health-and-wellness.md#85cb48ba) — by Steve Kopshaw
+- **Code Defense** → [developer-tools](../themes/developer-tools.md#c6d9e55d) — by Asadullah Samoon
+- **Code verse** → [general](../themes/general.md#555c3d56) — by Victory
+- **CodeBuddy** → [developer-tools](../themes/developer-tools.md#288dd8ea) — by samarth
+- **Codeit AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ada576ac) — by Jonny
+- **CodeMap AI** → [developer-tools](../themes/developer-tools.md#a986b6c7) — by The Sandman
+- **CollabBook** → [finance-and-fintech](../themes/finance-and-fintech.md#fa09d0eb) — by D a
+- **Collage Studio** → [creative-and-design-tools](../themes/creative-and-design-tools.md#3a7062c1) — by Dincer Savaskan
+- **collector** → [food-and-cooking](../themes/food-and-cooking.md#9a3b4083) — by joseph maher
+- **collectr ai** → [education-and-learning](../themes/education-and-learning.md#a9199241) — by Ali Rhouma
+- **Colombo Circuit** → [general](../themes/general.md#ec421a59) — by Prageeth Hewage
+- **Color & Codes** → [creative-and-design-tools](../themes/creative-and-design-tools.md#b2d40cef) — by Jaa
+- **Comandit** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#dc24bf7d) — by Ketshepile Mosothwane
+- **ComfiPitch: Real-Time AI Presentation Coach** → [education-and-learning](../themes/education-and-learning.md#e4331b13) — by Stefanos Ioannidis
+- **CommentCatalyst** → [marketing-and-content](../themes/marketing-and-content.md#7c3eb054) — by Viktor Kondas
+- **Commodities Master** → [general](../themes/general.md#40cc31e7) — by Mark Nicklas
+- **Community Building** → [social-and-community](../themes/social-and-community.md#6e5e6ab3) — by Chris Conn
+- **Community Fitness Project** → [health-and-wellness](../themes/health-and-wellness.md#29ae7a80) — by Jay Vera
+- **Community OS** → [games-and-entertainment](../themes/games-and-entertainment.md#915dfb3a) — by Rajan
+- **Community Wayfinder** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d08b9bb3) — by Will Foster
+- **Compens - Parametric Insurance AI Agent** → [travel-and-local](../themes/travel-and-local.md#89610238) — by Guy Leba
+- **Competitive Scan** → [general](../themes/general.md#f54eb91d) — by Michael Moreno
+- **Compliance Guardian AI** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#c38e5135) — by Michelle Davis
+- **ComplyEasy** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#1ce9be38) — by Ramesh Peesapaty
+- **Conscious Doing** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#c37a4965) — by Alex
+- **Content Strategist** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#353cfa6d) — by Ivan Revkov
+- **ContextLens** → [social-and-community](../themes/social-and-community.md#95ec8348) — by Oliver Bruekers
+- **ContractorOS** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#92358787) — by Malik Kabir
+- **Convex** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a8b0a9fb) — by Burak Kebapci
+- **Coode Vibes** → [developer-tools](../themes/developer-tools.md#89b33f83) — by Gabriel Riva
+- **CoreSignal** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#5c43c47d) — by Julia Kounlavong
+- **Cortex AI Brain** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#04a75a70) — by Neuratech
+- **Cortéa** → [education-and-learning](../themes/education-and-learning.md#17f45071) — by Nico Goossens
+- **Cosecha** → [general](../themes/general.md#5c06a30a) — by User-29465948
+- **Cosmic Validation** → [general](../themes/general.md#b000bea2) — by Rodney Ripley
+- **Cosy Cosmos Story Maker** → [creative-and-design-tools](../themes/creative-and-design-tools.md#77e2aa9c) — by Astroshelle Shelle
+- **Courtr** → [sports](../themes/sports.md#24804a4b) — by Mohammad Alhussan
+- **Courtside | Clubhouse** → [creative-and-design-tools](../themes/creative-and-design-tools.md#9df9fd72) — by Tom Williams
+- **Coverly = The Order Protector for MENA E-Commerce** → [finance-and-fintech](../themes/finance-and-fintech.md#8a2bd119) — by Ahmed Elsaady
+- **CPA License Pathway** → [general](../themes/general.md#96a083ba) — by User-49345943
+- **Crave 4 Food** → [health-and-wellness](../themes/health-and-wellness.md#9b1375bc) — by Diogo Lucena
+- **crazy racing** → [games-and-entertainment](../themes/games-and-entertainment.md#2b875ae8) — by Pathansaifuu
+- **CRE OnSite** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#af0b8c78) — by Daniel Cruz
+- **Creatine Finder** → [health-and-wellness](../themes/health-and-wellness.md#6742e50f) — by Yoann Corbin
+- **Creator Studio AI** → [marketing-and-content](../themes/marketing-and-content.md#59a550e8) — by Ahmed rabie
+- **CreatorAI** → [creative-and-design-tools](../themes/creative-and-design-tools.md#9c7305f7) — by Sourin Kar
+- **CreatorOS** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#85b7f7ad) — by edidiong
+- **CrecheLog** → [education-and-learning](../themes/education-and-learning.md#2512d310) — by Marcus Ramden
+- **Crew Zombie** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#86e90142) — by Karen Bradfield
+- **Criador de Ebook** → [general](../themes/general.md#b5f6e967) — by Williames Silva Costa
+- **crittic** → [general](../themes/general.md#8e642d6c) — by Thomas Kenyon
+- **CRM Open Source** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#85447fec) — by Akash Swarnakar
+- **CropMind** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8d47e479) — by Albert
+- **CS-HUB AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#75e8956e) — by JESSICA MOREIRA
+- **CTOR ABSTARCT GAME** → [creative-and-design-tools](../themes/creative-and-design-tools.md#5e58b587) — by Vladimir Bronnikov
+- **Currated** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#d415a673) — by Ina Catrinescu
+- **CutAI** → [creative-and-design-tools](../themes/creative-and-design-tools.md#c83c6517) — by Insaf Hashem
+- **Cve overwatch** → [general](../themes/general.md#b912b56a) — by leon sage
+- **CyberSearch AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d4a17368) — by Jayesh Pandit
+- **Cycling Training App** → [health-and-wellness](../themes/health-and-wellness.md#ea13041d) — by Jacob9030
+- **Cytos** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#12fb0631) — by ImpaktBio
+- **Daily ePlanner (TongShu) aka Chinese Almanac** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#d0da8139) — by salena wong (Spark ChiLena)
+- **Daily Skill up** → [education-and-learning](../themes/education-and-learning.md#48ff3c49) — by Dominique H
+- **DailyDevDigest** → [developer-tools](../themes/developer-tools.md#8c90d2b0) — by Christopher Wishart
+- **DALA ~ De Asia a Latam** → [travel-and-local](../themes/travel-and-local.md#e1869aa5) — by Josecarlos de Lima
+- **DAN & FLO - Download Now From Apple Or Android App Stores** → [marketing-and-content](../themes/marketing-and-content.md#9a4c4707) — by James Zolman
+- **Dance Event Hub - Let's Roll | On roule** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#9ab41561) — by Alex Tingyu Wang
+- **Dance Vault** → [creative-and-design-tools](../themes/creative-and-design-tools.md#a406a72e) — by Unity Creative Agency
+- **DanceWorkout | Fitness App for Women** → [health-and-wellness](../themes/health-and-wellness.md#91a4a60c) — by Devender Bohra
+- **DateNite** → [general](../themes/general.md#eb6c5651) — by Jason Ramsey
+- **DayDream** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#97d960df) — by rick kraay
+- **DayLink** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#d9be4cc8) — by Jon Eastland
+- **Daytrip** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#fd7be7f4) — by Gilbert Fung
+- **DB Copilot** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8ff44ff9) — by Swarnava Ghosh
+- **Dbf Gateway** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#b4bcbb00) — by User-40985258
+- **DBHop** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#2dd08495) — by imshreekumar
+- **dead.letters** → [games-and-entertainment](../themes/games-and-entertainment.md#56fc0670) — by Leo Umilio
+- **Dealwise** → [general](../themes/general.md#1dc855c5) — by zanbuilds
+- **Dear Future Self. The letter you haven't written yet.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c3a5fd1a) — by ian pollock
+- **Dearly** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#666b3135) — by Deekshita Kaki
+- **DebateForge** → [education-and-learning](../themes/education-and-learning.md#6ab8d2fd) — by Heo Jeongdon
+- **Decision Consequence Engine** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#253c42fb) — by Phillip Inzaghi
+- **Decy - Structured Decision Making** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d0fa6d55) — by L
+- **Defender** → [general](../themes/general.md#ae5a5b77) — by 24bcs026
+- **Delphi - Intelligent Decision Platform** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#e902ab2b) — by LaSalle Browne
+- **Delvo AI** → [finance-and-fintech](../themes/finance-and-fintech.md#e117f27e) — by AuthoritySignal AI
+- **Delvo AI - Instant Deal Scanner** → [finance-and-fintech](../themes/finance-and-fintech.md#948f79e5) — by Andrea Esse
+- **DeskLift** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#e55b6cd0) — by Batanani Morapelo
+- **DevArchitect AI** → [developer-tools](../themes/developer-tools.md#6b67df1d) — by Mark Chizoba
+- **DevContext - Resume Your Code Brain** → [developer-tools](../themes/developer-tools.md#5ce3f84c) — by Abhimanyu R
+- **Dewdrop** → [health-and-wellness](../themes/health-and-wellness.md#c308a9d9) — by Aathira Khusi
+- **Dewdrop** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#9d7d6886) — by Aathira KB
+- **DG** → [education-and-learning](../themes/education-and-learning.md#fd66f43d) — by Nour imane 
+- **Diabetts** → [education-and-learning](../themes/education-and-learning.md#fe1df509) — by Jaco Nell
+- **DiamondAI Roto** → [general](../themes/general.md#997c0316) — by Frederick Moseley
+- **Dink Cartel** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#57d8c137) — by Ray Deo
+- **Dinner Decider** → [health-and-wellness](../themes/health-and-wellness.md#07f8332a) — by Huss Rasit
+- **Disha, your wings for your dreams** → [finance-and-fintech](../themes/finance-and-fintech.md#818652eb) — by Kamalika Poddar
+- **Diver** → [marketing-and-content](../themes/marketing-and-content.md#80434e36) — by Ryan Masterson
+- **DivineEarthly: The Sovereign Vedic-Quantum Intelligence Engine** → [general](../themes/general.md#6a630d00) — by Joydeep Das
+- **DIY-Gyver** → [real-estate-and-home](../themes/real-estate-and-home.md#e270ec1c) — by Merritt Kaufman
+- **DJedi Alliance ~ the game** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#cf61b935) — by Beth Farmer
+- **DocEngine** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1492aaa2) — by Vani Jha
+- **DocRecall** → [health-and-wellness](../themes/health-and-wellness.md#46382f0d) — by Sean Campbell
+- **DoFirst: Priority Matrix** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#5a427665) — by Nikola Brežnjak
+- **DogMap** → [social-and-community](../themes/social-and-community.md#283c9bee) — by Shivansh Bhatt
+- **DogUSign** → [general](../themes/general.md#85c44330) — by Paul Minehan
+- **Dohtem Discovery Lab** → [education-and-learning](../themes/education-and-learning.md#eddcbc0c) — by Marianne Haines
+- **Dollar to Table** → [finance-and-fintech](../themes/finance-and-fintech.md#3264069a) — by Dollar to table
+- **DollarVibeClub.com** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#14bdbbdb) — by Tommy Yipxyz
+- **Dollie's CarWash App** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#586e802b) — by Moegamat shakeel dollie
+- **DOLR** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#5e2bb2da) — by Tee Carter
+- **DomainJourney** → [general](../themes/general.md#b0f52513) — by Ideal Ismail
+- **DOMNIQ - World of Rhythm** → [general](../themes/general.md#ebcfa30c) — by DOMNIQ
+- **Down For** → [social-and-community](../themes/social-and-community.md#975da150) — by Karim Kawambwa
+- **DOXA - Smart Vault** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#9f9f28ce) — by Ariel Guttermann
+- **Drag Race Nation** → [games-and-entertainment](../themes/games-and-entertainment.md#01c31a57) — by Lambo Slum
+- **DragonScribble: Family RPG for Kids** → [creative-and-design-tools](../themes/creative-and-design-tools.md#3f3d6a04) — by Christoph Agten
+- **DreamProject** → [health-and-wellness](../themes/health-and-wellness.md#d1761289) — by User-42048267
+- **Dresso** → [general](../themes/general.md#09d17bf7) — by Nida Fatima
+- **Drift** → [health-and-wellness](../themes/health-and-wellness.md#b460d508) — by Jessica L
+- **Drift** → [creative-and-design-tools](../themes/creative-and-design-tools.md#c658c859) — by Ethan Perez
+- **Drifter-Travel Like a Local** → [developer-tools](../themes/developer-tools.md#561aa649) — by Michael Curry
+- **DriveIq** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#131efbda) — by Levvisika
+- **Droplets - Fill your mind, one droplet at a time** → [education-and-learning](../themes/education-and-learning.md#bd144f40) — by User-197708
+- **drug interaction checker** → [health-and-wellness](../themes/health-and-wellness.md#956b4f56) — by Clayton Thompson
+- **Drylaunch** → [health-and-wellness](../themes/health-and-wellness.md#5b674ab9) — by Elli Raynai
+- **DTI Clarity** → [general](../themes/general.md#8eccd986) — by Baginda Sukma
+- **Dunamis - Where Potential Becomes Action** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#f1335970) — by Dr Chris L. Brown - BQS
+- **Eatalyft-The Future of Transportation** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#368babf1) — by Ndangawilton21
+- **EchoBuddy** → [education-and-learning](../themes/education-and-learning.md#055da3bb) — by Paulina Banas
+- **Echoes** → [creative-and-design-tools](../themes/creative-and-design-tools.md#70e75ea8) — by Andrew Tietz
+- **Echoes of Tomorrow** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#42265832) — by The One Technologies
+- **EchoGuard AI - Digital Pattern of Life Insights** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#cd4aa1d7) — by MG - EchoGuard
+- **Echos of Eternity** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#98a67aea) — by Che Guevara
+- **EchoTrace** → [education-and-learning](../themes/education-and-learning.md#56c81a20) — by User-56476889
+- **ECU MAP Explorer** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#6c694030) — by Oliver Bruekers
+- **EdgeIQ** → [finance-and-fintech](../themes/finance-and-fintech.md#676c28a4) — by Ryan  Cox
+- **EdgeUP - Smarter Skating** → [sports](../themes/sports.md#6b4443a1) — by Andrew Adams
+- **EDT Loader PUDS** → [finance-and-fintech](../themes/finance-and-fintech.md#ea168cf9) — by Michael Coralde Macaraeg
+- **Educational Assistance** → [education-and-learning](../themes/education-and-learning.md#65a4b561) — by Don Clark
+- **EDUVERSE : Smart Learning Network** → [education-and-learning](../themes/education-and-learning.md#998a69b1) — by Arindam Srivastava
+- **El Pase | The Pass** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#7361ca4a) — by Sandra Zavala
+- **ElderCare AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ce3f9f66) — by SUMAN KUMAR SARDAR
+- **Elio.Bot** → [health-and-wellness](../themes/health-and-wellness.md#6e81e5e9) — by Gerard Hill
+- **Eliteeffect** → [sports](../themes/sports.md#da3a320e) — by Auryn schmiegelow
+- **EliteEffect Supps** → [health-and-wellness](../themes/health-and-wellness.md#62dda844) — by Arthur Schmiegelow
+- **Elsewhere Atlas** → [creative-and-design-tools](../themes/creative-and-design-tools.md#6e95c8b6) — by Nob Lighthizer
+- **EmotAins** → [health-and-wellness](../themes/health-and-wellness.md#414a4bac) — by Erick Lopez
+- **EMPLOYEES FACES SIGN IN** → [general](../themes/general.md#f2f9b198) — by Michael Abredu
+- **EndPoint Vision: Action Planner** → [creative-and-design-tools](../themes/creative-and-design-tools.md#ce6c0ab9) — by Daniel Doherty
+- **English to Punjabi Machine Translation** → [general](../themes/general.md#80643b75) — by User-56726606
+- **EOSpace** → [travel-and-local](../themes/travel-and-local.md#a7530d1b) — by Aruna
+- **EPI Profile** → [marketing-and-content](../themes/marketing-and-content.md#777c487e) — by Tadhkirah UQ
+- **Epic Bible Journey** → [education-and-learning](../themes/education-and-learning.md#7d02fd70) — by Ukishma
+- **essayboba** → [education-and-learning](../themes/education-and-learning.md#ee47c21b) — by arinpt
+- **EstiQuote** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#238a178c) — by Anthony Miller
+- **Eternal Applicant** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#c4cc9174) — by Colin Lynch
+- **Eva** → [education-and-learning](../themes/education-and-learning.md#c9044339) — by Victor  Ezealor
+- **EvalPM** → [developer-tools](../themes/developer-tools.md#cb4558a0) — by Aline manuela
+- **Event AI** → [general](../themes/general.md#a55a8be9) — by Ahmed Jamal
+- **EveOwl** → [general](../themes/general.md#7ce15b23) — by James Dunnigan
+- **Evolv crm** → [education-and-learning](../themes/education-and-learning.md#309a5991) — by robert butler
+- **Evoria - Your Event Space** → [general](../themes/general.md#239724e7) — by Nurdin Kaparov
+- **Exam Prep AI** → [general](../themes/general.md#d9baa1b4) — by Rahul Waghmare
+- **ExamCompete** → [education-and-learning](../themes/education-and-learning.md#41d30925) — by Tom  N
+- **ExamMate AI** → [education-and-learning](../themes/education-and-learning.md#da1a7647) — by User-49042000
+- **ExcelaTrack - automatically matches real-world receipts to bank transactions** → [finance-and-fintech](../themes/finance-and-fintech.md#43d12967) — by ali attari
+- **Excucise** → [health-and-wellness](../themes/health-and-wellness.md#03f576e4) — by Jacob Hellberg
+- **Exe Assistant** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#0576fafa) — by Mark Jordan
+- **Exec Flo** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#21689001) — by User-43838315
+- **Exoshield** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4c492442) — by Digital Ink  Press
+- **EZPeazy** → [education-and-learning](../themes/education-and-learning.md#206f776e) — by Lance Smith
+- **FACT-IS** → [general](../themes/general.md#d9bacc4d) — by Andrey S
+- **FairGig** → [creative-and-design-tools](../themes/creative-and-design-tools.md#0eb0d706) — by FR4NCO
+- **FairSplit** → [finance-and-fintech](../themes/finance-and-fintech.md#781bed43) — by Pam Rodriguez
+- **FaithConnect™ By United Solidarity™** → [education-and-learning](../themes/education-and-learning.md#ebc3d4a7) — by Henock Afework
+- **Fambull Call AI** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#6a6ec144) — by Mohamed Bangura
+- **Family Hub** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#c24552be) — by Jason Wilson
+- **Family Time** → [games-and-entertainment](../themes/games-and-entertainment.md#e8e24b07) — by CDK
+- **Family Tree** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#9a42970d) — by User-265038
+- **Family Vacation Planner** → [travel-and-local](../themes/travel-and-local.md#8f8e9d7c) — by Gayathri Sriram
+- **FamilyEBoard** → [finance-and-fintech](../themes/finance-and-fintech.md#31315195) — by Muhammad Usman Ali
+- **Fanar AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8a2cf2a8) — by Bassam Hamoudeh
+- **fast fresh** → [health-and-wellness](../themes/health-and-wellness.md#8152f40a) — by fast fresh
+- **FastAdz** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4d51b0ad) — by Andy Wollen
+- **Fate3000** → [education-and-learning](../themes/education-and-learning.md#d7e04458) — by Anna Ogiienko
+- **FavTeach** → [education-and-learning](../themes/education-and-learning.md#a56a8bbf) — by muskan
+- **Featherling: Bird World** → [education-and-learning](../themes/education-and-learning.md#c1f25f2a) — by Colorful Caitlin
+- **FEMITECH GPT** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ef541236) — by Femitech
+- **FERCRI Mentor app** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#f7a688ff) — by CRISTOPHER
+- **Fewo Standort Location analysis** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#2784e415) — by Claudia Schiffer
+- **Field Voice** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#0228590b) — by User-31766313
+- **FieldPress** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c456732a) — by Victor Birkle
+- **Film House AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#fffa9721) — by User-34343048
+- **Finaltech Erp** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#b7493d84) — by George Lewis
+- **Fine Print Hero** → [general](../themes/general.md#a1b242c6) — by Jay Elggren
+- **Finio** → [finance-and-fintech](../themes/finance-and-fintech.md#c5cf5aaf) — by Kevin Xie
+- **Finova** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d893b269) — by Martin Max
+- **FinVault – India's Unified Financial Dashboard** → [finance-and-fintech](../themes/finance-and-fintech.md#18d15db9) — by Prasenjeet Jena
+- **FitNutra** → [food-and-cooking](../themes/food-and-cooking.md#59e3ff05) — by Bojidar Kafelov
+- **FitScout** → [health-and-wellness](../themes/health-and-wellness.md#b633d79a) — by Amber Ali
+- **FLARE** → [education-and-learning](../themes/education-and-learning.md#1559e0ca) — by Elliott Hateley
+- **Flareheal** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#31ece45c) — by Nwe Ni Aung
+- **Flash** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#447472ce) — by Soumyajit Dasgupta
+- **Flash Card Everthing** → [education-and-learning](../themes/education-and-learning.md#87a3233b) — by Star Computer
+- **Flash Loan Arbitrage bot** → [general](../themes/general.md#91a217b9) — by Upshorelabs
+- **Flatline - Know your number. Live your choice** → [finance-and-fintech](../themes/finance-and-fintech.md#29bd3216) — by Thuy Do
+- **FleetFi** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#fa07e70a) — by Emmanuel
+- **FlexMail** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#bdea2859) — by Johnson  Simeon 
+- **Flipwit: Crack the Clue** → [games-and-entertainment](../themes/games-and-entertainment.md#17395126) — by Rockwell Rutter
+- **Flixime** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#b028d708) — by Neo Seven
+- **Flow App** → [finance-and-fintech](../themes/finance-and-fintech.md#c39ff0b6) — by Alistair
+- **FlowDesk** → [hardware-iot-and-robotics](../themes/hardware-iot-and-robotics.md#8e985bcb) — by User-53519444
+- **FlowIQ** → [finance-and-fintech](../themes/finance-and-fintech.md#b0c34da5) — by Justin Clouse
+- **FlowLens** → [developer-tools](../themes/developer-tools.md#65af3af9) — by Nusalexia Soft
+- **FLUXGRID** → [general](../themes/general.md#af987e59) — by william g cox
+- **FlyBrain** → [social-and-community](../themes/social-and-community.md#d401bc0d) — by Nate Askins
+- **FocusFeed** → [marketing-and-content](../themes/marketing-and-content.md#81e96306) — by Darren Tse
+- **Fog of War** → [games-and-entertainment](../themes/games-and-entertainment.md#8b3dac11) — by Latvia-yce
+- **Folio** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#fd48951b) — by KeyRun
+- **Food Oasis** → [general](../themes/general.md#0d1b5d11) — by Daren Hopkins
+- **Forecastr** → [developer-tools](../themes/developer-tools.md#0bf009ce) — by Zacchaeus Olabode
+- **ForestAI Scanner** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#174ff4ae) — by Yannick Kwakedi
+- **ForgeAI** → [general](../themes/general.md#cd59760a) — by Gorkem Hazar
+- **ForgeApp.ai** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#1194b02e) — by Nathan Archer
+- **Forkcast** → [food-and-cooking](../themes/food-and-cooking.md#c828faaf) — by User-41351186
+- **Forward** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#8d028d7f) — by Randy Strickland
+- **FounderForge** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d4ec49c5) — by Dilroop U S
+- **FounderTable** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e5be0b1f) — by Ismail AlKamal
+- **Foundonect (previously FoundersCon)** → [social-and-community](../themes/social-and-community.md#c63075a1) — by Christoph Ranaweera
+- **Fourth world** → [general](../themes/general.md#d18e643a) — by Tony Brown
+- **Fractal Yggdrasil** → [creative-and-design-tools](../themes/creative-and-design-tools.md#dc66e5c5) — by Juney Ham
+- **Free AI Coding Assistant** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ef3bcb4b) — by James33
+- **Free time 101** → [general](../themes/general.md#cb4ce5a6) — by User-53447125
+- **FreeCustomResumes.com** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#0702b6f4) — by Ryan Merket
+- **Freeze Dry Smart** → [food-and-cooking](../themes/food-and-cooking.md#551b128b) — by Angela Rogers
+- **Fresh Plate Mobile App** → [education-and-learning](../themes/education-and-learning.md#7f5f47d7) — by Ron Gorden
+- **FreshFlow** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#41389c88) — by User-56282714
+- **FridgeWiz** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#c2583d59) — by Will Lam
+- **Frond** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d65e0245) — by Hunter Edwards
+- **Fruit Life - a fruit game life simulator** → [games-and-entertainment](../themes/games-and-entertainment.md#018d2271) — by A M
+- **Full service repository for special needs clients** → [general](../themes/general.md#7f08d39d) — by Veronica Cortez
+- **FUN  ZONE** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ab48a561) — by Damian
+- **FundOne** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#155aa8d1) — by Camille Kuwahara
+- **Fungi.SYS** → [general](../themes/general.md#fea5f9d6) — by LOL
+- **FunnelFind** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#3b091291) — by Illia
+- **Furnify** → [creative-and-design-tools](../themes/creative-and-design-tools.md#dd11af75) — by Oleg Ruban
+- **Future Mirror AI** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#1e45a4ea) — by Sri Monishan Robert Kumar
+- **G372** → [general](../themes/general.md#94a1b9bc) — by Roland R Gibson
+- **Gab** → [education-and-learning](../themes/education-and-learning.md#e5a1d045) — by Sonia
+- **GameBox** → [games-and-entertainment](../themes/games-and-entertainment.md#39517c6f) — by anemone
+- **GamePLZ** → [creative-and-design-tools](../themes/creative-and-design-tools.md#b658d462) — by Samah Besht
+- **Ganapathi-Mnetor-AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#a5de419b) — by G R Harsha
+- **GCal Task Manager** → [education-and-learning](../themes/education-and-learning.md#b95fdfa3) — by Mark Lin
+- **Gema Master: BCI Pentarchy Shield** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#3290f545) — by Victor Manuel Ortega Smith
+- **Get Better Together** → [health-and-wellness](../themes/health-and-wellness.md#39310528) — by Muhammad A Anwer
+- **get ready with me** → [general](../themes/general.md#0ec94009) — by EREN
+- **Get the W** → [games-and-entertainment](../themes/games-and-entertainment.md#1eb99d05) — by Jennie Littleton
+- **GetClarity - Stop spiraling. Start knowing.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#993fec6d) — by Saurabh Jambure
+- **GetMaids** → [general](../themes/general.md#d24eb86a) — by Shaun Brasher
+- **GetRankora – AI SEO, AEO & GEO Optimization Platform** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#0927d1b3) — by Deepak
+- **Ghost Mode Job Tracker** → [general](../themes/general.md#d06aebe1) — by User-56697878
+- **Giftmoi** → [finance-and-fintech](../themes/finance-and-fintech.md#bd4566a3) — by Jai Jaganath
+- **GiftPitch** → [finance-and-fintech](../themes/finance-and-fintech.md#1a1a3e24) — by Kalid Nur
+- **Global Pulse Mobile Application and Website** → [general](../themes/general.md#43f09e45) — by RL DW
+- **Global tracker** → [social-and-community](../themes/social-and-community.md#6381eb7b) — by lethukuthula Masinga
+- **GlobalFind** → [general](../themes/general.md#c53922a3) — by Salah Afaghani
+- **GlowSpaces AI** → [real-estate-and-home](../themes/real-estate-and-home.md#66643a41) — by Emil Indricau
+- **Goal Harvest: Nurture your ambitions, reap your success.** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#5e4cd7d4) — by Ipek Egmen
+- **GoNoGo.site. Stop Guessing. Start Gating.** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#cd95b81b) — by Gary Pine
+- **GR Agent - AI-Powered Google Review Management Agent for Local Businesses** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#314fecec) — by Ehab Fathy
+- **Grade Hub** → [education-and-learning](../themes/education-and-learning.md#74bffaab) — by Bryt Sakyi
+- **Gradeflow** → [education-and-learning](../themes/education-and-learning.md#e3e3cac9) — by shan shan
+- **GrandMoments** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#6b20e9b8) — by P Parker
+- **GrantPass** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#11e0b513) — by spwu
+- **Gravitio** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c64b5132) — by Bobby Moshar
+- **Green Edge** → [sports](../themes/sports.md#6e4e462a) — by Cal bradley
+- **Green Ledger** → [finance-and-fintech](../themes/finance-and-fintech.md#f4e0a26e) — by EV
+- **Green Route** → [climate-sustainability-and-energy](../themes/climate-sustainability-and-energy.md#91670af6) — by Mohammed Roqa
+- **Grieve.ai** → [social-and-community](../themes/social-and-community.md#7c72fd36) — by Alicia Ogilvie
+- **GrindHaus Fitness** → [health-and-wellness](../themes/health-and-wellness.md#bc06006b) — by Ammad Williams
+- **Gritty** → [health-and-wellness](../themes/health-and-wellness.md#91d8d162) — by Jude Anderson
+- **Groundwork** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#697d0434) — by Ashley Sow
+- **Grow: No One Walks Alone** → [education-and-learning](../themes/education-and-learning.md#83b3cc18) — by Robert Morris
+- **GrowMaster** → [games-and-entertainment](../themes/games-and-entertainment.md#ed1f0f57) — by Fortunati Pascal
+- **Growth AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#88ce1874) — by Nicholas O'Shea
+- **GrowthOS** → [general](../themes/general.md#0e0c4f2a) — by User-4811766
+- **GrowthOS AI** → [marketing-and-content](../themes/marketing-and-content.md#08f61693) — by Harsh Siroya
+- **Gurucool - Zero Hallucination Ed-tech** → [education-and-learning](../themes/education-and-learning.md#3d2e1437) — by Hari R
+- **Habitforge** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#82f4f4eb) — by Nawaz
+- **Hackathon Community** → [developer-tools](../themes/developer-tools.md#e883badf) — by ARYAN SONDHARVA
+- **HaloCall** → [general](../themes/general.md#7281a01c) — by Abdirahiim
+- **Hammered** → [marketing-and-content](../themes/marketing-and-content.md#0be732c3) — by Lauri Kasti
+- **Hanami Bloom** → [travel-and-local](../themes/travel-and-local.md#4176e985) — by Zoe Green
+- **Handoff** → [health-and-wellness](../themes/health-and-wellness.md#aabb873e) — by hamad
+- **Haven** → [creative-and-design-tools](../themes/creative-and-design-tools.md#ce12b048) — by Replit
+- **HealthPulse AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#caefa2fe) — by User-56670538
+- **HealthyLiving** → [health-and-wellness](../themes/health-and-wellness.md#07cd6fd0) — by Shrey Naygandhi
+- **HeartVerse Aura** → [creative-and-design-tools](../themes/creative-and-design-tools.md#b119b668) — by John
+- **Heater** → [general](../themes/general.md#efa8db06) — by Gabriel Santos
+- **Heimdall** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#cb27cf0f) — by Jamin H.K.
+- **Hello** → [finance-and-fintech](../themes/finance-and-fintech.md#14cdfbbb) — by Niroj Tamang
+- **HelpMate** → [general](../themes/general.md#8f3892b0) — by User-29229053
+- **HeyCam** → [general](../themes/general.md#b1519d5e) — by Mugdha V
+- **HI-in-5** → [general](../themes/general.md#12c14fa9) — by Hunter | HI-in-5
+- **Highway555  Track Debrief Lab** → [general](../themes/general.md#738d1e45) — by Brian Easton
+- **Hindi Story AI Generator** → [games-and-entertainment](../themes/games-and-entertainment.md#3946ea8e) — by Sumit Kumar
+- **HIPAA Dictate** → [general](../themes/general.md#285cfe64) — by Ryan Harwood
+- **Hireflow ai** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#b9275f3f) — by Harsha
+- **HireViewPro** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#3199d2ed) — by SLIM KHALED
+- **Hisaab - Finance Tracker** → [finance-and-fintech](../themes/finance-and-fintech.md#14ab603c) — by PRANAY JENA
+- **Historic Mentor** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#e0db06a4) — by Historic Mentor
+- **Hmm, interesting** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#0726b8a4) — by Luke Gordon
+- **Hogwarts Quest** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#5ab714f2) — by Deepti Bahel
+- **HomeHub** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#60bcac2c) — by Bhanu Rao
+- **Homework Bots** → [games-and-entertainment](../themes/games-and-entertainment.md#973bd1f7) — by User-31044402
+- **HopeTails** → [general](../themes/general.md#469fd4ae) — by Caroline Vikati
+- **Host AI - Agentic Company** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#5dafc6d9) — by nandan d
+- **Hostwiko — Full-Stack Docker Hosting Panel with Payments & Multi-Server Support** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a61d5b61) — by Nico
+- **HR Sucks** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#565f43d6) — by David Hodder
+- **https://vintage-lookbook.replit.app/** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#3e195633) — by Abdulillah  Faruqi
+- **Huddl (TBD)** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#013a6df6) — by Rachna Ravi
+- **Hunarconneta** → [general](../themes/general.md#59269abb) — by Shubhamjamge639
+- **Huy Live** → [general](../themes/general.md#c813a6f3) — by Ilya Koo
+- **Hwork** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e8025c64) — by Muhammad Hamayun
+- **Hylura** → [general](../themes/general.md#940922e7) — by Jose Lopez
+- **Håw** → [creative-and-design-tools](../themes/creative-and-design-tools.md#56e2e3b8) — by Harry Speight
+- **I Am World Events** → [marketing-and-content](../themes/marketing-and-content.md#34a07d50) — by Donald P Burns
+- **I have NOTHING to wear!!** → [general](../themes/general.md#cfa66e3e) — by Sarah
+- **I Space** → [general](../themes/general.md#97779d24) — by Mohammed Jameel
+- **I Would Vote For That** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#8cf7af8e) — by Jesse Strober
+- **I-O-A-I.com** → [education-and-learning](../themes/education-and-learning.md#a6995eb1) — by Sophia Siliann
+- **IACHA** → [health-and-wellness](../themes/health-and-wellness.md#67f54c02) — by Débora Manso
+- **IAPP** → [health-and-wellness](../themes/health-and-wellness.md#9bcffc27) — by Tomaz Gonçalves
+- **ID4.ART | The Global AI Identity & Likeness Registry** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#81946d06) — by Araz Mamet
+- **Idea Spark Atlas** → [creative-and-design-tools](../themes/creative-and-design-tools.md#950acf41) — by Simeonscape
+- **Idea Web** → [social-and-community](../themes/social-and-community.md#c2c89f54) — by Devan Miller
+- **IEP Time Machine** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#e713f62f) — by Megan Hsu
+- **Illustrating Growth** → [creative-and-design-tools](../themes/creative-and-design-tools.md#0332f403) — by Tucker w
+- **IMA 今 — Japanese for Now   A Guided Home Transition Service. Downsizing done right.** → [health-and-wellness](../themes/health-and-wellness.md#9064511c) — by Brenda Bjornson
+- **Impact 2026** → [games-and-entertainment](../themes/games-and-entertainment.md#a2dfb7f4) — by ChloeRuiz
+- **Impact News** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#b7a20c79) — by Simeon Kamov
+- **In-Home Mobile Healthcare App** → [health-and-wellness](../themes/health-and-wellness.md#741fef1a) — by Katie Grill-Donovan
+- **Inbetween** → [creative-and-design-tools](../themes/creative-and-design-tools.md#da6367c0) — by Justin Perea
+- **IncidentGlobe** → [education-and-learning](../themes/education-and-learning.md#44329128) — by User-56519199
+- **info[rage] academic** → [education-and-learning](../themes/education-and-learning.md#c68e7674) — by info[rage]
+- **IngredientChef** → [food-and-cooking](../themes/food-and-cooking.md#a23b4435) — by Vishal Bhosale
+- **Initiative** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#f04a18fc) — by Amrit Raj
+- **InItPic** → [creative-and-design-tools](../themes/creative-and-design-tools.md#9081673e) — by Mory K
+- **InstaDeal** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#79a9428b) — by Gatis Cinovskis
+- **Instant Rollout** → [marketing-and-content](../themes/marketing-and-content.md#3c8051ab) — by Joe Sumpter
+- **InsurePlain — Simplified Insurance for Everyone** → [finance-and-fintech](../themes/finance-and-fintech.md#e1c9e74a) — by Rohit Kamble
+- **Integrated Care - InoSalus Lab** → [general](../themes/general.md#958f0046) — by InoSalus  MatOrg PT509657338
+- **InternLaunch AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#f925867a) — by Audumber Bhujang 
+- **Interosense** → [health-and-wellness](../themes/health-and-wellness.md#53d284cc) — by Rangadham Pydimarri
+- **Interview War Room** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ae670384) — by JD Contreras
+- **Inventarium** → [general](../themes/general.md#0b093db2) — by Brandon Marra
+- **Invoice AI** → [finance-and-fintech](../themes/finance-and-fintech.md#43ddb2b2) — by Sriparna Chakraborty
+- **Is This Sus?** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#c53dc564) — by Palash Bhasin
+- **Isla Nublar Experience (Jurassic Park IRL)** → [general](../themes/general.md#872f66bf) — by Anth
+- **ISO Audit Data Collection** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a35b9268) — by Amsal Alihodzic
+- **ISW Coffee Lounge** → [games-and-entertainment](../themes/games-and-entertainment.md#8b869ef7) — by DANIEL WEATHERBY
+- **Itinerarium - Speak to Kai our AI Travel Specialist.** → [travel-and-local](../themes/travel-and-local.md#24182c5a) — by Goldquest Advisory
+- **I’m building my son a project here for all his homework and resume building** → [education-and-learning](../themes/education-and-learning.md#984a69f5) — by Dollar Mendez
+- **Jamb** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#76777052) — by Gillian Sandman
+- **Jardinly Live: Gardening AI Companion Botanist that sees and speaks** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ad26b61d) — by Jardinly OS
+- **Jinxpuppy Paw Awards** → [general](../themes/general.md#c38b7656) — by Tom Brennan
+- **JL elektro — A CRM for electricians** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#7dd2bc57) — by Maksims Kusnarevs
+- **JobBoard Pro** → [developer-tools](../themes/developer-tools.md#99a8d809) — by dfghjkl
+- **JobOrbit | Save, track, analyse your job search 🪐 Join Waitlist🪐** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#6b6a27e1) — by Sasha
+- **JoinVibez – Find Your People (Social App)** → [travel-and-local](../themes/travel-and-local.md#e0a96779) — by Carlos A. Baquero
+- **Jordan EXPO** → [general](../themes/general.md#6dbf6ca0) — by omar aleses
+- **Journ(AI)ist** → [general](../themes/general.md#102889f3) — by anna ypodim
+- **Joy to the World** → [travel-and-local](../themes/travel-and-local.md#963c15ab) — by Joy Curth
+- **JudgyAI** → [social-and-community](../themes/social-and-community.md#320e0958) — by Arjun Kapoor
+- **JurisAI** → [general](../themes/general.md#49b3676a) — by Paa Kwesi Gyan Turkson
+- **Juvenile court dependency wizard** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#513bbf6c) — by Jacob nocita
+- **Kainat nisar welfare app** → [general](../themes/general.md#db6935fa) — by Vari khann
+- **KamishibAI – Lean Audit Assistant** → [developer-tools](../themes/developer-tools.md#f1b26d75) — by Dariusz Buchalski
+- **Kashflix** → [finance-and-fintech](../themes/finance-and-fintech.md#81311bc3) — by User-40114057
+- **KeepsakeVault** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#9ec5c493) — by Claton Butcher
+- **Kelora** → [general](../themes/general.md#07655eba) — by Kelora966
+- **Kernel Global Misión Guatemala** → [education-and-learning](../themes/education-and-learning.md#0bd4c4f6) — by Herwing Rodríguez
+- **Kid Money Forge** → [general](../themes/general.md#89af1cac) — by Greta H
+- **KITCH** → [food-and-cooking](../themes/food-and-cooking.md#10610b1a) — by RiverSong
+- **Kitchen CFO** → [health-and-wellness](../themes/health-and-wellness.md#ba7ae815) — by WAYNE HUNTER
+- **Kitchen Kernel** → [food-and-cooking](../themes/food-and-cooking.md#9ef9a177) — by Matteo Ambrosetti
+- **KitReady** → [health-and-wellness](../themes/health-and-wellness.md#b7f7a599) — by Varun Dogar
+- **Komunika — The All-in-One Platform for Creator Monetization & Social Commerce** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#5a6e83e9) — by Beto
+- **KonveyN2AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#2a7422dc) — by Neeharika Vemulapati
+- **Kudos HumGPT cards** → [social-and-community](../themes/social-and-community.md#e29288fb) — by Mo Ahmed
+- **Kynetics** → [health-and-wellness](../themes/health-and-wellness.md#3182ff64) — by Ian
+- **LabFlow** → [health-and-wellness](../themes/health-and-wellness.md#521b07ce) — by Joel Philp
+- **LangPal** → [education-and-learning](../themes/education-and-learning.md#3e6fe83c) — by Nemanja Klincov
+- **Launch Control** → [games-and-entertainment](../themes/games-and-entertainment.md#18467d8b) — by Tom David
+- **Launch Map** → [social-and-community](../themes/social-and-community.md#3fdcd28c) — by Alvaro Lopez
+- **Launch-IQ** → [general](../themes/general.md#ca47b2b2) — by Joe Ridler
+- **LAUNCH.md** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#307a20c6) — by Alva Cardona
+- **LaunchDoctor AI** → [general](../themes/general.md#fdfd38d6) — by bright jame
+- **LaunchKit** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#e582b5e9) — by Daniel Sierra
+- **LaunchLens AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#47148bd7) — by Blaze
+- **LaunchPilot** → [developer-tools](../themes/developer-tools.md#943489cb) — by Ademola Adebimpe
+- **Lavish AI Lounge** → [food-and-cooking](../themes/food-and-cooking.md#6b183fc4) — by Kyle Mensing
+- **Lawyer.ai** → [general](../themes/general.md#0e9260fd) — by RISHU SINGH
+- **LeadFinder** → [general](../themes/general.md#41685de8) — by User-3651574
+- **League Fuel Finder** → [health-and-wellness](../themes/health-and-wellness.md#efa9e656) — by JenniferKoo
+- **Learna - Every post is a lesson** → [marketing-and-content](../themes/marketing-and-content.md#fa40b8c2) — by Emad Sarhan
+- **LearnFlow – Transform Static Content into Engaging Learning Sessions** → [education-and-learning](../themes/education-and-learning.md#75b104bf) — by Jerry Nguyen
+- **Learning Management system** → [general](../themes/general.md#724952c5) — by Nabeel
+- **LedgerFlow** → [finance-and-fintech](../themes/finance-and-fintech.md#6da01f9b) — by Shail Sheth
+- **Leer (Save it. Find it. Read it)** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#255b9e3e) — by Shaun Pereira
+- **Legacy of Love** → [creative-and-design-tools](../themes/creative-and-design-tools.md#73a17bac) — by User-42722385
+- **Legacy Vault** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#6f90b1bb) — by Jamiu Okanlawon
+- **Lent** → [general](../themes/general.md#45e179c8) — by Tom De Groot
+- **Letters From Your Future Self** → [finance-and-fintech](../themes/finance-and-fintech.md#d7cd4d0b) — by Michael LeGassick
+- **Levelyze** → [marketing-and-content](../themes/marketing-and-content.md#dbe92823) — by Shaun Willis
+- **Lex guard** → [general](../themes/general.md#a2e1c9ad) — by Frank
+- **LifeLines** → [general](../themes/general.md#9fd0fddd) — by Brahm Windeler
+- **Liflio AI** → [marketing-and-content](../themes/marketing-and-content.md#703cfc3a) — by Liflio SAS
+- **Lift Eez** → [games-and-entertainment](../themes/games-and-entertainment.md#5c078be1) — by Tricia Francois
+- **Limen - A proactive voice mentor and accountability partner that helps you build lasting behavior change** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ca4510a1) — by Tushar Sharma
+- **LIMON** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#5998b121) — by Renato Brandão
+- **Lisa** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#cd4a6f53) — by JAMES MWAURA
+- **Listen & Fix** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#9bb5fd48) — by Chris Koehne
+- **Listing Agent Admin System** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#82855026) — by Jason Clement
+- **LitReady** → [general](../themes/general.md#bc77cffc) — by Brian Kolstad
+- **little words** → [education-and-learning](../themes/education-and-learning.md#8a5e0316) — by TD
+- **LittleChef** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#16be6509) — by Johannes
+- **LittleDCustomiser** → [creative-and-design-tools](../themes/creative-and-design-tools.md#31ac2822) — by Jade
+- **Live OS** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#9524060d) — by leora hessen
+- **Livo Valusoft Application** → [real-estate-and-home](../themes/real-estate-and-home.md#688d1726) — by Hamza Betraoui
+- **LoanFlowMobile** → [real-estate-and-home](../themes/real-estate-and-home.md#0e2c7f4c) — by Raz Mihalyi
+- **LoanShark** → [education-and-learning](../themes/education-and-learning.md#d03bd70c) — by Alex McQueen
+- **Local Help Finder** → [general](../themes/general.md#0526f1c0) — by Kaif
+- **Location detective** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1c382c56) — by Aadhithya
+- **Lomux ai** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8f2928db) — by JITESHPANDEY
+- **Lookbook** → [creative-and-design-tools](../themes/creative-and-design-tools.md#9a84522f) — by Robert Chung
+- **LootForge AI - Generate GameFi Quests, Items & NFT Metadata in Seconds** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#b13119fc) — by User-56613988
+- **Loveli Parent** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#5312ad87) — by MXM
+- **LTASports.com - 1 partner and sponsor acquired.. more to come** → [sports](../themes/sports.md#f63ac023) — by Delbra Brown
+- **LumaMind - Understand your workday emotions** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#20ada122) — by Outcraft
+- **Lume AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#3450eb27) — by Lily Deng
+- **Lumen - Your Job Search Copilot** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#18a9ccab) — by Florence C
+- **Lumian PCOS** → [health-and-wellness](../themes/health-and-wellness.md#e3e731bf) — by Triana Dessy
+- **LUMIN** → [health-and-wellness](../themes/health-and-wellness.md#a383bdf6) — by User-48811402
+- **Lumina** → [general](../themes/general.md#28b30c64) — by Pooja Banaulikar
+- **Lumina NGO Intelligence** → [finance-and-fintech](../themes/finance-and-fintech.md#37427246) — by Yazan Al-Zubaidy
+- **Lumina Queue** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#9c9d3882) — by Zathura
+- **LuminaHealth** → [games-and-entertainment](../themes/games-and-entertainment.md#41596772) — by Jeff Okello
+- **Lumiyeah** → [general](../themes/general.md#49b01a5d) — by Developer
+- **Lumtide — A Quiet Place for Two** → [games-and-entertainment](../themes/games-and-entertainment.md#09e60677) — by Virgilio Divina
+- **Luxury Stay Hub** → [travel-and-local](../themes/travel-and-local.md#b1726d25) — by Julia Brinza
+- **Lyra, AI Coaching App** → [games-and-entertainment](../themes/games-and-entertainment.md#5e6b4682) — by Don Wilson
+- **Machine Cost Control for Construction** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#b4c1cbe7) — by PATRICIA BARRUTIETA ANDUIZA
+- **Machine Talks  Daily Brief** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#f4f580a5) — by Blase
+- **MacroKMV-XX: Next-Generation Financial Risk Intelligence Platform** → [finance-and-fintech](../themes/finance-and-fintech.md#389fc255) — by Jamilu Adamu
+- **Mamba Vision** → [education-and-learning](../themes/education-and-learning.md#9c8dfd18) — by j w
+- **Mami koka** → [games-and-entertainment](../themes/games-and-entertainment.md#26b3da87) — by Ivan Archibald Bodkin
+- **MangkalPintar** → [general](../themes/general.md#5bd800d3) — by esti
+- **Mapp - Revolutionalizing Local Event Discovery** → [social-and-community](../themes/social-and-community.md#c3f93d1e) — by Sam J
+- **MARGARITA GO RIDE** → [real-estate-and-home](../themes/real-estate-and-home.md#c6040eaa) — by JB DR
+- **Market Attractiveness Score** → [marketing-and-content](../themes/marketing-and-content.md#58159cad) — by Kate Unzhakova
+- **Market Pulse** → [finance-and-fintech](../themes/finance-and-fintech.md#bb8631a4) — by Beck Mullen
+- **MarketMind AI: Rapid SaaS Validator** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1ab0be7f) — by Efe Kırbaş
+- **MarketMirror** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e0c20944) — by Philip Couboura
+- **MarsGrid** → [social-and-community](../themes/social-and-community.md#bb7f05b1) — by Brian B aka BB
+- **Martinel.co - Maritime Intelligence For Technology Assessment & Validation** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#e2873340) — by Daryl Wallace
+- **Mastery Dojo App** → [education-and-learning](../themes/education-and-learning.md#8e2dfdbf) — by Lama Tantrapa
+- **Match Actors** → [creative-and-design-tools](../themes/creative-and-design-tools.md#b62b8af7) — by Tino Galante
+- **Math Nexus AI** → [education-and-learning](../themes/education-and-learning.md#2d04299a) — by Myint  Naing 
+- **Maze-Runner** → [general](../themes/general.md#536ec67b) — by Kiribaaki Hassan
+- **Maßwerk – Dein Körper, deine Daten, dein Spiegel** → [general](../themes/general.md#ea53d77a) — by Andre Bode
+- **Me, Myself & I in Agent Mode** → [general](../themes/general.md#cf5cf10f) — by Elaine Zhu
+- **MedBrief AI** → [health-and-wellness](../themes/health-and-wellness.md#b7d00dc5) — by Ashraful Islam
+- **Media2Brief** → [education-and-learning](../themes/education-and-learning.md#f08547f5) — by Sana Amroush Oraby
+- **Mediverse Medications Hospital System** → [health-and-wellness](../themes/health-and-wellness.md#b8e8f99d) — by Emmanuel Bain Oduwo
+- **Medshare** → [finance-and-fintech](../themes/finance-and-fintech.md#9daa2987) — by Hazem Badawy
+- **MedSynex** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#777ff681) — by Muayad
+- **MedTerm** → [health-and-wellness](../themes/health-and-wellness.md#50302e6b) — by Frank Martinez
+- **Meek Millionaires: The Meek Mill Hackathon** → [developer-tools](../themes/developer-tools.md#c4d7da46) — by Zor the HackStar
+- **MeetingMind** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1c7d76a1) — by Leonardo Alunno
+- **meetOS** → [marketing-and-content](../themes/marketing-and-content.md#a8be022d) — by Deepak Kumar
+- **Meky Flow AI** → [health-and-wellness](../themes/health-and-wellness.md#f183fc57) — by Hamza  Al_amery 
+- **memo.** → [social-and-community](../themes/social-and-community.md#8761dc30) — by Tarek Abouelenien
+- **Memoria Viva** → [general](../themes/general.md#d1327a19) — by Pedro Jose Luna Salmon
+- **Memorizer** → [education-and-learning](../themes/education-and-learning.md#44bc79f8) — by Gregory
+- **Memtoon | Turn your calendar events into AI webtoon comic strips.** → [creative-and-design-tools](../themes/creative-and-design-tools.md#26642a0c) — by Jae Lee
+- **Mental Health AI Chatbot** → [health-and-wellness](../themes/health-and-wellness.md#742e26de) — by User-56655133
+- **Mera Sitaara — Every Child is a Star** → [education-and-learning](../themes/education-and-learning.md#6baf009a) — by Rajat Gupta
+- **Meridian OSINT** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#ac07c66f) — by User-45824197
+- **Metabolic Stability Coach** → [general](../themes/general.md#9ac9a06c) — by Michelle LaBrosse
+- **Midnight Calm Studios — Interactive Music Showcase** → [creative-and-design-tools](../themes/creative-and-design-tools.md#3278249f) — by User-54366783
+- **Millionaire Game** → [games-and-entertainment](../themes/games-and-entertainment.md#14042f75) — by Ruth Heasman
+- **mind-bloom** → [health-and-wellness](../themes/health-and-wellness.md#04d2f221) — by Simoné Govender
+- **MindFlow** → [health-and-wellness](../themes/health-and-wellness.md#1f84bf66) — by Yancen Li
+- **MindHarvest.ai** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4d84fc48) — by Konstantine Balkos
+- **Mindkart** → [games-and-entertainment](../themes/games-and-entertainment.md#b4b72d54) — by User-56328054
+- **MindSaathi** → [education-and-learning](../themes/education-and-learning.md#4825abe9) — by NIRMAL SHARMA
+- **MindScribe** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#9e6c449a) — by Eric Jivraj
+- **MindSpark** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#29f68e76) — by Gyuree
+- **MindWeave AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ec8c6b35) — by Joseph Kappala
+- **Minivoid** → [marketing-and-content](../themes/marketing-and-content.md#387c0046) — by Zoe Chin
+- **Mirro** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ac95a52a) — by Switchd
+- **MIRROR AI** → [general](../themes/general.md#08731185) — by Alex  Wadelton
+- **Mobile.Assistant** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ee6d3a7c) — by Devin Gosal
+- **Mod My Ride** → [general](../themes/general.md#db84d53a) — by Jesse Kilmartin
+- **Mom Relaunch - Built by Moms for Moms** → [education-and-learning](../themes/education-and-learning.md#2be7583a) — by MomRelaunch
+- **Momentum - Energy-aware planning** → [health-and-wellness](../themes/health-and-wellness.md#500ed7f2) — by Billie Gray
+- **MoodSync AI** → [health-and-wellness](../themes/health-and-wellness.md#8565789a) — by sonia tafilipepe
+- **mora** → [health-and-wellness](../themes/health-and-wellness.md#f621de3b) — by Alicia DeMartini
+- **Morpheus** → [health-and-wellness](../themes/health-and-wellness.md#78dffb77) — by Damiano De Simone
+- **Morpheus Wiki** → [health-and-wellness](../themes/health-and-wellness.md#8ede390b) — by Charlie Rhee
+- **Mortgage Program Education & Directory** → [real-estate-and-home](../themes/real-estate-and-home.md#0990a415) — by Kyle Stringham
+- **MovingLeads.Bot** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#1649b169) — by David Wagner
+- **Multi Screen** → [general](../themes/general.md#c7da0249) — by Araz
+- **MultiCast** → [general](../themes/general.md#5c99e858) — by Praveen Mishra
+- **MutualMatch AI: The hiring system—fixed for both sides.** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#585a215b) — by Monica Lloyd
+- **My Branches** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#91c5c4e3) — by Sheila Potter
+- **My Brand Builder** → [general](../themes/general.md#7e71168e) — by Chris Hallett
+- **My First Custom Executive Interactive Portfolio** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#931c372f) — by John Libao
+- **My Host Family** → [education-and-learning](../themes/education-and-learning.md#480201ac) — by User-10017637
+- **My Little Plantation (Mylip)** → [health-and-wellness](../themes/health-and-wellness.md#71fbace1) — by Jorge Campelo
+- **My Staffing Solution** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e134a9f5) — by User-39684956
+- **My Team Pulse** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1c9931d2) — by Abdellatif Msammet
+- **MyBizValue** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#4184f834) — by Sustainability Global EduTech Pte Ltd
+- **MyComfortManager** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#403239e6) — by tyler fedorka
+- **Mydrugfinder** → [health-and-wellness](../themes/health-and-wellness.md#6ebf3c05) — by Abdullah Mohammed
+- **MYGRA** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#e9688cd8) — by simon Kingori
+- **MyHealth - Monitor your lab results** → [health-and-wellness](../themes/health-and-wellness.md#90f4c88a) — by C.B. B.
+- **MyPitch.Site** → [marketing-and-content](../themes/marketing-and-content.md#dc2bcfb2) — by Brett Campbell
+- **MySpeakingBuddy** → [general](../themes/general.md#1172a7ee) — by User-10529043
+- **MyTestType** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#302d4f6f) — by Young Jun Choi
+- **N.O.E.M** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a98c546b) — by Khajieh Manbourian
+- **Nag** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#afd15988) — by Steve
+- **Neon Clicker** → [general](../themes/general.md#e5429b8c) — by Joshua Antoine Rose
+- **NestSpot** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#f1009e7d) — by Nick verschoot
+- **Network Tracker** → [marketing-and-content](../themes/marketing-and-content.md#0b9e797a) — by Tanya Marie Porras
+- **Neural Equity** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#a545734b) — by Paulo Pacifico
+- **Neuro Agents** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#647af9c3) — by Max H
+- **Neuro-Case Manager: Making Neurology Simple for Everyone** → [education-and-learning](../themes/education-and-learning.md#b889f8b9) — by Ayat Babiker
+- **Neuro-Tuner** → [health-and-wellness](../themes/health-and-wellness.md#bd9f2adf) — by Alexander Bone
+- **NeurosResume** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#837aa8c2) — by Marco A Delgado Cañez
+- **New in City** → [social-and-community](../themes/social-and-community.md#2094ccad) — by B Gunduz
+- **New Mailing List Sign-Up System** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#0cd7b61c) — by Franz Frieda
+- **NeWo** → [finance-and-fintech](../themes/finance-and-fintech.md#8a646a98) — by Leo Albert
+- **Nexfuel** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e647c29a) — by User-57249643
+- **Nexis** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#36197f2a) — by Bonaventure Simeon
+- **NEXORA** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#f6b800c7) — by AeroNex Dynamics
+- **NextNudge** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#868fd481) — by Ruslan
+- **nexus** → [general](../themes/general.md#8b996019) — by m
+- **Nexus : Student Hub** → [education-and-learning](../themes/education-and-learning.md#28c3f9b8) — by User-34301328
+- **Nexus Al 369** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d344f0dc) — by Mahdi Devil
+- **NFARI - National Fire AI Reporting Intelligence** → [general](../themes/general.md#d3a379d1) — by Jamie Evans
+- **NightLog** → [health-and-wellness](../themes/health-and-wellness.md#51f75691) — by User-57249587
+- **NILEA** → [marketing-and-content](../themes/marketing-and-content.md#341f5c68) — by Andrew
+- **Nirmal SWEA** → [real-estate-and-home](../themes/real-estate-and-home.md#812fd0ea) — by sushant thapa
+- **NIST 800-171 Compliance Dashboar** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#76f0ee4e) — by Arnold Villeneuve
+- **No BS News** → [general](../themes/general.md#3d8aec5a) — by Robert Plant
+- **nocta** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#a3ed5b09) — by User-48810945
+- **Nola** → [health-and-wellness](../themes/health-and-wellness.md#424373dc) — by Anastasia Green
+- **Nomad Agentic Wallet** → [finance-and-fintech](../themes/finance-and-fintech.md#23fe02b7) — by Nick majumdar
+- **Nomad — Find the destination that fits your vibe** → [travel-and-local](../themes/travel-and-local.md#595775ba) — by Ivanitch
+- **Novelty Map** → [general](../themes/general.md#f5ce0a1a) — by Guus Bouwens
+- **NoWeight** → [health-and-wellness](../themes/health-and-wellness.md#06df8b47) — by Kado
+- **Npovia** → [games-and-entertainment](../themes/games-and-entertainment.md#cb9c2961) — by User-56637958
+- **NSDM AI ARENA** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#00dee665) — by Narayan Shukla
+- **NurseBridge: The Clinical Compass** → [education-and-learning](../themes/education-and-learning.md#e603128d) — by دعاء محمد
+- **Nursing Freedom** → [health-and-wellness](../themes/health-and-wellness.md#7134db1b) — by User-47462119
+- **NurtriShopper** → [food-and-cooking](../themes/food-and-cooking.md#9eaae89b) — by Rishi Kapoor
+- **Nutrition Tracker Pro** → [health-and-wellness](../themes/health-and-wellness.md#9d96e157) — by Edward Acee
+- **Obsidian SlideSync** → [education-and-learning](../themes/education-and-learning.md#5f1f411b) — by User-3312947
+- **Ocean Nomad Survival** → [general](../themes/general.md#ce149490) — by Reyan+reaft
+- **Office Syncer** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#3dd3d821) — by Bijoy Chandy
+- **Offline Files Vault** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#e146ebca) — by Ahmed Saleh
+- **Offline Survival Guide** → [general](../themes/general.md#880505c8) — by Molly (offline Survival Guide)
+- **OjaExpress** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#00c6ca24) — by Esther Okhukpe
+- **Omni-freelancer AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#28a95268) — by Zafran wazir
+- **OncoAssist** → [health-and-wellness](../themes/health-and-wellness.md#a7287cc4) — by Ricardo Fernandes
+- **One Click Parish** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#7d9c7078) — by Adrian Barres
+- **One Step Windows** → [general](../themes/general.md#4f7bd21d) — by anthony moorman
+- **OneWorld Lab** → [education-and-learning](../themes/education-and-learning.md#d97c6d15) — by chere
+- **Onwardly** → [finance-and-fintech](../themes/finance-and-fintech.md#01d30b00) — by Angie Hamilton
+- **Open Lab Sanbox** → [games-and-entertainment](../themes/games-and-entertainment.md#ef46c3e5) — by skibidi
+- **Open Minds** → [education-and-learning](../themes/education-and-learning.md#1a0cf7b5) — by Tselote Haimanot
+- **OpenFit** → [health-and-wellness](../themes/health-and-wellness.md#a16efaf3) — by Cayden Rouse
+- **OpenHouseProspecting** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#103cb72c) — by Brett Meade
+- **OpenLab SandBox** → [education-and-learning](../themes/education-and-learning.md#8f118c12) — by User-6826854
+- **OpenMyBusiness** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#3292b160) — by Kieran McKinney
+- **OperantHub - Your Businesses SOP's Platform for life** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#6f8b7b32) — by Max Pistone
+- **Operator OS** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#9efbbb1e) — by Ricky Funk
+- **Operiq** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#cb517048) — by Yinks
+- **Opið Hús 🏠** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#58452f7d) — by Viktor Margeirsson
+- **OptiFrame** → [general](../themes/general.md#fb7243ff) — by Ashraf Omer
+- **OptiX — AI-Powered Exposure Therapy for OCD** → [health-and-wellness](../themes/health-and-wellness.md#f8814e0c) — by Troy Evans
+- **ORB STRATEGY SCANNER** → [finance-and-fintech](../themes/finance-and-fintech.md#41ece6f2) — by Steve K
+- **Orbit** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#72f877ff) — by Payton Lenz
+- **Orc Customer Finder** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#f0bbb9d5) — by Jan Ullmann
+- **OrderIntel** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e7074300) — by Tope
+- **Orijo-AI signal pro** → [general](../themes/general.md#fb9bf26e) — by Dauda Kayode
+- **Orinlocal** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ae508c97) — by Shalom Azorboh
+- **Oráculo Criativo** → [education-and-learning](../themes/education-and-learning.md#6cddaabd) — by User-56565170
+- **Our Changing World** → [education-and-learning](../themes/education-and-learning.md#f6cbff5f) — by Conor Martin
+- **OurNewsNetwork.com** → [general](../themes/general.md#27573bab) — by Arvinder Singh
+- **OutFlow** → [finance-and-fintech](../themes/finance-and-fintech.md#198c99cd) — by Mrunal Surve
+- **Outinggo** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#c53ad6ba) — by Mohammad Faizal
+- **OutQuest** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#ac9fbb3c) — by Warren Schuitema
+- **Ovi** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#a3c27848) — by denilson fernandes
+- **Ownio** → [marketing-and-content](../themes/marketing-and-content.md#53b1c94c) — by Gyanendra Singh
+- **Pact** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#7f2c35b1) — by Trang Van Nguyen
+- **PageForge** → [developer-tools](../themes/developer-tools.md#4348ab5c) — by Velotronius
+- **PagoYa - "Paga Todo. Sin Filas"** → [finance-and-fintech](../themes/finance-and-fintech.md#00e96f13) — by lloyd wright
+- **Pairs** → [education-and-learning](../themes/education-and-learning.md#512dc70a) — by Chris Loggins
+- **Pantrée** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8fbb847a) — by Liliana Gonçalves
+- **PaperTrail | Smart Contract Intelligence** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#2ae87916) — by Soumojit Ghosh
+- **Paqdebt** → [general](../themes/general.md#c7c49730) — by Giuseppe Meligrana
+- **Parclo** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#8ef5ee36) — by dialloDojo
+- **ParentOS** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#df6992e0) — by Samuel Bifalco
+- **Parentra** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#89aaf2e6) — by Nils
+- **PathFinder** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#cb913edc) — by Debanshu Paul
+- **Paw Revival** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#07d2e196) — by Mikhail Fedorenko
+- **Pawrent** → [general](../themes/general.md#3f486c3d) — by Stephen Mogaka
+- **PawsAround.me** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#7f6a36a6) — by Pedro Correia
+- **PazPad** → [health-and-wellness](../themes/health-and-wellness.md#ddce3c9a) — by Angelina
+- **Peakform** → [education-and-learning](../themes/education-and-learning.md#c15c1cbf) — by Rob Speakman
+- **Penmint** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#faa544dc) — by James Barnard
+- **PEO Dashboard** → [travel-and-local](../themes/travel-and-local.md#637aa4ad) — by John BAZOLO
+- **Perfect universe** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#e2cbfe48) — by AKIB AKHLAQUE
+- **Performance Scout** → [sports](../themes/sports.md#f39156c8) — by Ramou I
+- **PerkyBeans** → [food-and-cooking](../themes/food-and-cooking.md#cde9e24c) — by User-56341437
+- **Permitpulse.app** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e94bdb6f) — by Adam Hodgkinson
+- **Personal Hub** → [games-and-entertainment](../themes/games-and-entertainment.md#c290263b) — by Vas Neo
+- **Personalised music for my Reiki sessions** → [general](../themes/general.md#f0932838) — by Elley Justelley
+- **Pet Sitting / House Sitting App** → [general](../themes/general.md#f05ab7a3) — by Meredith Lewis
+- **Peterie** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#9ff6171f) — by User-30264495
+- **PetSecure** → [games-and-entertainment](../themes/games-and-entertainment.md#a09da31d) — by Luis Uribe
+- **Pho.ooo** → [food-and-cooking](../themes/food-and-cooking.md#d0b17131) — by Viet Nguyen
+- **Pick and Predict** → [games-and-entertainment](../themes/games-and-entertainment.md#59e796ae) — by Margaret at Action Lab HQ
+- **Pickleball Doubles Player Matching** → [sports](../themes/sports.md#5cfd2608) — by Alex H
+- **Pin to Plate** → [food-and-cooking](../themes/food-and-cooking.md#f84178c9) — by Patrick Moses Jr
+- **Ping Hunt** → [games-and-entertainment](../themes/games-and-entertainment.md#51c7f79f) — by Søren Beck Jensen
+- **PitchMeRoulette** → [general](../themes/general.md#75e6d4d3) — by Yuri Moreira
+- **Pivot - The Business Transformation Architect** → [general](../themes/general.md#719d8d93) — by User-23886357
+- **PivotPay** → [finance-and-fintech](../themes/finance-and-fintech.md#36b8a82e) — by DeShouna Dee
+- **Pixel** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#11ce5f1a) — by Soumyajit Dasgupta
+- **Pixel Passport** → [travel-and-local](../themes/travel-and-local.md#bedbbb6b) — by Shalini Gopalkrishnan
+- **PixelForge Creator Toolkit** → [creative-and-design-tools](../themes/creative-and-design-tools.md#c6951600) — by BINA DODIYA
+- **Pixels of Legend** → [games-and-entertainment](../themes/games-and-entertainment.md#26198dca) — by User-56105978
+- **PLAI — Your Move. Always.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#077a7ef4) — by Alejandro Pelayo
+- **Plain Black Shirt** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#6f023d69) — by KD
+- **Planar3D** → [general](../themes/general.md#b138246d) — by min wei
+- **PlanPenguin** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#a40ba206) — by Yahya Ekananta
+- **Plant Playbook** → [general](../themes/general.md#ab1be793) — by Nate Tanney
+- **Planudge** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#676de706) — by Faruk Suleiman
+- **Play CHS** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#9de5b396) — by Kait Fariello
+- **PokerPal (working title)** → [education-and-learning](../themes/education-and-learning.md#320aadb7) — by Chad Parkhurst
+- **Poop Duel** → [general](../themes/general.md#54592a8c) — by R S
+- **PoplarStudio** → [marketing-and-content](../themes/marketing-and-content.md#38aaa826) — by Sherri Jamison
+- **Porchlight** → [travel-and-local](../themes/travel-and-local.md#d52bf430) — by Chris Noel
+- **Postr — Unified Social Media Management, Powered by Conversation** → [marketing-and-content](../themes/marketing-and-content.md#7f1c1013) — by Ali Rhouma
+- **Pounce!** → [games-and-entertainment](../themes/games-and-entertainment.md#8d32acc0) — by Kathleen Adams
+- **Powa Play** → [general](../themes/general.md#b14b8755) — by Dennis Stewart
+- **PQP X-Ray Lite | Multinational Premium Structure Diagnostic** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#855f9e23) — by Gabriela Ojeda Triulzi
+- **PR Buddy** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#f34e7219) — by Michelle Shemilt
+- **PrayerApp** → [social-and-community](../themes/social-and-community.md#5c18e479) — by Jacob Jacob
+- **Precious** → [general](../themes/general.md#dc35dbff) — by User-56615674
+- **PreFore Intelligence** → [games-and-entertainment](../themes/games-and-entertainment.md#80f403a6) — by J. Whitner
+- **Premium Steaks Online Shop** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#5ded500c) — by Denis
+- **PrepMergency** → [general](../themes/general.md#5e911037) — by Lourens Breytenbach
+- **Primifyco** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#8868a18a) — by Abhudaya Singh
+- **Prism - For Readers Who Think Across Books** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#517c6d6c) — by Brett Burton
+- **Privacy Website auditor** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#7647ef1e) — by User-38355347
+- **Product Growth Simulator** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#7a8c6a29) — by Moe
+- **ProductDesk – AI-Powered Product Development Operating System** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#af3a1316) — by Mo Hussein
+- **Project Aioria** → [general](../themes/general.md#1280a7d1) — by Yuri
+- **Project Celestial** → [education-and-learning](../themes/education-and-learning.md#2950a9f9) — by Somer Duston
+- **Project Sakura** → [games-and-entertainment](../themes/games-and-entertainment.md#985120fd) — by Ammar  Zawaideh
+- **PromptCoach** → [general](../themes/general.md#61577c42) — by Julian P
+- **PromptShield AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#62fccfa8) — by Rehanarvi1605
+- **ProofStack** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#b513d738) — by Bob Vasic
+- **Proto Dev Guide - Building for the Other** → [general](../themes/general.md#f57116c9) — by K F
+- **Proud Not Proud** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#ad7cf461) — by Phil Pastore
+- **Prove It On Film** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a4c45e85) — by Brandon F.
+- **PtP -  Consultant Matching for the Part Time Professional** → [general](../themes/general.md#fae9852d) — by Tasha Penwell
+- **Pulse Assign** → [general](../themes/general.md#545af2e6) — by Spicey
+- **Pulso** → [marketing-and-content](../themes/marketing-and-content.md#44f33365) — by wasim
+- **Pura** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#51806a87) — by User-55806982
+- **QAI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ee125c5a) — by Lana
+- **QantaraMCP - AI powered hosted MCP server platform** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#afb05c80) — by Ruknuddin Hamza
+- **QBreak : Kill the wait** → [games-and-entertainment](../themes/games-and-entertainment.md#81e068e0) — by Shubham
+- **QR Cue** → [marketing-and-content](../themes/marketing-and-content.md#48f5e1af) — by Lucas Hanna
+- **Quant Commander: Battle Simulator** → [education-and-learning](../themes/education-and-learning.md#ff90d449) — by km fong
+- **QuoteFlow AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#d0302b48) — by Fabz
+- **Quran AudioVisual** → [education-and-learning](../themes/education-and-learning.md#e4fadfd5) — by Hassan Mbatch
+- **r5Revenue.com** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#7afb3952) — by David Kenny
+- **Rafeeq** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#6abc5d95) — by Ahmad Hassan Al-Dafar
+- **Rafiq (Muslim Companion App)** → [travel-and-local](../themes/travel-and-local.md#5d8b0eae) — by Zaki Khalid
+- **RareCompanion - Disease Research and Monitoring** → [health-and-wellness](../themes/health-and-wellness.md#03a578ea) — by Ardent  Explorer
+- **RawStock** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#9853a0c2) — by HIROMI KANOU
+- **Reachable: Dead‑Zone‑Smart Navigation** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#18b82183) — by Dot Rose
+- **Reality Rift** → [games-and-entertainment](../themes/games-and-entertainment.md#16413cf4) — by Ruthroberts532
+- **Reality Simulator** → [general](../themes/general.md#fa8fddad) — by Sujal
+- **RealityOS — Build Your Reality with AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#3a45a8f9) — by Clint Smith
+- **RealityOS — Build Your Reality with AI** → [developer-tools](../themes/developer-tools.md#2b9fb0a8) — by User-38853330
+- **RealVibe Dj** → [general](../themes/general.md#78a65903) — by User-56675957
+- **Rebase.world** → [travel-and-local](../themes/travel-and-local.md#56923652) — by Jayde Desprez
+- **RedactInBrowser** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#f02708db) — by Tasha
+- **Redfeet - The travelers community** → [games-and-entertainment](../themes/games-and-entertainment.md#3edf7f39) — by noa ignacio
+- **RedLink** → [health-and-wellness](../themes/health-and-wellness.md#a5fa9733) — by ff
+- **Refind** → [general](../themes/general.md#29f6782a) — by auston
+- **Reframe** → [health-and-wellness](../themes/health-and-wellness.md#f3fa7dbc) — by Manvi Monish
+- **REHA** → [health-and-wellness](../themes/health-and-wellness.md#39a93e1c) — by OBINNA DINNEYA
+- **Relio CRM** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#e275e46a) — by Wim van der Giessen
+- **Rep Plot** → [real-estate-and-home](../themes/real-estate-and-home.md#f5b58372) — by Khizer Husain
+- **Replit Commander** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4fc108fa) — by Attila Ambrus
+- **RepoGuard** → [general](../themes/general.md#5f56673e) — by Aion Ai
+- **repostfy** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#3f6ff94b) — by User-33628388
+- **REPPED - Behavioral Interview Trainer** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ceee45bf) — by Mike Greenleaf
+- **Reppit** → [finance-and-fintech](../themes/finance-and-fintech.md#900545d2) — by Child of God
+- **Reset** → [health-and-wellness](../themes/health-and-wellness.md#0825eb96) — by Bryan Ho
+- **Resilium** → [marketing-and-content](../themes/marketing-and-content.md#c9cb28f5) — by Miruna Cristiana Paun
+- **RESmartAgent AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#2b38a544) — by Leon Williams
+- **Resonance** → [general](../themes/general.md#29b52930) — by Michelle DeLateur
+- **Resources without Limits** → [social-and-community](../themes/social-and-community.md#66a57c1a) — by Ann Voll
+- **RestauraCred** → [finance-and-fintech](../themes/finance-and-fintech.md#872cb27b) — by Omar Boucherville
+- **Resume Craft AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#ec8deb91) — by Avdhesh Painuly
+- **ResumeFlow AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#bae9154f) — by Shivaji Khandagale
+- **Rettle** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#689920f8) — by Farhaan Daniels
+- **ReturnIQ** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c858dcc3) — by Tahir Rasool
+- **RevTracky Mobile App** → [education-and-learning](../themes/education-and-learning.md#f0b4b573) — by RevTracky
+- **Rewire AI** → [education-and-learning](../themes/education-and-learning.md#4cecfeb4) — by jean-ely Gendrau
+- **RigRevenue** → [finance-and-fintech](../themes/finance-and-fintech.md#89fab284) — by D_Analyst
+- **Riplane** → [general](../themes/general.md#97e8534b) — by Kevin Jordan
+- **Ripple for Granola** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#40fc7edd) — by User-56544085
+- **Rippr** → [finance-and-fintech](../themes/finance-and-fintech.md#d4b0ba2f) — by dofficial
+- **Roam** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#fcb115be) — by Hannah Rankin
+- **Roast Lab** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#3de7848c) — by Tam
+- **Roast My Idea** → [general](../themes/general.md#58df25ac) — by sajeeb
+- **Rolelit - for mental health training** → [education-and-learning](../themes/education-and-learning.md#775546ac) — by Dmitri  Iatco
+- **Roller** → [games-and-entertainment](../themes/games-and-entertainment.md#f4ce2ee4) — by User-23188346
+- **RoomForge** → [social-and-community](../themes/social-and-community.md#5bc3942f) — by Joe Hsu
+- **Roster** → [sports](../themes/sports.md#39b2baaa) — by James Jackson
+- **RosterOpt – Smart Volunteer Scheduling** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#7e0ba406) — by Koen Bidlot
+- **Rostershift** → [sports](../themes/sports.md#ead720a4) — by Henry Beaty
+- **Route Weather** → [travel-and-local](../themes/travel-and-local.md#6d890c26) — by Tovy S
+- **RouTik - Turn TikTok travel videos into real navigable routes** → [travel-and-local](../themes/travel-and-local.md#12e5ce1c) — by Angel
+- **RunXplore** → [health-and-wellness](../themes/health-and-wellness.md#891a0607) — by Emanuel Lopez
+- **RustyMe** → [health-and-wellness](../themes/health-and-wellness.md#279c6230) — by Julian Breuer
+- **SaaSForge** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#7d4aeb32) — by HRISHIKESH VALSANGKAR
+- **SabiSync** → [finance-and-fintech](../themes/finance-and-fintech.md#d500e9a2) — by EL
+- **SafeRoute AI** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#eb3a09ea) — by Vijayalakshmi S
+- **SafeShift** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a07c1226) — by Tommy KluCo
+- **sajudongja** → [general](../themes/general.md#fd3b2e2d) — by Yongnoi58
+- **Sales Tracker** → [finance-and-fintech](../themes/finance-and-fintech.md#3aceeb6d) — by Nakiru mugisha
+- **SamskaraAI** → [health-and-wellness](../themes/health-and-wellness.md#dc9edc33) — by User-2130274
+- **sana** → [health-and-wellness](../themes/health-and-wellness.md#e9e8f8b0) — by Gavin Ngabonziza
+- **SAOViVO** → [general](../themes/general.md#936f5e84) — by Nico Russo
+- **Sarus - Plan. Calculate. Execute.** → [general](../themes/general.md#b1a60940) — by Webskee
+- **SayMei** → [education-and-learning](../themes/education-and-learning.md#b162a767) — by Leland Char
+- **Scam Baiter AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#3a781483) — by User-31766219
+- **ScamRank mobile app** → [education-and-learning](../themes/education-and-learning.md#4fe50b15) — by Andrea Rogers
+- **ScamShield** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#4e49ada3) — by MOHAMAD AMINE ZONGO
+- **Scan Personal Medical Record File** → [health-and-wellness](../themes/health-and-wellness.md#0caed5e9) — by Jay
+- **Scanbag** → [education-and-learning](../themes/education-and-learning.md#7fd6ef11) — by User-46957520
+- **Scholarhub** → [education-and-learning](../themes/education-and-learning.md#5c242173) — by Siddhesh Joglekar
+- **ScopeLock** → [finance-and-fintech](../themes/finance-and-fintech.md#8e4b2b9c) — by Dario De Sousa Brito
+- **ScopeSnap** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#eeac48ab) — by Craig Crisp
+- **Scout Check Or Wreck** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#32be0d37) — by Scout Katalon
+- **ScoutEngine** → [sports](../themes/sports.md#7f4e1282) — by ScoutEngine
+- **SCP: Terminal** → [games-and-entertainment](../themes/games-and-entertainment.md#16f411ba) — by Steep Mask
+- **screenshots-sorter** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#588a1b10) — by User-39952395
+- **scrollsmart.info** → [education-and-learning](../themes/education-and-learning.md#29b3dd46) — by User-41891745
+- **SeamlAI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#a0facf87) — by Dominic Mule
+- **Second Pillar App** → [education-and-learning](../themes/education-and-learning.md#e439ea9b) — by Sami
+- **SecureCode AI** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#cbe0cd85) — by User-39222843
+- **SecurFich file sharing platerform** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#1831ee65) — by jonathan pehau
+- **SecurityOps Solana Wallet** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#fabbc2e5) — by Jelena Stricak
+- **SeekLight** → [health-and-wellness](../themes/health-and-wellness.md#5f4cf97b) — by Ashley Marie
+- **SeeMeIQ** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#bec10b13) — by Meredythe Tecson
+- **Sehat Report** → [health-and-wellness](../themes/health-and-wellness.md#5bbddefa) — by Vijay Basrur
+- **Seina** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c300eee5) — by DavidBhai
+- **Sellipop** → [general](../themes/general.md#9310db2d) — by Ramon Buzon
+- **SellMySkill** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ac0dce6d) — by GorJessx3
+- **SEMPLY** → [marketing-and-content](../themes/marketing-and-content.md#ce470c50) — by Semply
+- **Senior Golf Tour Europe** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4b7e97ea) — by Hans Dalen
+- **SEO Domination Plan** → [marketing-and-content](../themes/marketing-and-content.md#a479df9a) — by Zachary Ribble
+- **SEO Hub** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#f852d0b6) — by M Aqeel
+- **SEOScaleUp** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1197c012) — by Khaliqe ul ul
+- **Seraph** → [health-and-wellness](../themes/health-and-wellness.md#ebc9f0d3) — by Gilberto Nery
+- **SGX IVEE** → [creative-and-design-tools](../themes/creative-and-design-tools.md#44423e60) — by Danny Maldonado
+- **Shams & Laylah Classrooms** → [education-and-learning](../themes/education-and-learning.md#fac700fe) — by maryam Khan
+- **SheCareers** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#4abaaf34) — by Sowmya  Moni
+- **Shield - AI Advocate** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#27cdf750) — by Ikechukwu Ezekiel
+- **Shiny - Card Trader** → [finance-and-fintech](../themes/finance-and-fintech.md#cc66bbf8) — by Ngoc Pham
+- **shopflow ai** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ab8f0796) — by AutoNXT Replit
+- **Show Fundr** → [creative-and-design-tools](../themes/creative-and-design-tools.md#c7c1047d) — by Cory Higham
+- **Showing Up** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#73f9f920) — by Kristy Hicks
+- **SHWOON: smut tracker & journal** → [games-and-entertainment](../themes/games-and-entertainment.md#dae1dabe) — by Dave B
+- **SideBy** → [social-and-community](../themes/social-and-community.md#a012266e) — by Jorge Guerrero
+- **Sigil - The Trust Layer of Web3** → [finance-and-fintech](../themes/finance-and-fintech.md#7b57e959) — by EragothCrypto
+- **Signal Score** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#293f4e49) — by User-56585252
+- **Sin Studio** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4fbc0ab0) — by Tia simmons
+- **Singosingo** → [general](../themes/general.md#0f2d0b30) — by josephtd
+- **singulai-buildathon** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#12f28b36) — by Rodrigo Alves
+- **Sintetika: AI Synthetic Market Research** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d1d96b19) — by Juan Del Alcazar
+- **Sion Frequency Hub** → [education-and-learning](../themes/education-and-learning.md#db355db1) — by Teriann Davis
+- **SipStir** → [marketing-and-content](../themes/marketing-and-content.md#251c97a7) — by Justin Higgins
+- **SIREP System Integrated Renewable Energy Platform SIREP OASIS NEXUS WEFEH ( Water,Food,Energy,Eco-system & One Health)** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#d1d969f9) — by Belkacem MAHROUG ERRAS
+- **Sistema Flow Relacional 74™ Convierte conversaciones en ingresos, con estructura.** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#bf20b783) — by Catalina Valencia
+- **Size Up! by the Sons of Selvedge Podcast** → [creative-and-design-tools](../themes/creative-and-design-tools.md#157650d2) — by David (Sons of Selvedge)
+- **SkillCircle** → [education-and-learning](../themes/education-and-learning.md#5c86ce3e) — by Hemal Singh
+- **SkillShift** → [general](../themes/general.md#9f50bc49) — by Nick  Morton
+- **Skillswap AI app** → [education-and-learning](../themes/education-and-learning.md#746942af) — by ged sam
+- **SkillSwap – Help Neighbors'. Build Trust. Earn Credits** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#78c0d5a7) — by Isaya Amos
+- **Skincare Scanner** → [health-and-wellness](../themes/health-and-wellness.md#7c97533a) — by thanoes
+- **SkinScreen scanner- Chimiq** → [marketing-and-content](../themes/marketing-and-content.md#fcc6fff6) — by Pia Lobry
+- **SLAMM — Rock Paper Scissors, Rebuilt for 2026** → [games-and-entertainment](../themes/games-and-entertainment.md#376faae3) — by Fouad Jeryes
+- **Smart Budget & Expense Tracker** → [finance-and-fintech](../themes/finance-and-fintech.md#8a2a1674) — by wer
+- **Smart Crowd Management** → [hardware-iot-and-robotics](../themes/hardware-iot-and-robotics.md#05098dc2) — by Saeed Ahmed
+- **Smart Expense Splitter** → [general](../themes/general.md#fd9720c9) — by Sai Kalyan Matta
+- **Smart Fuel For Bad-Ass Women** → [health-and-wellness](../themes/health-and-wellness.md#3415b51e) — by PaulineHan
+- **Smart Kitchen** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#81331bbe) — by Alex Bukharov
+- **SmartNotes AI - YouTube Smart Notes & Quiz Generator** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#be2de658) — by Alex Carter
+- **Smartpath SL** → [education-and-learning](../themes/education-and-learning.md#33acdde2) — by User-16359792
+- **SmartRank – AI-Powered SEO Audit Tool** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#79fb7b11) — by aa
+- **SmashCoach AI** → [general](../themes/general.md#f3f4e615) — by Shakthi
+- **SNAP** → [climate-sustainability-and-energy](../themes/climate-sustainability-and-energy.md#f88c0872) — by Jonathan Iraheta
+- **SnapCaddy** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#3a55bdd6) — by Shane Kelly Reyes
+- **SoccerGoals365** → [sports](../themes/sports.md#a3242b11) — by Kevin OBrien
+- **Social Proximity alerting app** → [marketing-and-content](../themes/marketing-and-content.md#d7318ed2) — by Joshua Armstrong
+- **Social Trend OS** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#145cff52) — by Mary Brown
+- **SOEHA: The Living Home Manager** → [health-and-wellness](../themes/health-and-wellness.md#5136df2a) — by O'Shea René
+- **Soft Sensory** → [creative-and-design-tools](../themes/creative-and-design-tools.md#0f87a68a) — by Shanté Renee
+- **Solace.Life** → [health-and-wellness](../themes/health-and-wellness.md#924f5d76) — by Celeix Digital
+- **Solar Quant Terminal** → [finance-and-fintech](../themes/finance-and-fintech.md#adb87253) — by Masoud Paydar
+- **SolidlySolo** → [general](../themes/general.md#c3382e78) — by Jasmine Montilla 
+- **SolMates** → [games-and-entertainment](../themes/games-and-entertainment.md#d21d3224) — by Rochelle Young
+- **SoloAgency** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#0d8c7d54) — by Narayan S
+- **SoloBoardroom - 1 founding member sold & counting 🎉🎉🎉** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ac79c236) — by SoloBoardroom
+- **Somewhere** → [travel-and-local](../themes/travel-and-local.md#cec60719) — by Tom Murton
+- **SONAAR** → [marketing-and-content](../themes/marketing-and-content.md#bbf8746e) — by Roberto Oliveira
+- **Sophia** → [health-and-wellness](../themes/health-and-wellness.md#3c09168b) — by Rajat Chakraborty
+- **SOPwise** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#3f501b4b) — by Vince Hruby
+- **SoulMobile** → [health-and-wellness](../themes/health-and-wellness.md#0a4439d1) — by Stefan Angelov
+- **South Africa Says** → [civic-government-and-compliance](../themes/civic-government-and-compliance.md#aaf095f6) — by Gerald Yapp
+- **Sovereign Transmission Protocol (STP)** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#dfaa5cb7) — by Ralph Torres
+- **SpaceLaunch** → [travel-and-local](../themes/travel-and-local.md#9a1cfc48) — by Vladimir Vervelsky
+- **Spark Creator Flow** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#65307476) — by udayrajpal
+- **SparkStack** → [marketing-and-content](../themes/marketing-and-content.md#ea8e9c38) — by Junwei Lai
+- **SparKZ** → [general](../themes/general.md#3d5c493c) — by Zach webb
+- **SpeakLead** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#8a4ac775) — by Ivan Lopez
+- **SpecIntel** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#8e469291) — by Carolyn Tracy
+- **Spectrum Sidekick** → [health-and-wellness](../themes/health-and-wellness.md#ff981e0f) — by Judit Morzsa
+- **Spell Strike Tactical** → [education-and-learning](../themes/education-and-learning.md#605f3166) — by Kelly Vanderbeek
+- **Speqify** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#bc5364cc) — by ifeanyi Orakwue
+- **Sphinx_OS** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#8ed0baf8) — by Travis Jones
+- **spinflex.ai** → [creative-and-design-tools](../themes/creative-and-design-tools.md#9e9cabf8) — by Roches vd Walt 
+- **Spontaneo** → [general](../themes/general.md#8c5448aa) — by Beckett Zittlau-Johnson
+- **SportPulse** → [sports](../themes/sports.md#8e259939) — by Akhil Nair
+- **SportScale** → [sports](../themes/sports.md#8c386b80) — by Dan Burr
+- **Spot my Lift** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1ac243f9) — by Hannah B
+- **Spread Some Joy** → [social-and-community](../themes/social-and-community.md#54e01775) — by Jeremy Horne
+- **SpreadX** → [general](../themes/general.md#7111c963) — by User-55835137
+- **SquadFlow** → [general](../themes/general.md#69166dea) — by Ma Comfort
+- **Stack HQ -  Learn Fast. Build Smart. Launch Now. Spend Less.** → [developer-tools](../themes/developer-tools.md#ef76cd56) — by Linnzi Ek
+- **Stacker** → [finance-and-fintech](../themes/finance-and-fintech.md#0ed5ab36) — by Foster Hayes
+- **StageReel: KeynoteSpeakers.** → [marketing-and-content](../themes/marketing-and-content.md#bc7681b8) — by Dan Future Of Work Sodergren
+- **stAirCase** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#0d48ea82) — by Botond Biro
+- **Stake Your Challenge** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#f98a5090) — by Samuel Antwi
+- **StartFlow — ADHD Focus App ✨** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#8331d0a8) — by Imad Alhamo
+- **StationeryHQ Shopify Transfer App** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#7f16153f) — by Mark Sarpa
+- **Stay SAYF** → [health-and-wellness](../themes/health-and-wellness.md#8f3b62eb) — by Rufio Studio
+- **StayCurrent AI** → [finance-and-fintech](../themes/finance-and-fintech.md#7bff375a) — by Anissa Fiore
+- **StaySwap** → [travel-and-local](../themes/travel-and-local.md#65fcf85e) — by Broderick
+- **SteadyHandAI** → [general](../themes/general.md#d6e25fac) — by Ade Dewoll
+- **Steller's Jay Field Research Companion** → [education-and-learning](../themes/education-and-learning.md#fb02f26f) — by Dan Davis
+- **Stick2IT!** → [food-and-cooking](../themes/food-and-cooking.md#b10c34f0) — by Diceman Washington
+- **Stitch Your Family Office** → [finance-and-fintech](../themes/finance-and-fintech.md#a4c8ac4c) — by Steve
+- **StlyeFlow** → [marketing-and-content](../themes/marketing-and-content.md#dc5d7110) — by User-19147915
+- **STOCK ANALYZER** → [general](../themes/general.md#1b086cfc) — by User-53295714
+- **Stock Manager** → [finance-and-fintech](../themes/finance-and-fintech.md#c11379ca) — by Ndwano Emma
+- **Storage Monster - Microsoft 365 Clean Up** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#4bad207a) — by Marcel Haas
+- **Story Builder** → [general](../themes/general.md#e862e141) — by Thomas Verdel
+- **Story Whispers** → [creative-and-design-tools](../themes/creative-and-design-tools.md#b4d98d52) — by Happy Sisyphus
+- **Storymaker** → [creative-and-design-tools](../themes/creative-and-design-tools.md#0a4b3a0c) — by Abdulla Alali
+- **Strategy Pilot** → [marketing-and-content](../themes/marketing-and-content.md#f81bbd7e) — by Yuji Otsuka
+- **StrategyStudio** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#025d24be) — by Muhammad Zeeshan Zahid
+- **StratIQ - Free Demo: https://stratiqapp.com/demo** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#bbffddd6) — by Alek  Nikolic
+- **Stream/Share** → [creative-and-design-tools](../themes/creative-and-design-tools.md#b10c5e2d) — by Nick Pino
+- **Streamline Press** → [creative-and-design-tools](../themes/creative-and-design-tools.md#75aea2c8) — by Todd Anderbyrne
+- **Student OS** → [education-and-learning](../themes/education-and-learning.md#f62a3351) — by Javier Rosario
+- **Study Accelerator** → [education-and-learning](../themes/education-and-learning.md#ad87fc36) — by Ben Montgomery
+- **StudyBeat** → [education-and-learning](../themes/education-and-learning.md#add80f46) — by Keoni Keanu
+- **studychamp.app** → [education-and-learning](../themes/education-and-learning.md#05ba8187) — by Domenico M. Di Donna
+- **Style.AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#56e25ebc) — by Nitish Garg
+- **Styleswipper** → [general](../themes/general.md#bba83c73) — by Nyangoma Borg
+- **SubLedger — Because Subscriptions Can Drain You Dry** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#22230538) — by Michele Barard
+- **Subscriptionsmart** → [general](../themes/general.md#cfa26c8d) — by Malik Abdullah
+- **Substrayt** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b9db7bb9) — by jared palmer
+- **Sue** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#48dfff49) — by Dennis Stewart Stewart JR
+- **sunday table** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#f73fb10d) — by Nic Goodall
+- **Sunny University** → [education-and-learning](../themes/education-and-learning.md#8a18c2f4) — by Connor Rehn
+- **Superfecta Horse Racing App** → [games-and-entertainment](../themes/games-and-entertainment.md#8ba3ec5e) — by Oritsemeyiwa Abalo
+- **Surge** → [travel-and-local](../themes/travel-and-local.md#45e07516) — by Samuel Mwangi
+- **SwarmIQ** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#6feb5867) — by Jesutola Olusegun
+- **SwiftLedger** → [finance-and-fintech](../themes/finance-and-fintech.md#9fed5cbf) — by Yehoshua Fried
+- **Swircle** → [finance-and-fintech](../themes/finance-and-fintech.md#a12c11c2) — by Bjoern Guenzel
+- **Swoosh Academy** → [health-and-wellness](../themes/health-and-wellness.md#128f5d89) — by ogi Vukovic
+- **Symbio** → [education-and-learning](../themes/education-and-learning.md#a94c8d3a) — by Nora M
+- **Syncly – Your Family, Perfectly in Sync** → [general](../themes/general.md#411463c6) — by Sarita Pinto
+- **Synkro** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#480c5af7) — by Israel garcia
+- **Synth** → [general](../themes/general.md#1f9257c1) — by Kamal
+- **TAB Dossier** → [real-estate-and-home](../themes/real-estate-and-home.md#a6b44427) — by Daniel Pusateri
+- **TablePulse** → [food-and-cooking](../themes/food-and-cooking.md#bf94b488) — by Emeka Ogbonnaya
+- **Takeaway Roulette** → [developer-tools](../themes/developer-tools.md#4231043e) — by Jay Goodman
+- **Takshy** → [general](../themes/general.md#e762e014) — by Sameer YG
+- **TaleBot** → [general](../themes/general.md#22ebb681) — by RosaliaM
+- **Talk it Right!** → [education-and-learning](../themes/education-and-learning.md#dd7ea04d) — by Antonio Altamirano
+- **TankScript** → [general](../themes/general.md#1fc53819) — by Hong Yu Lau
+- **Tap2Win** → [games-and-entertainment](../themes/games-and-entertainment.md#6ed3f17b) — by Oluwamayowa Okeyoyin
+- **TapTapTune** → [games-and-entertainment](../themes/games-and-entertainment.md#38d10eeb) — by Giorgio G
+- **Task2AI** → [developer-tools](../themes/developer-tools.md#3fac97d6) — by Attila Nagy
+- **Taskcato** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#6c1040b1) — by Rene Turcios
+- **Taskmatch.pro** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#1acfbf69) — by Maks Chyhryk
+- **Taste** → [creative-and-design-tools](../themes/creative-and-design-tools.md#4fd0eaed) — by James Barnes
+- **TaxScanAI** → [finance-and-fintech](../themes/finance-and-fintech.md#ee8ba0f2) — by Mir Hussain
+- **TBCx** → [general](../themes/general.md#a27d68d1) — by User-48106678
+- **Tbilio** → [finance-and-fintech](../themes/finance-and-fintech.md#25145b46) — by Anri
+- **TeamRide Coordination** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#ae210cc6) — by User-38107167
+- **Tee Time Matches** → [sports](../themes/sports.md#aae1abf2) — by Michael Wilhoyt
+- **Temperature Map of the Winter Olympics** → [education-and-learning](../themes/education-and-learning.md#a961f238) — by Dhriti Verma
+- **Tenant Screen** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#3ea03aa9) — by Sdu Kunene
+- **TenantVoice** → [real-estate-and-home](../themes/real-estate-and-home.md#6ecf6013) — by MENAKA PRABU
+- **Tenure.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4ae2ae8c) — by skibo
+- **Terra Excelsior Realty** → [games-and-entertainment](../themes/games-and-entertainment.md#49dbb3d2) — by Gregory Van Buskirk
+- **TerraScope - Geopolitical Intelligence** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#e3853d9f) — by Adrian Summers
+- **TERRAWARE — Global Climate Intelligence Dashboard** → [climate-sustainability-and-energy](../themes/climate-sustainability-and-energy.md#20766d08) — by Vetri
+- **TerritoryIQ** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#0d15e1ea) — by Wilson Pun
+- **test** → [developer-tools](../themes/developer-tools.md#c1967d5c) — by min-seuong
+- **Test** → [general](../themes/general.md#5af90e5e) — by igrek
+- **Test Quest** → [developer-tools](../themes/developer-tools.md#363f02c3) — by Robert McCreary
+- **Test Your Bible Knowledge** → [general](../themes/general.md#eba3cf38) — by CRYSTAL HALE
+- **Testing** → [general](../themes/general.md#17e0d744) — by Raymmar Tirado
+- **Textory** → [general](../themes/general.md#1c532893) — by OnRope Pro
+- **The Agency** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#9b18c1bc) — by Feras Khatib - The Agency
+- **The AI Agent Soul Project** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#e1d1b40e) — by Rodrigo Florencio
+- **The AI Trading Alert System** → [finance-and-fintech](../themes/finance-and-fintech.md#a02b2e55) — by Everette Johnson
+- **The AppApp** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#42bad563) — by jox
+- **The biggest takeaway from the buildathon was the successful integration of traditional Brazilian financial systems with decentralized infrastructure on the **Gnosis Chain**, creating a compliant and scalable ecosystem for asset tokenization. The project demonstrated that regulatory compliance, specifically with **CVM Resolution 88**, can be treated as a core technical feature by embedding a **KYC Registry and Whitelist protocol** directly into the smart contracts to ensure that tokens are only minted for or transferred between validated participants.  Architecturally, the use of the **UUPS (Universal Upgradeable Proxy Standard)** for the `LoorToken.sol` contract proved essential for future-proofing the platform, allowing for necessary regulatory adjustments without disrupting the existing ledger. This was complemented by a robust payment layer utilizing the **Bcodex API**, where the implementation of **webhooks** and **idempotency logic (via txid)** ensured that fiat payments via Pix 2.0 were perfectly synchronized with the on-chain minting of tokens.  Furthermore, the development process highlighted that tokenization is only the first step toward true financial utility. The transition into **Phase 3 (Fintech)**—which incorporates **Gnosis Pay, Visa cards, and Smart Wallets (Safe)**—showcased how tokenized assets can bridge the gap to real-world spending. By leveraging tools like the **Account Kit SDK**, the team was able to abstract the complexity of multi-module wallet management, ultimately delivering a user experience that combines the speed of modern fintech with the security and transparency of blockchain technology.** → [finance-and-fintech](../themes/finance-and-fintech.md#e79047cb) — by HUGO GIALLANZA
+- **The Boardroom** → [developer-tools](../themes/developer-tools.md#5538613a) — by Juan Rodriguez
+- **The Butterfly Effect** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#29a05493) — by Dheeraj Kumar
+- **The Capability Engine** → [education-and-learning](../themes/education-and-learning.md#0c5d40c1) — by Amie Lockwood
+- **The Care Ratings** → [health-and-wellness](../themes/health-and-wellness.md#0e6f131d) — by Dave Tiatun
+- **The Career Edge** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#82143766) — by therealadele
+- **THE CLAW-ROOM.OS** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#7d4cbf5c) — by joel m
+- **The Daily Crack** → [health-and-wellness](../themes/health-and-wellness.md#2ab3b2d6) — by Mohammed  Alwahdanee
+- **The Epyon** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#e8e7bbad) — by Captain Campbell
+- **The Folio** → [marketing-and-content](../themes/marketing-and-content.md#6ab7a520) — by Shay Maraj
+- **The High Maintenance Traveler** → [travel-and-local](../themes/travel-and-local.md#6d647005) — by Shawna Kovach
+- **The Hive (Previously Engineering Launchpad)** → [social-and-community](../themes/social-and-community.md#980b09d0) — by Diego Renteria
+- **The Hypertrophy Lab** → [health-and-wellness](../themes/health-and-wellness.md#bd556fe4) — by chris persaud
+- **The Idea: ResQ AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#6c2cfd23) — by Muhammad Idrees khan
+- **The Last Fleet: Pacific** → [games-and-entertainment](../themes/games-and-entertainment.md#5773b355) — by Justin Soto
+- **The Layer - by Wing People** → [finance-and-fintech](../themes/finance-and-fintech.md#7e116ac0) — by Shaena Harrison (Wing Woman)
+- **The Learning Garden + H.BLUE Light** → [education-and-learning](../themes/education-and-learning.md#1c6c0a89) — by Jermaine Murphy
+- **The Life Project** → [social-and-community](../themes/social-and-community.md#942ffc93) — by harpreet singh
+- **The Merlin Project** → [social-and-community](../themes/social-and-community.md#6d743abc) — by ASHLEY WARNER
+- **The Move** → [games-and-entertainment](../themes/games-and-entertainment.md#e57e883c) — by Daniel Stein
+- **The Nanny App** → [health-and-wellness](../themes/health-and-wellness.md#e3ab17d4) — by Abdur Rehman
+- **The People's Postman** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#afd43625) — by Starving Capitalist
+- **The Reef by Mermaid at Any Age** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#0e3b2f1f) — by Mermaid Tiva
+- **The second chapter** → [social-and-community](../themes/social-and-community.md#7dcdaa04) — by J Arts
+- **The Style Pull** → [education-and-learning](../themes/education-and-learning.md#b5afd5a9) — by Natalyia C.
+- **Theme park Tycoon** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#d07a5db3) — by Elizabeth Solis
+- **ThesisMate** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#67dd8ae2) — by Dennis Nwanevu
+- **Think Like Legends: Build Your Council. Change Your Life in 7 Days.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b2917e31) — by Katrina Huang
+- **ThoughtAmp** → [general](../themes/general.md#189af080) — by Benjamin Kamp
+- **ThoughtFLow** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#63339816) — by dev
+- **Thread Fundraising Toolkit - free expert fundraising tools for the small charities that need them most** → [finance-and-fintech](../themes/finance-and-fintech.md#3502a771) — by Craig Linton
+- **ThreatOrb** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#794fb818) — by Sage Ensights
+- **Thrift IQ** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#8912a008) — by Venetia Morris
+- **Thrive** → [health-and-wellness](../themes/health-and-wellness.md#8d099c3f) — by Raja Biswas
+- **Time Made Clear for Early Stage Dementia Sufferers** → [health-and-wellness](../themes/health-and-wellness.md#818fb9ef) — by Daniella Sachs
+- **Timeable** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#c4f40ae9) — by Elizabeth  Alli
+- **Tinh Tu AI** → [general](../themes/general.md#20f484d2) — by Trung Le
+- **Tisher** → [general](../themes/general.md#ba9759da) — by Abdulmumini Haruna
+- **Titan Architect** → [developer-tools](../themes/developer-tools.md#c26119d9) — by David Oyelade
+- **To Build or Not To Build** → [developer-tools](../themes/developer-tools.md#2c0e9e74) — by Jeebs
+- **ToastyHumans** → [social-and-community](../themes/social-and-community.md#d13df4a7) — by Cristal Feliciano
+- **TokenGuard** → [general](../themes/general.md#d9e42264) — by dain russell
+- **TokenSMT** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#d0c38cee) — by Cris Sierra
+- **Tokn** → [developer-tools](../themes/developer-tools.md#d679e459) — by Fernando Comet
+- **Tolet** → [real-estate-and-home](../themes/real-estate-and-home.md#3bbcd372) — by jadapulavijayakumar reddy
+- **Tommi** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a53556ee) — by Dante Simon
+- **Toolora** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#0445d44e) — by Akin Labs
+- **ToonTake** → [general](../themes/general.md#596dc375) — by Rob Foggo
+- **TopicCue** → [general](../themes/general.md#c30e1128) — by Alexander Kabanov
+- **TorqTrip** → [travel-and-local](../themes/travel-and-local.md#24f692e4) — by User-57062970
+- **TotalAssist** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#923e9bd9) — by Neal Borowiak
+- **Toussaint** → [games-and-entertainment](../themes/games-and-entertainment.md#dffeaaa4) — by Nadine Toussaint
+- **Towerfall: Creed & Curse** → [games-and-entertainment](../themes/games-and-entertainment.md#fb40be14) — by Art Gui
+- **TowFlow** → [general](../themes/general.md#bacacfb7) — by Mohammed Mounir
+- **Tractionly** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#c32f21fb) — by Fatah Kahlouche
+- **TrainTrack** → [education-and-learning](../themes/education-and-learning.md#d5f008d7) — by Niki
+- **Travel Guides** → [games-and-entertainment](../themes/games-and-entertainment.md#878d0892) — by Miguel
+- **TreeMix** → [creative-and-design-tools](../themes/creative-and-design-tools.md#8938e1bd) — by Jesse Lamont
+- **Triage** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#a9c47041) — by Rutvik Panchal
+- **Trialyze** → [education-and-learning](../themes/education-and-learning.md#073d6fa4) — by Anna Grigoryan
+- **Trimly** → [creative-and-design-tools](../themes/creative-and-design-tools.md#6cf72e4e) — by MOHAMED RHOUMA
+- **Trip Mate** → [travel-and-local](../themes/travel-and-local.md#d12af86d) — by User-56683710
+- **TripFoto** → [travel-and-local](../themes/travel-and-local.md#5f21ed24) — by M B
+- **TripTailor** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#b069c92f) — by carl marquina
+- **TripTogether** → [travel-and-local](../themes/travel-and-local.md#2ac11869) — by Caluna XXIV
+- **TriSync** → [health-and-wellness](../themes/health-and-wellness.md#000dcb20) — by Ben
+- **TrnsndWellness Mobile App** → [health-and-wellness](../themes/health-and-wellness.md#16a13b60) — by Nicole S
+- **True North** → [finance-and-fintech](../themes/finance-and-fintech.md#c0e57170) — by Sophia Fahlen
+- **Tuck In Stories Weaver** → [creative-and-design-tools](../themes/creative-and-design-tools.md#ade3ed06) — by Jean Chan
+- **TURNO — AI-Powered Freelance Staffing Marketplace for Hospitality** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#a14f636b) — by MrGeorge Enriquez
+- **Tutorly** → [education-and-learning](../themes/education-and-learning.md#559c5ec5) — by User-56624275
+- **Twinly AI** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#678a485d) — by Melvin John
+- **UK National Diving Regulator Register** → [general](../themes/general.md#718917c2) — by Alistair Reynolds
+- **uMic.me** → [social-and-community](../themes/social-and-community.md#6848f2bb) — by Stuart Schmukler
+- **Under the Desk** → [general](../themes/general.md#1ca306b2) — by Susie Brice
+- **UnderLens** → [education-and-learning](../themes/education-and-learning.md#6181f413) — by Dylan Beasley
+- **understand a concept, no matter how hard you think it is.** → [creative-and-design-tools](../themes/creative-and-design-tools.md#c86c9fca) — by bana  Adas
+- **UNDRGRND** → [creative-and-design-tools](../themes/creative-and-design-tools.md#34d5b86d) — by Alesa Balaj
+- **Ungroup** → [social-and-community](../themes/social-and-community.md#6af6f256) — by Heather Teysko
+- **Unhide** → [education-and-learning](../themes/education-and-learning.md#2464824e) — by George Ofulu
+- **Unigames** → [general](../themes/general.md#ee3339a2) — by michael y
+- **Untamed OS** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#64228ec2) — by Derek Morris
+- **UpRiser - AI Life Optimizer** → [health-and-wellness](../themes/health-and-wellness.md#0661e095) — by Iulian S. Tuca
+- **UX Feedback App** → [developer-tools](../themes/developer-tools.md#293da958) — by DZ Nodes
+- **UXBoost AI** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#562c3849) — by Harika
+- **Vaani** → [health-and-wellness](../themes/health-and-wellness.md#b74b5d70) — by Shipra M
+- **Vaiis** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#379f7f60) — by Niel Chen
+- **VALORA: The bridge between your Money and Values** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4eaa0626) — by Malek Barkallah
+- **Van-2-School** → [education-and-learning](../themes/education-and-learning.md#c8700c13) — by Alex Curtin
+- **Vanya Journey** → [health-and-wellness](../themes/health-and-wellness.md#61102a7e) — by ENJOY HUANG
+- **VC Lens** → [finance-and-fintech](../themes/finance-and-fintech.md#53726496) — by Mehmet Gonullu
+- **VectraFlow** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#823d6545) — by Digital.workeer
+- **Velora — Beauty & Wellness Booking Platform** → [developer-tools](../themes/developer-tools.md#1ad7f2f9) — by ddd sssde
+- **VendeYa — Turn Any Phone Into a Street-Seller Growth Engine** → [creative-and-design-tools](../themes/creative-and-design-tools.md#a513299d) — by Andree Salazar
+- **Veracity** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#4646593e) — by Nabiha Khwaja
+- **VerifID** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#0e18d784) — by Imoh Okon
+- **Vernon Beekeeping Community** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#6442522e) — by Ryan Didham
+- **Vesuvius** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#00a18592) — by User-56651025
+- **Vethub** → [general](../themes/general.md#9c0d2b8a) — by Aghiles
+- **Vibe Blocks (Demo project)** → [developer-tools](../themes/developer-tools.md#689664ed) — by Eris Taylor
+- **Vibe Check** → [food-and-cooking](../themes/food-and-cooking.md#11717240) — by Andreas Arghyrou
+- **VIBE MATCHER** → [social-and-community](../themes/social-and-community.md#54d8d3c5) — by Anamika Bajpai
+- **Vibe Tracker** → [general](../themes/general.md#d51e8720) — by David Hughes
+- **VibeBlox** → [developer-tools](../themes/developer-tools.md#6d686287) — by Pitch Junkie
+- **VibeCheck / AdBrain: Predict How Brains React to Ads Before Spending a Dollar** → [marketing-and-content](../themes/marketing-and-content.md#59f427f6) — by Shubham
+- **VibeCost** → [finance-and-fintech](../themes/finance-and-fintech.md#5afe0a57) — by Mrinal Pant
+- **VibeMapper** → [games-and-entertainment](../themes/games-and-entertainment.md#8b60751a) — by Scott Perkins
+- **VibePM** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#bece7d69) — by anikin  kings
+- **VibeTools** → [general](../themes/general.md#86fd100c) — by Ogho Enuku
+- **videoReady** → [marketing-and-content](../themes/marketing-and-content.md#d6677079) — by Samuel Oluwagbami
+- **VideoSnapper Pro** → [creative-and-design-tools](../themes/creative-and-design-tools.md#17fea23c) — by Abbas Ali
+- **VidFlow** → [creative-and-design-tools](../themes/creative-and-design-tools.md#444f49a7) — by Telli Koroma 
+- **VidPro** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#1254a27e) — by User-27299153
+- **Viridia** → [health-and-wellness](../themes/health-and-wellness.md#4c21a91f) — by S Z
+- **Visa Client Portal and CRM** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#04e84246) — by Rolla Technology
+- **Vision Quality Hub** → [general](../themes/general.md#9e320334) — by Joaquin Castellanos
+- **Visual Encyclopaedia** → [education-and-learning](../themes/education-and-learning.md#de924cea) — by Theodore Elijah
+- **Visual experiments** → [general](../themes/general.md#2ab27f58) — by Yan Liu
+- **VitaFlow – Active Aging Made Easy** → [health-and-wellness](../themes/health-and-wellness.md#59a5937f) — by Joseph
+- **VITAL (HEALTH APP) 1$ A MONTH!!!** → [education-and-learning](../themes/education-and-learning.md#942d3b2f) — by YIP Labs
+- **Viva- Ai Powered Diabetes Management** → [general](../themes/general.md#0caaf1dc) — by Kayla Life
+- **Vizable - Vibe Analytics** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#d75d2083) — by Eric Summers
+- **Voc2Go** → [education-and-learning](../themes/education-and-learning.md#df49b58c) — by Kata Marjai
+- **Voc2Go app** → [education-and-learning](../themes/education-and-learning.md#281a6878) — by User-39425108
+- **Vocabulous** → [education-and-learning](../themes/education-and-learning.md#6f0f0eba) — by Nathaniel Helland
+- **Voice Persona AI** → [general](../themes/general.md#531cca0c) — by Krishnamurthy Kandregula V S S V P
+- **VoiceCafe** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#30660651) — by Warta Evo
+- **VoiceID — Biometric Voice Authentication** → [education-and-learning](../themes/education-and-learning.md#5ea47dff) — by Aniss Driss
+- **VoisDesk** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#4d1035d4) — by Anand k
+- **Voix** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#ec6a379a) — by Xenia Leshchenko
+- **Vote2Eat** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#4735d38c) — by Graeme Carey
+- **Vouch** → [developer-tools](../themes/developer-tools.md#771c1281) — by Cindi Fitzmaurice
+- **voxlaunch-ai** → [marketing-and-content](../themes/marketing-and-content.md#1ce1feab) — by roy de kleijn
+- **Voyager** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#7605447c) — by Designer Malcolm
+- **Vridhin - Emotional Intelligence for Kids | Scenario-based Learning** → [education-and-learning](../themes/education-and-learning.md#09be0151) — by Soumyajit Dasgupta
+- **VulnGuard AI** → [privacy-security-and-trust](../themes/privacy-security-and-trust.md#4999ee85) — by Hammad
+- **Vëyl** → [education-and-learning](../themes/education-and-learning.md#305bfa46) — by Evan-Jordan
+- **Wait Watchers™  We Are Flipping the Script on Long Lines** → [travel-and-local](../themes/travel-and-local.md#f5bbe4dd) — by Joel Archer
+- **Wantit** → [creative-and-design-tools](../themes/creative-and-design-tools.md#2db745d4) — by Ting Teng
+- **Wantit** → [creative-and-design-tools](../themes/creative-and-design-tools.md#a8d80371) — by luna mok
+- **Wardian - Release Management Intelligence** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#67f3842a) — by Ryan Hoffman
+- **Wariskhan** → [general](../themes/general.md#c7d9fa82) — by Wariskhan3300770
+- **Washly** → [general](../themes/general.md#5ec978b1) — by Vamsi venkat
+- **Watarank** → [games-and-entertainment](../themes/games-and-entertainment.md#1e966c02) — by Ricardo Guia
+- **WAvefl** → [general](../themes/general.md#bdb66297) — by Justin B
+- **WavStamp** → [creative-and-design-tools](../themes/creative-and-design-tools.md#ca9ce96f) — by Dana
+- **Waya** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#dc70df0d) — by sultan  haidar
+- **Web23 Connect** → [crypto-web3-and-blockchain](../themes/crypto-web3-and-blockchain.md#adf2d09d) — by Tyler Donaldson
+- **WebClinic** → [accessibility-and-inclusion](../themes/accessibility-and-inclusion.md#1aef3905) — by Solomon O.
+- **WebinarOps Agent** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#bbb7bf15) — by Appu Murugan
+- **Website Homepage Visitor Monetizer > transforms visitors into employees and satisfied customers.** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#2f47572f) — by Orhan Ayhan
+- **WeReply** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#c91807d4) — by Julius Domingo
+- **What would you do?** → [games-and-entertainment](../themes/games-and-entertainment.md#e9c6e5d3) — by User-49243394
+- **Whats my CQ?** → [general](../themes/general.md#c30c8da5) — by Tarak Uday
+- **Where Was I?** → [general](../themes/general.md#1211d41d) — by Dave Machado
+- **WhisperTales** → [general](../themes/general.md#ed5fda59) — by User-30440279
+- **Whistle** → [sports](../themes/sports.md#9e781859) — by Mark
+- **Whistle - Football social network** → [sports](../themes/sports.md#d7c383a1) — by User-55810302
+- **Whitest Label CRM** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#29783d85) — by User-56564534
+- **WhoCalled.fyi** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#66007bb2) — by User-56461173
+- **Whocandoit** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#40275aac) — by Rafael Morelli
+- **Whole Learning Coach** → [education-and-learning](../themes/education-and-learning.md#49dbd67f) — by Nikala Asante
+- **WingMan** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#7852ec32) — by Emmanuel Ehon
+- **WiseAwake** → [general](../themes/general.md#af08fc8d) — by JD
+- **With-AI Secure Workspace** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#50828024) — by With AI
+- **Withdrawn** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#2cd00267) — by L V
+- **Witness Daily Dashboard** → [general](../themes/general.md#881aa2bc) — by Chet Thakkar
+- **Wofmate** → [social-and-community](../themes/social-and-community.md#cb003631) — by Nahatai
+- **Word Drop** → [games-and-entertainment](../themes/games-and-entertainment.md#aecdde5e) — by Angel Olivera
+- **Workflow Translator** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#678566f0) — by Amy Frank
+- **Workout tracker goal** → [health-and-wellness](../themes/health-and-wellness.md#dc0a7b17) — by Selvin Fernandes
+- **WorkVault** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#642177c2) — by Eric Martell
+- **World Invaders** → [games-and-entertainment](../themes/games-and-entertainment.md#8ca2a109) — by Merlyn
+- **World's Most Famous Taco Bell** → [travel-and-local](../themes/travel-and-local.md#b4d1b1ef) — by User-50033677
+- **WrapGenie** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c0fdbb36) — by Katie Stipec
+- **Writer Craft: The AI Architect for Your Next Book** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#c5e143f5) — by Chilled Fish
+- **WriteUP** → [creative-and-design-tools](../themes/creative-and-design-tools.md#a1b924e5) — by David Wong
+- **WTF - Where’s The Fish?** → [general](../themes/general.md#35c9b3c8) — by Wayne Clifford
+- **Wörld** → [games-and-entertainment](../themes/games-and-entertainment.md#9628384f) — by MUNDHIR ALI
+- **X L.E.R.T.ai** → [finance-and-fintech](../themes/finance-and-fintech.md#ffb30f22) — by A.Christopher Saint Michael
+- **X180** → [general](../themes/general.md#c956ec90) — by Jack Frost
+- **x247 Rewards** → [general](../themes/general.md#c10edac2) — by Prashant Maurya
+- **xRelay** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#84be8a7d) — by Vladimir Denisov
+- **Yard-Mania** → [family-kids-and-parenting](../themes/family-kids-and-parenting.md#52aadf2a) — by Viktor Baumann
+- **YATS: Yet Another T Shirt** → [general](../themes/general.md#b93ab2cd) — by Safwan Rashid
+- **Yearbook** → [health-and-wellness](../themes/health-and-wellness.md#87e110ba) — by Victor Mutunga
+- **Yeti Journal — A Symptom & Emotion Tracker for Kids** → [education-and-learning](../themes/education-and-learning.md#107f5b98) — by Daryl Lantz
+- **YieldPilot** → [finance-and-fintech](../themes/finance-and-fintech.md#8fcc5145) — by Joshua Koontz
+- **Yo decreto** → [health-and-wellness](../themes/health-and-wellness.md#53753908) — by Amandai
+- **Your Pet's Vet Tech Buddy** → [education-and-learning](../themes/education-and-learning.md#85c68541) — by ershad mahmood
+- **Your Priorities Sherpa** → [productivity-and-personal-tools](../themes/productivity-and-personal-tools.md#847147d7) — by Shari Henry
+- **Your Thesis Supporter** → [education-and-learning](../themes/education-and-learning.md#9a6ae4ed) — by fra cotta
+- **YouRange** → [creative-and-design-tools](../themes/creative-and-design-tools.md#54d64a23) — by DY
+- **Youth Basketball Development Program** → [health-and-wellness](../themes/health-and-wellness.md#80ff1ba6) — by Dan Fenton
+- **YouTube Sidekick** → [marketing-and-content](../themes/marketing-and-content.md#7a6b47d6) — by David Alex
+- **YumPlanner.org** → [food-and-cooking](../themes/food-and-cooking.md#22bd42f2) — by stuart radforth
+- **zavi** → [finance-and-fintech](../themes/finance-and-fintech.md#87eb9c46) — by Hylism
+- **Zelvra** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#29c9ae42) — by Pedro Cardona
+- **Zeno** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#088d47a0) — by Affan Ahamed
+- **Zeq.dev - The Deterministic Physics Layer for AI & Engineering** → [developer-tools](../themes/developer-tools.md#43be81f2) — by Zeq
+- **ZkPilot** → [ai-agents-and-agentic-systems](../themes/ai-agents-and-agentic-systems.md#415b4c37) — by Isaac Havertz
+- **Zniche** → [marketing-and-content](../themes/marketing-and-content.md#b4548736) — by Saadia_Asghar000
+- **Zombie apocalypse game** → [games-and-entertainment](../themes/games-and-entertainment.md#3a7925d3) — by Greg the Jordan
+- **Zoodle** → [games-and-entertainment](../themes/games-and-entertainment.md#fe3f27e2) — by Evan  Wise
+- **Zyphora: Visual Cloud ERP for HVAC & Plumbing Professionals** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#4b62a5a1) — by trays trays
+- **تطبيق سجاد** → [general](../themes/general.md#14d0bd48) — by احمد نبيل
+- **“Yusuf Portfolio (Brag Sheet** → [games-and-entertainment](../themes/games-and-entertainment.md#663f4e93) — by Yusuf Muhammad sunusi
+- **✨MiCare: MindCare✨** → [health-and-wellness](../themes/health-and-wellness.md#6f9527f1) — by Talitha Syifa Al Fath
+- **🚀 EraseAI — The AI Firewall for Machine Unlearning** → [b2b-saas-and-business](../themes/b2b-saas-and-business.md#8672d73d) — by Shaikh Firdous Mahmood

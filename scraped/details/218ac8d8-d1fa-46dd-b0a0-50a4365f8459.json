@@ -1,0 +1,272 @@
+{
+  "id": "218ac8d8-d1fa-46dd-b0a0-50a4365f8459",
+  "name": "ClearHeart Jr.",
+  "description": "Little steps, lighter heart.",
+  "thumbnailUrl": "/objects/uploads/838f65d6-3922-4355-afa9-a1daae6570c7",
+  "demoUrl": "https://clearheartjr.com",
+  "replitProjectUrl": "https://replit.com/@cathynelson20/ClearHeartJr",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42604681",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 15,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T00:09:05.604Z",
+  "updatedAt": "2026-04-08T00:15:32.951Z",
+  "tags": [
+    {
+      "id": "db4c6e50-2ce7-416e-aa90-fabce9c97364",
+      "name": "kids"
+    },
+    {
+      "id": "e6999ae5-3d6e-4038-b539-571140171300",
+      "name": "clearheart"
+    },
+    {
+      "id": "79c6d568-5bb6-4ebd-83ce-120106b53c98",
+      "name": "journal"
+    },
+    {
+      "id": "2088267c-c658-441a-b482-688ed59b9751",
+      "name": "private"
+    },
+    {
+      "id": "c4305821-c667-4782-bd60-002cd7835ebc",
+      "name": "quotes"
+    }
+  ],
+  "user": {
+    "id": "42604681",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Cathy N",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIPGUfBUDaVEeLvy7GRxMfrMd79EsrNvqCcibu1YvbTsE4YKQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a1498134-b420-448e-8dbb-bcf690613603",
+      "title": "Help kids show up for themselves in the midst of the stressful lives they live these days.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@42604681/My-Clear-Heart",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42604681",
+      "projectId": "218ac8d8-d1fa-46dd-b0a0-50a4365f8459",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T21:25:10.132Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T21:25:07.947Z",
+      "updatedAt": "2026-03-26T21:25:10.394Z"
+    },
+    {
+      "id": "52e2770c-5795-4369-84d3-3d91684c498c",
+      "title": "ClearHeart Jr. gives you a private 30-second daily check-in so you can set your intention before the noise starts \u2014 and keep it on your home screen all day.",
+      "description": "Added 38 languages, uploaded to App Store, failed, started process with Google Play, got tripped up, currently posting successfully to both stores and waiting for approval, made a lean canvas, revenue cat integrated fine, planned for release of ClearHeart and ClearHeartPro which I am trying to complete in this buildathon if I survive!",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42604681",
+      "projectId": "218ac8d8-d1fa-46dd-b0a0-50a4365f8459",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:55:52.580Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T18:50:36.242Z",
+      "updatedAt": "2026-04-02T15:56:42.207Z"
+    },
+    {
+      "id": "30c1a80e-2cce-4965-a779-957d388ecb10",
+      "title": "Week 3 - Launch",
+      "description": "I have a 21 day sprint planned for the month of April.  I have claimed digital real estate for the ClearHeartApp across LinkedIn, YouTube, X,  TikTok, FB (Reels), Instagram (Threads), Reddit, ProductHunt, and IndieHackers.  \"Our Story,\" which appears on our website, is now published to Medium (Why I Built an App That Shows Everyone the Same Thing  https://medium.com/p/d41bd8b83ad2), and will be broken up as X threads and Insta carousel material starting next week.  Days 1-7 are my ignition phase, getting visibility and a little traction.  Days 8-14 are the amplification phase, where I will press forward with a #onethoughtoneworld campaign.  Days 15-21 are the movement building phase, which will include the #ClearHeart21DayChallenge.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@cathynelson20/ClearHeartJr",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42604681",
+      "projectId": "218ac8d8-d1fa-46dd-b0a0-50a4365f8459",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:25:01.295Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T15:55:39.096Z",
+      "updatedAt": "2026-04-09T15:25:01.619Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

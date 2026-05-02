@@ -1,0 +1,268 @@
+{
+  "id": "f1fbcf84-b310-419d-8bca-493057d72ce0",
+  "name": "Betoch",
+  "description": "A platform for renting and buying houses in Addis Ababa, Ethiopia. Search properties by location, price, and type. Built with modern web technologies as part of the Buildathon challenge. \ud83c\udfe1\ud83c\uddea\ud83c\uddf9",
+  "thumbnailUrl": "/objects/uploads/8245b6d2-7a61-4684-bc12-28d2d4945567",
+  "demoUrl": "https://betoch--lakachew1.replit.app",
+  "replitProjectUrl": "https://replit.com/@lakachew1/Betoch",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39297840",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:41:30.074Z",
+  "updatedAt": "2026-04-16T13:25:02.524Z",
+  "tags": [
+    {
+      "id": "90207663-dbf4-401d-ac85-a7c2ee7fd39a",
+      "name": "buy house"
+    },
+    {
+      "id": "eb57364d-5c24-4c64-bdcf-5376e9579548",
+      "name": "sell house"
+    },
+    {
+      "id": "ca4d9dd8-cedc-48fd-b52f-82d9b2aa4bcd",
+      "name": "real estate"
+    },
+    {
+      "id": "24626d47-bd31-4c1f-9f9b-2ad461216ea9",
+      "name": "house rent"
+    }
+  ],
+  "user": {
+    "id": "39297840",
+    "firstName": "Lakachew Tadesse",
+    "lastName": "Lakew",
+    "displayName": "Lakachew Tadesse Lakew",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK3_8_P4HdUtv_C7qgVvkvmY0vHmVvG9xkXB9Eu7Wm2Ts2SiWGqWg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "054c293a-4eea-4f69-a80c-37587dd2c4b1",
+      "title": "Trying to solve Addis Ababa, Ethiopia house rent, sell, and buying problem.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39297840",
+      "projectId": "f1fbcf84-b310-419d-8bca-493057d72ce0",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:31:44.835Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T14:31:44.872Z",
+      "updatedAt": "2026-03-26T14:31:44.872Z"
+    },
+    {
+      "id": "7a37455b-6f0c-4285-9a8d-b1a6047d9c17",
+      "title": "Home seekers in Addis Ababa struggle to find trustworthy, complete, and up\u2011to\u2011date rental and sale listings because options are scattered across multiple platforms with no verification, making it hard to see all available choices and avoid fake listings.",
+      "description": "\"No pivot \u2013 the core idea of Betoch (houses) remains the same. However, I made significant updates this week: I integrated and polished the front\u2011end content and design, and I completed Phase 1 of the dashboard development. This phase establishes the full technical backbone \u2013 a production\u2011ready Node.js/Express server with PostgreSQL database, JWT\u2011based role access (customer, agent, admin), complete REST APIs, and seed data for realistic testing. So it's a major update in implementation, not a change in concept.\"",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39297840",
+      "projectId": "f1fbcf84-b310-419d-8bca-493057d72ce0",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T13:40:52.335Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T07:49:59.771Z",
+      "updatedAt": "2026-04-02T14:43:39.533Z"
+    },
+    {
+      "id": "25982e11-e4bf-421b-9713-aa78d84d83a3",
+      "title": "Week 3 - Launch",
+      "description": "My distribution strategy focuses on meeting Ethiopian home seekers where they already spend their time \u2013 mainly TikTok and Telegram. I will also use Facebook and Instagram to reach the Ethiopian diaspora and foreign residents.\n\nSpecifically, I plan to:\n\n- Post at least two TikTok videos per week showcasing property listings, agent tips, and success stories.\n- Create a Telegram channel for daily updates, new listings, and direct engagement with serious leads.\n- Use Facebook and Instagram for longer\u2011form content, community building, and targeting Ethiopians abroad.\n\nMonetisation & partnerships:\n- Offer a free plan that allows one active listing per agent/landlord.\n- Charge a small fee for priority listings* (e.g., featured placement, higher visibility).\n- Partner with real estate developers by offering free basic listings for the first year to attract inventory. Once the platform gains traction, introduce a premium post (e.g., banner ads, top search results) at a modest price.\n\nAdditional tactics I will explore:\n- Referral program \u2013 reward users who bring in new agents or landlords.\n- Local SEO \u2013 optimise for searches like \u201chouses for rent in Bole\u201d to capture organic traffic.\n- Agent outreach \u2013 visit real estate offices in Addis Ababa to onboard them directly.\n- In\u2011app sharing \u2013 allow users to share property listings to their own Telegram and TikTok, turning customers into promoters.\n\nOnce Betoch has a critical mass of active clients, I will gradually scale paid options while keeping the core search experience free for home seekers.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39297840",
+      "projectId": "f1fbcf84-b310-419d-8bca-493057d72ce0",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:10:13.547Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T15:10:13.593Z",
+      "updatedAt": "2026-04-09T14:18:33.252Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

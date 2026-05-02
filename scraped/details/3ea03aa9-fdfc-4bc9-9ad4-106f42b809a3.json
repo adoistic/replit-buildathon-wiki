@@ -1,0 +1,272 @@
+{
+  "id": "3ea03aa9-fdfc-4bc9-9ad4-106f42b809a3",
+  "name": "Tenant Screen",
+  "description": "A dedicated screening portal specifically for co-living. Applicants complete an AI-driven 'Scenario Interview' where they react to common roommate disputes (e.g., 'A roommate leaves dishes in the sink'). AI uses Predictive Analytics to match applicants to existing household 'cultures' and predicts the likelihood of 'cascading vacancies'.",
+  "thumbnailUrl": "/objects/uploads/ee6fc419-f473-41d0-807c-29caf90fbe9f",
+  "demoUrl": "https://00877f41-5101-4011-a6ff-ad58246cf06d-00-12ve3672kjhcy.picard.replit.dev/",
+  "replitProjectUrl": "https://replit.com/@SduKunene/Tenant-Insight-Engine",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "25836019",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 6,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-07T18:25:49.380Z",
+  "updatedAt": "2026-04-09T17:30:32.954Z",
+  "tags": [
+    {
+      "id": "2a8b3614-264d-41c5-a940-5e9676ac296f",
+      "name": "perfecttenant"
+    },
+    {
+      "id": "b50bfbfa-b545-4976-abe2-b7472c914e48",
+      "name": "behaviorpredict"
+    },
+    {
+      "id": "427e81d1-bcf7-4a86-92ab-437fd41defe8",
+      "name": "predicttenants"
+    },
+    {
+      "id": "65200513-d639-4e3c-a23c-5c663d20c246",
+      "name": "reduceconflict"
+    },
+    {
+      "id": "ead92ebe-2b69-4fd3-ac92-102190ed3026",
+      "name": "autoscreening"
+    }
+  ],
+  "user": {
+    "id": "25836019",
+    "firstName": "Sdu",
+    "lastName": "Kunene",
+    "displayName": "Sdu Kunene",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "569524da-064a-4dab-b5fe-418df9567189",
+      "title": "Week 3 - Launch",
+      "description": "To distribute TenantScreen effectively, we'll focus on where landlords and renters already operate\u2014platforms like Zillow, Apartments.com, and Craigslist\u2014by funneling users into your AI screening tool. We will leverage communities on Reddit for early traction, and create short-form content on TikTok and Instagram to highlight real roommate problems and your solution.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@25836019/Tenant-Insight-Engine",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "25836019",
+      "projectId": "3ea03aa9-fdfc-4bc9-9ad4-106f42b809a3",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T07:45:38.845Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T07:45:34.406Z",
+      "updatedAt": "2026-04-08T07:45:39.107Z"
+    },
+    {
+      "id": "cf8022a0-802d-4d35-8570-95aee2c69824",
+      "title": "I am solving a hidden but costly problem in co-living: bad tenant/roommate matches that lead to conflict, turnover, and lost money.",
+      "description": "I updated this week.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@25836019/Tenant-Insight-Engine",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "25836019",
+      "projectId": "3ea03aa9-fdfc-4bc9-9ad4-106f42b809a3",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T07:51:06.990Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T07:51:02.751Z",
+      "updatedAt": "2026-04-08T07:51:07.251Z"
+    },
+    {
+      "id": "6dbe8ad9-e121-42bc-895b-6024a4f5fb82",
+      "title": "I am solving the problem of unpredictable and incompatible tenant matches that lead to conflict, turnover, and financial loss in co-living environments.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@25836019/Tenant-Insight-Engine",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "25836019",
+      "projectId": "3ea03aa9-fdfc-4bc9-9ad4-106f42b809a3",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-08T07:53:46.505Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T07:53:42.779Z",
+      "updatedAt": "2026-04-08T07:53:46.780Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

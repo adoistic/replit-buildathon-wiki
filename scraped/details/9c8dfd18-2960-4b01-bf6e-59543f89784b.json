@@ -1,0 +1,272 @@
+{
+  "id": "9c8dfd18-2960-4b01-bf6e-59543f89784b",
+  "name": "Mamba Vision",
+  "description": "ai basketball coach that records your practice sessions and gives you feedback on how to improve and shoot better to start. vision is to start with coaching for shooting then build out dribbling and then in game decision making :)  ",
+  "thumbnailUrl": "/objects/uploads/1ac92a29-cac0-4d80-b3c9-5ecfd4eca13c",
+  "demoUrl": "https://mamba-vision.replit.app/",
+  "replitProjectUrl": "https://replit.com/@jeff429/Shot-Coach",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "41651328",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 20,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T21:05:45.816Z",
+  "updatedAt": "2026-03-27T07:14:18.105Z",
+  "tags": [
+    {
+      "id": "242a9c13-d646-4944-9b64-e3132ae83862",
+      "name": "basketball"
+    },
+    {
+      "id": "35e9c486-a938-480b-881f-1f50f0d58298",
+      "name": "sports"
+    },
+    {
+      "id": "5a04190d-3599-434f-9cb5-e9ae7c3a68cc",
+      "name": "ai health"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    }
+  ],
+  "user": {
+    "id": "41651328",
+    "firstName": "j",
+    "lastName": "w",
+    "displayName": "j w",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJio2I5llaE_EiqC4z2eCTN_et2qh6M4y3m9TzJ7LYRpfeEtQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "61ce20dd-b162-4db4-99ad-4112207bcc28",
+      "title": "ai basketbll coach to help hoopers shoot better and more consistently",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jeff429/Shot-Coach",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41651328",
+      "projectId": "9c8dfd18-2960-4b01-bf6e-59543f89784b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:56:25.074Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:56:25.109Z",
+      "updatedAt": "2026-03-26T15:56:25.109Z"
+    },
+    {
+      "id": "5b484aed-eb79-4830-97d6-dc0f6f0b5a30",
+      "title": "build a real time basketball coach for shooting better that's always available and cheaper than a personal trainer",
+      "description": "Started building the mobile app UIUX and will start on the actual build process now. I've been too much of a perfectionist but ready to commit now that I've implemented the feedback from Raymar and some other folks in the community in terms of architecture planning and now just full sendingggg",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jeff429/Shot-Coach",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41651328",
+      "projectId": "9c8dfd18-2960-4b01-bf6e-59543f89784b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T20:51:10.183Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T20:51:05.941Z",
+      "updatedAt": "2026-04-02T20:51:10.526Z"
+    },
+    {
+      "id": "0576b2d0-7985-46a9-b625-3e00fb35d09d",
+      "title": "Week 3 - Launch",
+      "description": "Build and show off MVP with hook n demo videos and slideshows to easily show off product at scale",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jeff429/Shot-Coach",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41651328",
+      "projectId": "9c8dfd18-2960-4b01-bf6e-59543f89784b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:56:02.384Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:55:58.715Z",
+      "updatedAt": "2026-04-09T15:56:02.710Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

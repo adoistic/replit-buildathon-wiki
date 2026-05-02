@@ -1,0 +1,272 @@
+{
+  "id": "5c86ce3e-3402-4e72-8cba-9b6470ac88e5",
+  "name": "SkillCircle",
+  "description": "SkillCircle is a peer-to-peer skill exchange platform where anyone can trade skills for free \u2014 \"I'll teach you X if you teach me Y\".\n\nUsers create profiles listing \"Skills I Can Teach\" and \"Skills I Want to Learn\". Our smart reciprocal matching engine instantly shows perfect swaps first. Users connect via in-app real-time text chat + voice/video calls, book sessions on a shared calendar, earn skill badges & reputation, and engage in a public feed with \u201cSkill of the Day\u201d.\n\nIt's not another course site \u2014 it's a living community of mutual teaching and learning, built for college students, young designers & developers, creative professionals, and anyone who wants to grow by sharing.\n\nHeavy use of Replit Agent 4 for matching logic, chat, AI skill suggestions, and more.",
+  "thumbnailUrl": "/objects/uploads/7d91bb9d-c92d-482b-976e-a1323b5c01e3",
+  "demoUrl": "https://skill-circle.replit.app/",
+  "replitProjectUrl": "https://replit.com/@hemalpawra/Skill-Circle",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51156860",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 32,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T14:48:14.716Z",
+  "updatedAt": "2026-04-10T16:19:16.543Z",
+  "tags": [
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "a3a6f58b-88f0-4055-b667-e6cda82e2f61",
+      "name": "replit agent 4"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "d85799db-8632-4d9b-b4e0-7d682993f8d2",
+      "name": "collaboration"
+    }
+  ],
+  "user": {
+    "id": "51156860",
+    "firstName": "Hemal",
+    "lastName": "Singh",
+    "displayName": "Hemal Singh",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJfceD-SCp8ZBXjT9KGDc4iOpzg93OkcOLFwQkoj4UpN4pMBFs=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "181c5bbf-2bc5-46f5-a391-3f357bcebb2b",
+      "title": "Many people want to learn specific skills but struggle with expensive courses, lack of real interaction, and difficulty finding the right peer who can teach them in exchange for what they know.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@hemalpawra/Skill-Circle",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51156860",
+      "projectId": "5c86ce3e-3402-4e72-8cba-9b6470ac88e5",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:23:41.811Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:23:41.846Z",
+      "updatedAt": "2026-03-26T15:23:41.846Z"
+    },
+    {
+      "id": "fc0dd4b6-c265-410f-93f9-3fbed6c6683d",
+      "title": "Many people want to learn new skills but struggle with expensive one-way courses and difficulty finding peers to teach in exchange for what they know.",
+      "description": "No major pivot. Focused on building core features: auth, profile setup with teach/learn skills, home feed, and reciprocal matching using Replit Agent 4.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@hemalpawra/Skill-Circle",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51156860",
+      "projectId": "5c86ce3e-3402-4e72-8cba-9b6470ac88e5",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T16:04:40.123Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T16:04:36.153Z",
+      "updatedAt": "2026-04-02T16:04:40.396Z"
+    },
+    {
+      "id": "dc860f9e-5f46-4896-849e-0f560bd0ba6b",
+      "title": "Week 3 - Launch",
+      "description": "To distribute skillcircle I'm sharing updates on x and linkedin with video demo and app link.\n\nPosting in relevant Discord communities, Reddit (r/learnprogramming, r/design, r/Entrepreneur).\nPlanning to soft launch as usability and functionality testing with my fellow colleagues, friends and some college groups to know user interactions and get there feedback on the app for better experience. \n\nThe goal is to Get first 50\u2013100 real users and collect feedback on willingness to pay for premium features.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@hemalpawra/Skill-Circle",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51156860",
+      "projectId": "5c86ce3e-3402-4e72-8cba-9b6470ac88e5",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:47:41.623Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:47:37.077Z",
+      "updatedAt": "2026-04-09T15:47:41.899Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

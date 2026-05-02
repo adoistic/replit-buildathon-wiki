@@ -1,0 +1,236 @@
+{
+  "id": "7361ca4a-3d1d-4fcf-94d0-791c25e66901",
+  "name": "El Pase | The Pass",
+  "description": "The Pass is an internal shift handover app built for kitchen crews at restaurants. I'm using one restaurant specifically to test the use case. \n\nThe problem it solves is simple: shift handovers in a busy kitchen are easy to skip, easy to half-do, and when they break down, the next crew walks in blind. The Pass makes the handover the habit by making it worth doing.\n\nCrew members log structured end-of-shift notes covering prep levels, 86'd items, maintenance issues, and anything the incoming team needs to know. I'm building some gamification into it to help the team build individual habits and a collective sense of accountability and responsibility, with features like team leaderboard, because a clean pass isn't just good for one person, it's good for the whole kitchen.\n\nAlongside the handover tool sits a built-in knowledge base: short, accessible deep-dives into the techniques, ingredients, and food science behind every dish on the menu. Chefs unlock content as they level up, building genuine passion and knowledge about the food they cook and serve every day.\n\nThe goal isn't just operational efficiency. It's building a kitchen culture where accountability, responsibility, and pride in the craft are rewarded, individually and as a crew.                                    ",
+  "thumbnailUrl": "/objects/uploads/0ed45407-8b12-4062-9a55-ea07582d01b3",
+  "demoUrl": "https://elpase.replit.app/demo/",
+  "replitProjectUrl": "https://replit.com/@hellonantli/Kitchen-Connect",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54392666",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 4,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:03:12.598Z",
+  "updatedAt": "2026-03-27T14:42:15.818Z",
+  "tags": [
+    {
+      "id": "eb0c1f28-324a-43a1-911f-017ae9f57820",
+      "name": "kitchen"
+    },
+    {
+      "id": "c3a13134-fb37-4564-848d-5bb6a8bd64a5",
+      "name": "hospitality"
+    },
+    {
+      "id": "fb0a805c-9d9f-4eb2-8d34-a4fc6d9f88a7",
+      "name": "operations"
+    },
+    {
+      "id": "d0c0faee-67c8-4dd0-988c-8e1b641e483b",
+      "name": "small business"
+    },
+    {
+      "id": "20df840e-4f28-4923-9ce7-08bb55036bee",
+      "name": "restaurateurs"
+    }
+  ],
+  "user": {
+    "id": "54392666",
+    "firstName": "Sandra",
+    "lastName": "Zavala",
+    "displayName": "Sandra Zavala",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a889a1dc-f880-4eea-82d9-e813ab5fa5b2",
+      "title": "Restaurant kitchens waste time and money when shift handovers don't happen. This gamified app makes handovers so fast and rewarding that crews actually do them.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54392666",
+      "projectId": "7361ca4a-3d1d-4fcf-94d0-791c25e66901",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:47:20.002Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T14:47:20.038Z",
+      "updatedAt": "2026-03-26T14:47:20.038Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

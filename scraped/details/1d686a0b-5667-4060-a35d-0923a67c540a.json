@@ -1,0 +1,191 @@
+{
+  "id": "1d686a0b-5667-4060-a35d-0923a67c540a",
+  "name": "Worship Tracks",
+  "description": "WorshipTracks is a web-based platform built for worship teams, music directors, and church musicians. It brings together everything a worship team needs \u2014 song management, backing track playback, setlist building, team collaboration, and AI-powered practice tools \u2014 into one focused, mobile-friendly application. It is designed with the African worship community in mind, built to work on low-end devices, function offline, and support local payment currencies from Nigeria, Ghana, Kenya, South Africa, and beyond.\n\nThe Problem It Solves\nRunning a worship team is more work than most people realise. Music directors spend hours each week preparing songs, adjusting keys, coordinating rehearsals, and communicating updates to band members and choir. Backing tracks are scattered across WhatsApp groups, USB drives, and personal phones. Setlists are typed on paper or in basic notes apps. When a key needs to change last minute, the track has to be re-recorded or the team simply adjusts on the fly \u2014 often poorly.\n\nFor band members, practicing at home means either playing over a full mix where every instrument competes for space, or practicing with no reference at all. There is no easy way to isolate the bass line, learn a vocal harmony, or drill a drum pattern from a real recording.\n\nWorshipTracks was built to fix all of this in one place.\n\nSong and Track Library\nAt the heart of the platform is a structured song library. Every song has a title, artist, key, tempo (BPM), and time signature. Music directors can upload multiple backing tracks per song \u2014 full mix, instrumental, click track, or any combination they choose. Tracks are served with efficient streaming and long-lived caching so they load quickly even on slow connections.\n",
+  "thumbnailUrl": "/objects/uploads/ef33231b-5f8f-4ee6-a3f5-8235ef746097",
+  "demoUrl": "https://a4ae732b-f251-4f44-8371-6a2874b4bd07-00-mmmwve66rf7b.janeway.replit.dev/",
+  "replitProjectUrl": "https://replit.com/@53523871/Audio-Systems",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+  "userId": "53523871",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": "2026-05-02T16:14:16.585Z",
+  "createdAt": "2026-05-02T16:14:15.919Z",
+  "updatedAt": "2026-05-02T16:38:44.290Z",
+  "tags": [
+    {
+      "id": "9f4d62e2-d4d0-490c-9e76-2554f049b582",
+      "name": "10yearbuildathon"
+    },
+    {
+      "id": "662166fa-37af-450b-9bc7-c5d84ac2684b",
+      "name": "audio"
+    },
+    {
+      "id": "d872a30b-f2da-4e21-8b14-4840e5dcbe49",
+      "name": "worship"
+    },
+    {
+      "id": "0d823ed8-a961-4284-b5a5-f8f9384fd7eb",
+      "name": "song"
+    },
+    {
+      "id": "ba2e91f7-3b74-4cbc-9931-69eec9d32df7",
+      "name": "automation"
+    }
+  ],
+  "user": {
+    "id": "53523871",
+    "firstName": "Francis",
+    "lastName": "Aremo",
+    "displayName": "Francis Aremo",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
+    "name": "Replit 10 Year Buildathon",
+    "slug": "replit-10-year-buildathon",
+    "headline": "Replit Agent is free on May 2nd",
+    "description": "Replit Agent is free for everyone to celebrate our 10th birthday \ud83c\udf89 Enter our 24-hour build-a-thon for a chance to win from over $100K in prizes.",
+    "heroImageUrl": "/objects/uploads/675e5726-8d8f-4179-aa3a-f6f21fd8a3a2",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=45PTD_q9r0w",
+    "startDate": "2026-05-02T12:00:00.000Z",
+    "endDate": "2026-05-03T12:00:00.000Z",
+    "isActive": true,
+    "isFeatured": true,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "finalist",
+      "winner",
+      "missing_checkpoint"
+    ],
+    "topQualifierStatuses": null,
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": null,
+    "heroCallouts": "[{\"icon\":\"Clock\",\"text\":\"24hrs to Build\"},{\"icon\":\"Trophy\",\"text\":\"$100k+ in Prizes\"},{\"icon\":\"Star\",\"text\":\"Community Voting\"},{\"icon\":\"Gift\",\"text\":\"Free Agent for All\"}]",
+    "teamsEnabled": false,
+    "enforceProjectEligibility": false,
+    "requireReplitProject": false,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 50,
+    "adminWeight": 30,
+    "crowdWeight": 20,
+    "communityTag": "replit10-buildathon",
+    "rulesContent": "<h2><strong>Eligibility:</strong></h2><p>The Contest is subject to all applicable federal, state, and local laws and regulations. Void where prohibited. Employees of Replit, Inc., (\u201cSponsor\u201d), their respective affiliates, subsidiaries, advertising and promotion agencies, suppliers and their immediate family and/or household members of each are not eligible.</p><h2><strong>Agreement to Rules:</strong></h2><p>By participating, you agree to be bound by these Rules, and you represent and warrant that you meet the eligibility requirements set forth herein. In addition, you agree to accept the decisions of Sponsor as final and binding as they relate to the contest and any winning or payment.</p><h2><strong>Contest Period:</strong></h2><p>Entries will be accepted online during the Contest Period or when Sponsor declares the Contest ended (via an update to the Contest Period), whichever occurs sooner.</p><h2><strong>Entry requirements:</strong></h2><p>The entry must fulfill all Contest requirements as specified to be eligible to win. Entries that are not complete or do not adhere to the rules may be disqualified at the sole discretion of Sponsor. You may not enter more times than indicated by using accounts, identities or devices in an attempt to circumvent the rules. If you use fraudulent methods or otherwise attempt to circumvent the rules your submission may be removed from eligibility at the sole discretion of Sponsor<strong>.</strong></p><h2><strong>Prizes; Odds:</strong> \u00a0</h2><p>The specifics of the prize shall be solely determined by the Sponsor. No cash or other prize substitution permitted except at Sponsor's discretion. The prize is non-transferable. Any and all prize related expenses, including without limitation any and all federal, state, and/or local taxes shall be the sole responsibility of the winner. Acceptance of prize constitutes permission for Sponsor to use the winner's name, likeness, and entry for purposes of advertising and trade without further compensation, unless prohibited by law. The odds of winning depend on the number of eligible entries received.</p><h2><strong>Winner selection and notification:</strong></h2><p>Winners of the Contest will be selected based on the specified criteria. Sponsor shall have no liability for a winner's failure to receive notices due to winners' spam, filter, or other settings or provision of incorrect or otherwise non-functioning contact information. If the selected winner cannot be contacted, is ineligible, fails to claim the prize within 15 days from the time award notification was sent, or fails to timely return a completed and executed declaration and releases as required, prize may be forfeited, and an alternate winner(s) selected.</p><p>The receipt by winner of the prize offered in this Contest is conditioned upon compliance with any and all federal and state laws and regulations. ANY VIOLATION OF THESE OFFICIAL RULES BY ANY WINNER (AT SPONSOR'S SOLE DISCRETION) WILL RESULT IN SUCH WINNER'S DISQUALIFICATION AS WINNER OF THE CONTEST AND ALL PRIVILEGES AS WINNER WILL BE IMMEDIATELY TERMINATED.</p><h2><strong>Rights Granted by you:</strong></h2><p>By entering this content you understand that Sponsor, anyone acting on behalf of Sponsor, or its respective licensees, successors and assigns will have the right, where permitted by law, without any further notice, review or consent to print, publish, broadcast, distribute, and use, worldwide in any media now known or hereafter in perpetuity and throughout the world, your entry, including, without limitation,\u00a0 its contents including images, and winner's name, portrait, picture, voice, likeness, image or statements as publicity or information and for trade, advertising, and PR purposes without any further compensation.</p><h2><strong>Terms:</strong></h2><p>Sponsor<strong> </strong>reserves the right, in its sole discretion to cancel, terminate, modify or suspend the Contest should (in its sole discretion) a virus, bug, non-authorized human intervention, fraud or other causes beyond its control corrupt or affect the administration, security, fairness or proper conduct of the Contest. In such case, Sponsor may select the recipients from all eligible entries received prior to and/or after (if appropriate) the action taken by Sponsor.\u00a0 Sponsor<strong> </strong>reserves the right at its sole discretion to disqualify any individual who tampers or attempts to tamper with the entry process or the operation of the Contest or violates these Terms &amp; Conditions.</p><p>Sponsor<strong> </strong>has the right, in its sole discretion, to maintain the integrity of the Contest, to void votes for any reason, including, but not limited to; multiple entries where the contest does not allow for multiple entries. Sponsor<strong> </strong>reserves the right to enjoin and seek damages from any person violating these rules or interfering with the Contest to the fullest extent permitted by law.</p><h2><strong>Limitation of Liability:</strong></h2><p>By entering you agree to release and hold harmless Sponsor<strong> </strong>and its subsidiaries, affiliates, advertising and promotion agencies, partners, representatives, agents, successors, assigns, employees, officers and directors from any liability, illness, injury, death, loss, litigation, claim or damage that may occur, directly or indirectly, whether caused by negligence or not, from (i) such entrant's participation in the Contest and/or his/her acceptance, possession, use, or misuse of any prize or any portion thereof, (ii) technical failures of any kind; (iii) the unavailability or inaccessibility of any Internet service; (iv) unauthorized human intervention in any part of the entry process; (v) electronic or human error which may occur in the administration of the Contest or the processing of entries.</p><h2><strong>Disputes:</strong></h2><p>THIS CONTEST IS GOVERNED BY THE LAWS OF CALIFORNIA, WITHOUT RESPECT TO CONFLICT OF LAW DOCTRINES. Any and all disputes which cannot be resolved between the parties and causes of action arising out of or connected with this Contest, shall be resolved individually, without resort to any form of class action, exclusively before a court located in San Francisco, California, having jurisdiction. Further, in any such dispute, under no circumstances will participant be permitted to obtain awards for, and hereby waives all rights to claim punitive, incidental, or consequential damages, including reasonable attorneys' fees, other than participant's actual out-of-pocket expenses (i.e. costs associated with entering this Contest), and participant further waives all rights to have damages multiplied or increased.</p><h2><strong>Privacy Notice</strong>:\u00a0</h2><p>Information submitted with an entry is subject to the Privacy Notice stated at<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://replit.com/site/privacy\"> https://replit.com/site/privacy</a> .</p><h2><strong>Winners List &amp; Sponsor:</strong></h2><p>To obtain a copy of the winner's name(s) or a copy of these Official Rules, mail your request along with a stamped, self-addressed envelope to: Replit, Inc. 1001 E. Hillsdale Blvd, Foster City, CA 94404. Requests must be received no later than thirty (30) days after the Contest Period closes.</p><p></p>",
+    "submissionGracePeriodMinutes": null,
+    "createdBy": "49930869",
+    "createdAt": "2026-04-28T20:46:54.980Z"
+  },
+  "submissions": [
+    {
+      "id": "02feadb8-1555-4007-aec4-9e0f865044d8",
+      "title": "Francis",
+      "description": "WorshipTracks \u2014 App Description\nWorshipTracks is a web-based platform built for worship teams, music directors, and church musicians. It brings together everything a worship team needs \u2014 song management, backing track playback, setlist building, team collaboration, and AI-powered practice tools \u2014 into one focused, mobile-friendly application. It is designed with the African worship community in mind, built to work on low-end devices, function offline, and support local payment currencies from Nigeria, Ghana, Kenya, South Africa, and beyond.\n\nThe Problem It Solves\nRunning a worship team is more work than most people realise. Music directors spend hours each week preparing songs, adjusting keys, coordinating rehearsals, and communicating updates to band members and choir. Backing tracks are scattered across WhatsApp groups, USB drives, and personal phones. Setlists are typed on paper or in basic notes apps. When a key needs to change last minute, the track has to be re-recorded or the team simply adjusts on the fly \u2014 often poorly.\n\nFor band members, practicing at home means either playing over a full mix where every instrument competes for space, or practicing with no reference at all. There is no easy way to isolate the bass line, learn a vocal harmony, or drill a drum pattern from a real recording.\n\nWorshipTracks was built to fix all of this in one place.\n\nSong and Track Library\nAt the heart of the platform is a structured song library. Every song has a title, artist, key, tempo (BPM), and time signature. Music directors can upload multiple backing tracks per song \u2014 full mix, instrumental, click track, or any combination they choose. Tracks are served with efficient streaming and long-lived caching so they load quickly even on slow connections.\n\nDuring playback, the app offers real-time key transposition without re-recording. A musician can shift the song up or down by any number of semitones and the audio adjusts instantly. Tempo can also be slowed down or sped up for practice purposes without affecting pitch quality.\n\nSongs can be personal (only visible to the uploading user) or shared with a group (visible to all team members). A global library of curated songs, uploaded by the platform administrator, is available to all registered users from the moment they sign up.\n\nSection Markers and Practice Tools\nWhile a track is playing, users can stamp the current playback position with a label \u2014 Intro, Verse, Chorus, Bridge, Outro. These section markers are saved to the song and highlighted in real time during future playback sessions. Jumping between sections is instant, which makes rehearsals more efficient and eliminates the need to scrub through a track manually looking for the right spot.\n\nAn A-B loop feature lets musicians mark a start and end point in a track and repeat that section continuously until they are satisfied. A countdown before playback gives players time to get ready before the music starts.\n\nSetlist Builder\nSetlists are central to every service and rehearsal. WorshipTracks allows music directors to create setlists with a name and date, add songs from the library, and reorder them by dragging. Every song in a setlist shows its key and BPM at a glance so the director can see the flow of the service at a single glance and spot any awkward key jumps or tempo changes before the service begins.\n\nSetlist titles and dates can be edited inline without opening a separate dialog. Setlists can be personal or shared with the whole team group. An AI Setlist Advisor is available to suggest song ordering and flow based on service theme, duration, and congregation context.\n\nStem Splitter\nThe Stem Splitter is one of the most distinctive features of the platform. Using advanced AI audio processing (powered by Replicate's Demucs model), it takes any full mixed recording and separates it into four individual stems: Vocals, Drums, Bass, and Instruments.\n\nThis means a bassist can download just the bass line of a worship song recorded live. A choir director can extract the vocal layer from a backing track to study harmonies. A drummer can practice against just the rhythm section. A worship leader can remove the vocals entirely to create a custom practice backing track.\n\nThe process is managed inside the admin dashboard. A file is uploaded, the separation job is submitted, and the system polls for results in the background. When complete, download buttons appear for each individual stem.\n\nLoop Player\nThe Loop Player is a dedicated practice tool for live musicians. Users can upload rhythm loops tagged by genre \u2014 Afrobeat, Gospel, Highlife, Contemporary, Fuji, and others \u2014 and set the original BPM and time signature. During playback, a live BPM slider adjusts the tempo in real time without stopping the loop. A tap tempo button lets musicians find the right feel by tapping along. Half-time and double-time shortcuts provide instant tempo shifts, and quick preset buttons jump to common BPM values. A loop counter tracks how many repetitions have played, useful for structured practice sessions.\n\nAI-Powered Tools\nWorshipTracks includes three AI tools powered by OpenAI's GPT-4o model, accessible inside the app.\n\nThe Worship Assistant is a general-purpose chat interface for worship-related questions. Musicians can ask about song suggestions, chord progressions, arrangement ideas, or anything music-related and receive intelligent, context-aware responses.\n\nThe Vocal Warm-Up Generator produces customised warm-up routines based on the singer's voice type and the songs planned for the service. It considers vocal range, difficulty, and the physical demands of the upcoming performance to create a safe and effective warm-up sequence.\n\nThe Setlist Advisor analyses a planned setlist and provides feedback on song flow, key transitions, tempo arc, and thematic consistency. It can suggest reordering, replacements, or additions based on the kind of service being planned.\n\nTeam Groups and Collaboration\nWorshipTracks supports the creation of worship team groups. A music director creates a group and shares an invite code. Members join by entering the code \u2014 no admin approval or complicated onboarding required.\n\nInside a group, members have access to a real-time group chat, a shared song library, and an activity feed that tracks what has been added or changed. When a new song is added or a setlist is updated, the whole group is notified. Push notifications are delivered via OneSignal so members receive alerts even when the app is not open.\n\nAn in-app notification centre with a badge counter keeps track of unread updates. Notification preferences can be customised so users only receive the alerts they care about.\n\nOffline Support\nReliable internet access cannot be assumed in many parts of Africa where the platform is intended to serve. WorshipTracks addresses this directly through a Service Worker that caches the entire application shell, static assets, and key API responses on first load.\n\nAfter that, the app opens and operates even with no internet connection. Songs and setlists load from cache. Audio files are cached in the background after their first play, making them available for offline rehearsals. When connectivity returns, a toast notification confirms the reconnection and any pending syncing resumes automatically. An amber offline banner appears at the top of the screen whenever the device is disconnected.\n\nTrack Store and Wallet\nThe platform includes a built-in digital store where administrators can publish tracks and audio arrangements for purchase. Tracks are categorised and listed with a preview player. Prices can be set in any of ten supported currencies including NGN, USD, GBP, EUR, GHS, KES, ZAR, UGX, CAD, and ZMW, with automatic conversion at checkout.\n\nUsers top up a personal wallet using Paystack or Flutterwave \u2014 the two most widely used payment gateways across Africa. The wallet balance is displayed in the user's preferred currency. When a paid track is purchased, the price is deducted from the wallet automatically. All transactions are verified server-side before any wallet credit or debit is applied.\n\nSecurity and Account Management\nUser passwords are hashed using bcrypt and never stored in plain text. Sessions are managed with encrypted cookies stored in PostgreSQL, meaning sessions survive server restarts. Login attempts are rate limited to 15 per 15-minute window. After 5 consecutive failed login attempts, an account is locked for 15 minutes. Registration is rate limited to 5 new accounts per hour from the same IP address. A honeypot field on the registration form catches basic bots, and a blocklist of disposable email domains prevents throwaway sign-ups.\n\nAdmin Dashboard\nPlatform administrators have access to a comprehensive dashboard with tabs covering every area of the system.\n\nAn analytics overview shows user growth, daily activity, play counts, and top songs. An earnings tab breaks down revenue by payment gateway, lists best-selling tracks, and identifies top-spending users. A user management panel allows administrators to suspend, flag, or delete accounts. A messaging panel enables broadcasting announcements to all users or specific groups. Content filters let admins block specific words or song title patterns from appearing in user-generated content. A push notification panel allows targeted messages to be sent directly to user devices. A store management panel provides full control over published tracks including pricing, cover images, and availability. A payments panel configures Paystack and Flutterwave keys and sets the platform's default currency.\n\nOnboarding\nWhen a new user registers, they are automatically given a set of demo songs and a sample setlist so the app feels useful from the first moment. A guided tour walks new users through the main features. New users are also added to a system-wide community group where they can connect with other musicians on the platform.\n\nThemes and Personalisation\nSix visual themes are available: Ocean Blue, Purple Night, Emerald Stage, Warm Amber, Rose Worship, and Light Mode. The chosen theme is saved and applied instantly on every future visit with no flash of the wrong colour on load.\n\nSummary\nWorshipTracks is a complete worship team management platform. It replaces scattered files, informal WhatsApp coordination, and manual processes with a single, purpose-built tool that works on any device, in any connectivity condition, in any African currency. Whether a team is preparing for Sunday service, practicing mid-week, or a music director is building a setlist at midnight, WorshipTracks gives them everything they need in one place.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@53523871/Audio-Systems",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "userId": "53523871",
+      "projectId": "1d686a0b-5667-4060-a35d-0923a67c540a",
+      "formId": "3d1c68f8-0438-478e-b687-eaaaad5a903d",
+      "submittedAt": "2026-05-02T16:38:42.361Z",
+      "isLate": false,
+      "createdAt": "2026-05-02T16:38:05.483Z",
+      "updatedAt": "2026-05-02T16:38:42.361Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "b7ffadbe-f8d0-408e-9607-be1466e676b5",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Progress in 24 hours",
+      "description": "How far did you get in 24 hours? Show us the before-and-after. We're looking at the difference between where you started and where you ended up.",
+      "maxScore": 10,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Little visible progress between start and end",
+        "No clear before/after to evaluate",
+        "Project appears to be a finished older work with no new development"
+      ],
+      "highIndicators": [
+        "Significant progress shown over the 24-hour window",
+        "Clear before-and-after demonstration",
+        "Ambitious scope tackled within the time limit"
+      ]
+    },
+    {
+      "id": "82f71eff-6ab8-445a-9df2-00fd8a195705",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Execution",
+      "description": "Does the project actually work? Is it polished? We're looking at functionality, design, and the overall craft of what you built.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "App crashes or has broken core features",
+        "Rough, incomplete UI",
+        "Critical bugs in main user flow"
+      ],
+      "highIndicators": [
+        "Stable, fully functional build",
+        "Polished, thoughtful design",
+        "Core features work end-to-end"
+      ]
+    },
+    {
+      "id": "0dfe8554-b102-4fd3-8ae8-4a21f9b51561",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Story",
+      "description": "Did your video and social post make us feel something? We want to see the human behind the build \u2014 what you were going for, why it matters, and how it came together.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "No narrative or context behind the build",
+        "Generic, faceless submission",
+        "No social post or video"
+      ],
+      "highIndicators": [
+        "Compelling story about what was built and why",
+        "Personality and authenticity come through",
+        "Strong video that shows the human and the work"
+      ]
+    },
+    {
+      "id": "598d9239-e176-461e-961f-db5cca287a5a",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Use of Agent",
+      "description": "Are you pushing what's possible with Replit Agent? We want to see creative, ambitious use of the tools \u2014 not just a default prompt.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "- Minimal or surface-level use of Agent",
+        "Default outputs with little iteration",
+        "No evidence of working with Agent's capabilities"
+      ],
+      "highIndicators": [
+        "Deep, iterative use of Agent throughout the build",
+        "Creative prompting or workflow choices",
+        "Clearly leveraged Agent to do more than would otherwise be possible"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

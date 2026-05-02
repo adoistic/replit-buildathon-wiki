@@ -1,0 +1,272 @@
+{
+  "id": "e79047cb-50c8-4486-a723-1f70c6a02b64",
+  "name": "The biggest takeaway from the buildathon was the successful integration of traditional Brazilian financial systems with decentralized infrastructure on the **Gnosis Chain**, creating a compliant and scalable ecosystem for asset tokenization. The project demonstrated that regulatory compliance, specifically with **CVM Resolution 88**, can be treated as a core technical feature by embedding a **KYC Registry and Whitelist protocol** directly into the smart contracts to ensure that tokens are only minted for or transferred between validated participants.  Architecturally, the use of the **UUPS (Universal Upgradeable Proxy Standard)** for the `LoorToken.sol` contract proved essential for future-proofing the platform, allowing for necessary regulatory adjustments without disrupting the existing ledger. This was complemented by a robust payment layer utilizing the **Bcodex API**, where the implementation of **webhooks** and **idempotency logic (via txid)** ensured that fiat payments via Pix 2.0 were perfectly synchronized with the on-chain minting of tokens.  Furthermore, the development process highlighted that tokenization is only the first step toward true financial utility. The transition into **Phase 3 (Fintech)**\u2014which incorporates **Gnosis Pay, Visa cards, and Smart Wallets (Safe)**\u2014showcased how tokenized assets can bridge the gap to real-world spending. By leveraging tools like the **Account Kit SDK**, the team was able to abstract the complexity of multi-module wallet management, ultimately delivering a user experience that combines the speed of modern fintech with the security and transparency of blockchain technology.",
+  "description": "Loor operates as a sophisticated hybrid of a fintech infrastructure provider and a business intermediation firm, specifically structured to navigate the regulatory landscape of the Brazilian capital markets under **CVM Resolution 88**. The core of its business model is the creation of a **tokenization ecosystem** that bridges traditional fiat-based finance with decentralized ledger technology on the **Gnosis Chain**. Registered for activities including **business intermediation, sales promotion, and customizable software development**, the company generates value by providing a secure, compliant platform where entrepreneurs can raise capital and investors can manage digital assets through specialized portals.\n\nThe platform\u2019s revenue and operational model are supported by a high-reliability **Payment Layer** and a **Compliance-first Blockchain Layer**. A key differentiator is the seamless **fiat-to-crypto integration** powered by the **Bcodex API**, which utilizes **Pix 2.0** standards to allow for real-time **Cash-In and Cash-Out** operations. This technical synergy ensures that when an investor confirms a payment, the backend automatically triggers the **minting of LoorTokens** (ERC-20 UUPS) through a synchronized webhook system, maintaining absolute consistency between bank balances and on-chain holdings.\n\nCompliance is not merely a legal requirement but a \"hardcoded\" feature of the business model. By utilizing a **KYC Registry and a Whitelist protocol**, Loor ensures that all digital assets issued are only held or traded by validated participants, thus mitigating the risks associated with anonymous secondary markets. The business strategy follows a **phased roadmap** designed for long-term scalability: starting with a **Compliance-focused MVP (Phase 1)**, moving toward **Advanced Asset Management (Phase 2)**, and culminating in a **Fintech Ecosystem (Phase 3)**. In this final stage, the business model achieves maximum utility t",
+  "thumbnailUrl": "/objects/uploads/72b215b6-25e0-4050-90ce-54a0bde79d48",
+  "demoUrl": "https://brazil-fund-access--hugogiallanza.replit.app/",
+  "replitProjectUrl": "https://replit.com/@hugogiallanza/Brazil-Fund-Access",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49925727",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T13:13:54.698Z",
+  "updatedAt": "2026-04-10T15:52:29.990Z",
+  "tags": [
+    {
+      "id": "e6ac468c-b428-4f20-bbd9-be868ee39382",
+      "name": "matchfunding"
+    },
+    {
+      "id": "ac5ce824-cef6-4c25-be35-fda6a3756df9",
+      "name": "globalinvesting"
+    },
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "5701a61f-facf-4a70-a8f6-661e6d7427ab",
+      "name": "blockchain"
+    },
+    {
+      "id": "07b30add-9cff-46d8-b942-703fa9aa6e57",
+      "name": "cross board"
+    }
+  ],
+  "user": {
+    "id": "49925727",
+    "firstName": "HUGO",
+    "lastName": "GIALLANZA",
+    "displayName": "HUGO GIALLANZA",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2137d093-76b8-47d0-9ef7-4ab3bdac0fa1",
+      "title": "Access Brazil's Untapped Economy.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49925727",
+      "projectId": "e79047cb-50c8-4486-a723-1f70c6a02b64",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T18:13:03.025Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:12:59.755Z",
+      "updatedAt": "2026-03-26T18:13:03.290Z"
+    },
+    {
+      "id": "51a1b226-ef3b-49f6-9545-4a09dd25decc",
+      "title": "Brazil represents a massive, untapped economic frontier with 5,800 municipalities ready to act as engines for growth. However, micro and small businesses in the country currently face a 900 billion repressed credit demand every year. This \"chasm\" is not a failure of business potential but a failure of financial infrastructure, as the current system is not designed for territorial and inclusive credit",
+      "description": "Over the last week, despite some personal challenges within the team, we achieved a major technical evolution. We have successfully integrated our product with blockchain, specifically opting for Gnosis Pay.\n\nWe chose Gnosis Pay because it serves as a robust white-label gateway, allowing us to maintain our brand identity while leveraging their global reach and world-class credibility. This integration is a game-changer for our infrastructure, providing the scalability and trust required for international operations.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49925727",
+      "projectId": "e79047cb-50c8-4486-a723-1f70c6a02b64",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T01:15:13.654Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T01:15:09.304Z",
+      "updatedAt": "2026-04-09T01:15:13.981Z"
+    },
+    {
+      "id": "5f44a9f7-fdee-4001-a5cd-e9338c26610d",
+      "title": "Week 3 - Launch",
+      "description": "Loor distributes its product through a **structured digital ecosystem** and a phased roadmap designed to transition from a compliant investment platform into a full-scale fintech provider. \n\n### 1. Digital Access and Portals\nThe product is distributed through a **Frontend Layer** that provides tailored access to different user groups:\n*   **Landing Page:** Serves as the primary entry point for general public awareness and onboarding.\n*   **Investor Panel:** A dedicated interface where users can browse campaigns, complete KYC, and manage their tokenized assets.\n*   **Entrepreneur Panel:** A portal for business owners to manage their fundraising campaigns and assets.\n*   **Backoffice Admin:** An internal dashboard for managing platform operations and compliance.\n\n### 2. Business and Legal Framework\nAccording to its official registration, the company\u2019s primary distribution model is based on **intermediation and agency services** (Activity Code 74.90-1-04). It also utilizes secondary activities such as **sales promotion**, advertising, and the provision of **web portals and information services** to reach its target audience.\n\n### 3. Phased Roadmap for Global Distribution\nThe distribution strategy evolves through three distinct technical stages:\n*   **Phase 1 (MVP):** Focused on a **quick launch and compliance** with CVM Resolution 88, utilizing the **Gnosis Chain** for decentralized token issuance.\n*   **Phase 2 (Advanced):** Focuses on **scaling the platform** and introducing a wider variety of assets and an internal secondary market.\n*   **Phase 3 (Fintech):** Enhances distribution by increasing **liquidity and usability** through integrations with **Gnosis Pay, Visa cards, and Smart Wallets (Safe)**.\n\n### 4. Strategic Integration for Onboarding\nLoor leverages third-party financial infrastructure to lower the barrier to entry for users:\n*   **BCodex (Pix 2.0) Integration:** The platform uses the Bcodex API to facilitate **Cash-In and Cash-Out** operations, allowing Brazilian investors to enter the ecosystem using the Pix payment standard.\n*   **Gnosis Pay Partnership:** By moving into Phase 3, the platform offers **branded cards and personalized user experiences**. This allows investors to bridge their tokenized assets to the real world, spending them at any merchant that accepts Visa.\n\n### 5. Compliance-Controlled Distribution\nTo ensure a secure and legal distribution environment, the platform employs a **KYC Registry and Whitelist protocol**. This ensures that tokens are only distributed to or traded by validated participants, effectively \"hardcoding\" regulatory compliance into the product's movement across the blockchain.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@hugogiallanza/Brazil-Fund-Access",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49925727",
+      "projectId": "e79047cb-50c8-4486-a723-1f70c6a02b64",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T02:00:48.218Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T02:00:44.136Z",
+      "updatedAt": "2026-04-09T02:00:48.544Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

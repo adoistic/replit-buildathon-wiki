@@ -1,0 +1,278 @@
+{
+  "id": "8938e1bd-437f-462c-a950-cf729bc0243c",
+  "name": "TreeMix",
+  "description": "A remix-first music collaboration app.\n\nStart with a track, branch it, remix it, and build new versions. Every step is tracked so credit never gets lost.\n\nSimple collaboration that actually shows who did what.",
+  "thumbnailUrl": "/objects/uploads/bf909c86-2e87-400a-a6e1-90e34b4a50b2",
+  "demoUrl": "https://tree-mix.replit.app/landing/",
+  "replitProjectUrl": "https://replit.com/@lamontlabs/TreeMix",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48719618",
+  "legacyTags": [
+    "remix",
+    "music",
+    "collaboration",
+    "creators",
+    "audio"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:01:13.543Z",
+  "updatedAt": "2026-04-03T21:09:41.357Z",
+  "tags": [
+    {
+      "id": "d85799db-8632-4d9b-b4e0-7d682993f8d2",
+      "name": "collaboration"
+    },
+    {
+      "id": "aea726ac-7b44-411d-8e5b-460ad8d4ae60",
+      "name": "music"
+    },
+    {
+      "id": "668c0d14-7d11-4140-b062-9fe88111577c",
+      "name": "remix"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "1fdf49ee-84db-4349-8279-fd50b110fe88",
+      "name": "creators"
+    }
+  ],
+  "user": {
+    "id": "48719618",
+    "firstName": "Jesse",
+    "lastName": "Lamont",
+    "displayName": "Jesse Lamont",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "1c013029-0de7-4554-9934-14b1298b75f1",
+      "title": "Music collaboration is fragmented and unstructured, making it hard for creators to build on each other\u2019s work without losing context, continuity, and ownership.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48719618",
+      "projectId": "8938e1bd-437f-462c-a950-cf729bc0243c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T04:53:04.248Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T21:48:18.809Z",
+      "updatedAt": "2026-03-26T18:33:09.367Z"
+    },
+    {
+      "id": "2e4f4c7f-0795-4468-a885-e49ba5c735ac",
+      "title": "TreeMix fixes how hard it is to make music with other people remotely by replacing messy file sharing with a shared system where songs grow layer by layer.",
+      "description": "No pivot. The core idea \u2014 musicians building songs by recording on top of each other in a branching tree \u2014 stayed the same.\nThis week was about making it make more sense when you actually use it.\nWe removed the freemium model. It added complexity and didn\u2019t match how the product works. Replaced it with a tree ownership model where contributors hold a stake in the branches they create.\nAdded a Discover tab on mobile so you can actually find other musicians. It\u2019s now a swipeable, profile-based flow that feels native.\nCleaned up language (\u201cnode\u201d \u2192 \u201clayer\u201d) so it\u2019s understandable outside of dev context.\nTightened the design \u2014 reduced overuse of accent color, standardized layout so mobile and web feel like the same system.\nSimplified the login screen to show the product instead of explaining it.\nOverall, same idea \u2014 just a lot clearer and more usable now.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@lamontlabs/TreeMix",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48719618",
+      "projectId": "8938e1bd-437f-462c-a950-cf729bc0243c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T19:34:37.962Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T03:11:17.409Z",
+      "updatedAt": "2026-03-31T19:34:39.632Z"
+    },
+    {
+      "id": "59bb329e-a817-4fb9-96ca-b1b8f9da395c",
+      "title": "Week 3 - Launch",
+      "description": "TreeMix's distribution is active and multi-channel, focused on reaching musicians where they already hang out.\n\nPosting on LinkedIn, X (Twitter), and Reddit \u2014 particularly music production and collaboration communities where musicians are explicitly looking for collaborators. A TikTok account is live for TreeMix. treemixmusic.com is the home for the product.\n\nReaching out directly to music school teachers, who work with students who face exactly this problem \u2014 wanting to collaborate but having no infrastructure to do it.\n\nThe built-in viral loop is the core mechanic: every tree a musician shares links back to TreeMix. When someone listens to a collaborative track, they see who contributed, can follow them, and can add their own branch. The product distributes itself when people share what they made.\n\nThe goal isn't mass reach at launch \u2014 it's finding the musicians who feel the problem deeply, so the trees they build and share become the marketing.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48719618",
+      "projectId": "8938e1bd-437f-462c-a950-cf729bc0243c",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-09T04:54:16.610Z",
+      "updatedAt": "2026-04-09T14:53:42.331Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

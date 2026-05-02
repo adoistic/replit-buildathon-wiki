@@ -1,0 +1,260 @@
+{
+  "id": "37d75405-d91a-4c56-bb33-4cc8a42f6dee",
+  "name": "A Pocket Doctor",
+  "description": "Pocket Doctor is a voice-and-text medical navigation assistant designed to help users better understand symptoms, doctor notes, medical bills, and insurance documents using trusted-source educational guidance.\n\nUsers can input information through voice, text, or document upload to receive plain-language explanations, identify possible inconsistencies in billing or insurance processing, and generate helpful follow-up questions for healthcare providers and insurers.\n\nPocket Doctor does not diagnose or replace professional medical care. Instead, it focuses on clarity, transparency, and confidence by using a multi-source verification approach based on trusted medical and policy resources.\n\nThe MVP includes Symptom Navigator, Doctor Notes Translator, Medical Bill Analyzer, Insurance Decoder, and a Claim Reality Check feature that helps users compare provider billing with insurance responses.",
+  "thumbnailUrl": "/objects/uploads/a668e01b-ce6e-410d-9401-e91c04652577",
+  "demoUrl": "https://pocket-doctor.replit.app/",
+  "replitProjectUrl": "https://replit.com/@radam3/A-Pocket-Doctor",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "50269193",
+  "legacyTags": [
+    "#ai",
+    "ai-voice",
+    "healthtech",
+    "#fintech",
+    "worlflow automation"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:15:07.456Z",
+  "updatedAt": "2026-04-10T16:42:10.016Z",
+  "tags": [
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "c41fe138-be32-40c0-9f34-12e35cae5762",
+      "name": "health"
+    }
+  ],
+  "user": {
+    "id": "50269193",
+    "firstName": "Adam",
+    "lastName": "Raines",
+    "displayName": "Adam Raines",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c0fbbdb6-15f8-4b82-aa79-02e2e47acf31",
+      "title": "People are forced to navigate confusing symptoms, unreadable doctor notes, and unpredictable medical bills on their own\u2014leading to stress, costly mistakes, and a lack of control over their own healthcare",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50269193",
+      "projectId": "37d75405-d91a-4c56-bb33-4cc8a42f6dee",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:08.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T22:46:15.983Z",
+      "updatedAt": "2026-03-26T20:38:08.700Z"
+    },
+    {
+      "id": "f0be3b76-52af-4a75-8025-cbfe18113b2a",
+      "title": "Patients are overwhelmed by confusing medical bills, cryptic insurance documents, and healthcare scam mail, with 88% unable to understand their own bills and 80% of bills containing unnoticed errors",
+      "description": "Yes, we pivoted significantly. What started as a single Pocket Doctor app with 4 features (symptom navigator, doctor notes translator, bill analyzer, insurance decoder) expanded into a three-app ecosystem with 20+ features. We added Pocket Mail (scam detector, bill tracking, document scanner) and Pocket Hospital (forensic billing audit, provider background checks, visit tracking). The biggest new feature is an interactive Voice Consultation where users have a back-and-forth spoken conversation with an AI doctor, and the AutoPilot Pipeline that automatically runs 4-stage bill analysis (Analyze, Validate, Decode, Claim Check) with a single click. All three apps share a single API and cross-check against a saved insurance profile",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@radam3/A-Pocket-Doctor",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50269193",
+      "projectId": "37d75405-d91a-4c56-bb33-4cc8a42f6dee",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:37:00.882Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:34:19.549Z",
+      "updatedAt": "2026-04-02T15:37:01.215Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

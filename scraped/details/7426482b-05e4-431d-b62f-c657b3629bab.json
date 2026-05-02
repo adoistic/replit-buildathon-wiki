@@ -1,0 +1,272 @@
+{
+  "id": "7426482b-05e4-431d-b62f-c657b3629bab",
+  "name": "BabelFlow",
+  "description": "BabelFlow is basically the real-world version of the Universal Translator from Men In Black, except it actually works and doesn\u2019t require neuralyzing your date afterward.\n\nThis voice translator app turns those painful \u201cpoint-and-grunt\u201d conversations into something that almost resembles normal human dialogue. No more awkward hand gestures or shouting \u201c\u00bfD\u00f3nde est\u00e1 el ba\u00f1o?\u201d into Google Translate like a confused tourist from the 90s.\n\nSpeak freely with three ridiculously useful modes:\n\u2022 Split Headset \u2013 share one pair of earbuds like civilized people (each hears their own translation)\n\u2022 Solo Earbud \u2013 you get the comfy earbuds, your friend gets to enjoy the phone speaker like it\u2019s 2009\n\u2022 Speakerphone \u2013 because nothing says \u201cromantic dinner\u201d like yelling translations at each other across the table\n\nFree offline mode included, so you can get lost in the mountains and still argue about directions without Wi-Fi. Premium starts at just $10 for 100 minutes (because even your terrible accent deserves quality help).\n\nDownload BabelFlow before your next trip embarrasses you again. Just don\u2019t blame me when aliens start asking for directions too.",
+  "thumbnailUrl": "/objects/uploads/d0982bed-1fce-40ec-b320-88206090edc0",
+  "demoUrl": "https://86eb70b5-dd76-4285-9d09-ccdbf8d95f54-00-2hu8xxmvye70.worf.replit.dev/babelflow-marketing/",
+  "replitProjectUrl": "https://replit.com/@HTMLBUM/Universal-Translator",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40211008",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T15:37:29.140Z",
+  "updatedAt": "2026-04-10T15:21:13.466Z",
+  "tags": [
+    {
+      "id": "ca0bcac2-7294-4814-b7c2-254fb35c1c20",
+      "name": "translator"
+    },
+    {
+      "id": "8c008cc9-422e-4273-aa7f-385fcc24697c",
+      "name": "ios"
+    },
+    {
+      "id": "bc668c6d-05a4-4ca7-a361-b6b9bef3ed5e",
+      "name": "android"
+    },
+    {
+      "id": "a349e9f0-c487-4578-8164-774a115889de",
+      "name": "utility tool"
+    },
+    {
+      "id": "a1ab0348-d3b2-4918-9b5e-eddf017bde51",
+      "name": "ftw"
+    }
+  ],
+  "user": {
+    "id": "40211008",
+    "firstName": "David",
+    "lastName": "Amaral",
+    "displayName": "David Amaral",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774623108420_94be055e2c08fcbfbab03e2e97fbec46.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "0e260258-ccfa-4e59-bca4-f383aab045d3",
+      "title": "BabelFlow eliminates language barriers by letting two people simply share one earbud each, delivering instant translations directly into their ears while they talk freely.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40211008",
+      "projectId": "7426482b-05e4-431d-b62f-c657b3629bab",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:59:13.110Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T19:56:00.643Z",
+      "updatedAt": "2026-03-26T19:59:13.372Z"
+    },
+    {
+      "id": "fb5edd38-b54d-47ed-9c8a-c799388cf669",
+      "title": "Real-time voice translation for anyone, anywhere \u2014 no special hardware required.",
+      "description": "This week was met with a few challenges, one of which is auto detection of speaker, earphones, etc. This has provided a pivot for the implementation phase and will require more work to achieve. It may change the entire codebase in order to support native features over using react-native.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@HTMLBUM/Universal-Translator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40211008",
+      "projectId": "7426482b-05e4-431d-b62f-c657b3629bab",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T17:49:55.575Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T17:49:46.935Z",
+      "updatedAt": "2026-04-02T17:49:55.969Z"
+    },
+    {
+      "id": "f743d967-e282-4c68-a4a4-2355ac237944",
+      "title": "Week 3 - Launch",
+      "description": "BabelFlow will launch with a targeted introduction to local law enforcement and fire departments in Irvine and Newport Beach, California \u2014 cities that regularly manage emergency situations involving speakers of over 70 different languages. By equipping first responders with this powerful universal translator, which requires no additional hardware, we will prove real-world value in high-stakes, time-sensitive scenarios using only their existing phones and ordinary earbuds. Once use cases are successfully validated in the field, we will expand through focused advertising campaigns in major tourist hubs such as Hollywood, Anaheim (Disneyland), and other high-traffic visitor areas in Southern California. To accelerate viral growth, we will also deploy creative guerrilla marketing tactics, including humorous \u201clost in translation\u201d skits and street performances that demonstrate the app\u2019s natural conversation capabilities in real time, turning everyday language barriers into memorable, shareable moments.\nKey Launch Phases:\n\nPhase 1 \u2013 Emergency Services Pilot: Introduce BabelFlow to police and fire departments in Irvine and Newport Beach to address critical communication challenges across 70+ languages, proving reliability in real emergency situations with zero extra hardware.\nPhase 2 \u2013 Field Validation: Gather testimonials, performance data, and success stories from first responders to build credibility and refine the product.\nPhase 3 \u2013 Tourist Market Expansion: Roll out targeted advertising and promotions in high-visitor areas like Hollywood and Anaheim (Disneyland) to reach travelers and international visitors.\nPhase 4 \u2013 Viral Growth: Use guerrilla marketing with fun \u201clost in translation\u201d skits and street demos to create buzz and drive organic downloads.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@HTMLBUM/Universal-Translator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40211008",
+      "projectId": "7426482b-05e4-431d-b62f-c657b3629bab",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:00:01.140Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:59:57.302Z",
+      "updatedAt": "2026-04-09T15:00:01.462Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

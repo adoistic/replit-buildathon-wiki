@@ -1,0 +1,272 @@
+{
+  "id": "6f9527f1-1ca7-4427-a482-755ad2679f73",
+  "name": "\u2728MiCare: MindCare\u2728",
+  "description": "\u2728\ud83c\udf3f MiCare: Your All-in-One Mental Wellness Companion! \ud83c\udf3f\u2728\nHey everyone! I\u2019m so excited to introduce MiCare the app I built to help you take care of your mind, body, and soul, all in one place. No more jumping between apps for mood tracking, nutrition, or finding support. MiCare\u2019s got your back, literally!\n\n\ud83c\udf31 Why MiCare? \ud83c\udf31\nBecause mental health isn\u2019t just about \"feeling okay\" it\u2019s about thriving. Whether you\u2019re dealing with stress, anxiety, or just want to build healthier habits, MiCare (MindCare) is here to make it easier, smarter, and way more fun!\nWhat\u2019s Inside?\n\n\ud83c\udfe0 Home Dashboard \u2013 Your daily mental health HQ!\nQuick mood check-ins with emojis (because sometimes words are hard, right?)\nRoutine trackers for water, meals, meditation, and meds with progress bars so you can flex on yourself.\nWarning alerts when you\u2019re slacking (we see you, procrastinator \ud83d\ude09).\n\n\ud83e\udd1d Community Feed \u2013 You\u2019re never alone.\nPost anonymously as \"Anonymous Leaf\" (or whatever cool avatar name you pick).\nFilter by topics like Anxiety, Depression, Self-Care, and more.\nLike, comment, and share safely. Our AI moderator keeps things positive!\n\n\ud83c\udf33 Activity / Go Outside \u2013 Because fresh air = free therapy.\nSnap a pic to log outdoor time and earn badges (yes, you get rewarded for taking care of yourself!).\n7-day streaks to keep you motivated.\nActivity suggestions like walking, yoga, or just existing outside.\n\n\ud83e\udd57 Nutrition Tracker \u2013 Fuel your mind and body.\nCalorie rings, water trackers, and sleep breakdowns all visual, all easy.\nLog meals like a boss (breakfast, lunch, dinner no judgment here).\n\n\ud83d\udc68\u200d\u2695\ufe0f Professional Help \u2013 Real support, real doctors.\nBrowse licensed pros, read reviews, and book appointments in-app.\nEmergency crisis button for when things get heavy.\n\n\ud83d\udd14 Alarm System \u2013 Because sometimes you need a virtual shake.\nTap \"Demo Alarm\" to see how it Works screen freezes + doctor gets alerted if needed.\n\nWhat\u2019s Next?\ud83d\udc4b\n\u2705 Real backend, React Native app IOS/ Android, Doctor Dashboard (professionals",
+  "thumbnailUrl": "/objects/uploads/8f69dc59-fdf1-42fc-a7f6-338a7be2377d",
+  "demoUrl": "https://mindful-life-hub--tsyfa.replit.app",
+  "replitProjectUrl": "https://replit.com/@tsyfa/MiCare-MindCare",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56485371",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 9,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:14:17.532Z",
+  "updatedAt": "2026-04-15T21:52:02.858Z",
+  "tags": [
+    {
+      "id": "ea02e526-a1a6-43ec-9fad-4a4bc386fdfd",
+      "name": "mentalhealth"
+    },
+    {
+      "id": "7e6d2275-f62e-446e-a246-d70880db5aac",
+      "name": "breakthestigma"
+    },
+    {
+      "id": "8e84f06e-5ae7-47c4-a7f8-40b574adaa02",
+      "name": "youarenotalone"
+    },
+    {
+      "id": "a987be0d-2683-4526-a433-8029259ab18f",
+      "name": "techforgood"
+    },
+    {
+      "id": "2d751b25-5ad4-45c5-9cff-161773d6f7af",
+      "name": "healthymindlife"
+    }
+  ],
+  "user": {
+    "id": "56485371",
+    "firstName": "Talitha",
+    "lastName": "Syifa Al Fath",
+    "displayName": "Talitha Syifa Al Fath",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJmRXiSSMaFZQ_hKRh8r6e0F-7i8ZpYb8aTVhXrjiySLFMbQpA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "7a9e5a7d-4651-4641-b2a9-a687fec90bc9",
+      "title": "\u2728MiCare solves the problem of fragmented mental wellness tools by providing a single platform for mood tracking, community support, outdoor activity motivation, nutrition logging, and access to professional help, all designed to reduce stress and improve daily habits \u2728 But today, my application is experiencing some technical difficulties, so I\u2019ll only be able to show you the Home Dashboard. Let me give you a quick tour of how MiCare simplifies mental wellness!",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@talithasyifaalf/Mindful-Life-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56485371",
+      "projectId": "6f9527f1-1ca7-4427-a482-755ad2679f73",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:27:02.351Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:27:02.387Z",
+      "updatedAt": "2026-03-26T15:27:02.387Z"
+    },
+    {
+      "id": "8e0062fd-d5dc-4c01-84df-67e8a643718d",
+      "title": "Tired of switching between apps for mood tracking, nutrition, and support? MiCare combines everything in one place mood check-ins, community support, outdoor motivation, nutrition logging, and professional guidance to help you reduce stress and build healthier habits effortlessly!",
+      "description": "I recently upgraded my Replit plan to unlock backend capabilities, aiming to develop real-time data features and user accounts. However, I\u2019ve faced some challenges: previously, the APK was running smoothly and looked perfect, but after making changes to the prompt and backend setup, the visual elements of my program are currently not appearing as expected. I\u2019m actively working to resolve these issues to transition MiCare from a static prototype to a fully functional application with a seamless user experience.\n\nDespite these hurdles, I remain committed to refining MiCare. My focus now is on restoring the visual functionality while ensuring the backend improvements enhance the overall user experience. I\u2019m also exploring alternative solutions, such as testing smaller segments of the code and consulting Replit\u2019s documentation or community forums for guidance. My goal is to deliver a fully functional application that seamlessly combines a polished visual interface with robust backend capabilities, making MiCare a reliable and user-friendly mental wellness companion.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@talithasyifaalf/Mindful-Life-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56485371",
+      "projectId": "6f9527f1-1ca7-4427-a482-755ad2679f73",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T16:23:54.002Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T16:23:47.715Z",
+      "updatedAt": "2026-04-02T16:23:54.401Z"
+    },
+    {
+      "id": "2799be89-5f54-4f2e-a30d-f736c2e43256",
+      "title": "Week 3 - Launch",
+      "description": "\u2728\ufe0fMiCare: MindCare\u2728\ufe0f targets anyone who wants to thrive, not just \"feel okay.\" Our distribution starts with mental health communities on Instagram where people already talk openly about anxiety, stress, and self-care. We reach students through university wellness centers and young professionals through workplace mental health programs. Because \u2728\ufe0fMiCare: MindCare\u2728\ufe0fis both a web app and a React Native mobile app(iOS/Android), anyone can access it on any device. Our freemium model (Free), $1 (Basic), and $5 (Premium) removes the financial barrier, and donating 10% of revenue to mental health organizations turns every subscriber into someone who helps others too.\n\n\"\u2728\ufe0fMiCare: MindCare\u2728\ufe0ftruly helps someone feel less alone, less stressed, or more motivated to go outside, they will naturally tell a friend about it. You don't need to buy ads for that. You just need to make the app actually work for people.\"",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@tsyfa/MiCare-MindCare",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56485371",
+      "projectId": "6f9527f1-1ca7-4427-a482-755ad2679f73",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:59:53.045Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:16:47.649Z",
+      "updatedAt": "2026-04-09T15:59:53.430Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

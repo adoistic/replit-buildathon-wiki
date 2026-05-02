@@ -1,0 +1,302 @@
+{
+  "id": "26642a0c-3d32-4116-85cb-6506e62b7ef4",
+  "name": "Memtoon | Turn your calendar events into AI webtoon comic strips.",
+  "description": "Turn your calendar events into AI webtoon comic strips.\n\nMemtoon connects your Google Calendar, and transforms your real events into AI-generated webtoon comic strips, now about your actual life. Unlike generic AI image tools, Memtoon creates narrative comic panels from your schedule: meetings become office dramas, gym sessions become action scenes, dinners become slice-of-life moments. Your week. Your story. Your webtoon.\nIntro video: https://www.youtube.com/watch?v=DBm9yRtuKzI\nExplainer video: https://www.youtube.com/watch?v=HHIxxghoM0Q",
+  "thumbnailUrl": "/objects/uploads/9f72d0cb-dfbe-4b36-9858-40aa666363bb",
+  "demoUrl": "https://memtoon.com",
+  "replitProjectUrl": "https://replit.com/@leejaew/Memtoon",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "2552839",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 31,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T17:41:38.826Z",
+  "updatedAt": "2026-04-16T20:32:35.738Z",
+  "tags": [
+    {
+      "id": "fcd0f308-6d8d-4201-862b-643d17c39e0b",
+      "name": "webtoon"
+    },
+    {
+      "id": "9d122f93-062a-4b51-aaf7-af52b77542a4",
+      "name": "cartoon"
+    },
+    {
+      "id": "1fca7c90-5efa-4455-800e-8532f810c45d",
+      "name": "digital art"
+    },
+    {
+      "id": "03eb497c-6d0f-43d7-a42a-f16911176095",
+      "name": "manga"
+    },
+    {
+      "id": "4cf323e3-4e93-41b0-a151-0aa76075ac59",
+      "name": "storytelling"
+    }
+  ],
+  "user": {
+    "id": "2552839",
+    "firstName": "Jae",
+    "lastName": "Lee",
+    "displayName": "Jae Lee",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1671257258764_254e60799a7ca423f4ac17a98787275c.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b6e90261-5cfd-4ab7-b459-7082a6429a14",
+      "title": "People experience memorable, story-worthy moments every week, but those memories are lost in calendars and feeds before they can be enjoyed or shared.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "2552839",
+      "projectId": "26642a0c-3d32-4116-85cb-6506e62b7ef4",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T22:55:32.949Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T19:10:09.265Z",
+      "updatedAt": "2026-04-02T22:55:32.949Z"
+    },
+    {
+      "id": "729c5670-4ece-4d5a-9c16-18d36b74cdce",
+      "title": "People experience memorable, story-worthy moments every week, but those memories are lost in calendars and feeds before they can be enjoyed or shared.",
+      "description": "Recent pivots, major changes and bug fixes (last 48 hours)\n\n1. Platform safety without punishing creators\n\nAny platform that hosts user-generated content needs the ability to moderate what appears publicly \u2014 but heavy-handed moderation (deleting content, locking accounts) destroys creator trust. We shipped a nuanced solution: admins can now remove any webtoon from Memtoon's public homepage gallery without touching the webtoon itself.\n\nThe creator keeps everything: their work is preserved, their direct sharing link still works, and anyone they send the link to can still view the full comic. What changes is that the webtoon is no longer surfaced on the public-facing homepage. The owner is also immediately notified with a clear, transparent explanation on both their dashboard and the webtoon's page (no silent surprises) and the restriction is fully reversible by the admin at any time.\n\nThis matters for Memtoon's long-term viability. A public gallery that anyone can feature themselves in creates obvious abuse vectors; spam, inappropriate content, brand risk. Having fine-grained moderation controls means the gallery can remain a curated, high-quality first impression for new visitors, while creators never lose access to their own work or their ability to share it.\n\n2. Closing the Gap Between Policy and Reality\n\nShortly after the above feature shipped, we discovered that the homepage was still displaying webtoons that had been marked as hidden. This means that the moderation tool we had just built wasn't actually working. The root cause was a logic error in the query that loads the homepage gallery: a condition that was supposed to filter out admin-hidden content was written in a way that silently ignored the flag for all user-generated webtoons.\n\nWe identified and fixed the issue the same day. Moderation now works as intended, admin-hidden webtoons are reliably excluded from the homepage across all content types, and the feature delivers the safety guarantee it was designed to provide.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "2552839",
+      "projectId": "26642a0c-3d32-4116-85cb-6506e62b7ef4",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-03-30T19:16:25.836Z",
+      "updatedAt": "2026-03-31T19:28:17.208Z"
+    },
+    {
+      "id": "743f0daa-2aaf-4d72-8f2d-dc5bd2e5eba5",
+      "title": "Week 3 - Launch",
+      "description": "Distribution started close to home and is expanding outward from there.\n\nWord of mouth came first, deliberately. I had my wife try it and shared it with my banker, an avid webtoon reader. Watching real people outside tech react to seeing their own week as manga panels gave me early signal that the product works beyond the builder's bubble.\nProduct Hunt was the first formal launch moment, putting Memtoon in front of an audience already primed to discover new AI tools and giving the product a public credibility anchor from day one.\n\nContent marketing is running across three platforms, each with its own editorial angle: LinkedIn targets professionals and founders who live by their calendars; dev.to carries the build-in-public narrative for the developer community; HackerNoon (in review) positions Memtoon within the broader AI-in-creative-media market.\n\nSocial media amplifies the output itself. Public webtoons are shared on Instagram, X, and Pinterest, with Pinterest in particular treating AI manga panels as highly pinnable content. Every shared webtoon carries Memtoon's visual identity and a direct path back to the product. The output markets itself.\n\nCommunity is the long game. A Telegram group is being set up through nas.io targeting Google Calendar power users and webtoon enthusiasts, the exact intersection Memtoon was built for. The goal is a small, high-intent group where members share their webtoons, surface real feedback, and get first access to future credit drops. A small, engaged community beats a large passive audience every time.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@leejaew/Memtoon",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "2552839",
+      "projectId": "26642a0c-3d32-4116-85cb-6506e62b7ef4",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:31:46.469Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T10:38:45.089Z",
+      "updatedAt": "2026-04-09T15:31:46.792Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "9a6c21df-467d-4c48-8adf-997c5070e83c",
+      "projectId": "26642a0c-3d32-4116-85cb-6506e62b7ef4",
+      "prizeId": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
+      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-03T16:06:19.267Z",
+      "prize": {
+        "id": "5c56f715-c8da-4ad4-8f28-fce37bb04ad9",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Judges Favorite)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Judges Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 13,
+        "createdAt": "2026-03-26T18:56:52.754Z"
+      }
+    }
+  ]
+}

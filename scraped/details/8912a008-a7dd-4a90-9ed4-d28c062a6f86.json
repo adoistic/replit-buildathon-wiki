@@ -1,0 +1,272 @@
+{
+  "id": "8912a008-a7dd-4a90-9ed4-d28c062a6f86",
+  "name": "Thrift IQ",
+  "description": "This build is a thrifting and resale decision engine that scores items and tells you BUY, PASS, or KEEP; along with profit estimates, risk flags, and an AI-generated listing assistant that creates platform specific listings that are ready to post. This is built by an actual reseller, for actual resellers.",
+  "thumbnailUrl": "/objects/uploads/9a95ad19-2e82-4cc0-9925-408828a3852c",
+  "demoUrl": "https://thrift-iq.replit.app",
+  "replitProjectUrl": "https://replit.com/@jrvlenterprises/Thrift-IQ",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "46056632",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 23,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T16:54:08.195Z",
+  "updatedAt": "2026-04-16T20:35:45.164Z",
+  "tags": [
+    {
+      "id": "8824543b-e782-410e-9ac9-432108e9a226",
+      "name": "resale"
+    },
+    {
+      "id": "df004352-0818-4bf3-a6d3-5fce317ae270",
+      "name": "thrifting"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "4a4162b0-a8fa-4a76-a3eb-f6914b8b0ce3",
+      "name": "ecommerce"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    }
+  ],
+  "user": {
+    "id": "46056632",
+    "firstName": "Venetia",
+    "lastName": "Morris",
+    "displayName": "Venetia Morris",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ5ZQ9uLF-5E1_ahRBvbtMbPoC9zWRUd5iV8B2qdCWiKTt653s=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "94620264-b67d-4af6-a61a-43460117a117",
+      "title": "How to assess quickly and efficiently valuations and market trends in the ecommerce reselling space to maximize profitability.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jrvlenterprises/Thrift-IQ",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46056632",
+      "projectId": "8912a008-a7dd-4a90-9ed4-d28c062a6f86",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:41:15.021Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T14:41:15.056Z",
+      "updatedAt": "2026-03-26T14:41:15.056Z"
+    },
+    {
+      "id": "ca9b5300-3b40-47dc-9025-7adc21864203",
+      "title": "Friction in the reselling space",
+      "description": "I wanted to work on conditioning logic and visual ui",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jrvlenterprises/Thrift-IQ",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46056632",
+      "projectId": "8912a008-a7dd-4a90-9ed4-d28c062a6f86",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:01:23.914Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:01:20.676Z",
+      "updatedAt": "2026-04-02T15:01:24.176Z"
+    },
+    {
+      "id": "a064257b-ab0e-46e8-af38-3bd48708764f",
+      "title": "Week 3 - Launch",
+      "description": "i'm going to continue to engage in the marketplace",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jrvlenterprises/Thrift-IQ",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46056632",
+      "projectId": "8912a008-a7dd-4a90-9ed4-d28c062a6f86",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:59:33.684Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:59:29.007Z",
+      "updatedAt": "2026-04-09T15:59:34.177Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

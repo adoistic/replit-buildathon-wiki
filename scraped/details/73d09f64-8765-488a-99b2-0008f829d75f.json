@@ -1,0 +1,272 @@
+{
+  "id": "73d09f64-8765-488a-99b2-0008f829d75f",
+  "name": "App a Day",
+  "description": "Introducing App a Day, a one-of-a-kind marketing campaign where a developer will \u201cvibe code\u201d in a moving truck, building 30 apps in 30 days live on Replit. Fans can follow along as the truck travels, watching each day\u2019s app come to life, seeing what\u2019s already been built, and even submitting their own app ideas for the developer to tackle. To make this experience seamless, we\u2019re creating an app that tracks the truck\u2019s real-time location, the developer\u2019s progress on each app, and allows users to interact and suggest new ideas, making the entire journey transparent, engaging, and interactive. It\u2019s more than a campaign\u2014it\u2019s a live, collaborative tech adventure.",
+  "thumbnailUrl": "/objects/uploads/b463a768-ea5a-4914-adc7-cbef972bcba1",
+  "demoUrl": "https://app-a-day.replit.app/",
+  "replitProjectUrl": "https://replit.com/@ibun02/Track-the-Truck",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Team All Nighters",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54184302",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 2,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-07T22:36:20.869Z",
+  "updatedAt": "2026-04-09T17:28:56.134Z",
+  "tags": [
+    {
+      "id": "dc1d9502-b6d3-4f5c-9915-e9ef47560256",
+      "name": "2 day build"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "873acee1-01b9-47f1-b192-d2d6f8b96b2e",
+      "name": "geolocation"
+    },
+    {
+      "id": "1e8803a8-5ffc-4103-a151-a51bea8be508",
+      "name": "buildwithreplit"
+    },
+    {
+      "id": "136e1c4f-a835-480e-a9ae-e35d5ad1e6b1",
+      "name": "app"
+    }
+  ],
+  "user": {
+    "id": "54184302",
+    "firstName": "Isabelle",
+    "lastName": "Buncab",
+    "displayName": "Isabelle Buncab",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c9bd04fd-b033-45c4-9828-55781e9f9e6c",
+      "title": "Most people walk around with ideas that could genuinely improve their lives or their communities, but they never act on them because they assume building something real requires technical skills they don't have \u2014 and no one has ever shown them that today's AI tools can bridge that gap for them.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ibun02/Track-the-Truck",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54184302",
+      "projectId": "73d09f64-8765-488a-99b2-0008f829d75f",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-08T21:37:05.160Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T21:37:01.115Z",
+      "updatedAt": "2026-04-08T21:37:05.483Z"
+    },
+    {
+      "id": "ca5053ab-ec7c-4e3b-9173-40beab9c5d9b",
+      "title": "Most people have ideas they believe in, but never act on them because building a product feels too complicated, too technical, and out of reach. Especially with the rise of AI, which many see as intimidating rather than empowering.",
+      "description": "Yes, I pivoted this week to focus less on the truck itself and more on communicating the core \u2018Why\u2019 behind the 30-Day App Challenge, showing the purpose and impact of the project rather than just the vehicle.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ibun02/Track-the-Truck",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54184302",
+      "projectId": "73d09f64-8765-488a-99b2-0008f829d75f",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T23:37:15.484Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T23:37:11.865Z",
+      "updatedAt": "2026-04-08T23:37:15.813Z"
+    },
+    {
+      "id": "d203f706-a8f1-4574-85aa-20c03795b775",
+      "title": "Week 3 - Launch",
+      "description": "We are distributing the product through multiple channels: the Track the Truck app serves as the central hub for users to follow the challenge and explore completed apps, social media platforms amplify updates and engage the community, and the truck itself acts as a mobile billboard to generate real-world visibility and curiosity.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54184302",
+      "projectId": "73d09f64-8765-488a-99b2-0008f829d75f",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-08T23:42:34.133Z",
+      "updatedAt": "2026-04-08T23:42:34.133Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

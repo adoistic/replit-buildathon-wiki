@@ -1,0 +1,228 @@
+{
+  "id": "9b67f1d6-07da-4098-a8ee-72d6af4679ab",
+  "name": "AI Client Hunter",
+  "description": "Project Name: AI Client Hunter\n\nTagline:\nTurn cold leads into paying clients using AI-powered sales intelligence.\n\nDescription:\nAI Client Hunter is an intelligent sales automation system designed for freelancers, agencies, and marketers. It analyzes potential clients, predicts their buying intent, and generates high-converting outreach messages \u2014 all in seconds.\n\nThe tool eliminates guesswork in client communication by providing:\n- Lead Qualification Score\n- Buying Intent Analysis\n- Pain Point Breakdown\n- High-Converting Outreach Messages\n- Follow-up Strategies\n- AI Tool Recommendations (with monetization potential)\n\nUnlike traditional tools, this is not just a generator \u2014 it is a complete AI Sales System that helps users close more deals with less effort.\n\nProblem:\nFreelancers struggle to convert leads into paying clients due to lack of strategy, unclear messaging, and time-consuming analysis.\n\nSolution:\nAI Client Hunter automates the entire client acquisition and conversion process using advanced AI prompts and structured analysis.\n\nTarget Users:\n- Freelancers (Fiverr, Upwork)\n- Agencies\n- Affiliate Marketers\n- Startup Founders\n\nKey Features:\n- Smart Client Analysis Engine\n- Personalized Outreach Generator\n- Conversion Strategy System\n- Affiliate Monetization Integration\n\nTech Stack:\n- Python (Flask)\n- OpenAI API\n- HTML/CSS Frontend\n\nFuture Scope:\n- Auto Lead Scraping\n- CRM Integration\n- SaaS Subscription Model\n\nImpact:\nThis tool can significantly increase client conversion rates, save time, and create new income opportunities through affiliate marketing and service automation.",
+  "thumbnailUrl": "/objects/uploads/52aee1ca-2686-4471-8097-8527dd4b7344",
+  "demoUrl": "https://mahjoorbadar.my.canva.site/c4zhfbs8d6h076gp",
+  "replitProjectUrl": "https://replit.com/@42271725/AI-Marketing-Strategist",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42271725",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-28T03:15:06.096Z",
+  "updatedAt": "2026-04-02T19:58:14.515Z",
+  "tags": [
+    {
+      "id": "231a8b35-8203-4215-ac60-81201c9a3b76",
+      "name": "agentic ai"
+    },
+    {
+      "id": "69d02023-fb09-4060-8694-ca8251b6ebc6",
+      "name": "agent tools"
+    },
+    {
+      "id": "4a4162b0-a8fa-4a76-a3eb-f6914b8b0ce3",
+      "name": "ecommerce"
+    }
+  ],
+  "user": {
+    "id": "42271725",
+    "firstName": "Mujahid",
+    "lastName": "Ali",
+    "displayName": "Mujahid Ali",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "efda419f-ee43-4eb3-a0f4-c4d71d12ed14",
+      "title": "Freelancers and agencies struggle to convert leads into paying clients because they lack clarity on client needs and effective outreach strategies.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42271725",
+      "projectId": "9b67f1d6-07da-4098-a8ee-72d6af4679ab",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-28T06:31:15.661Z",
+      "isLate": true,
+      "createdAt": "2026-03-28T06:31:11.920Z",
+      "updatedAt": "2026-03-28T06:31:15.949Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

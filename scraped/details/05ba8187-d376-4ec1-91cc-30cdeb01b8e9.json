@@ -1,0 +1,272 @@
+{
+  "id": "05ba8187-d376-4ec1-91cc-30cdeb01b8e9",
+  "name": "studychamp.app",
+  "description": "StudyChamp turns any study materials into a complete, personalized study experience in seconds.\n\nStudents can take photos of school materials and instantly generate structured study packs with audio explanations, quizzes, flashcards, and speed-reading tools. The system adapts content based on the student\u2019s level, age, and learning needs, making studying faster and more accessible, especially for students who struggle with traditional reading.\n\nUnlike most AI learning tools that rely on pre-structured content, StudyChamp starts from messy, real-world inputs like textbook photos and transforms them into clear, engaging learning flows.\n\nIt also introduces a collaborative model: teachers or students can generate content once and share it with an entire class. This reduces cost, avoids duplicate work, and creates a shared learning environment where everyone benefits from high-quality materials.\n\nBy combining multimodal AI, audio-first learning, and group-based distribution, StudyChamp rethinks how students actually study, making learning more efficient, inclusive, and scalable.",
+  "thumbnailUrl": "/objects/uploads/d923fb83-1bd4-498b-bbfa-a59c239fd109",
+  "demoUrl": "https://studychamp.app/landing",
+  "replitProjectUrl": "https://replit.com/@domenicodd/StudyChamp",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "36356411",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T15:57:52.409Z",
+  "updatedAt": "2026-04-07T22:10:01.506Z",
+  "tags": [
+    {
+      "id": "1e8b0071-f8b0-408a-96e1-64f6d2253902",
+      "name": "learning"
+    },
+    {
+      "id": "1e85c296-b245-42a0-87ed-01b16fb6f4cb",
+      "name": "ai learning"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "81e6c627-d2b4-4d53-be53-dbc95ae70804",
+      "name": "educational app"
+    },
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    }
+  ],
+  "user": {
+    "id": "36356411",
+    "firstName": "Domenico M.",
+    "lastName": "Di Donna",
+    "displayName": "Domenico M. Di Donna",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIxc-RucHBqi8e9YAQ4B4yBAyIzEe9dQAUECkwJVVnvbZQIpq-KfQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2fefcb0c-604c-4c4e-b456-a634920605f5",
+      "title": "Students struggle to learn effectively because education relies heavily on long, text-based content that many learners cannot easily process or engage with.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@domenicodd/StudyChamp",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "36356411",
+      "projectId": "05ba8187-d376-4ec1-91cc-30cdeb01b8e9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-01T08:03:58.949Z",
+      "isLate": true,
+      "createdAt": "2026-04-01T08:03:55.569Z",
+      "updatedAt": "2026-04-01T08:03:59.215Z"
+    },
+    {
+      "id": "14d8cc63-87aa-4b8e-9b9c-42333b98749e",
+      "title": "Students struggle to learn effectively because education relies heavily on long, text-based content that many learners cannot easily process or engage with.",
+      "description": "Yes. I refined the product direction to avoid relying on textbook content directly due to legal constraints. Instead of converting textbooks, the system now focuses on extracting core concepts from user-provided material and rebuilding them into adaptive learning formats (audio, quizzes, flashcards).\n\nThis shift improved both the legal safety and the product itself, moving from \u201ccontent conversion\u201d to \u201clearning transformation.\u201d\n\nI also narrowed the scope to focus on one core flow: input \u2192 structured learning units \u2192 audio output, before expanding to quizzes and flashcards.\n\n(\u203c\ufe0f Please note that this submission wasn't late, as you can see from the video posted below the X post)",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@domenicodd/StudyChamp",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "36356411",
+      "projectId": "05ba8187-d376-4ec1-91cc-30cdeb01b8e9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-03T20:32:48.887Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T15:54:29.462Z",
+      "updatedAt": "2026-04-03T20:32:49.145Z"
+    },
+    {
+      "id": "8a5c24c3-be8a-4e13-8f0e-5267a6622f39",
+      "title": "Week 3 - Launch",
+      "description": "I am using a bottom-up, group-driven distribution model.\n\nThe core mechanism is study groups. A single user, typically a student or teacher, creates a group and generates study packs that can be shared with others. This reduces the cost of content creation per user and creates immediate value for the entire group.\n\nOur initial focus is:\n\t\u2022\tonboarding teachers to create and manage class groups\n\t\u2022\tenabling students to invite classmates into shared study environments\n\t\u2022\tseeding groups with pre-generated content to avoid empty states\n\nThis creates a natural network effect where one active user brings in multiple additional users, and content is reused instead of recreated.\n\nI will then shift into influencers and UGC to have some traction, and eventually ads if anything gets traction.\n\n-backup pitch video, just in case YT kills it > https://x.com/DomenicoDD/status/2042251152268370411",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@domenicodd/StudyChamp",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "36356411",
+      "projectId": "05ba8187-d376-4ec1-91cc-30cdeb01b8e9",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:46:20.735Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:46:17.146Z",
+      "updatedAt": "2026-04-09T14:46:21.071Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

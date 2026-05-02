@@ -1,0 +1,236 @@
+{
+  "id": "8b60751a-934a-446c-915a-2755e56df638",
+  "name": "VibeMapper",
+  "description": "Project Vision: VibeMapper \u2013 The National Pavement Atlas\nThe Problem: For the electric skateboard (ESK8) and micro-mobility community, GPS apps are broken. Cars ignore cracks; boards are destroyed by them. Existing maps prioritize the shortest route, ignoring the \"vibe\"\u2014the pavement smoothness, scenic quality, and safety that 1,000+ mile ridehttps://buildathons.replit.app/objects/uploads/545037d5-26ae-4fd8-ad4e-44bbcf183daers actually care about.\nThe Solution: VibeMapper is a community-driven, national-scale atlas that categorizes the world\u2019s surfaces for small-wheel transit. Built using Replit Agent 4, it leverages a native mobile interface to allow riders to \"Drop a Vibe\" in real-time. Using a custom PostGIS database, VibeMapper scales from the streets of Madison to a national network without the overhead of expensive proprietary map APIs.\nThe \"Agent 4\" Edge: This project utilizes Parallel Agents to handle complex spatial indexing while the Infinite Canvas serves as a visual control center for community-led data validation. By integrating AI-driven photo analysis, VibeMapper can even suggest a \"Smoothness Score\" from a single smartphone photo of the asphalt.\nThe Goal: To move beyond a local utility into a national infrastructure project. VibeMapper isn't just a map; it\u2019s a safety standard for the future of urban mobility\u2014built efficiently, scaled globally, and designed for the ride.\n",
+  "thumbnailUrl": "/objects/uploads/545037d5-26ae-4fd8-ad4e-44bbcf183dae",
+  "demoUrl": "VibeMapper",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39424234",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 5,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T21:00:19.446Z",
+  "updatedAt": "2026-03-26T23:49:45.389Z",
+  "tags": [
+    {
+      "id": "4b301bb8-6a1c-4e0d-af83-c8a4cd5dd225",
+      "name": "skateboard"
+    },
+    {
+      "id": "1ac0a3dd-e02d-4e1d-989b-b7c36b279a5d",
+      "name": "onewheel"
+    },
+    {
+      "id": "9797b3a8-c3e3-4c65-b7e6-54f754bdd36e",
+      "name": "maps"
+    },
+    {
+      "id": "734c6bc4-2be4-460c-a90a-0240406372c8",
+      "name": "pavement"
+    },
+    {
+      "id": "5a58aa61-00de-44e5-a742-70f0e7ed3661",
+      "name": "mobility"
+    }
+  ],
+  "user": {
+    "id": "39424234",
+    "firstName": "Scott",
+    "lastName": "Perkins",
+    "displayName": "Scott Perkins",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "bbc19a5a-37f9-4e96-9c8c-29aaaeb85aab",
+      "title": "I want smooth pavement when I Esk8, don't you?",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39424234",
+      "projectId": "8b60751a-934a-446c-915a-2755e56df638",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T22:21:13.512Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T22:21:11.300Z",
+      "updatedAt": "2026-03-26T22:21:13.838Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

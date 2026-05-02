@@ -1,0 +1,246 @@
+{
+  "id": "281a6878-d2b9-4845-8e90-34e1f33eea85",
+  "name": "Voc2Go app",
+  "description": "A mobile MVP that proves one core idea: learners remember and use English better when vocabulary comes from their own life, appears in short context, and is recycled through listening, speaking, and micro-story practice.",
+  "thumbnailUrl": "/objects/uploads/df8abe4b-0fda-435c-8ac9-60abc67e9a4c",
+  "demoUrl": "https://6833e8a1-741a-4e3a-a05e-ec3c5fd2a6a2-00-1ljcmcd4k93mu.spock.replit.dev/home",
+  "replitProjectUrl": "https://replit.com/@57rcxf8vfq/Voc2Go-app",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39425108",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 6,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T11:50:41.838Z",
+  "updatedAt": "2026-04-02T05:38:17.861Z",
+  "tags": [
+    {
+      "id": "1e85c296-b245-42a0-87ed-01b16fb6f4cb",
+      "name": "ai learning"
+    },
+    {
+      "id": "74443359-2d29-4baf-8572-2bd469d5d1b3",
+      "name": "english"
+    },
+    {
+      "id": "e8351afd-2e1f-4d6e-bdfc-74a8d3633d0d",
+      "name": "adaptivelearning"
+    }
+  ],
+  "user": {
+    "id": "39425108",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "User-39425108",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "bdfedd2c-8ee5-42d4-b543-5ac49f32ea22",
+      "title": "Voc2Go, an AI-driven platform that helps adults turn passive English knowledge into active speaking skills.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39425108",
+      "projectId": "281a6878-d2b9-4845-8e90-34e1f33eea85",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:59:21.096Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T13:59:21.131Z",
+      "updatedAt": "2026-03-26T13:59:21.131Z"
+    },
+    {
+      "id": "ca97cb34-e351-490e-a46b-b9bb908ae37e",
+      "title": "Most adults learn English for years but still cannot speak confidently because they memorise words but never activate them.",
+      "description": "This week I focused on building the MVP. I completed three core learning games and the main vocabulary learning flow. Let me show you what is already working. Next week I will finalise payments, add multiple languages, and complete the admin backend and chisel the learning process of the app where activation of words happen. (no time to finish my pitch video, though check out my progress at: www.voc2goapp.com. I have used Replit to make my pitch deck and bought the domain for my app.\nI'm building this because I see this problem every day as an English teacher.\nVoc2Go is about real English for real life.\nYour Words. Your Style. Your English.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@57rcxf8vfq/Voc2Go-app",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39425108",
+      "projectId": "281a6878-d2b9-4845-8e90-34e1f33eea85",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:54:11.644Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:54:07.863Z",
+      "updatedAt": "2026-04-02T15:54:11.971Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

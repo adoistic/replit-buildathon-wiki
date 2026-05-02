@@ -1,0 +1,228 @@
+{
+  "id": "6c694030-f48c-4851-a366-ba9dd29cce7e",
+  "name": "ECU MAP Explorer",
+  "description": "ECU MAP Explorer is a tuning and analysis tool for raw ECU dumps. Upload a binary file to automatically detect maps, edit values, and visualise table data as interactive 3D surfaces for faster interpretation and calibration work.\n\n----------------------------------------------------------------------------------------------------\n\nECU MAP Explorer gives users a more practical middle ground in a space that is often split between expensive professional tools and limited low-cost alternatives. It is positioned as a more affordable option than premium tuning software, while still focusing on the core things that matter: safe handling, clear visibility of data, and a workflow built for real analysis rather than blind editing.\n\nMany high-end tools are powerful, but they can be costly, harder to access, and heavier than what many users actually need. On the other end, cheaper or free options often feel rough, limited, or difficult to use, especially when working directly with raw ECU binaries. ECU Binary Explorer is designed to sit between those extremes by offering a lower-cost entry point without forcing users into a clumsy or stripped-back experience.\n\nThe value is not just that it is cheaper. It is that it remains genuinely useful. Users can upload a raw ECU dump, detect likely map regions, inspect data with more clarity, edit values in a more controlled way, and visualise tables as interactive 3D surfaces. That makes the process easier to understand and more approachable than basic freeware tools that often rely on raw views, confusing interfaces, or a lot of manual guesswork.\n\nFor users comparing options, the appeal is simple: it aims to deliver more of the usability and confidence people expect from premium software, but at a price point that is easier to justify. At the same time, it goes well beyond the typical cheap or free tools by being more visual, more intuitive, and more focused on helping users actually interpret what they are seeing.",
+  "thumbnailUrl": "/objects/uploads/bf88162f-dbc3-4570-8e66-5f7551b5428a",
+  "demoUrl": "https://binary-map-explorer--larryburns149.replit.app",
+  "replitProjectUrl": "https://replit.com/@larryburns149/Binary-Map-Explorer",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56594060",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T14:25:44.838Z",
+  "updatedAt": "2026-03-27T05:25:13.037Z",
+  "tags": [
+    {
+      "id": "102b1435-a8e9-4d52-89d5-4b719f634a10",
+      "name": "car"
+    },
+    {
+      "id": "f1148773-bf2e-4eb8-afc8-6d2e3836b323",
+      "name": "ecu"
+    },
+    {
+      "id": "731d7dd6-e984-4555-b1f8-33320832c841",
+      "name": "analysis"
+    }
+  ],
+  "user": {
+    "id": "56594060",
+    "firstName": "Oliver",
+    "lastName": "Bruekers",
+    "displayName": "Oliver Bruekers",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "99835df9-6136-4320-95e5-a85047d87557",
+      "title": "Create Bin Definitions for ECU's cheaply!",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@larryburns149/Binary-Map-Explorer",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56594060",
+      "projectId": "6c694030-f48c-4851-a366-ba9dd29cce7e",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:59:58.764Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:59:58.805Z",
+      "updatedAt": "2026-03-26T15:59:58.805Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

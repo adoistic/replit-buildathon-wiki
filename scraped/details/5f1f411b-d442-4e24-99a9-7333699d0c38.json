@@ -1,0 +1,224 @@
+{
+  "id": "5f1f411b-d442-4e24-99a9-7333699d0c38",
+  "name": "Obsidian SlideSync",
+  "description": "Obsidian SlideSync is a tool that automatically converts lecture slides, PDFs, and notes into structured, Obsidian-optimized Markdown files. Designed for students who use Obsidian as their knowledge hub, SlideSync preserves the rich formatting, metadata, and linking capabilities that make Obsidian powerful for studying.\nKey Features\n\nSeamless Conversion: Transforms slides (PDF/PPT) and notes into clean, readable Markdown with preserved structure (tables, images, lists, equations).\nObsidian Integration: Adds metadata, tags, and wikilinks automatically for effortless organization and cross-referencing.\nStudy-Ready Output: Files are saved directly to your Obsidian vault, compatible with plugins like Dataview, Templater, and Excalidraw.\nBatch Processing: Convert multiple files at once, with optional sync to university platforms (e.g., Toledo, Canvas).\nCustomizable Templates: Use predefined templates for consistent note structure across subjects.\nPurpose\nSlideSync eliminates the manual work of reformatting study materials, allowing students to focus on learning instead of file management. By leveraging Obsidian\u2019s strengths\u2014backlinks, graph view, and local-first storage\u2014it turns disjointed slides into a connected knowledge base.\n",
+  "thumbnailUrl": "/objects/uploads/b6be36e7-f135-4c41-a940-f992b40c3cd5",
+  "demoUrl": "https://obsidian-slidesync.replit.app/",
+  "replitProjectUrl": "https://replit.com/@PY01/Student-Goal-Planner",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "3312947",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T21:25:01.933Z",
+  "updatedAt": "2026-04-02T20:47:49.024Z",
+  "tags": [
+    {
+      "id": "b9500f18-0091-4835-8400-699dabd4e84d",
+      "name": "notetaking"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    }
+  ],
+  "user": {
+    "id": "3312947",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "User-3312947",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "7416b4cb-54a7-471c-9680-3c8595eeba3d",
+      "title": "Students waste hours manually reformatting lecture slides and PDFs into usable study notes, losing time and context\u2014Obsidian SlideSync automates this process, turning disjointed materials into a connected, searchable knowledge base in Obsidian",
+      "description": "Pivot: Initially planned to support only PDFs, but added PPT/PPTX support after user feedback.\nUpdate: Prototype now handles tables and images in slides (using pdfplumber and python-pptx).\nNext: Testing OCR for image-heavy slides (e.g., diagrams in engineering lectures).",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@PY01/Student-Goal-Planner",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "3312947",
+      "projectId": "5f1f411b-d442-4e24-99a9-7333699d0c38",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T16:02:55.771Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T16:02:52.354Z",
+      "updatedAt": "2026-03-30T16:02:56.442Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

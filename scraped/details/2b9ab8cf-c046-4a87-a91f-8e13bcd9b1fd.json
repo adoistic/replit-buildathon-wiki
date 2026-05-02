@@ -1,0 +1,272 @@
+{
+  "id": "2b9ab8cf-c046-4a87-a91f-8e13bcd9b1fd",
+  "name": "BrainLatch",
+  "description": "Capture what matters \u2014 names, ideas, how-to\u2019s, training and work info \u2014 always ready when you need it.\n\nMost people don\u2019t lose big ideas.\n\nThey lose the small things that matter.\n\nA name you just heard.\nA fix you figured out on-site.\nA process someone explained once.\nA thought you know you\u2019ll need later.\n\nAnd by the time you try to remember\u2026 it\u2019s gone.\n\nThat\u2019s why I built BrainLatch.\n\nNot another notes app.\nNot a journal.\nNot something you need to manage.\n\nCapture anything important in seconds \u2014 and get it back exactly when you need it.\n\n\ud83d\ude80 Latest Updates (09.04.2026)\n\u2022 Improved voice + text capture\n\u2022 Real-time speech-to-text\n\u2022 Import voice notes (.opus / .ogg) from WhatsApp and transcribe them\n\u2022 Image support added\n\u2022 \u201cSensitive\u201d mode \u2014 blur content, tap to reveal\n\u2022 Tap memory to expand long content\n\u2022 \u201cPolish\u201d clean up messy input\n\u2022 \u201cSummarize\u201d shorten/Summarize long recordings\n\u2022 Improved recall & search\n\u2022 Recycle bin added\n\u2022 Full guest access (no signup required)\n\u2022 Cleaner UI + performance improvements\n",
+  "thumbnailUrl": "/objects/uploads/98454026-dd22-4c28-ade4-89c355fa15a4",
+  "demoUrl": "https://brainlatch.app",
+  "replitProjectUrl": "https://replit.com/@ruanthomas/BrainLatch",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44805563",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 18,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T06:38:48.317Z",
+  "updatedAt": "2026-04-16T13:04:16.867Z",
+  "tags": [
+    {
+      "id": "ae7f2ef8-1030-470f-ac8d-9d2e82a23a83",
+      "name": "voice capture"
+    },
+    {
+      "id": "964fe69a-682b-463f-95f2-12b1a1ca5225",
+      "name": "pwa"
+    },
+    {
+      "id": "2b2eb119-a720-4b10-90f5-0f959c63b7d7",
+      "name": "memory vault"
+    },
+    {
+      "id": "acefd44e-2bd5-48f4-8d1f-ec61f3f7ec70",
+      "name": "instant recall"
+    },
+    {
+      "id": "cc1fc363-f3e5-4f8b-bbe5-03aea7030b9d",
+      "name": "smart notes"
+    }
+  ],
+  "user": {
+    "id": "44805563",
+    "firstName": "RUAN",
+    "lastName": "THOMAS",
+    "displayName": "RUAN THOMAS",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c196a562-2ad7-4c97-8450-1866fd4ad74d",
+      "title": "Useful thoughts and practical knowledge are quickly forgotten because current tools don\u2019t make it easy to capture and recall them naturally.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44805563",
+      "projectId": "2b9ab8cf-c046-4a87-a91f-8e13bcd9b1fd",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T08:01:52.749Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T13:20:51.373Z",
+      "updatedAt": "2026-03-26T08:01:53.231Z"
+    },
+    {
+      "id": "8284f959-4595-44e9-b602-6b2c1775e947",
+      "title": "People forget small but important things they learn every day because there is no simple way to capture and recall them when needed",
+      "description": "I refined the positioning of the idea. I shifted from a general note-taking concept to a focused AI memory assistant that captures everyday knowledge and enables conversational recall. This made the product clearer, more differentiated, and easier to demonstrate.\n\nKey updates this week:\n\nVoice \u2192 Text transition: Improved how voice input works by converting speech directly into structured text memories instead of storing raw voice notes, making everything searchable and easier to recall.\nUI improvement: Added a dedicated voice input button positioned close to the text input to make capture faster and more intuitive.\nStability improvements: Fixed multiple bugs reported during testing to improve overall reliability and user experience.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ruanthomas/BrainLatch",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44805563",
+      "projectId": "2b9ab8cf-c046-4a87-a91f-8e13bcd9b1fd",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T12:57:59.718Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T11:43:44.433Z",
+      "updatedAt": "2026-04-02T12:58:00.375Z"
+    },
+    {
+      "id": "9b6055a0-901d-482b-9be6-db2d23b61c6d",
+      "title": "Week 3 - Launch",
+      "description": "\ud83d\udcbc 1. LinkedIn (underrated weapon)\n\nShare a post on Linkedin, \n\nI have connections with, Engineers, Students, Directors, Managers, Recruiters\n\n\ud83d\udc49 These people post daily about:\nideas, productivity, chaos and daily content\n\n\ud83e\udde0 2. Indie Hackers (HIGH QUALITY USERS) and reddit where i can\n\n\ud83d\udc49 Share my app on https://www.indiehackers.com\n\nThese are:\n\nbuilders\nearly adopters\nfeedback machines",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44805563",
+      "projectId": "2b9ab8cf-c046-4a87-a91f-8e13bcd9b1fd",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:31:59.958Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T11:54:19.401Z",
+      "updatedAt": "2026-04-09T15:52:01.224Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

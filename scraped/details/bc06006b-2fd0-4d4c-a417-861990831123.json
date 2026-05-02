@@ -1,0 +1,254 @@
+{
+  "id": "bc06006b-2fd0-4d4c-a417-861990831123",
+  "name": "GrindHaus Fitness",
+  "description": "GRINDHAUS: Your daily grind. Your digital fighter. Saturday night glory.\n\nA gamified fitness RPG that turns your real-life health habits into a competitive fight career. \n\nGRINDHAUS isn't just a tracker, it's a full-scale digital fight promotion where fitness actually has stakes.\n\nYou log your real-world habits (workouts, meals, sleep) to build your fighter's stats (PWR, SPD, TEC, DEF). \n\nCome Saturday night, your fighter steps into the ring for a live, automated Pay-Per-View event against other real users.\n\n\ud83e\udd4a FEATURES:\nLive PPV Fight Nights: Fights play out in real-time with dynamic play-by-play commentary, KOs, and TKO screens.\n\nThe Badge System: Consistent real-life training earns you badges (like \"Iron Forge\" or \"Road Warrior\") that act as active combat modifiers in the ring.\n\nChampionship Divisions: Men's & Women's divisions across Wrestling, Boxing, Lucha Libre, MMA, and Brawler.\n\nGlobal Leaderboards: Climb the ranks, claim the Championship belt, and build your dynasty.\n\nSettle real-life beefs in the digital ring. \n\nThe grind never stops.",
+  "thumbnailUrl": "/objects/uploads/5cbd4b51-c612-41cd-b58b-a498c00277d1",
+  "demoUrl": "https://5728f8df-bef3-47a9-a259-6243b19c9001-00-377imwcts6a0b.picard.replit.dev/",
+  "replitProjectUrl": "https://replit.com/@xLegendary/GrindHaus-Fitness",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53306513",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-30T03:38:15.877Z",
+  "updatedAt": "2026-04-14T03:57:50.725Z",
+  "tags": [
+    {
+      "id": "f4988493-6b73-4879-874b-8b5568bf105d",
+      "name": "fitness"
+    },
+    {
+      "id": "70d307bb-a544-45a7-8a9c-281b551e1e98",
+      "name": "gamification"
+    },
+    {
+      "id": "b38e98dd-b472-4c7b-910f-e8bddacc72e5",
+      "name": "rpg"
+    },
+    {
+      "id": "35e9c486-a938-480b-881f-1f50f0d58298",
+      "name": "sports"
+    },
+    {
+      "id": "ad80d312-a971-4db5-8bbe-4b558c36faea",
+      "name": "multiplayer"
+    }
+  ],
+  "user": {
+    "id": "53306513",
+    "firstName": "Ammad",
+    "lastName": "W",
+    "displayName": "Ammad Williams",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7vxwGBgokP2X8wUZ3t3XuY7WtGPnNPEAfLGhu_4UpwqUB3Aqhmw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b7c0b36d-8c8f-4f38-ae1e-21e494db0869",
+      "title": "Most fitness apps are boring; people track their health for a few days then quit because there's no reward, no personality, and no stakes.",
+      "description": "Yes. I expanded the original boxer concept into a full multi-class fighter RPG (Boxer, Wrestler, Martial Artist, Brawler, High-Flyer) where each class levels up differently based on real-life health habits. Added a customizable avatar system and leaderboard. The core mechanic, real life gives your fighter XP, became the foundation of the entire app concept, named GRINDHAUS.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@xLegendary/GrindHaus-Fitness",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53306513",
+      "projectId": "bc06006b-2fd0-4d4c-a417-861990831123",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T02:32:18.985Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T05:21:47.304Z",
+      "updatedAt": "2026-03-31T02:32:19.315Z"
+    },
+    {
+      "id": "a811b339-43dd-48c7-99f1-6de85734730f",
+      "title": "Fitness apps are boring, lets change that",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@xLegendary/GrindHaus-Fitness",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53306513",
+      "projectId": "bc06006b-2fd0-4d4c-a417-861990831123",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-31T02:33:05.693Z",
+      "isLate": true,
+      "createdAt": "2026-03-31T02:33:02.506Z",
+      "updatedAt": "2026-03-31T02:33:05.961Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

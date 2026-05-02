@@ -1,0 +1,250 @@
+{
+  "id": "e439ea9b-cfc5-4e6c-bcf6-d4046cd583f2",
+  "name": "Second Pillar App",
+  "description": "I'm building this app as a revert muslim. Learning to pray can feel intimidating, the Arabic, the positions, the order of everything. It's a lot, especially if you're just starting out or coming back to it after a while. You don't feel like you want to ask people for help and thats where this app comes in.\nSecondPillar makes it simple. Pick a prayer, tap play, and follow along step by step. Each position comes with a visual guide, the Arabic text, a phonetic transliteration so you can sound it out, and an English translation so you actually know what you're saying. You can slow the audio way down, repeat any step, or let autoplay walk you through the entire prayer hands-free.\nThere's a Wudhu guide too, so you're covered from the very beginning.\nNo pressure, no memorizing everything upfront, just open the app and go at your own pace in the comfort of your own space.",
+  "thumbnailUrl": "/objects/uploads/6844a675-48c7-444a-b5e2-0fc80eebe788",
+  "demoUrl": "https://second-pillar.replit.app/promo/",
+  "replitProjectUrl": "https://replit.com/@samiabdalla9/Second-Pillar",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56325608",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 15,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T01:29:18.933Z",
+  "updatedAt": "2026-04-10T16:35:36.402Z",
+  "tags": [
+    {
+      "id": "3794bfa8-38a4-431a-9a2a-56d0b51fb9fa",
+      "name": "islam"
+    },
+    {
+      "id": "98c2f01c-f91a-4700-8644-c6f85f1fb699",
+      "name": "prayer"
+    },
+    {
+      "id": "2c9ddaae-d3c4-4dd2-9541-84fe75af458c",
+      "name": "salah"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    }
+  ],
+  "user": {
+    "id": "56325608",
+    "firstName": "Sami",
+    "lastName": null,
+    "displayName": "Sami",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ4eK5f0IkJY4Qo6SF2e35pBjASd_6JDvAxJsTqeM3UtKIO_Q=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d8d3d30b-892b-4c86-a102-fcce811eff55",
+      "title": "Learning to pray feels overwhelming when you're trying to memorize Arabic recitations, body positions, and the correct sequence all at once \u2014 SecondPillar breaks it down into simple, guided steps so you can start praying today.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@samiabdalla9/Salah-Guide",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56325608",
+      "projectId": "e439ea9b-cfc5-4e6c-bcf6-d4046cd583f2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T16:08:33.850Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T16:08:33.885Z",
+      "updatedAt": "2026-03-26T16:08:33.885Z"
+    },
+    {
+      "id": "6988f4a6-dae0-4d51-9d0d-5bc21d6aeeb3",
+      "title": "People that want to pray salah but dont have a clear path on what to do or where to start.",
+      "description": "Many updates this week. Core idea remains the same \nCreated a pitch deck and marketing page.\nRevamped the core functionality of the app\n1. Memorization of prayers and verses through a card revealing and phrase build up system.\n2. Added streaks, and milestones. To create achievements for users. \n3. Updated the onboarding flow to ask the user questions to apply the appropriate settings on the backend for a more tailored experience.\n4. Changed the sign up process. Was early in the process, I decided to remove the friction and allow the user to access anything in the app that doesn't require saving their progress. \n4. Updated the intro splash screens to better educate the key value features of the app.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@samiabdalla9/Second-Pillar",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56325608",
+      "projectId": "e439ea9b-cfc5-4e6c-bcf6-d4046cd583f2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T02:22:19.678Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T19:48:40.156Z",
+      "updatedAt": "2026-04-02T02:22:19.950Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

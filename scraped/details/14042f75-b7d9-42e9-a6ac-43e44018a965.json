@@ -1,0 +1,268 @@
+{
+  "id": "14042f75-b7d9-42e9-a6ac-43e44018a965",
+  "name": "Millionaire Game",
+  "description": "Adventure financial life simulator. You play from age 16 to 70 \u2014 one tile per year \u2014 making the same money decisions real life throws at you: buy a home or keep renting, splurge on a dream wedding or go budget, start a business or play it safe, invest in crypto or stick to index funds.\n\nEvery turn you spin a colour wheel that lands on good fortune (green), setbacks (red), big life choices (blue), rare wildcards (gold), or life milestones (grey). Your Cash ISA, Stocks & Shares ISA, and workplace pension compound in real time while car breakdowns, boiler repairs, and parental leave drain your accounts.\n\nAn AI narrator (powered by Gemini) tells your story in Gen Z voice, referencing every past decision you've made \u2014 so no two playthroughs sound alike. At 70, you see whether compound interest made you a millionaire or whether lifestyle creep and bad luck kept you short.\n\nAt retirement, you get a legacy score and a blow-by-blow playthrough on a chart that shows exactly what would have happened if you'd made the opposite choices. Every fork in the road, mapped out. Bragging rights or a brutal reality check.\n\nIt's a board game that teaches personal finance by making you live it. Companion game to the book How to Be a Millionaire: Teenage Edition.",
+  "thumbnailUrl": "/objects/uploads/2cc73a05-2d1c-4504-8f2e-6dad0e804487",
+  "demoUrl": "https://millionaire-game.replit.app",
+  "replitProjectUrl": "https://replit.com/@RuthHeasman/Millionaire-Game",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "21507240",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 36,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:45:25.166Z",
+  "updatedAt": "2026-04-02T22:43:58.502Z",
+  "tags": [
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    },
+    {
+      "id": "5c3de5e6-17eb-447a-a945-9bf274d9d79f",
+      "name": "finance"
+    },
+    {
+      "id": "03b54b54-b3a1-432f-9461-6dc77399096a",
+      "name": "gamoflife"
+    },
+    {
+      "id": "b7598b44-b9f7-469b-8f2c-dfc5ecace863",
+      "name": "genz"
+    }
+  ],
+  "user": {
+    "id": "21507240",
+    "firstName": "Ruth",
+    "lastName": "Heasman",
+    "displayName": "Ruth Heasman",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6dca8775-58b1-4c6e-b708-a7699e508234",
+      "title": "My kids are typical teenagers and young adults and have been taught very little about money or investing at school. I wrote an interactive book about compound investing and made this game to help them practice the concepts they learned.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@RuthHeasman/Millionaire-Game",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21507240",
+      "projectId": "14042f75-b7d9-42e9-a6ac-43e44018a965",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-29T21:01:02.647Z",
+      "isLate": true,
+      "createdAt": "2026-03-29T21:00:59.271Z",
+      "updatedAt": "2026-03-29T21:01:02.912Z"
+    },
+    {
+      "id": "b9913e43-67d1-4e6e-9b15-a3f5007b042b",
+      "title": "Educational game this is a companion to a book about compound investing, aimed at UK Teenagers and Young Adults.",
+      "description": "Mostly adding features and fixing bugs this week. The main game play is in, but needs finessing.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@RuthHeasman/Millionaire-Game",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21507240",
+      "projectId": "14042f75-b7d9-42e9-a6ac-43e44018a965",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T21:46:46.321Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T21:46:41.935Z",
+      "updatedAt": "2026-04-02T21:46:46.582Z"
+    },
+    {
+      "id": "b6af6c78-d9d9-4705-9291-8b918258824b",
+      "title": "Week 3 - Launch",
+      "description": "My strategy is to get both the book and game finished first and add a paywall. (The submission is just the game.) Then an advertising campaign on Instagram and sharing to YouTube shorts, TikTok and X is the strategy. MILLIONAIRE is an AI-powered financial life simulator and companion game to a book my dad wrote in the 90s but never got to publish. I rewrote it from scratch for today's audience and built this game to make the lessons land \u2014 not through reading, but through playing. You start at 18, spin through life events, and watch your compound interest curve react to every decision in real time. Built with Vite + React + TypeScript + Express on Replit.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@RuthHeasman/Millionaire-Game",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21507240",
+      "projectId": "14042f75-b7d9-42e9-a6ac-43e44018a965",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T11:19:48.716Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T11:19:43.251Z",
+      "updatedAt": "2026-04-09T11:19:49.040Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

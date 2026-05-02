@@ -1,0 +1,278 @@
+{
+  "id": "4eaa0626-ef32-4e2d-bc84-72099e6634cc",
+  "name": "VALORA: The bridge between your Money and Values",
+  "description": "Valora is an intelligent middleware designed to bridge the gap between modern banking and spiritual integrity for the Muslim diaspora. Rather than asking users to switch banks, it functions as a smart overlay for conventional accounts, using AI to identify non-compliant interest (Riba) and \"financial leaks\" in real-time. By automating the purification process and redirecting those funds toward verified community causes, Valora transforms everyday financial friction into a lasting legacy of purpose\u2014allowing users to reclaim their integrity without sacrificing the convenience of the Western banking system.",
+  "thumbnailUrl": "/objects/uploads/16f80dd7-8e51-44a5-952c-db44f81eff81",
+  "demoUrl": "https://valora-ai.replit.app/",
+  "replitProjectUrl": "https://replit.com/@malekbarkallah/Valora",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "50350668",
+  "legacyTags": [
+    "#ai for the people",
+    "ethical spending",
+    "personal assistant",
+    "personal finance",
+    "@multi-agent"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 23,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:26:24.824Z",
+  "updatedAt": "2026-04-16T13:28:11.185Z",
+  "tags": [
+    {
+      "id": "e874cce4-869a-4748-a366-1b9aa0476e4f",
+      "name": "ai agents"
+    },
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "de20af65-ad67-4b33-8b0f-7ad5b5a898c1",
+      "name": "social impact"
+    },
+    {
+      "id": "765ba809-299e-48d4-8c1d-493607e40fb3",
+      "name": "personal finance"
+    }
+  ],
+  "user": {
+    "id": "50350668",
+    "firstName": "Malek",
+    "lastName": "Barkallah",
+    "displayName": "Malek Barkallah",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLR8BeaEnDGRrW5vAozg61-Hauzc73BcZY03GTzZedKy_IwpJ4=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4ce182b7-a46f-48c3-9dd4-0553f5344b28",
+      "title": "Most people are losing money they didn't even know they had to hidden fees and overpriced bills, Valora finds it , help them keep it for themselves and redirect it to the causes they believe in.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@malekbarkallah/Sovereign-Wealth-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50350668",
+      "projectId": "4eaa0626-ef32-4e2d-bc84-72099e6634cc",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:08:10.301Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T02:19:17.213Z",
+      "updatedAt": "2026-03-26T14:08:10.575Z"
+    },
+    {
+      "id": "017e3f67-2ce0-49ae-a19e-dbfc1772c55c",
+      "title": "1-Money is hidden or lost to unused subscriptions and overpriced bills || 2- Many people want to align their money flow to their values and make a social impact, but the friction of \"finding the money\" and \"choosing the cause\" stops them: Valora is created to make this Bridge between your idle money and your impact.",
+      "description": "Yes I surely did after some feedbacks, last week buildathon calls advises we received and to match roadmap and go to market strategy \n1. The UX Pivot: \nIn Week 1, I fell into the common founder trap: trying to show everything at once. I built a landing page that was essentially a \"feature dump\"\u2014dashboards, deep analytics, and complex visualizations.\n---> The Change: I stripped it back to a High-Conversion Framework. I replaced the noise with a clean three-page architecture: a Problem/Solution landing page, a How-to guide for transparency, and a Waitlist portal.\nThe Goal: Drive one single action\u2014joining the movement and validating the concept.\n\n2. The Strategic Pivot: Data-Driven Development\nI realized that building in a vacuum is a recipe for a product nobody wants. I shifted my priority from \"building features\" to \"building a feedback loop.\"\nThe Shift: Instead of a generic email capture, I designed a sophisticated waitlist flow.\nThe Innovation: Once a user joins, they are directed to a Pre-launch Survey. This isn't just a form; it's my roadmap builder.\nThe Outcome: This allows me to segment my audience early. I\u2019m no longer guessing what features to build; I\u2019m letting my future beta users tell me exactly where their \"financial leaks\" are so I can prioritize the build based on real pain points.\n\n3. The Technical Pivot: The MVP\nTo stay on track with my \"vibe-coding\" timeline, I cut the scope. I moved the \"Agent of Agents\" architecture and automated banking APIs to the backlog to focus on the Three Magic Moments:\nSecure Auth: A seamless entry point to build trust.\nManual Upload: A low-friction way for users to see immediate value without the technical hurdles of linking a bank account on day one.\nGmail Intelligence: A specialized scan for \"idle money\" (subscriptions and recurring bills) that delivers an \"Aha!\" moment in seconds.\nThe Strategy: By focusing on these three, I can deliver a working product in Week 3 that actually solves the problem, rather than a half-baked platform that tries to do everything.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@malekbarkallah/Valora",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50350668",
+      "projectId": "4eaa0626-ef32-4e2d-bc84-72099e6634cc",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:51:47.820Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T18:43:31.607Z",
+      "updatedAt": "2026-04-02T14:51:48.151Z"
+    },
+    {
+      "id": "2547e415-e5c0-4657-b986-2beb76d3c5a9",
+      "title": "Week 3 - Launch",
+      "description": "In the last 5 days below was my plan and actions done:\n- I spoke with family and friends to simplify the core concept and ensure the \"Purification\" message resonates at a personal level.\n- Sent direct messages to over 200 tech professionals on LinkedIn to validate the business and technical need and build an early \"inner circle\" of users.\n- I chased Authority & Credibility: Started active discussions with 3 Islamic centers and Sharia scholars in my city to serve as first-phase beta clients, ensuring the product's logic is trusted and verified: I presented it as partnership and growing impact formula not a business to make.\n-Asked direct questions in Reddit subgroups to collect real-world concerns and \"grey area\" financial questions directly from the community.\n-Shared progress through consistent LinkedIn updates to attract early adopters within the tech and ethical finance niche.\n-Defined specific, measurable KPIs for the first three months (Month 1 to Month 3) to track waitlist growth, user feedback loops, and successful \"Purification\" tests: Need at least 100 users and 3 Charities to adopt and start as Beta-test.\n-Started defining the business model (freemium users, Standard package charities",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@malekbarkallah/Valora",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "50350668",
+      "projectId": "4eaa0626-ef32-4e2d-bc84-72099e6634cc",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:18:03.758Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T13:39:18.850Z",
+      "updatedAt": "2026-04-09T14:18:04.187Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

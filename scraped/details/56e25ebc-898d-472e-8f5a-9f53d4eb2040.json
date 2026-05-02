@@ -1,0 +1,273 @@
+{
+  "id": "56e25ebc-898d-472e-8f5a-9f53d4eb2040",
+  "name": "Style.AI",
+  "description": "Style.AI is your AI-powered personal stylist that eliminates the daily \"Main aaj kya pehnoo?\" (what do I wear?) decision \u2014 for good.\nUpload your wardrobe once. Style.AI reads your weather, scans your calendar, and understands the occasion \u2014 then recommends two curated looks every morning, complete with mix-and-match logic, layering suggestions, and trend awareness.\nThe more you use it, the sharper it gets. Swipe past a look, it learns. Wear an outfit, it remembers.\nBeyond the daily recommendation, Style.AI connects to Instagram so you can post your outfit-of-the-day directly as a Story \u2014 styled, branded, and ready to share in one tap.\nFor brands, it's precision commerce \u2014 surfacing the right blazer or accessory to the right wardrobe at the right moment.\nStyle.AI doesn't just know fashion. It knows your fashion.",
+  "thumbnailUrl": "/objects/uploads/a771dcff-90b7-4e77-ac44-4d0fa4fed550",
+  "demoUrl": "https://style-ai.replit.app/",
+  "replitProjectUrl": "https://replit.com/@nitishgarg1991/StyleAI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Team PM Partners",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "45370113",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-29T11:38:04.108Z",
+  "updatedAt": "2026-04-09T23:24:00.491Z",
+  "tags": [
+    {
+      "id": "3bc6d735-35c0-4ff5-937f-d6ac6d36477c",
+      "name": "wardrobe"
+    },
+    {
+      "id": "231a8b35-8203-4215-ac60-81201c9a3b76",
+      "name": "agentic ai"
+    },
+    {
+      "id": "acdd122d-f21a-4ac9-bb68-c8c09657753e",
+      "name": "clothing"
+    }
+  ],
+  "user": {
+    "id": "45370113",
+    "firstName": "Nitish",
+    "lastName": "Garg",
+    "displayName": "Nitish Garg",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLgyjrwX1liZ3CSveUZxsOqC5ucz0xC_fi551QLTnblw0UkWJF5=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b72e302c-480d-4674-9a52-1a8d67477f24",
+      "title": "The average person spends 17 minutes deciding what to wear every day \u2014 St.AI.le gives that time back.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45370113",
+      "projectId": "56e25ebc-898d-472e-8f5a-9f53d4eb2040",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T22:55:32.949Z",
+      "isLate": false,
+      "createdAt": "2026-03-29T14:30:35.322Z",
+      "updatedAt": "2026-04-02T22:55:32.949Z"
+    },
+    {
+      "id": "50ee2f48-97df-4897-8bf9-f815264f83b1",
+      "title": "Everyday problem - What should I wear today? Your wardrobe is full. Your time isn't \u2014 Style.AI styles you in seconds.",
+      "description": "Yes, we did. Initially the app was meant for same day styling, however, we felt that styling in advance could be a good use-case, hence we have added a scheduling feature. \nWe also changed the app name from St.AI.le to Style.AI.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nitishgarg1991/StyleAI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45370113",
+      "projectId": "56e25ebc-898d-472e-8f5a-9f53d4eb2040",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T06:20:50.394Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T13:05:55.246Z",
+      "updatedAt": "2026-04-02T06:20:50.722Z"
+    },
+    {
+      "id": "7e6b7fe4-825c-4342-9a6a-0ee8645691b4",
+      "title": "Week 3 - Launch",
+      "description": "We\u2019ll distribute Style.AI through a launch-first, creator-led strategy: ship a polished beta to the Replit buildathon audience, then expand via Instagram/TikTok demo clips, fashion micro-influencers, and direct outreach to styling-conscious communities. We\u2019ll also use a waitlist/invite flow, collect early users for feedback and testimonials, and partner with a few boutique fashion creators to seed adoption.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nitishgarg1991/StyleAI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45370113",
+      "projectId": "56e25ebc-898d-472e-8f5a-9f53d4eb2040",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:16:10.466Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:16:03.764Z",
+      "updatedAt": "2026-04-09T14:16:10.864Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "56786074",
+      "firstName": "Sakshi",
+      "lastName": "Goyal",
+      "displayName": "Sakshi Goyal",
+      "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIyGhoDz6b0l13_rKrpPDZs6vEGQVkRljISU9jBqMx82D9QZWE8=s96-c",
+      "inviteId": "48fd66f0-5da0-4d5c-bb46-b0500c6e27ae"
+    }
+  ],
+  "awards": []
+}

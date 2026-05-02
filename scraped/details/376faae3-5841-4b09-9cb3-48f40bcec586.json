@@ -1,0 +1,303 @@
+{
+  "id": "376faae3-5841-4b09-9cb3-48f40bcec586",
+  "name": "SLAMM \u2014 Rock Paper Scissors, Rebuilt for 2026",
+  "description": "Rock Paper Scissors. Played by everyone. Known by everyone. Boring on mobile.\n\nUntil now.\n\nSLAMM watches your real hand through the camera. Make a fist for ROCK. Open your palm for PAPER. Throw a peace sign for SCISSORS. The game sees your gesture instantly and calls the round with a cinematic reveal. Particles explode. The score updates. Next round.\n\nNo buttons. No taps. Just your hand.\n\nThen it gets unhinged.\n\nMid-match, chaos power-ups drop. To activate them, you have to scream at your phone. Wink left. Wink right. Open your mouth. Shout \"SLAMM BOMB!\" Your face catches fire. Your opponent's score shatters into burning fragments and resets to zero.\n\n17 power-ups. 4 tiers of escalating mayhem. The worse you're losing, the more ridiculous the comeback. Every match is a TikTok. Every loss is a meme. Every win is a flex.\n\nRock Paper Scissors with the depth of poker, the chaos of Mario Kart, and the shareability of TikTok.\n\nWHY IT WINS:\n\nZERO INSTALL. Tap a link, grant camera, play in 10 seconds. No app store. No download. No friction.\n\nREAL SKILL. The game tracks your throw speed, your fake-outs, and your patterns. After every match, you find out exactly how predictable you really are. RPS becomes poker.\n\nDAILY TOURNAMENTS. Every night at 8 PM, 64 players enter the bracket. 45 minutes later, one Grand Master is crowned for 24 hours. Then it resets and the next champion fights for the throne.\n\nCITY VS CITY. Amman vs Cairo. Riyadh vs Dubai. Beirut vs Casablanca. Every match contributes to your city. Weekly winner gets a crown.\n\nPURE CHAOS, PURE FUN. Every match generates a share card. Friends play in 10 seconds. The game spreads itself.\n\nRock Paper Scissors has been played for 2,000 years.\nWe just made it the most exciting 90 seconds on your phone.",
+  "thumbnailUrl": "/objects/uploads/b3a1e65a-f0dd-49cd-a6d7-da1d550be3f5",
+  "demoUrl": "https://agent-deck-duel.replit.app",
+  "replitProjectUrl": "https://replit.com/@FouadJeryes/Slamm",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "EFFJAY",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "24879508",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 28,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:03:17.669Z",
+  "updatedAt": "2026-04-17T16:37:32.467Z",
+  "tags": [
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    },
+    {
+      "id": "c77d89a0-9bbf-40e4-8260-1d514b15a2a2",
+      "name": "mobile game"
+    },
+    {
+      "id": "284265c2-68db-46f5-b1f1-d13c0b86dbcb",
+      "name": "video games"
+    }
+  ],
+  "user": {
+    "id": "24879508",
+    "firstName": "Fouad",
+    "lastName": "Jeryes",
+    "displayName": "Fouad Jeryes",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "dd1f04d3-77f0-4c51-8eed-aa3dc2103965",
+      "title": "Mobile card games are played against faceless strangers. DECK puts a real human face behind every opponent, turning a reflex game into a psychological duel you can't stop thinking about.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@FouadJeryes/Agent-Deck-Duel",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "24879508",
+      "projectId": "376faae3-5841-4b09-9cb3-48f40bcec586",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:01:34.586Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T13:37:55.328Z",
+      "updatedAt": "2026-03-26T14:01:34.913Z"
+    },
+    {
+      "id": "69756b03-dd81-4d67-9dfa-3f307073b4e0",
+      "title": "Every card game on your phone uses the same boring tap control. We built the first game where your face is the gamepad, your scream is a weapon, and losing means watching your actual face get slapped off screen in a shareable clip!",
+      "description": "We killed our old name and our old assumptions. \"Deck\" went to \"DEXX\" and became \"SLAMM\", because when you watch someone's captured face get pied, booted, or slapped off screen in a fatality animation, \"SLAMM'd\" is what people actually say. We also threw out Speed/Spit as the starter game and replaced it with War, because we realized the magic isn't in card strategy, it's in the moment two people are staring each other down through their phones trying not to flinch while a composure meter tracks every micro-expression. War creates that moment in the first 30 seconds with zero rules to learn. The biggest technical pivot: we built a personal calibration system that reads your specific face, measures your neutral baseline and your expression peaks, and computes thresholds tuned to YOUR facial structure. This solved the problem that was silently killing the experience, what counts as \"mouth open\" for one person is \"barely moved\" for another. Now the game feels like it knows you.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@FouadJeryes/Agent-Deck-Duel",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "24879508",
+      "projectId": "376faae3-5841-4b09-9cb3-48f40bcec586",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T18:47:47.639Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T11:23:38.920Z",
+      "updatedAt": "2026-04-02T18:47:48.455Z"
+    },
+    {
+      "id": "e8393ccd-25b3-4d38-bf9a-683882781079",
+      "title": "Week 3 - Launch",
+      "description": "Distribution is built into four things: an influencer, an ambassador program, live events, and a product loop.\n\nTHE INFLUENCER\nI have a MENA gaming influencer locked in to host weekly SLAMM tournaments on stream. Revenue share, not flat fee, so his incentive is long term retention not a one-off post. His audience watches him scream at his phone, then joins the game in 10 seconds via a browser link. No download. No friction. Every stream becomes ad content we repurpose across TikTok, Reels and Shorts.\n\nTHE AMBASSADOR PROGRAM\nWe're recruiting 50 SLAMM Ambassadors across MENA universities and gaming communities in the first month. Each ambassador runs their own weekly tournament on their campus or in their city, hosts watch parties, and onboards new players in person. They earn a unique creator code that tracks every player they bring in.\n\nWhat ambassadors get:\nExclusive Founding Ambassador badge visible on their profile forever. Custom mesh and hand styles only ambassadors can equip. A revenue share on any premium upgrades from players who joined through their code. Early access to new game modes before public launch. Direct line to the founding team for product feedback. Top performers get flown to the SLAMM Championship event.\n\nThe pitch to ambassadors is simple. Be the person who put SLAMM on the map in your city, get paid for every player you bring, and own a piece of the brand from day one.\n\nTHE LIVE EVENTS\nWe host SLAMM nights in places where people are already gathered with their phones out. Coffee shops, shisha lounges, university campuses, gaming cafes. 20 to 50 players in one venue, playing on their own phones, screaming at the same time. The chaos is the marketing. We film it. The footage seeds the next venue.\n\nI'm starting locally because I have the networks here in my region. Each city event feeds the City vs City leaderboard inside the game, which gives players a reason to keep playing after the event ends.\n\nTHE PRODUCT LOOP\nEvery match generates a share card with a challenge link. Friends tap and play in 10 seconds. No app store. The SLAMM Bomb moments and tournament wins are the most shareable, and they're already core to the game, not bolted on.\n\nTHE STRATEGY IN ONE LINE\nConcentrate density in one city until it tips, then move to the next. Multiplayer games die from thin global reach and live from local saturation. I'd rather own Amman in week one than be invisible in fifty cities.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@FouadJeryes/Slamm",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "24879508",
+      "projectId": "376faae3-5841-4b09-9cb3-48f40bcec586",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:55:21.722Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T11:56:06.326Z",
+      "updatedAt": "2026-04-09T15:55:22.183Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "56588911",
+      "firstName": null,
+      "lastName": null,
+      "displayName": "User-56588911",
+      "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKpnP9mSpbL4UiO3dHEOdBFYlzOHOeyk082yWZEOgqYTSjyhV9FZg=s96-c",
+      "inviteId": "afa1ab1f-d4c4-4691-89af-b7f9ef9e8c59"
+    }
+  ],
+  "awards": [
+    {
+      "id": "8b707ea1-0bdd-4813-a755-d8139cf64af9",
+      "projectId": "376faae3-5841-4b09-9cb3-48f40bcec586",
+      "prizeId": "6cc812a1-f484-4efb-b6db-c868c14c1d8b",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:37:42.832Z",
+      "prize": {
+        "id": "6cc812a1-f484-4efb-b6db-c868c14c1d8b",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Most Viral",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Most Viral",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 6,
+        "createdAt": "2026-03-26T18:56:51.796Z"
+      }
+    }
+  ]
+}

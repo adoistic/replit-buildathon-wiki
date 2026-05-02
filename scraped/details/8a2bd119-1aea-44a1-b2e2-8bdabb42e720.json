@@ -1,0 +1,278 @@
+{
+  "id": "8a2bd119-1aea-44a1-b2e2-8bdabb42e720",
+  "name": "Coverly = The Order Protector for MENA E-Commerce",
+  "description": "Every day, millions of shoppers across the Middle East browse online stores, fill their carts \u2014 and leave. MENA has the world's highest cart abandonment rate at 93%. Not because people don't want to buy. Because they don't feel safe enough to complete the purchase.\n\nAnd for the ones who do check out? Nearly 1 in 5 cash-on-delivery orders never successfully reaches the customer. The merchant absorbs the loss. No insurance. No recourse. Just a failed delivery and a double logistics bill.\n\nThis is the problem Coverly was built to solve.\n\nCoverly is an embedded order protection platform for MENA merchants. With a single Shopify OAuth connection \u2014 set up in under 5 minutes \u2014 a protection toggle appears automatically at checkout. Shoppers can insure their order for a small premium. That one visible badge of trust is proven to lift checkout conversion by up to 30%.\n\nWhen an order is placed, a policy is issued instantly. If anything goes wrong \u2014 lost shipment, damaged delivery, failed drop-off \u2014 the customer files a claim through Coverly's portal. We handle everything. The merchant never gets involved.\n\nThe business model is built so merchants never pay a thing. Every premium collected splits 70% to our licensed insurance partner, 20% to Coverly, and 10% straight back to the merchant as commission. More trust at checkout means more completed orders, and every protected order earns the merchant passive income.\n\nWe're not just an insurance widget. We're turning one of MENA's biggest e-commerce pain points , shopper anxiety and delivery failure , into a revenue stream for the merchants who need it most.",
+  "thumbnailUrl": "/objects/uploads/142e86f8-e34d-4e1d-a216-c6f5e1f1f1f9",
+  "demoUrl": "https://coverlyb2b.replit.app/",
+  "replitProjectUrl": "https://replit.com/@ahmedelsaady20/Coverly-B2B",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "34707960",
+  "legacyTags": [
+    "#ai",
+    "insurance",
+    "e-commerce",
+    "conversational intelligence",
+    "checkouts"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:45:12.759Z",
+  "updatedAt": "2026-04-16T13:22:59.710Z",
+  "tags": [
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "8e9bc596-4922-48ac-81da-7f2cbee151d5",
+      "name": "checkouts"
+    },
+    {
+      "id": "cbb6da00-a2c3-4c68-b890-d3631b3f2ad2",
+      "name": "insurance"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "1ae7d04c-d4c9-4a35-a3a3-08d317571368",
+      "name": "e commerce"
+    }
+  ],
+  "user": {
+    "id": "34707960",
+    "firstName": "Ahmed",
+    "lastName": "Elsaady",
+    "displayName": "Ahmed Elsaady",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "575bfabe-0de8-46b0-a6ae-97c4c574628d",
+      "title": "MENA merchants lose sales twice , shoppers abandon checkout at the world's highest rate (93%) because they don't trust the purchase, and those who do buy face a 20% delivery failure rate with no protection in place.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34707960",
+      "projectId": "8a2bd119-1aea-44a1-b2e2-8bdabb42e720",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:08.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T03:50:59.709Z",
+      "updatedAt": "2026-03-26T20:38:08.700Z"
+    },
+    {
+      "id": "50c78a76-400f-4a44-a912-4c1fea202f01",
+      "title": "MENA's $50B e-commerce market is plagued by 70%+ cart abandonment and chronic delivery failures , Coverly fixes this by embedding one-click order protection directly into checkout, converting lost trust into higher sales for merchants and a passive 10% monthly commission stream, across a region of 400M+ consumers.",
+      "description": "nothing big changed , i only expanded my targets customers to include realestate , and home developers",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34707960",
+      "projectId": "8a2bd119-1aea-44a1-b2e2-8bdabb42e720",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T03:00:12.168Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T02:01:07.870Z",
+      "updatedAt": "2026-04-02T01:23:53.880Z"
+    },
+    {
+      "id": "ea1d07bc-9c1e-433a-b6e7-33f6c507f9c4",
+      "title": "Week 3 - Launch",
+      "description": "Right now our main distribution channel is Shopify \u060c merchants can contact Coverly directly from landing page to install the Shopify app store and be live in about 5 minutes. The widget drops into their checkout automatically, no developer needed. We're also targeting MENA-based e-commerce agencies and fulfillment partners who work with multiple merchants, so one conversation can unlock many stores at once. Word of mouth matters here too , merchants who see the commission model (we actually pay them per policy sold) tend to tell other store owners about it.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ahmedelsaady20/Coverly-B2B",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34707960",
+      "projectId": "8a2bd119-1aea-44a1-b2e2-8bdabb42e720",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:57:39.721Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:53:00.517Z",
+      "updatedAt": "2026-04-09T14:57:40.110Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

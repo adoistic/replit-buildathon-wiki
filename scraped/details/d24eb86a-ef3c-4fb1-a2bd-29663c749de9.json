@@ -1,0 +1,272 @@
+{
+  "id": "d24eb86a-ef3c-4fb1-a2bd-29663c749de9",
+  "name": "GetMaids",
+  "description": "GetMaids solves the daily chaos of unreliable cleaning help.\nAirbnb and VRBO hosts lose revenue on slow turnovers and no-shows. Hotels battle chronic staffing shortages. Homeowners waste hours chasing flaky maids.\nI built GetMaids as the complete AI-powered on-demand premium cleaning operating system using Agent 4 on Replit in 122 waves.\nCustomers enter any address and get an instant flat-rate quote. They book with zero friction \u2014 no login required to start. The system creates a pending booking and uses Privy for simple phone/email login before payment.\nVetted professional cleaners get a full business dashboard with AI job matching, GPS clock-in with photo proof, weekly Friday payouts, referral bonuses, and real-time Market Intelligence.\nAirbnb/VRBO hosts and property managers build their own trusted pool of maids for recurring cleanings and fast turnovers. Hotels get reliable same-day staffing.\nEverything launches free to drive maximum adoption in New Orleans and the Gulf Coast.\nReal product. Real bookings. Real payouts. Spotless luxury delivered in 60 seconds.\nThis is how we turn cleaning frustration into a scalable empire using Agent 4 on Replit.",
+  "thumbnailUrl": "/objects/uploads/6c33f1f9-6106-4aef-a144-9e23e0aacc99",
+  "demoUrl": "https://getmaids.app",
+  "replitProjectUrl": "https://replit.com/@shaunbrasher/GetMaids",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49911887",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 19,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-28T12:27:49.648Z",
+  "updatedAt": "2026-04-09T14:37:29.493Z",
+  "tags": [
+    {
+      "id": "495bb3f4-d608-4310-9c13-32919ee9bc3c",
+      "name": "ai cleaning"
+    },
+    {
+      "id": "9b7929b8-a360-4ad6-a212-a964a9c32494",
+      "name": "airbnb turnover"
+    },
+    {
+      "id": "f589dd8d-b325-4a11-b035-625b80d719d5",
+      "name": "hotel staffing"
+    },
+    {
+      "id": "bb0bcb10-f464-4d9f-a201-bc7856736114",
+      "name": "pro os"
+    },
+    {
+      "id": "fc59fd2b-1bd1-462f-b4f4-3ed73ae2febd",
+      "name": "on demand clean"
+    }
+  ],
+  "user": {
+    "id": "49911887",
+    "firstName": "Shaun",
+    "lastName": "Brasher",
+    "displayName": "Shaun Brasher",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775214404861_37a4bbc5b6412ecdeb7b3f5f6b9dcb33.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "9b627ee8-55a8-4ce0-b1ef-d4d88309f5da",
+      "title": "GetMaids solves the chaos of Airbnb turnover panic, hotel staffing shortages, and residential cleaning headaches by instantly matching vetted pros with AI-powered quotes, same-room visual staging, and a full operating system for every user.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@shaunbrasher/GetMaids",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49911887",
+      "projectId": "d24eb86a-ef3c-4fb1-a2bd-29663c749de9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-30T12:00:26.157Z",
+      "isLate": true,
+      "createdAt": "2026-03-30T12:00:22.936Z",
+      "updatedAt": "2026-03-30T12:00:26.425Z"
+    },
+    {
+      "id": "a574e512-392e-4704-bb53-309733e0f9c9",
+      "title": "Busy homeowners and hotels lose time on flaky maids while pros get ghosted\u2014no smart matching, no steady gigs\u2014GetMaids fixes it with AI quotes, instant booking, and referral cash.",
+      "description": "I created GetMaids from scratch this week. Rules said \u2018new project only,\u2019 so I couldn\u2019t submit my live ones like GetMowed (launched Thursday, revenue rolling) or HustleStack. Same core idea: pro OS + customer matching. But built fresh Saturday: full stack, quotes, dashboards, AI bots. Sunday layered bookings, referrals, vendor restock. Monday? Visualizer finally works\u2014cleans clutter, keeps furniture, stoked.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49911887",
+      "projectId": "d24eb86a-ef3c-4fb1-a2bd-29663c749de9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T14:13:10.549Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T14:13:06.353Z",
+      "updatedAt": "2026-04-01T09:07:57.448Z"
+    },
+    {
+      "id": "4dddab18-a3b1-45c5-adb6-218840759aa1",
+      "title": "Week 3 - Launch",
+      "description": "I\u2019ll have a sales rep in New Orleans targeting maids to build a pool of service providers this week. Next week we\u2019ll shift to Airbnb management companies, property owners, and hotels to drum up business for those maids. We\u2019ll use direct outreach, word-of-mouth growth in neighborhoods, HOA signage, and digital marketing to scale distribution across residential and short-term rental properties.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49911887",
+      "projectId": "d24eb86a-ef3c-4fb1-a2bd-29663c749de9",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:28:22.228Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:28:17.530Z",
+      "updatedAt": "2026-04-09T14:28:55.432Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

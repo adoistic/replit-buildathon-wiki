@@ -1,0 +1,236 @@
+{
+  "id": "c6d16b9f-6481-44d9-a468-9b43cdc94559",
+  "name": "Agent Medic",
+  "description": "Agent Medic is an AI debugging assistant for AI applications whose code \u201cruns fine\u201d but still behaves wrong. It helps builders fix broken prompts, agents, tools, and RAG pipelines, and explains why things failed so they don\u2019t ship blind. \ufffd\ufffdInstead of only catching syntax or runtime errors, Agent Medic focuses on AI behavior bugs: models ignoring constraints, agents skipping tools, retrieval returning noisy or irrelevant chunks, memory bleeding across sessions, and fragile tool schemas that quietly fail in production. Users paste code, prompts, logs, or outputs, select an issue type (Prompt Issue, Tool Calling, RAG / Retrieval, Agent Logic, Memory / State, API / Integration, Performance, or Not Sure), optionally add expected vs actual behavior, then click \u201cFix My AI App.\u201d \ufffdThe app returns a fixed version, root cause, a clear explanation of why the AI behaved that way, an improved best-practice version, and a concrete debugging checklist, plus a confidence score. This structure is enforced both in the UI and in the internal model contract, so every result is immediately actionable. \ufffdAgent Medic is built for indie hackers, founders, and full\u2011stack developers using OpenAI, Gemini, Groq, Anthropic, LangChain, Vercel AI SDK, or custom stacks who need fast, reliable answers when their agents, tools, or RAG flows \u201ckind of work\u201d but break under real usage. It ships with a simple Debug \u2192 Result \u2192 Feedback loop and a lightweight History view so users can quickly iterate across multiple AI bugs in one session.",
+  "thumbnailUrl": "/objects/uploads/933ba3ec-ba66-4fba-a272-701b4b4b513f",
+  "demoUrl": null,
+  "replitProjectUrl": "https://replit.com/@38572408/AI-Debugger-Aid",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38572408",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 2,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T05:17:48.023Z",
+  "updatedAt": "2026-03-27T02:25:50.542Z",
+  "tags": [
+    {
+      "id": "69d02023-fb09-4060-8694-ca8251b6ebc6",
+      "name": "agent tools"
+    },
+    {
+      "id": "d6ce3a31-7631-496b-8e3f-476c4caf2bda",
+      "name": "agent4"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "5182f915-30fe-43e8-af7c-69041c532c9e",
+      "name": "aicompanion"
+    },
+    {
+      "id": "2f6c5dea-7103-4cd2-9db0-d62ead76dfcb",
+      "name": "ai debugging"
+    }
+  ],
+  "user": {
+    "id": "38572408",
+    "firstName": "Eugene ",
+    "lastName": "mcmillian",
+    "displayName": "Eugene  mcmillian",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b8307794-2bb7-4547-83db-106c9dc547e1",
+      "title": "Broken ai app ,agents,rags,promptsand incomplete code",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38572408",
+      "projectId": "c6d16b9f-6481-44d9-a468-9b43cdc94559",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:44:09.504Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T19:44:06.905Z",
+      "updatedAt": "2026-03-26T19:44:09.762Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

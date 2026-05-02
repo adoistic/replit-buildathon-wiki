@@ -1,0 +1,272 @@
+{
+  "id": "b9db7bb9-3190-4783-9c62-2c600ea00e8d",
+  "name": "Substrayt",
+  "description": "Substrayt is a real-time spatial intelligence system that guides physical work as it happens. Instead of relying on manuals or delayed instructions, workers can simply point their phone or use wearable devices to receive live, step-by-step guidance in their environment. Substrayt runs alongside the user, understanding context and adapting in real time, turning complex tasks into guided execution. Every session is captured and structured, allowing the system to learn from real-world work and continuously improve over time.",
+  "thumbnailUrl": "/objects/uploads/7a5d487b-5759-4a51-b033-55b7469b4cff",
+  "demoUrl": "https://substrayt.com",
+  "replitProjectUrl": "https://replit.com/@55950723/Field-Guide",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55950723",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T03:18:47.176Z",
+  "updatedAt": "2026-04-10T15:39:18.057Z",
+  "tags": [
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    },
+    {
+      "id": "2e0bb116-d1e1-49ce-ad79-4c5ecb7ac10b",
+      "name": "wearables"
+    },
+    {
+      "id": "b10866ba-f895-4aaa-be2b-9a6c53db69d8",
+      "name": "agentic workflow"
+    },
+    {
+      "id": "57fcb686-66c2-4984-af5c-251b91334b51",
+      "name": "geospatial"
+    },
+    {
+      "id": "66c60551-000c-4f92-9cb9-f1788c4b1bc4",
+      "name": "ai assistant"
+    }
+  ],
+  "user": {
+    "id": "55950723",
+    "firstName": "jared",
+    "lastName": "palmer",
+    "displayName": "jared palmer",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJNPlDM5xLziad1obN7b1V-IU5_CirPcMyhN7hO71CN6Z_2DA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2744cd80-699c-4ef7-bd78-80aa4593a390",
+      "title": "Skilled workers in the field lose hours uncertainty, outdated instruction and lack of real time guidance while performing complex physical tasks.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@55950723/Field-Guide",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55950723",
+      "projectId": "b9db7bb9-3190-4783-9c62-2c600ea00e8d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:53:35.609Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T03:34:59.009Z",
+      "updatedAt": "2026-03-26T15:53:35.875Z"
+    },
+    {
+      "id": "f9534819-e448-4113-bfb5-14a92d8f01e2",
+      "title": "Physical work lacks a real-time intelligence layer, leaving workers without immediate, contextual guidance when they need it most.",
+      "description": "I refined the scope of Substrayt from a broad spatial intelligence platform into a focused, production-ready workflow for real-time field guidance.\n\nOriginally, the vision centered on wearable-first experiences through smart glasses. This week, we shifted to a mobile-first approach to accelerate development, ensure reliability, and validate the core system. The underlying vision remains the same, but we narrowed the execution to a single, high-impact use case: guiding users through real-world tasks with live, contextual assistance.\n\nThis allowed me to prioritize:\n\n-a stable end-to-end session flow\n-real-time guidance and interaction\n-clean user experience and state management\n\nI'm still designing Substrayt as a surface-agnostic system, with wearables like smart glasses as a natural extension layer. Once the core workflow is fully validated on mobile, it can be seamlessly deployed across other interfaces.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@55950723/Field-Guide",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55950723",
+      "projectId": "b9db7bb9-3190-4783-9c62-2c600ea00e8d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T19:03:30.815Z",
+      "isLate": true,
+      "createdAt": "2026-03-30T17:23:18.512Z",
+      "updatedAt": "2026-04-02T19:03:31.144Z"
+    },
+    {
+      "id": "7b2e9e86-54b7-4e5d-b57b-8c989cc7481e",
+      "title": "Week 3 - Launch",
+      "description": "We\u2019re approaching distribution through a focused wedge and real-world usage, not broad launch tactics.\n\nFirst, we\u2019re capturing high-signal demo content-short, real-world clips of Substrayt guiding tasks like vehicle maintenance. These are designed to be shareable and demonstrate immediate value visually, especially on platforms like TikTok, Instagram, and X.\n\nSecond, we\u2019re targeting early environments where this has clear utility-independent mechanics, field technicians, and everyday users handling unfamiliar tasks. The goal is to get Substrayt in hands where guidance is immediately valuable, not hypothetical.\n\nThird, we\u2019re using these early interactions to refine the system and build credibility before expanding distribution. Rather than pushing wide, we\u2019re prioritizing depth in a few real-world use cases and letting that traction compound.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@55950723/Field-Guide",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55950723",
+      "projectId": "b9db7bb9-3190-4783-9c62-2c600ea00e8d",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:46:48.890Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T12:21:11.636Z",
+      "updatedAt": "2026-04-09T15:46:49.279Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "6c0ff802-2978-4643-ad97-16613a04cfaa",
+  "name": "Beat Haven",
+  "description": "Beat Haven: Engineering the Third Tone \ud83e\udde0\u26a1\nMost apps use compressed audio that loses the math. Beat Haven delivers mathematical purity through Python, where every track is generated using raw math for absolute precision. By generating two perfectly offset sine waves, I\u2019m forcing the brain to mathematically compute a third, internal frequency. This isn't just sound; it's a biological hack to induce immediate altered states.\n\nThe app also includes a multi-layer ambient mixer, allowing you to isolate or stack 13 different noise profiles over your active track for a fully customized neuro-acoustic environment. \n\nInvest in precision-tuned neuro-entrainment \ud83d\udcb5",
+  "thumbnailUrl": "/objects/uploads/2b5b2425-28a3-4168-955d-165542f26774",
+  "demoUrl": "https://sdkswe.com/beat-haven",
+  "replitProjectUrl": "https://replit.com/@sknight3/BeatHaven",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "31705735",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T17:36:36.845Z",
+  "updatedAt": "2026-04-10T15:09:17.430Z",
+  "tags": [
+    {
+      "id": "999b44fd-1fc0-468c-a957-11b43ff8a9a7",
+      "name": "binaural"
+    },
+    {
+      "id": "3ba2b378-6d15-4947-8a5e-79d53958c0d9",
+      "name": "meditation"
+    },
+    {
+      "id": "2b8f83d4-5391-4c47-9175-ff855d774f3a",
+      "name": "binaural beat"
+    },
+    {
+      "id": "a24cb2f8-4da9-4d51-9475-d6e42425cb31",
+      "name": "frequency"
+    },
+    {
+      "id": "3638a6e3-70e4-4ab6-ab49-361928d22cb0",
+      "name": "relax"
+    }
+  ],
+  "user": {
+    "id": "31705735",
+    "firstName": "Samuel ",
+    "lastName": "Knight",
+    "displayName": "Samuel  Knight",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "cf5cafb0-172b-4ede-aaa1-7ec24737043e",
+      "title": "Get the Track player to play in the web browser given this is a mobile app",
+      "description": "No, I did not pivot or update this week.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sknight3/BeatHaven",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31705735",
+      "projectId": "6c0ff802-2978-4643-ad97-16613a04cfaa",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:43:32.369Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T13:49:15.716Z",
+      "updatedAt": "2026-04-02T15:43:32.689Z"
+    },
+    {
+      "id": "1272d6a0-9f45-4d60-9975-12d156c5d91f",
+      "title": "precision tool for neuro-entrainment, designed for anyone looking to optimize their mental state through binaural and isochronic beats.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sknight3/BeatHaven",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31705735",
+      "projectId": "6c0ff802-2978-4643-ad97-16613a04cfaa",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-06T18:46:15.031Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T18:46:11.232Z",
+      "updatedAt": "2026-04-06T18:46:15.297Z"
+    },
+    {
+      "id": "e16bd4fb-b236-48e7-9427-e950e66e5a72",
+      "title": "Week 3 - Launch",
+      "description": "Publish to Apple App Store",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sknight3/BeatHaven",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31705735",
+      "projectId": "6c0ff802-2978-4643-ad97-16613a04cfaa",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:59:28.949Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:59:24.516Z",
+      "updatedAt": "2026-04-09T15:59:29.207Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

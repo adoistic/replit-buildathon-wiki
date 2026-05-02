@@ -1,0 +1,272 @@
+{
+  "id": "9853a0c2-c54d-4b13-91fc-01631c2ee80c",
+  "name": "RawStock",
+  "description": "Your favorite underground artist is playing live right now \u2014\nsomewhere across the world, in a basement you'll never visit.\nRawStock brings you there.\nFrom your bed, discover and support raw underground music lives worldwide.\nArtists keep up to 90%. No middlemen. Direct connection.\nWhat You Can Do on RawStock\n\n\ud83c\udfb5 Watch underground music lives from around the world \u2014 anytime, from your bed\n\ud83c\udfd8\ufe0f Join genre-based communities (Pop, Rock, HipHop, EDM, AI Music, and more)\n\ud83c\udf9f\ufe0f Send Tickets directly to artists during live shows \u2014 Artists keep up to 90%\n\ud83d\udcc5 Book private 1-on-1 sessions with artists (lessons, fan meetings, etc.)\n\ud83c\udfac AI automatically turns the hottest live moments into video highlights\n\ud83c\udfa7 Community Jukebox \u2014 Request and vote on what plays next\n\ud83d\uddf3\ufe0f Community governance \u2014 Members elect admins and run the space together\n\nWhat RawStock Realizes\n\nUnderground artists finally get paid what they deserve and can keep creating.\nCreators keep up to 90% of revenue directly. Zero middlemen.\nFans don\u2019t just watch \u2014 they participate, support, and truly belong.\nThe \ud83c\udf9f\ufe0f Ticket becomes the universal currency powering the entire underground scene.",
+  "thumbnailUrl": "/objects/uploads/27ed319b-3ac8-4e35-bfdb-42816d0ff525",
+  "demoUrl": "https://raw-stock.replit.app",
+  "replitProjectUrl": "https://replit.com/@kanou20161122/RawStock",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55422103",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:25:54.663Z",
+  "updatedAt": "2026-04-16T13:28:46.267Z",
+  "tags": [
+    {
+      "id": "964fe69a-682b-463f-95f2-12b1a1ca5225",
+      "name": "pwa"
+    },
+    {
+      "id": "5c4ec0ae-6f46-4863-8d99-3cfc1e21380e",
+      "name": "livestream"
+    },
+    {
+      "id": "541e442f-a472-477a-9c7d-d434f93d1ba7",
+      "name": "creatoreconomy"
+    },
+    {
+      "id": "e061155b-af64-4477-b0f3-2d1ff47d940c",
+      "name": "web3"
+    },
+    {
+      "id": "0dd76d81-1a40-4f28-bbe3-ddf42f7a4d0a",
+      "name": "live gifting"
+    }
+  ],
+  "user": {
+    "id": "55422103",
+    "firstName": "HIROMI",
+    "lastName": "KANOU",
+    "displayName": "HIROMI KANOU",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocINsMjY296kG33lh_wUo4HDfWc3MK78s9J-AJs8Qak94bm8KSA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "474897d7-5d0e-4c7f-8270-eea468143741",
+      "title": "RawStock \u2014 From your bed, experience underground music lives from around the world. Artists keep up to 90%. Fans connect directly.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55422103",
+      "projectId": "9853a0c2-c54d-4b13-91fc-01631c2ee80c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T23:47:18.091Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T12:56:34.195Z",
+      "updatedAt": "2026-03-26T13:49:11.705Z"
+    },
+    {
+      "id": "92aea5b8-8a11-48a6-b635-a3b239501e09",
+      "title": "\"Eliminating middleman exploitation to empower underground creators with a 90% revenue share through an AI-driven music and live-streaming community.\"",
+      "description": "\"Yes. After testing the desktop experience, I pivoted to a specialized PWA layout. I implemented a 500px container for desktop users to maintain the intimate 'underground app' feel while ensuring seamless vertical and horizontal navigation. This ensures a consistent brand identity and high usability across all devices.\"",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kanou20161122/RawStock",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55422103",
+      "projectId": "9853a0c2-c54d-4b13-91fc-01631c2ee80c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T13:17:28.489Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T08:26:06.018Z",
+      "updatedAt": "2026-04-01T13:17:28.756Z"
+    },
+    {
+      "id": "ac124b2c-8686-4e11-acc4-f815ca8b8ca5",
+      "title": "Week 3 - Launch",
+      "description": "\"Beyond consistent updates on X (Twitter), I am actively networking at global summits like the TEAMZ Web3.0 Summit to engage with international Web3 and entertainment stakeholders. I have conducted direct hearings with creators to validate RawStock\u2019s unique revenue model (90% creator share) and am leveraging these insights to build a grassroots movement. Furthermore, I am directly pitching to influential industry leaders and investment groups to secure community support and maximize visibility through strategic upvotes and reposts.\"",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kanou20161122/RawStock",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55422103",
+      "projectId": "9853a0c2-c54d-4b13-91fc-01631c2ee80c",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T00:14:40.815Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T00:14:37.093Z",
+      "updatedAt": "2026-04-09T00:14:41.140Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

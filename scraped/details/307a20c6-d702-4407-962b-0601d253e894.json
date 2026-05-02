@@ -1,0 +1,272 @@
+{
+  "id": "307a20c6-d702-4407-962b-0601d253e894",
+  "name": "LAUNCH.md",
+  "description": "LAUNCH.md is a GTM diagnostic platform for startups. Paste your URL. Get a surgical launch readiness report in 60 seconds \u2014 no login required.\n\nThe Launch Doctor analyzes five weighted dimensions: AI Visibility, Positioning Clarity, Workflow Governance, Market Timing, and GTM Readiness. Every score is fully deterministic \u2014 temperature 0, fixed seed, point-based rubrics. Same URL always produces the same result.\n\nThe report includes a Launch Readiness Score (0\u2013100), a Croms\u2122 score measuring preventable AI workflow waste, a technical SEO audit with severity rankings and code fix snippets, an LLM View Analysis showing how AI models perceive your startup vs. your intended positioning, a content gap analysis, and auto-generated SKILL.md and ETHOS.md templates for AI governance.\n\nNo accounts. No paywalls. Lead capture happens post-diagnosis, when value has already been delivered.\n\nBuilt on React + Vite + Express + PostgreSQL + GPT-4o. Part of the Cromus ecosystem \u2014 an AI Workflow Intelligence platform helping founders detect, measure, and eliminate AI workflow waste before it compounds.\n\nLive at launch-md.com",
+  "thumbnailUrl": "/objects/uploads/f8d4d05d-8ade-44db-aa0a-f8c86c191152",
+  "demoUrl": "https://launch-md.com",
+  "replitProjectUrl": "https://replit.com/@aecardonac/Launch-MD",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "35200055",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 51,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:26:08.797Z",
+  "updatedAt": "2026-04-16T20:36:30.339Z",
+  "tags": [
+    {
+      "id": "d6ce3a31-7631-496b-8e3f-476c4caf2bda",
+      "name": "agent4"
+    },
+    {
+      "id": "ca65968a-3d47-4cf3-8d65-589fbaf35577",
+      "name": "launch platform"
+    },
+    {
+      "id": "15efdad1-6197-4d85-8fae-6c0265b14a8e",
+      "name": "diagnostics"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "110e3baa-822f-4367-9511-14e54b4c69d4",
+      "name": "audit"
+    }
+  ],
+  "user": {
+    "id": "35200055",
+    "firstName": "Alva",
+    "lastName": "Cardona",
+    "displayName": "Alva Cardona",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJbOFUuPQDK-976XNb8YxBzLcb8aoBJJERTvuCcb9d6FhsbNVX2=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6b313723-c682-498f-9eff-34961327b522",
+      "title": "Founders have no fast, objective way to know if their startup's website and GTM strategy are actually ready for an AI-first world before they launch.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "35200055",
+      "projectId": "307a20c6-d702-4407-962b-0601d253e894",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:49:21.993Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T11:00:53.664Z",
+      "updatedAt": "2026-03-26T14:50:30.742Z"
+    },
+    {
+      "id": "460fa097-ac8c-4ed2-9928-5c99012e025a",
+      "title": "AI-native startups launch invisible to AI search and modern GTM channels because they have no fast, objective way to diagnose their readiness before they ship.",
+      "description": "Yes \u2014 significantly evolved, not pivoted. The core diagnostic engine stayed the same but the entire product experience (UX) was rebuilt around a stronger urgent care metaphor. Check key updates below!\n\nNew features shipped:\n\u2014 ER Board (/live) \u2014 real-time SSE feed of every check-up as it happens, with opt-out for privacy\n\u2014 Second Opinion (/compare) \u2014 side-by-side differential diagnosis of two startups\n\u2014 Buildathon Leaderboard (/buildathon) \u2014 auto-ranks every diagnosed Buildathon project by GTM score\n\u2014 Pre-GTM Health Card (/scorecard/:token) \u2014 shareable branded discharge summary with social OG previews\n\u2014 Admin Analytics Dashboard \u2014 full platform metrics, funnel, distributions, referral sources\n\nUX overhaul \u2014 urgent care metaphor applied end-to-end:\n\u2014 Triage loading sequence replaces generic spinner\n\u2014 'Vital Signs,' 'Treatment Plan,' 'Lab Results,' 'Prescription,' 'Discharge Summary' throughout\n\u2014 Verdict badges: \u2713 Cleared for Launch / \u26a0 Stable \u2014 Monitor Closely / \u2715 Treatment Required / \ud83d\udea8 Admitted for Observation\n\u2014 'The Waiting Room' (ER Board), 'Your Charts' (dashboard), 'Patient FAQ,' 'Second Opinion' (comparison)\n\u2014 Eyebrow: 'Your GTM Readiness, Diagnosed.' Header CTA: 'Get your GTM check-up \u2192'\n\nReliability fixes:\n\u2014 True score determinism enforced via crawl fingerprint (SHA-256)\n\u2014 Deterministic architecture detection \u2014 no false LLM cost recommendations for non-LLM platforms\n\u2014 ETHOS.md classifier now signal-based with transparent rationale\n\u2014 Croms\u2122 sources render as human-readable descriptions\n\nWhy: Raymmar's feedback about multi-step lead forms and the community's response to the medical metaphor in Discord validated doubling down on the clinic UX. The tool needed to feel like an experience, not a form. The urgent care metaphor makes it immediately memorable and shareable \u2014 every founder who gets a 'Cleared for Launch' verdict wants to post their discharge summary.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@aecardonac/Launch-MD",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "35200055",
+      "projectId": "307a20c6-d702-4407-962b-0601d253e894",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T20:14:23.258Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T20:14:19.413Z",
+      "updatedAt": "2026-03-31T20:14:23.583Z"
+    },
+    {
+      "id": "acc9a282-3a63-42d8-9c86-5446114ad584",
+      "title": "Week 3 - Launch",
+      "description": "LAUNCH.md distributes itself through three compounding loops:The product is the distribution. Every diagnosis generates a shareable Pre-GTM Health Card with full OG social previews \u2014 when founders share their score on LinkedIn, X, or Discord, the card renders with their startup name, score, and verdict. Every share is an impression for LAUNCH.md with a direct link back to the tool.The ER Board creates community gravity. The real-time public feed at launch-md.com/live shows every check-up as it happens. Founders see other startups being diagnosed in real time, which creates FOMO and drives new visits without any paid distribution.The Buildathon Leaderboard is active community seeding. Every Replit Agent 4 Buildathon participant who runs their project through LAUNCH.md gets auto-ranked on a public leaderboard. Participants check their rank, share it, and tell other builders to try it. This created organic word of mouth inside the Buildathon community \u2014 $9,000 in Replicash from the community without any solicitation.Beyond the product loops: Discord presence in #general, #showcase, and #agent4buildathon has driven direct traffic. Mr. Charty M.D. content (the \"In Da Clinic\" parody video, the dancing mascot) generated organic engagement from Raymmar and other community members. The tool also lives at launch-md.com \u2014 a custom domain that signals permanence beyond the Buildathon.Post-Buildathon distribution plan: LinkedIn content targeting AI-native founders and SEO/GEO practitioners, integration with the Cromus.ai ecosystem (cromus.ai, valuaite.com), and outreach to startup communities including Product Hunt, Indie Hackers, and the Orlando tech ecosystem via StarterStudio Build 13.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@aecardonac/Launch-MD",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "35200055",
+      "projectId": "307a20c6-d702-4407-962b-0601d253e894",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T01:16:37.852Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T01:16:32.106Z",
+      "updatedAt": "2026-04-09T01:16:38.177Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "fd48951b-a448-4ceb-a160-035ee25bfa5f",
+  "name": "Folio",
+  "description": "Folio \u2014 AI-native NFT selling system.\n\nNFT artists don\u2019t have a demand problem \u2014 they have a visibility problem.\nThey can\u2019t see who is ready to buy.\n\nFolio introduces a real-time buyer signal layer that identifies high-intent collectors and turns passive listing into active selling.\n\nWith Folio, artists can:\n\u2022 Identify likely buyers before listing\n\u2022 Track collector activity and market momentum in real time\n\u2022 Sell directly to collectors \u2014 no marketplace dependency\n\u2022 Operate with an AI agent that guides pricing, timing, and strategy\n\nCore innovation:\nFolio is not a marketplace.\nIt is a signal-driven system that connects art with demand.\n\nWhy now:\nMarketplaces optimize for listings.\nFolio optimizes for conversions.",
+  "thumbnailUrl": "/objects/uploads/93c8811e-1e6b-4c0c-801d-d5f75b65455a",
+  "demoUrl": "https://folio-keyrunnftart.replit.app/",
+  "replitProjectUrl": "https://replit.com/@keyrunnftart/Folio",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48493585",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 16,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:15:09.209Z",
+  "updatedAt": "2026-04-10T16:52:34.713Z",
+  "tags": [
+    {
+      "id": "5760bc6c-37f7-4acd-9db0-9d12ba01d580",
+      "name": "buildathon"
+    },
+    {
+      "id": "3d8e3b9d-7fdd-423f-a455-fe00718db449",
+      "name": "nft"
+    },
+    {
+      "id": "e061155b-af64-4477-b0f3-2d1ff47d940c",
+      "name": "web3"
+    },
+    {
+      "id": "287fc9ad-e4e6-4205-a8b5-3b56934b516d",
+      "name": "portfolio"
+    },
+    {
+      "id": "1fca7c90-5efa-4455-800e-8532f810c45d",
+      "name": "digital art"
+    }
+  ],
+  "user": {
+    "id": "48493585",
+    "firstName": "KeyRun",
+    "lastName": null,
+    "displayName": "KeyRun",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774677256964_3e11c34f04efdb034145d8108e8a611d.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "dd9db46a-132d-466c-be9b-b827d67ac126",
+      "title": "NFT artists and collectors have no unified platform to track their portfolio P&L, manage their public identity, monitor live auctions, and sell direct to patrons \u2014 leaving them financially blind and platform-dependent.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48493585",
+      "projectId": "fd48951b-a448-4ceb-a160-035ee25bfa5f",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:08.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:06:51.236Z",
+      "updatedAt": "2026-03-26T20:38:08.700Z"
+    },
+    {
+      "id": "52211bd7-d1bd-4190-9ffb-dd88e72e3581",
+      "title": "NFT artists lose sales because they can\u2019t see who is ready to buy",
+      "description": "Initially, Folio was a portfolio and analytics tool. This week, I pivoted to focus on selling outcomes instead of tracking. \n\nI introduced a real-time buyer signal layer that identifies high-intent collectors and enables direct selling without marketplace dependency. This shift transformed Folio from a passive dashboard into an active selling system.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@keyrunnftart/Folio",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48493585",
+      "projectId": "fd48951b-a448-4ceb-a160-035ee25bfa5f",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T17:57:48.642Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T19:36:01.122Z",
+      "updatedAt": "2026-04-01T17:57:48.995Z"
+    },
+    {
+      "id": "fe9a072b-ed69-4a66-bcc5-d1e8017e5db0",
+      "title": "Week 3 - Launch",
+      "description": "Our first user is keyrun.eth \u2014 an NFT artist with 74 collectors and 8.42 ETH in on-chain sales.\n\nDistribution strategy:\n1. Artist-led growth: direct sharing within trusted creator networks\n2. Live demo: frictionless access to experience AI signals before signup\n3. Targeted segment: artists displaced by closed platforms\n4. Clear economic advantage: 0.5% success fee vs high marketplace fees\n5. Controlled rollout: capped waitlist to ensure quality onboarding",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@keyrunnftart/Folio",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48493585",
+      "projectId": "fd48951b-a448-4ceb-a160-035ee25bfa5f",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T05:49:53.598Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T10:50:58.748Z",
+      "updatedAt": "2026-04-08T05:49:54.388Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

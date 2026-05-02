@@ -1,0 +1,272 @@
+{
+  "id": "0eb0d706-7c4c-42d7-87c6-ae868ae47e24",
+  "name": "FairGig",
+  "description": "FairGig is a transparency-first platform for live music that helps artists and venues model show deals, simulate payout scenarios, and settle shows with clear, verifiable economics.",
+  "thumbnailUrl": "/objects/uploads/52d78810-5005-4f96-bf2d-5be334d9a74e",
+  "demoUrl": "https://fair-gig--fr4ncosvg.replit.app/",
+  "replitProjectUrl": "https://replit.com/@56464651/FairGig",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56464651",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T02:51:31.574Z",
+  "updatedAt": "2026-04-16T13:09:15.695Z",
+  "tags": [
+    {
+      "id": "aea726ac-7b44-411d-8e5b-460ad8d4ae60",
+      "name": "music"
+    },
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "77c1a352-6836-425a-8d39-30c17bfa8d0b",
+      "name": "analytics"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    },
+    {
+      "id": "ef9624d6-00f3-4ce9-bbe0-79ba4109e50d",
+      "name": "transactions"
+    }
+  ],
+  "user": {
+    "id": "56464651",
+    "firstName": "FR4NCO",
+    "lastName": null,
+    "displayName": "FR4NCO",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774839591722_15fcdf713f85cb31db9ac89f21b3c8c1.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "91940e73-6cb7-4a2b-9aa3-bd3380eb95fa",
+      "title": "Live music deals are often unclear and unfair. Artists don\u2019t know how much they\u2019ll get paid, venues don\u2019t have standardized deal structures, and both sides operate on trust instead of data.  FairGig solves this by making show economics transparent, predictable, and verifiable.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56464651/FairGig",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56464651",
+      "projectId": "0eb0d706-7c4c-42d7-87c6-ae868ae47e24",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:57:19.402Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T14:57:19.437Z",
+      "updatedAt": "2026-03-26T14:57:19.437Z"
+    },
+    {
+      "id": "0c40318d-ce4e-40ab-bdc9-de8da7b0c6b2",
+      "title": "Artists and venues lack transparency into show economics, leading to unfair deals, unclear payouts, and financial risk before booking.",
+      "description": "Yes. We simplified the product to focus on a core, stable MVP centered around the show economics simulator. We removed non-essential features like dashboards temporarily to prioritize reliability, fix user flow issues, and ensure a smooth end-to-end experience. We also shifted to manual input for artist and venue data to eliminate API dependency failures and reduce friction. This allowed us to stabilize the application, improve usability on mobile, and move faster toward deployment and app store readiness.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56464651/FairGig",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56464651",
+      "projectId": "0eb0d706-7c4c-42d7-87c6-ae868ae47e24",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T00:43:31.812Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T00:43:28.227Z",
+      "updatedAt": "2026-04-08T00:43:32.079Z"
+    },
+    {
+      "id": "a10e56d4-408c-4d25-b88f-d8a7f1295ded",
+      "title": "Week 3 - Launch",
+      "description": "Get real musicians using it...direct outreach to artists, promoters, and venue owners I've already worked with\na short, high-impact demo video across Instagram, TikTok, and X.\nHit up musician communities and group chats to drive early adoption to FairGig as a free tool for artists to remove financial uncertainty before booking shows",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56464651/FairGig",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56464651",
+      "projectId": "0eb0d706-7c4c-42d7-87c6-ae868ae47e24",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:55:27.528Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:39:01.433Z",
+      "updatedAt": "2026-04-09T15:55:27.792Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "872f66bf-caf9-4821-94cb-e8a173929378",
+  "name": "Isla Nublar Experience (Jurassic Park IRL)",
+  "description": "A fully interactive fan-built digital experience for the world's most dangerous theme park. Explore a 3D park map, encounter dinosaurs across five sectors, get your official visitor credentials, and chat with InGen's AI Park Intelligence System. Built with a complete investor pitch deck, financial model, mobile companion app, and Stripe-powered park pass checkout. Everything you need to visit \u2014 except the helicopter.",
+  "thumbnailUrl": "/objects/uploads/3857f8a0-489f-4202-8e9b-f4910f572d12",
+  "demoUrl": "https://isla-nublar-experience.replit.app/",
+  "replitProjectUrl": "https://replit.com/@notanth/Jurassic-Park-Simulation",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "10653515",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 16,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T23:45:48.499Z",
+  "updatedAt": "2026-04-15T21:37:44.499Z",
+  "tags": [
+    {
+      "id": "93b0f390-0542-426e-aec3-9856e2fdd618",
+      "name": "interactive"
+    },
+    {
+      "id": "a2382c34-b391-4b31-9d5e-59b45aefbba8",
+      "name": "dinosaurs"
+    },
+    {
+      "id": "9f0de3ea-fdf8-4edf-8fdc-663efdd9e45f",
+      "name": "theme park"
+    },
+    {
+      "id": "92e84a48-c951-4f31-a92d-dd372b298218",
+      "name": "fan experience"
+    },
+    {
+      "id": "6b776a8d-0a45-424e-84b9-feae51c72d2a",
+      "name": "ai guide"
+    }
+  ],
+  "user": {
+    "id": "10653515",
+    "firstName": "Anth",
+    "lastName": null,
+    "displayName": "Anth",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c3d2279a-49ca-4fe1-ba01-617a90cbaa34",
+      "title": "I used Replit to build a full dinosaur theme park experience, with collectible dinosaur cards, video and photo assets, an AI park guide, investor pitch decks, and live booking \u2014 to prove you really can build anything on Replit.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@notanth/Jurassic-Park-Simulation",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "10653515",
+      "projectId": "872f66bf-caf9-4821-94cb-e8a173929378",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T10:50:59.612Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T09:43:41.978Z",
+      "updatedAt": "2026-03-26T10:51:00.276Z"
+    },
+    {
+      "id": "b8d39b09-9048-46da-aad5-268a8d4e8bd6",
+      "title": "Great fictional theme parks deserve a real digital experience \u2014 not just a wiki, but actual tickets, an AI guide, a interactive 3D map, and collectibles you can own.",
+      "description": "Week 1 started as a wild stress test of Agent 4. I gave it the hypothetical scenario of actually launching Jurassic Park as a public company (investment plans, financial models, the works). That was fun but unfocused. Week 2 I narrowed to the real idea: a complete virtual theme park experience where fans can explore the park, buy a pass, download collectibles, and interact with an in-character AI guide, PINS. The InGen investor content stayed as an easter egg, not the headline.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "10653515",
+      "projectId": "872f66bf-caf9-4821-94cb-e8a173929378",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T03:23:16.684Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T01:30:45.524Z",
+      "updatedAt": "2026-04-02T08:30:22.289Z"
+    },
+    {
+      "id": "71988d8d-e119-4a13-839e-55cdd426b36c",
+      "title": "Week 3 - Launch",
+      "description": "I have posted on twitter, shared with friends and family, shared videos to youtube, shared updates on r/replit & r/vibecoding, and won a couple of gallery spotlight auctions as well.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@notanth/Jurassic-Park-Simulation",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "10653515",
+      "projectId": "872f66bf-caf9-4821-94cb-e8a173929378",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:49:51.666Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:49:46.874Z",
+      "updatedAt": "2026-04-09T15:49:51.991Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

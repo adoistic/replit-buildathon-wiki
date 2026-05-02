@@ -1,0 +1,298 @@
+{
+  "id": "d82f76b3-c048-44e7-8270-2c349eec962e",
+  "name": "BoardForge",
+  "description": "Nonprofit boards are full of people who want to help\u2014but there\u2019s no system to activate that between meetings.\n\nBoardForge is an AI-powered platform and board operating system that turns a list of names into an active network.\n\nBoardForge is designed as a platform\u2014any nonprofit can spin up its own instance in minutes. An Executive Director or Board Chair simply describes their organization, and BoardForge generates a tailored workspace with engagement opportunities, connection asks, and board workflows\u2014so members can take action, not just attend meetings.\n\nBoard members can respond to real-world needs (\u201cWho can introduce us to a sponsor?\u201d), RSVP to opportunities, share ideas, and track action items\u2014all in one place.\n\nBuilt with Agent 4, BoardForge demonstrates how AI can structure, generate, and evolve real-world systems\u2014not just code\u2014by orchestrating product design, workflows, and user experiences in parallel.\n\nBecause boards shouldn\u2019t just meet\u2014they should move.",
+  "thumbnailUrl": "/objects/uploads/22ce9d23-c462-4df1-ac78-e59f30646234",
+  "demoUrl": "https://sklardie-boardforge-planning.replit.app/",
+  "replitProjectUrl": "https://replit.com/@sklardie/BoardForge",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53835431",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 45,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T03:41:07.148Z",
+  "updatedAt": "2026-04-10T15:45:29.219Z",
+  "tags": [
+    {
+      "id": "8bbbd8fd-c07a-47aa-9624-67c3c1d84697",
+      "name": "ai productivity"
+    },
+    {
+      "id": "9e864c68-8bf8-46f4-9409-af9242d092e0",
+      "name": "nonprofit"
+    },
+    {
+      "id": "d85799db-8632-4d9b-b4e0-7d682993f8d2",
+      "name": "collaboration"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    }
+  ],
+  "user": {
+    "id": "53835431",
+    "firstName": "Sharon",
+    "lastName": "Klardie",
+    "displayName": "Sharon Klardie",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJDFCzpjn5zjKkT-G4Jfz1NFbruu8QuyFcqlDLLHK-6L49D=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "76fae699-13c8-4796-a656-e433004722ab",
+      "title": "BoardForge empowers nonprofit leaders to transform fragmented board activities into a high-performance 'Board Operating System' that drives engagement, connection, and long-term organizational impact.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sklardie/BoardForge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53835431",
+      "projectId": "d82f76b3-c048-44e7-8270-2c349eec962e",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:59:26.048Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T13:59:26.116Z",
+      "updatedAt": "2026-03-26T13:59:26.116Z"
+    },
+    {
+      "id": "4aa18a9b-3f60-4249-aedc-6f06463c5ab2",
+      "title": "Nonprofit boards waste up to 60% of their time on admin tasks while expensive governance tools ($10K\u2013$50K/year) remain out of reach for the 90% of nonprofits with budgets under $1M.",
+      "description": "es \u2014 significantly. BoardForge started Week 1 as mostly a concept with a product narrative page, lean canvas research, and a pitch video. The core idea \u2014 an AI-powered board engagement platform for nonprofits \u2014 stayed the same, but the scope and depth of what we built changed dramatically in Week 2.\n\nHere's what shifted:\n\n1. From concept to working product. We went from marketing pages to a full MVP with authentication, multi-tenancy, meeting management, committee workspaces, document handling, and a connection networking engine \u2014 all functional, not mocked.\n\n2. Built Forge AI \u2014 the Board Chief of Staff. This is the heart of the platform: an AI assistant that generates weekly board briefings, synthesizes organizational activity, drafts agendas, and summarizes meetings. The goal is that every board member walks into a meeting fully prepared, without anyone on staff having to manually compile updates.\n\n3. Built a Demo Asset Admin Tool with AI. We built an admin tool that lets us automatically create step-through guided demos and seed them with what the AI thinks users need to see first. The admin can update the text, screenshots, and hotspot locations at any time. If creating a demo from scratch, the tool offers AI-generated text suggestions to speed things up \u2014 so we can spin up polished, interactive walkthroughs without starting from a blank page.\n\n4. Serious hardening and security work. We implemented transparent engineering quality checks and 7 layers of security across the platform. Nonprofits handle sensitive donor data, board deliberations, and financial information \u2014 so we treated security not as an afterthought but as a core product feature. Every quality check is visible and transparent, because if we're asking nonprofits to trust us with their governance, they deserve to see the rigor behind the scenes.\n\n5. Transparency Ledger became a core feature. The \"Pay What You Can\" pricing model evolved into a full public transparency ledger showing real operating costs and contributions \u2014 reinforcing the mission-driven identity.\n\n6. Community feedback loop. We added a public feedback board, a \"Wall of Love,\" and a beta notification system \u2014 shifting from \"build and launch\" to \"build with the community.\"\n\n7. Founder Admin Dashboard. We built internal tools for managing the platform, which wasn't originally scoped but became necessary as the product grew.\n\nWhy? Every update came from the same realization: nonprofits don't just need software \u2014 they need software they can trust, try before committing to, and help shape. The mission didn't change, but the way we deliver on it got much sharper.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@sklardie/BoardForge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53835431",
+      "projectId": "d82f76b3-c048-44e7-8270-2c349eec962e",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:13:07.576Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:13:04.183Z",
+      "updatedAt": "2026-04-02T15:13:07.908Z"
+    },
+    {
+      "id": "82cf6149-c6d4-4709-bd14-3b81657ac92e",
+      "title": "Week 3 - Launch",
+      "description": "aking a community-first, operator-led distribution approach grounded in real nonprofit networks.\n\nI have an established network in the nonprofit space through board leadership roles and professional experience working with technology platforms serving nonprofits. I\u2019m actively leveraging that network to validate and distribute BoardForge, including direct outreach to nonprofit leaders and board members.\n\nEarly distribution efforts include:\n\nSharing BoardForge on LinkedIn and Facebook, generating strong engagement and feedback from nonprofit operators\nDirect conversations with leaders at local nonprofits I support (including veteran organizations like VFW, American Legion, and similar post-based models)\nGathering real-world input on how BoardForge can be implemented in resource-constrained environments and scaled across chapters\n\nOur near-term focus is onboarding alpha partners from this network to co-develop the product and create repeatable onboarding patterns.\n\nLonger-term, we see a scalable distribution path through:\n\nChapter-based nonprofit networks (e.g., VFW, American Legion, DAV), where a single successful implementation can expand across many similar organizations\nWord-of-mouth within nonprofit leadership communities\nTargeted outreach to organizations underserved by existing, high-cost board management tools\n\nThis approach ensures BoardForge is not just distributed broadly, but adopted meaningfully by organizations that need it most.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53835431",
+      "projectId": "d82f76b3-c048-44e7-8270-2c349eec962e",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T06:33:02.098Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T03:27:31.149Z",
+      "updatedAt": "2026-04-09T14:43:29.184Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "97bacfef-dbc0-477c-abb6-ff064c73f33b",
+      "projectId": "d82f76b3-c048-44e7-8270-2c349eec962e",
+      "prizeId": "df738448-fcb9-4092-8d50-2c49daea9c77",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:45:22.703Z",
+      "prize": {
+        "id": "df738448-fcb9-4092-8d50-2c49daea9c77",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Most Improved)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Most Improved",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 14,
+        "createdAt": "2026-03-26T18:56:52.923Z"
+      }
+    }
+  ]
+}

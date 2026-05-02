@@ -1,0 +1,272 @@
+{
+  "id": "ac79c236-6fea-434a-bd6b-00cb16c07b36",
+  "name": "SoloBoardroom - 1 founding member sold & counting \ud83c\udf89\ud83c\udf89\ud83c\udf89",
+  "description": "Sold 1 founding member! Lets go!! Every founder deserves a real boardroom.\n\nSOLO:BOARDROOM gives you an executive team to think, decide, and move with.\n\nSix roles. One structured boardroom session. Real strategic output.\n\nStart a trial session. No card needed.\nBring your biggest business challenge into the room.\n\n\u2e3b\n\nInside a session\n\nYour CEO sets direction\nYour CFO pressure tests your numbers\nYour Sales Director challenges your pipeline\nYour Marketing Director reviews your visibility\nYour COO surfaces operational blockers\nYour CSO keeps you aligned to the long game\n\nYou leave with decisions, priorities, and clear next actions.\n\n\u2e3b\n\nWhat\u2019s built\n\nLive boardroom with 6 executive roles\nStructured 11 step meeting flow\nAutomatic minutes and action items\nRevenue forecasting and pipeline tracking\nOnboarding and session flow\nOutput artifacts including pitch decks, sales decks, and content\n\n\u2e3b\n\nEarly traction\n\nLive and in use\nFounders already running boardroom sessions\nFirst session turned no sales into five active revenue opportunities\nGrowing community inside The Boardroom\n\n\u2e3b\n\nTry it\n\nSet aside an hour\nBring something real\nThe depth of input shapes the quality of output\n\nTake your seat: soloboardroom.com",
+  "thumbnailUrl": "/objects/uploads/5c410c71-28c7-4bed-9189-47d0f371a1f6",
+  "demoUrl": "https://soloboardroom.com",
+  "replitProjectUrl": "https://replit.com/@eirantrethowan/SoloBoardroom",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "41806698",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 47,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T10:10:37.386Z",
+  "updatedAt": "2026-04-16T22:52:56.083Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "8bbbd8fd-c07a-47aa-9624-67c3c1d84697",
+      "name": "ai productivity"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    },
+    {
+      "id": "c8d933cf-fe96-4e6a-b028-5410f4da19a4",
+      "name": "founders"
+    },
+    {
+      "id": "d0c0faee-67c8-4dd0-988c-8e1b641e483b",
+      "name": "small business"
+    }
+  ],
+  "user": {
+    "id": "41806698",
+    "firstName": "Eiran",
+    "lastName": "Trethowan",
+    "displayName": "SoloBoardroom",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "8bb6022f-4189-48ec-9140-3f751b2e6fa1",
+      "title": "Solo founders lack the executive structure and accountability to get out of the day to day and lead their business toward real growth and profit.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41806698",
+      "projectId": "ac79c236-6fea-434a-bd6b-00cb16c07b36",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:52:41.630Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T15:58:52.328Z",
+      "updatedAt": "2026-03-26T13:53:47.667Z"
+    },
+    {
+      "id": "47634e0e-718e-4d46-8edc-83540d78fb79",
+      "title": "Solo founders are stuck in the trenches of their own business, missing the momentum levers, the profit opportunities and the strategic clarity that only comes from rising above it.",
+      "description": "No pivot. The concept got sharper. This week the MVP was tightened into a go to market product. Auth, onboarding, actions, forecasting, pitch deck, sales deck, carousel viewer and demo were all built and deployed. The product was proven live in a real boardroom session on the founder\u2019s own business.\n\nMarketing over the last two weeks has been valued at $15,000 to $40,000 in agency equivalent. We have 17 founding members in The Boardroom community on Facebook: https://www.facebook.com/groups/theboardroomwitheirantrethowan\nUsability improved significantly this week. We now have a live go to market product.\n\nFounding member sales conversations started today. Three potential customers already in conversation with partners also joining the first call in boardroom tomorrow. The market is responding.\n\nLanding page: https://soloboardroom.com/\n\nFirst live boardroom session Friday April 3 at 10:15am AEDT where further sales conversations will be had.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@eirantrethowan/SoloBoardroom",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41806698",
+      "projectId": "ac79c236-6fea-434a-bd6b-00cb16c07b36",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T11:35:04.316Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T11:35:00.607Z",
+      "updatedAt": "2026-04-02T11:35:04.576Z"
+    },
+    {
+      "id": "e9c5264f-ae27-443c-ba74-c4f6be652007",
+      "title": "Week 3 - Launch",
+      "description": "Everything. In real time. From day one.\n\nWeek 1 \u2014 brand built, domain secured, landing page live, Facebook community launched from zero.\nWeek 2 \u2014 first ever live boardroom session with a real founder recorded and distributed across every platform.\nWeek 3 \u2014 free trial launched, follow up session completed, founding member offer live, distribution pushed into every channel.\n\nActive channels: The Boardroom Facebook community which has grown from 0-21 members over the 3 weeks, Instagram, LinkedIn, X, Discord, Substack, YouTube, personal email list, warm DM outreach, Voxer, family and colleague networks and the Replit buildathon community. \n\nGoogle Search Console and Analytics connected from day one. Every visitor tracked. Every trial sign up captured.\nFree trial live now at soloboardroom.com. No card needed.  We are driving trials in all our content.\n\nActive founding member sales conversations are happening this week with the offer closing Friday after the buildathon.\n\nWe are not waiting for people to find us. We are going to them.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@eirantrethowan/SoloBoardroom",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41806698",
+      "projectId": "ac79c236-6fea-434a-bd6b-00cb16c07b36",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T13:00:33.418Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:00:29.271Z",
+      "updatedAt": "2026-04-09T13:00:33.749Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,254 @@
+{
+  "id": "af3a1316-06f2-4568-80d4-5304c37baf08",
+  "name": "ProductDesk \u2013 AI-Powered Product Development Operating System",
+  "description": "ProductDesk is an AI-powered product development operating system designed to manage the full lifecycle of building software\u2014from idea to deployment.\n\nAs we built multiple internal tools at 1TechSupport using Replit, we ran into a common problem: product requirements, feature tracking, sprint planning, and execution were scattered across documents, chats, and tools like Jira.\n\nProductDesk solves this by centralizing everything into a single workflow-driven platform:\n\u2022 Product requirements (PRDs) and structured feature definitions\n\u2022 Task and sprint management\n\u2022 API and database schema planning\n\u2022 Execution tracking across development cycles\n\u2022 Integration with AI tools like Replit Agent 4 for rapid build and iteration\n\nInstead of managing product development across disconnected tools, ProductDesk creates a system where ideas can be structured, executed, and shipped efficiently.\n\nWe actively use ProductDesk to build and manage real applications like InstallTrak and other internal tools powering our operations.\n\nThis project demonstrates how Agent 4 can be used not just to write code\u2014but to power an end-to-end product development system.\n",
+  "thumbnailUrl": "/objects/uploads/3db867a3-2143-4676-98a5-926272d906d2",
+  "demoUrl": "https://productdesk.it/",
+  "replitProjectUrl": "https://replit.com/@44537276/ProductDesk",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44537276",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-08T23:59:29.848Z",
+  "updatedAt": "2026-04-09T17:35:54.653Z",
+  "tags": [
+    {
+      "id": "c73eee32-4cb8-4894-b944-1d77a4b29e5d",
+      "name": "2 3day build"
+    },
+    {
+      "id": "8bbbd8fd-c07a-47aa-9624-67c3c1d84697",
+      "name": "ai productivity"
+    },
+    {
+      "id": "3e416b78-7db0-44a3-a52f-f014a2d161fa",
+      "name": "project mgmt"
+    },
+    {
+      "id": "0434bf31-b7dd-4615-870a-590139abb807",
+      "name": "product launch"
+    },
+    {
+      "id": "fbe301d9-3810-49d6-9f85-924fd3453db6",
+      "name": "product roadmap"
+    }
+  ],
+  "user": {
+    "id": "44537276",
+    "firstName": "Mo",
+    "lastName": "Hussein",
+    "displayName": "Mo Hussein",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLvduhQFm7MlXYTzWvOjoyjscxatHfbVOQsIOl6ME_Q9uXftYY=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "25e234fa-d458-4ac7-b483-8e724eb940d4",
+      "title": "Week 3 - Launch",
+      "description": "We\u2019re distributing ProductDesk through a mix of real-world usage and content. It\u2019s already being used internally at 1TechSupport and with early clients to manage live product development workflows.\n\nOn the marketing side, we\u2019re sharing short-form videos (Replit challenge, LinkedIn, Youtube) showing how it was built with Replit Agent and how teams can use it to go from idea to shipped product.\n\nWe\u2019re also leveraging our existing ecosystem (1OfficeTeam modules and client base) to drive adoption and feedback.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@44537276/ProductDesk",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44537276",
+      "projectId": "af3a1316-06f2-4568-80d4-5304c37baf08",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:44:17.069Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:44:12.618Z",
+      "updatedAt": "2026-04-09T14:44:17.334Z"
+    },
+    {
+      "id": "83e1c955-ba99-47b1-a963-931e1899f1db",
+      "title": "ProductDesk was built because most PM tools are either too simple (a shared doc) or too complex (an enterprise platform no one uses).",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@44537276/ProductDesk",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44537276",
+      "projectId": "af3a1316-06f2-4568-80d4-5304c37baf08",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-09T15:57:14.910Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T15:57:08.591Z",
+      "updatedAt": "2026-04-09T15:57:15.245Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

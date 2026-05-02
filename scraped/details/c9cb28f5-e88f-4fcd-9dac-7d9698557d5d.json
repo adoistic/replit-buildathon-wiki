@@ -1,0 +1,277 @@
+{
+  "id": "c9cb28f5-e88f-4fcd-9dac-7d9698557d5d",
+  "name": "Resilium",
+  "description": "A full-stack personal resilience platform dedicated to giving you peace of mind and of life.\n\nThe Problem\nMost people have no idea how resilient they actually are \u2014 until a crisis hits. Job loss, health emergencies, financial shocks, displacement: these events expose gaps people never saw coming. There's no accessible, structured tool to help ordinary people understand and strengthen their resilience before disaster strikes.\n\nWhat I Built\nResilium is a full-stack resilience planning platform \u2014 live in production at resilium-platform.com \u2014 with a 14-step indepth assessment across six life dimensions, personalized action plans, scenario stress-testing, and full web and mobile app. Built with React, Expo, Express, PostgreSQL, Clerk auth, Paddle payments, and Sentry monitoring. Bilingual. GDPR compliant. Real users, real data, no demo smoke and mirrors.\n\nWhy It Matters\nResilience is a skill, not a personality trait \u2014 and it can be measured, planned for, and improved. Resilium turns that insight into a product people can actually use. The  SaaS model scales from individual users to B2B wellness programs, HR platforms, and financial advisory services. \n\nI built a product that can't be found anywhere else and that everyone can resonate with if they ever feel lost in the chaos of rebuilding.",
+  "thumbnailUrl": "/objects/uploads/be43528b-cbb6-4d65-8557-a8b3be7010ba",
+  "demoUrl": "https://resilium-platform.com/",
+  "replitProjectUrl": "https://replit.com/@mirunacristiana/Resilium-AI-Web",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55329920",
+  "legacyTags": [
+    "#ai",
+    "#planner",
+    "#resilience",
+    "#disasterproofing"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 32,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:58:06.613Z",
+  "updatedAt": "2026-04-14T05:37:26.304Z",
+  "tags": [
+    {
+      "id": "c05eb010-3370-4e53-be43-173609035374",
+      "name": "disaster"
+    },
+    {
+      "id": "ae7fe3b9-1a5f-4a0f-accc-7cb1cd687c65",
+      "name": "aid assistant"
+    },
+    {
+      "id": "20b66800-2274-4274-be79-346ccd3f02c2",
+      "name": "planner"
+    },
+    {
+      "id": "ef8f4ebd-8805-492a-a97b-c507dd34b7e1",
+      "name": "growth"
+    },
+    {
+      "id": "4e21d693-60c1-4b56-b157-669b3e2dea5b",
+      "name": "resilience"
+    }
+  ],
+  "user": {
+    "id": "55329920",
+    "firstName": "Miruna Cristiana",
+    "lastName": "Paun",
+    "displayName": "Miruna Cristiana Paun",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1773326929414_36352b42d18f2c83b77486ef51a582df.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "1ff81832-47ed-4004-a1be-ec38c1fae6ea",
+      "title": "Most people only discover gaps in their resilience when a crisis is already happening. Resilium flips that, it runs an AI-powered assessment across financial, mental, and life stability dimensions, seeking to highlight critical vulnerabilities before they become emergencies, and builds a personalized, actionable resilience plan. The platform includes savings runway modelling, change management checklists, a composite mental resilience score, and an autonomous AI persona simulation layer for continuous UX quality testing within the admin dashboard. It is simultaneously shipped as a full web app and a cross-platform mobile app.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55329920",
+      "projectId": "c9cb28f5-e88f-4fcd-9dac-7d9698557d5d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T03:56:02.570Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T03:56:02.605Z",
+      "updatedAt": "2026-03-26T03:56:02.605Z"
+    },
+    {
+      "id": "94c26f41-eb03-4f8b-a861-bfa2b1a1e125",
+      "title": "I am trying to bridge the gap between a niche but growing market segment. Most people don't know how prepared they actually are for life's disruptions \u2014 job loss, health crises, financial shock \u2014 until it's too late to do anything about it. I can help them understand their mental blockages, where on that scale of resilience they are, and how to level up effectively and practically.",
+      "description": "No pivot. The original idea was solid. The assessment, the AI-generated report, and the dashboard were already the right core product for a real and underserved need. What happened this week was expansion and polish.\n\nHere is what was added or improved during the last week:\n\n1. Assessment quality \u2014 Questions were made more specific and inclusive to produce more meaningful, personalized scores across all six resilience dimensions.\n2. Payments \u2014 Full Paddle integration: Pro subscription checkout, live webhook processing, subscription lifecycle management (active, past due, cancelled), a donation model, and a Freemium model capping free users at two assessments.\n3. Coaching referral funnel \u2014 When a user's psychological resilience score is low, the AI surfaces a referral to Phoenix Insight Coaching. The full coaching page was built with provider details, a discovery call flow, and brand-matched design. This added a third revenue stream that earns passively and surfaces only when needed.\n4. Design overhaul \u2014 A complete visual identity pass across the entire web app and mobile app.\n5. Mobile app \u2014 Kept in sync with every web update: assessment changes, design tokens, GDPR flows, and payment-aware feature gating all reflected on mobile.\n6. GDPR compliance \u2014 Consent page and full data management flow added.\n7. Backend infrastructure \u2014 Transactional emails (welcome on sign-up, Pro upgrade confirmation), weekly admin digest via cron, error-rate alerting, and a webhook test script for operational confidence.\n8. Admin analytics \u2014 Demographic breakdowns added to the dashboard and perfected AI UX 8-persona autonomous testing.\n9. SEO & discoverability \u2014 OpenGraph image and meta tags for social sharing, plus robots.txt and sitemap.xml covering all seven key routes. Not strictly backend infrastructure but a distinct deliverable.\n10. Re-assessment reminder system \u2014 The cron job that identifies users 28\u201335 days after their last assessment and sends a personalised re-engagement email (with their last score and days elapsed) plus a mobile push notification. It's adjacent to #7 but meaningful enough to call out separately since it directly drives retention.\n11. Onboarding modal \u2014 First-time users get a guided introduction to what Resilium is before they hit the assessment, reducing drop-off.\n12. Branded 404 page \u2014 Keeps lost users inside the product experience rather than hitting a generic error.\n13. Pitch deck \u2014 There's a full Resilium pitch deck artifact built alongside everything else, useful when presenting the product.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mirunacristiana/Resilium-AI-Web",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55329920",
+      "projectId": "c9cb28f5-e88f-4fcd-9dac-7d9698557d5d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:35:07.658Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T06:28:41.793Z",
+      "updatedAt": "2026-04-02T15:35:07.989Z"
+    },
+    {
+      "id": "e1f88b45-bb3e-4c82-bc4b-895baad61859",
+      "title": "Week 3 - Launch",
+      "description": "Distribution follows a six-phase staggered launch designed to build momentum without burning the opportunity.\n\nPhase 1 \u2014 Soft launch (weeks 1\u20132). 20\u201350 direct invites to friends, colleagues, and people in adjacent fields (finance, health, emergency management). They complete the full assessment, report bugs, and get free Pro access in return for a 5-minute feedback call. This exists to catch broken flows \u2014 email delivery, plan generation, payment \u2014 before any public exposure.\n\nPhase 2 \u2014 Community seeding (weeks 2\u20133). Organic posts in communities with high overlap with the product: Reddit's r/preppers, r/financialindependence, r/personalfinance, r/digitalnomad, and equivalent Facebook groups. The approach is a genuine \"I built this because...\" story, not advertising. Credibility is earned first by contributing to the community before posting.\n\nPhase 3 \u2014 ProductHunt launch (weeks 3\u20134). Submitted on a Tuesday or Wednesday, with 30+ supporters lined up to upvote and comment in the first hour. Simultaneous posts on X/Twitter, LinkedIn, and Hacker News \"Show HN.\" The product must work perfectly before this phase \u2014 a broken experience at ProductHunt scale generates lasting negative reviews.\n\nPhase 4 \u2014 Coaching and professional referral activation (week 3 onwards). Reaching out to 10\u201320 independent resilience, life, and financial coaches on LinkedIn with a referral or affiliate arrangement. Coaches benefit because the assessment gives their clients structured data before a first session. This is a compounding channel \u2014 each coach brings recurring clients over time.\n\nPhase 5 \u2014 Content and SEO (ongoing from week 2). Blog posts and landing pages targeting high-intent search terms: \"personal resilience score,\" \"emergency preparedness checklist,\" \"financial resilience plan,\" \"how prepared am I for a crisis.\" Each piece of content links back to the free assessment as the call to action.\n\nPhase 6 \u2014 Press outreach (week 4+). Pitching data-driven angles to personal finance newsletters, preparedness media, and HR/wellbeing trade press \u2014 for example, \"How financially resilient is the average person?\" using anonymised assessment results.\n\nThe single most important constraint: phases 1 and 2 exist precisely so the product is solid before phase 3. A ProductHunt launch with a broken experience is very hard to recover from.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mirunacristiana/Resilium-AI-Web",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55329920",
+      "projectId": "c9cb28f5-e88f-4fcd-9dac-7d9698557d5d",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T05:20:02.142Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T04:29:47.080Z",
+      "updatedAt": "2026-04-08T05:20:02.936Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

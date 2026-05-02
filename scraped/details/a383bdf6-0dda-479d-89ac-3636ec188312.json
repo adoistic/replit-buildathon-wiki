@@ -1,0 +1,272 @@
+{
+  "id": "a383bdf6-0dda-479d-89ac-3636ec188312",
+  "name": "LUMIN",
+  "description": "Built by a Pediatric Neuropsychiatrist. Every child has a universe inside. Some find words hard. Some find stillness hard. Some feel everything too much, or need things in a very specific order to feel safe. None of this is a problem to fix \u2014 it's a profile to understand.\nLUMIN is not a single app. It is the premium child growth ecosystem built for exactly this moment \u2014 before any diagnosis, before any waiting list, before you even know what questions to ask. It starts with what you already know: your child. You describe what you've noticed, in your own words, in any language. LUMIN builds the rest.\nEight real games \u2014 not quizzes, not flashcards \u2014 each targeting a different dimension of how your child thinks, communicates, focuses, and feels. VoiceBloom helps children find their voice, one symbol at a time. FocusUp trains attention through missions that get exactly as hard as your child can handle. MoodBloom teaches children to read their own emotional world. WordSpark builds language that grows richer every session. ChunkIt breaks the impossible into steps a child can actually take. MoveOn turns daily routines into adventures your child wants to repeat. PeerSmart lets children practice being with others in a world where it's safe to get it wrong. LearnQuest builds mastery through four worlds, each teaching the same skill a completely different way.\nEvery session adapts in real time. The system targets the optimal learning zone \u2014 challenging enough to grow, supported enough to succeed \u2014 calibrated not to your child's age but to their actual functional level. Nothing counts down. Nothing flashes red. Wrong answers get a gentle redirect, never rejection. When your child comes back after days away, the characters celebrate. There is no streak to break, no guilt to carry.\nAs your child plays, a living profile takes shape. A dashboard of concentric circles that expands visibly over weeks and months \u2014 not because you entered data, but because your child played.",
+  "thumbnailUrl": "/objects/uploads/6db1ef6f-badf-4438-a83a-ecb29742d885",
+  "demoUrl": "https://luminapp.replit.app/",
+  "replitProjectUrl": "https://replit.com/@drgiovannivital/LUMINA",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48811402",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T21:21:03.778Z",
+  "updatedAt": "2026-04-09T18:41:35.011Z",
+  "tags": [
+    {
+      "id": "a5624f21-1d20-4474-bec0-50cbf6374a2c",
+      "name": "neurodivergent"
+    },
+    {
+      "id": "53a37133-5f4c-409f-b8da-e277d36bc055",
+      "name": "healthcare"
+    },
+    {
+      "id": "64f60cd0-e947-481b-a0b5-2bfc59ce7978",
+      "name": "ai agent health"
+    },
+    {
+      "id": "72c83c7b-0ad3-4478-8c8c-e4ebb3a878b7",
+      "name": "healthtech"
+    },
+    {
+      "id": "5dfb0a2d-a8f6-463f-b3cf-11016e4bd3b9",
+      "name": "mental health"
+    }
+  ],
+  "user": {
+    "id": "48811402",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "User-48811402",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocK5zGA7pabvEbdUIrD65UipVy_YOT8iTWHhGr1C-AqAaP86yg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "935bb122-1dbe-40f5-be19-59cd1680c55d",
+      "title": "Every day, a parent notices something different about their child's development \u2014 and spends years wondering if anyone else will.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@drgiovannivital/Attached-Assets",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48811402",
+      "projectId": "a383bdf6-0dda-479d-89ac-3636ec188312",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T12:48:51.106Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T12:48:45.200Z",
+      "updatedAt": "2026-03-27T12:48:51.440Z"
+    },
+    {
+      "id": "b870e5e4-8484-4de6-8373-45c6f7d8a1fb",
+      "title": "1 in 6 children has a developmental challenge \u2014 and 50% never get help because the system is broken, unaffordable, and too slow.",
+      "description": "The Evolution of LUMIN: From a Single Question to a Living Universe\n\nIt started as a question. One screen, one child, one parent trying to describe what they'd noticed. The first LUMIN was an assessment \u2014 a guided growth profile that asked parents to put into words what they already knew in their hearts. How does your child sleep? How do they move through the world? What happens when big feelings arrive?\n\nBut even that first version carried a conviction: no clinical language. No \"deficits.\" No \"disorders.\" A child who needs more time to find words isn't delayed \u2014 they're emerging. A child who feels everything at full volume isn't dysregulated \u2014 they're growing. That conviction never changed. Everything that came after was built on top of it.\n\nThe assessment became intelligent.\n\nThose early questions were generic \u2014 \"rate your concern on a scale.\" We threw that away. Every question was rewritten to be specific to what it was actually asking. Sleep questions now show real hour ranges. Motor skill questions describe actual milestones. Communication questions paint pictures parents recognize: \"Putting words together into short phrases\" versus \"Using single words to express needs.\" Fifty questions across six age bands, each with four options ordered from strongest to most supported, each mapped to a precise score. A parent answering these questions isn't filling out a form \u2014 they're painting a portrait.\n\nThe portrait became visible.\n\nA number wasn't enough. We built the concentric circles \u2014 a living dashboard where each ring represents a different dimension of how a child moves through the world. Communication at the core. Social connection wrapped around it. Emotional regulation, attention, executive function, daily living, learning \u2014 each ring pulsing with the child's actual data. Not a report. Not a chart. A living profile that a parent can look at and immediately understand: here is where my child shines, and here is where they need me most.\n\nThe games became real.\n\nThe first modules were quizzes wearing costumes. We burned them down and rebuilt everything from scratch. Eight real video games, each with its own game loop running on requestAnimationFrame, its own physics, its own world.\n\nVoiceBloom became a scene-based word collection journey where young children tap objects to discover language \u2014 emoji-only at the earliest levels, building toward phrase construction as confidence grows. Lumi, the luminous guide, celebrates every word found.\n\nFocusUp became a real-time catch game with floating targets and go/no-go distractors, testing the difference between \"I see it\" and \"I should wait\" \u2014 the foundation of impulse control. Zip, the energetic spark, keeps the energy high without ever making speed feel like pressure.\n\nMoodBloom became an emotion body-map where children learn to recognize where feelings live inside them, paired with breathing regulation cycles that actually teach real calming techniques. Chroma shifts colors with the child's emotional landscape.\n\nWordSpark became falling letters that rain down as children catch them in order to spell words \u2014 CVC words at the beginning, multisyllabic vocabulary at the heights. Il Versolista, the poetic wordsmith, makes every completed word feel like a small victory.\n\nChunkIt became something we're particularly proud of. Real cognitive task analysis \u2014 the same methodology clinical teams use to teach daily living skills. Five categories of tasks (hygiene, dressing, eating, organizing, self-care), each broken into three granularity levels: micro-steps for children who need maximum support, simple steps for those building confidence, standard steps for those approaching independence. A probe phase of five \"which comes first?\" questions determines the child's cognitive level. Then the system meets them exactly there. And the generalization phase \u2014 learn to brush teeth, then transfer the same sequencing skill to washing hands, with scaffolding that fades as competence grows. Atlas the Golem, the patient builder, never rushes.\n\nMoveOn turned daily routines into adventures worth repeating. PeerSmart created \"Il Quartiere\" \u2014 The Neighborhood \u2014 where children practice being with others in a world where getting it wrong doesn't cost anything. Pip, Leo, and Maya offer branching social scenarios with natural consequences, never punishment. LearnQuest built \"L'Accademia dei Mondi\" \u2014 four worlds, each teaching through a different modality: visual, auditory, movement, narrative.\n\nThe games learned to listen.\n\nEvery session now runs on an adaptive intelligence system built on Vygotsky's Zone of Proximal Development. Three to four segments per session, each one recalibrating. Score above 85% and the system pushes further. Drop below 40% and it eases back. Two consecutive perfect segments trigger a mastery celebration and automatic advancement. Young children (under 4) get 5 rounds per segment with zero text and oversized touch targets. Older children get 7 rounds with full strategic complexity. The system doesn't adapt to age \u2014 it adapts to the child.\n\nEvery design choice was tested against one question: does this make the child feel capable?\n\nTimers fill up, never count down. Wrong answers get an amber heart and a gentle \"Almost! Let's find another way...\" \u2014 never a red X. There are no leaderboards, no rankings, no inter-child comparison. Weekly rhythm targets replace the anxiety of daily streaks. And when a child comes back after days away, their character is waiting with warmth: \"We missed you! Look how much you've already done!\"\n\nEach module got a soul.\n\nEight companion characters with age-adaptive personalities, comeback messages after absence, and micro-celebrations for achievements. These aren't mascots \u2014 they're relationships that develop over hundreds of sessions.\n\nThe whole experience became premium.\n\nA custom SVG logomark. Teal and amber palette. Plus Jakarta Sans typography. Spring-ease animations. Every screen, every transition, every micro-interaction designed to feel like wellness, not medical software. Parents who open LUMIN feel cared for. Children who play LUMIN feel invited.\n\nThe world opened up.\n\nTen languages from day one. English, Italian, Spanish, French, German, Portuguese, Arabic with full RTL support, Chinese, Japanese, Korean. Every UI string, every assessment question, every module instruction, every feedback message. Locale-adaptive pricing with local currencies. Auto-detection from the browser. A family in Tokyo and a family in Rome experience the same LUMIN \u2014 in their own language, with their own cultural context, at their own price point.\n\nGrowth became shareable.\n\nLUMIN Wrapped \u2014 annual reports inspired by Spotify Wrapped. Beautiful, shareable summaries of a child's development journey. Not clinical reports to file away, but celebrations parents are proud to share. The Web Share API brings it to any platform; a clipboard fallback catches everything else. Every share is organic word-of-mouth growth.\n\nAnd the architecture held it all together.\n\nReact and Vite on the frontend. Express 5 and PostgreSQL on the backend. Drizzle ORM for type-safe data. OpenAPI spec with Orval codegen for API contracts. Capacitor for native mobile export \u2014 one codebase, three outputs: web, App Store, Play Store. useRef-based score tracking to prevent stale-state bugs in real-time games. useSafeTimeout hooks to prevent ghost completions. FeedbackBurst particle systems for celebrations that feel real.\n\nFrom a single assessment to a living ecosystem.\n\nThat's where LUMIN stands today. Not a prototype. Not a concept. A production-grade platform with eight real games, an adaptive intelligence engine, a concentric-circle living profile, companion characters, ten languages, mobile-ready architecture, and a design philosophy that refuses to treat childhood development as a problem to be diagnosed.\n\nEvery child has a universe inside. LUMIN helps them explore it.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@drgiovannivital/LUMINA",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48811402",
+      "projectId": "a383bdf6-0dda-479d-89ac-3636ec188312",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T12:05:02.840Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T21:51:21.507Z",
+      "updatedAt": "2026-04-02T12:05:03.168Z"
+    },
+    {
+      "id": "8cc2d06e-07be-4c2f-a05c-61c6bbddb1e9",
+      "title": "Week 3 - Launch",
+      "description": "Three Distribution Layers\nLayer 1 \u2014 Istituto Superiore di Sanit\u00e0\nLUMIN enters the institutional conversation not as a product seeking validation, but as a research infrastructure offering something rare: longitudinal behavioral data on neurodevelopmental trajectories at scale, collected passively through real family engagement.\nThe pitch to ISS is not \"use our app.\" It is: we are building the dataset you cannot build through clinical trials. How symptoms present at age 4. Which early signals predict ADHD severity at age 8. How language acquisition diverges in children with BIF versus typical development. This is the kind of data that orients research funding, informs national screening protocols, and shapes public health policy \u2014 and it currently does not exist in Italy in any structured form.\nThe relationship with ISS does three things simultaneously. It generates research legitimacy that no marketing budget can buy. It creates a pipeline of institutional endorsement that flows downstream to clinicians, schools, and families. And it positions LUMIN as infrastructure, not a product \u2014 which means conversations about acquisition or partnership happen at a completely different level.\n\nLayer 2 \u2014 Families Navigating Neurodevelopment\nThis channel moves through trust, not advertising. Families who have received a diagnosis \u2014 or suspect one \u2014 are not browsing app stores. They are sitting in waiting rooms, reading forum threads at midnight, and asking their pediatrician what they should do at home between appointments.\nLUMIN enters those moments through the clinician network. Not as a referral system, not as a clinical tool \u2014 but as something a trusted professional mentions naturally because it genuinely helps. The founder's identity as both NPI and pastor opens two distinct entry points: the clinical channel reaches families mid-diagnosis; the pastoral channel reaches families who are processing the emotional weight of that diagnosis in their faith community. Both groups are underserved. Both respond to relational trust over institutional authority.\nThe product itself then becomes the marketing. When a child shows measurable progress \u2014 and LUMIN Wrapped makes that progress visual and shareable \u2014 the family becomes the distribution channel. One parent sharing a child's six-month growth snapshot in a WhatsApp group of families from the same therapy center is worth more than any paid campaign targeting \"parents of children with learning difficulties.\"\n\nLayer 3 \u2014 Schools\nSchools are not the end customer. They are the distribution infrastructure.\nA private school that adopts LUMIN Class is not buying software. It is differentiating its educational offer in a market where parents are increasingly sophisticated about neurodevelopment and increasingly willing to pay for environments that take it seriously. The school becomes a proof point. The parents inside that school become a captive cohort. The conversion from institutional exposure to family subscription happens without a single sales touchpoint.\nThe school pilot strategy is deliberately concentrated: two or three institutions, selected for influence and network density rather than size. A single respected school in a major Italian city, with an active parent community and a principal willing to champion the program publicly, creates more downstream distribution than a broad rollout of twenty average schools.\n\nThe Unified Narrative\nThese three layers are not separate campaigns. They tell one story from three altitudes.\nISS sees LUMIN as research infrastructure. Schools see it as pedagogical differentiation. Families see it as the first tool that actually understands their child. The founder stands at the center of all three as the person credible enough to be in all three rooms simultaneously \u2014 which is the condition that makes this strategy executable and nearly impossible to replicate.\nThat is the marketing strategy. Not channels. A positioning so defensible that distribution becomes inevitable.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@drgiovannivital/LUMINA",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48811402",
+      "projectId": "a383bdf6-0dda-479d-89ac-3636ec188312",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T09:57:32.836Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T09:57:27.993Z",
+      "updatedAt": "2026-04-09T09:57:33.195Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

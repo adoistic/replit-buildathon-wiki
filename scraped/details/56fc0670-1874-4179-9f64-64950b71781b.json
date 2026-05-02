@@ -1,0 +1,250 @@
+{
+  "id": "56fc0670-1874-4179-9f64-64950b71781b",
+  "name": "dead.letters",
+  "description": "Dead Letters is a daily mystery game set in the 1923 United States postal service. Every day, one undeliverable letter  arrives on your desk \u2014 the same letter for every player in \nthe world.\n\nYou open it. You read it. Something is wrong with it, but  you have to find what.\n\nSix pieces of evidence appear on a cork board. You connect  them with string, building the case. Hidden words in the  letter reveal themselves as your connections align. When the  string turns green, the truth is visible.\n\nThen you decide: deliver the letter, return it to the sender, or burn it. Your decision is permanent. There is no undo.\n\nAfter you commit, you see how every other player in the world  decided \u2014 the percentages shift in real time as more investigators open the same case.\n\nOne letter. One day. No second chances.\n\nBuilt entirely on Replit using Agent 4 \u2014 the daily puzzles  are generated fresh each morning by Claude, who writes the  letter, plants the contradiction, designs the evidence, and  authors the moral weight of the decision. The game could not  exist without the AI at its center. ",
+  "thumbnailUrl": "/objects/uploads/d483c6ae-ccf4-4d41-812d-eb9a1deed097",
+  "demoUrl": "https://deadletters.quest",
+  "replitProjectUrl": "https://replit.com/@leoumilio/Dead-Letters",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56456609",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 36,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T09:29:19.996Z",
+  "updatedAt": "2026-03-30T19:26:56.369Z",
+  "tags": [
+    {
+      "id": "56b9a018-6a9e-462a-b5bf-2d13c77f0497",
+      "name": "noir design"
+    },
+    {
+      "id": "bf5a15a6-32ce-46f0-a399-6472d9d21e6c",
+      "name": "puzzle"
+    },
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    },
+    {
+      "id": "58bcab2c-1fe6-433d-b28b-67ca44275156",
+      "name": "history"
+    }
+  ],
+  "user": {
+    "id": "56456609",
+    "firstName": "Leo",
+    "lastName": "Umilio",
+    "displayName": "Leo Umilio",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKvr93e9pGNe5cZBlfxGk32Muu6rVNsbQ58FXH0AU6HeM5S7ag=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "45ae09a6-07d7-4e74-8ebe-c04b27e59fdd",
+      "title": "Every day, millions of people want a brief moment of  meaningful engagement \u2014 not a dopamine loop, but a  small story with real stakes \u2014 and nothing exists that  gives them that in under three minutes.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56456609",
+      "projectId": "56fc0670-1874-4179-9f64-64950b71781b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T11:25:30.475Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T11:25:27.904Z",
+      "updatedAt": "2026-03-27T11:25:30.737Z"
+    },
+    {
+      "id": "2a2b999f-884d-401d-80c9-9d2dff0d5413",
+      "title": "Most daily puzzle games are solitary and forgettable, so I\u2019m building a mystery game where each player discovers one missing word and the full case only unlocks when the community shares what it found.",
+      "description": "Yes. This week I made a meaningful product pivot. Dead Letters started as a strong single-player daily mystery, but I realized the weakest part of the project was distribution: people could play it, but sharing was optional. I changed the core loop so that each player now receives one Wordle-like clue tied to the daily case, and the full letter only opens once the community has collectively discovered all of that day\u2019s missing words. That made the social layer part of the gameplay itself instead of an add-on. I also added an archive board that appears after each case so players can see previous letters and what the community decided about them, which makes the world feel more persistent and gives each daily verdict more weight. This week was less about adding random features and more about tightening the concept so it is clearer, more memorable, and more likely to spread.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56456609",
+      "projectId": "56fc0670-1874-4179-9f64-64950b71781b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T09:11:40.315Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T09:11:37.161Z",
+      "updatedAt": "2026-04-01T22:35:04.663Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

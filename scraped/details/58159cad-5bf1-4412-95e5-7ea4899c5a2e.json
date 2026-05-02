@@ -1,0 +1,272 @@
+{
+  "id": "58159cad-5bf1-4412-95e5-7ea4899c5a2e",
+  "name": "Market Attractiveness Score",
+  "description": "A composite indicator designed to quantify the overall difficulty of entering a specific market by combining multiple entry-relevant indicators into a single standardized score.",
+  "thumbnailUrl": "/objects/uploads/7dd518d3-d20a-4790-a554-5f5b3659a010",
+  "demoUrl": "https://mas.ugetgoal.com/",
+  "replitProjectUrl": "https://replit.com/@katerinaunzhako/Market-Attractiveness-Score",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39794703",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-01T00:43:12.978Z",
+  "updatedAt": "2026-04-09T18:00:16.191Z",
+  "tags": [
+    {
+      "id": "5f1bedd0-c97e-4515-8168-647b042a986a",
+      "name": "ai marketing"
+    },
+    {
+      "id": "f6f53141-579c-42ad-81b4-e581622f72d5",
+      "name": "market analysis"
+    },
+    {
+      "id": "bb0d4ff1-727c-41de-8797-c2f001167ec9",
+      "name": "market research"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "b63e2c81-6e13-48e5-a5c3-770bec607ae6",
+      "name": "ai research"
+    }
+  ],
+  "user": {
+    "id": "39794703",
+    "firstName": "Kate",
+    "lastName": "Unzhakova",
+    "displayName": "Kate Unzhakova",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ2N5pQyUZLesK3q4Kvfd803OEpxm7It-2fx_ytxB49B3s7K-0YvQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4a709f8e-aec7-4b00-84eb-8d2afea1b51c",
+      "title": "Not having a fast, comparable way to decide which market-country opportunity is actually worth entering, by turning scattered market signals into one practical Market Attractiveness Score",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@katerinaunzhako/Market-Attractiveness-Score",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39794703",
+      "projectId": "58159cad-5bf1-4412-95e5-7ea4899c5a2e",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-09T12:28:51.302Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T11:53:49.729Z",
+      "updatedAt": "2026-04-09T12:28:51.567Z"
+    },
+    {
+      "id": "f40536d3-195a-4ef4-b5a2-cf0f11c1130f",
+      "title": "Evaluate fast which market in which country is worth entering",
+      "description": "I added the comparison feature to see a few markets at once.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@katerinaunzhako/Market-Attractiveness-Score",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39794703",
+      "projectId": "58159cad-5bf1-4412-95e5-7ea4899c5a2e",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T13:39:12.075Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T11:56:01.069Z",
+      "updatedAt": "2026-04-09T13:39:12.339Z"
+    },
+    {
+      "id": "5df0f5f1-281e-442d-be8e-bf361af3f0cb",
+      "title": "Week 3 - Launch",
+      "description": "1. Sending to all my friends, especially those who already asked me to evaluate some markets; \n2. Sending this tool to my friend who is YC alumni, maybe he can share it some his friends; \n3. Analyze different markets of entrepreneurs in different countries with my tool :-D to see where should I launch ads;\n4. Ads on Meta ads, focusing different target audiences:\n\u2014 russian-speaking people in Europe because the entrepreneurship vibe there is very high, most of them are thinking about any kind of business and most of they are already cross-country, so going into a new country is an expected (and easy!) step for them;\n\u2014 pluse some markets from the research I'll do (step 3 in this plan)",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@katerinaunzhako/Market-Attractiveness-Score",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39794703",
+      "projectId": "58159cad-5bf1-4412-95e5-7ea4899c5a2e",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T13:45:09.460Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:20:05.068Z",
+      "updatedAt": "2026-04-09T13:45:09.787Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,278 @@
+{
+  "id": "5e58b587-bfee-40eb-98f0-c208e0a8d783",
+  "name": "CTOR ABSTARCT GAME",
+  "description": "A toroidal strategy game for human and AI intelligence.\n\nCTOR is a next-generation abstract strategy game played on a toroidal board. It's intentionally more challenging than Go and is designed to develop collaborative thinking systems based on AI agents. Through this competition, we aim to improve our working prototype in terms of design and the heuristic algorithm of the AI \u200b\u200bbot.\n\nThe first fully functional MVP was built on Claude (see Public Landing Page). https://luminous-marzipan-e6de40.netlify.app/ \nSecond MVP was build on Replit:\nhttps://ctor-game-mvp--vlad287.replit.app/\nMVP was build on VO/Versel \nhttps://a-ivs-h-vercel-j2ggfop68-bva5-7066s-projects.vercel.app/\n\nRules and gameplay overview  \n(Languages: English, German, Spanish, Chinese, Russian, French)\nhttps://www.youtube.com/watch?v=5wl9Fhs6gRU\n\nOfficial game site:  \nhttps://ctorgame.com/\n\nDocumentation & README:  \nhttps://github.com/CTOR-Labs/\n\nThis is a working prototype that will be updated daily. MVP Lovable\nhttps://torus-game-play.lovable.app/\n\nStage 1. choosing a prototyping platform (MVP). (26-march)\nStage 2. March 27 - April 2\nImproving the interface.\nhttps://ctor-antigravity-v1.netlify.app/\n\nDebugging the bot's heuristic algorithm.\nResult (as of April 2)\n\nOn April 9th, we completed the prototype. We're deliberately not making a commercial version, and we encourage everyone to try the product and provide feedback.\n\nThanks to the Replit team for such a wonderful contest; we'll definitely use the services for our second product.\nhttps://github.com/CTOR-Labs/CTOR-H-H\n\nDr. Bronn, Inventor CTOR GAME\nhttps://ctorgame.com/\nhttps://www.facebook.com/CTORGAMEIN\n### \n\nP.S. CTOR Federation\nProgress is here: \nhttps://github.com/CTOR-Labs/CTOR-H-AI\n\n\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1 CTOR\u2011H-H Human\u2011vs\u2011Human matches used as a baseline for strategic behavior and intuition. \ud83d\udc49  https://github.com/CTOR-Labs/CTOR-H-H\n\n\ud83e\uddd1\u200d\ud83e\udd16 CTOR\u2011H-AI Hybrid Human\u2011vs\u2011AI matches \u2014 the core track for studying hybrid cognition. \ud83d\udc49 https://github.com/CTOR-Labs/",
+  "thumbnailUrl": "/objects/uploads/4ec8b0e9-fbff-41a5-bcaf-431d761bf56b",
+  "demoUrl": "https://ctor-mobile-lovable-5.netlify.app/",
+  "replitProjectUrl": "https://replit.com/@vlad287/CTOR-H-AI-1-Buildathon",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "CTOR",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55928963",
+  "legacyTags": [
+    "abstract",
+    "game",
+    "ai",
+    "ctor",
+    "brain"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T21:08:50.251Z",
+  "updatedAt": "2026-04-10T07:47:29.821Z",
+  "tags": [
+    {
+      "id": "ae7e1f2e-7719-491c-aa93-1a8d1187b2ea",
+      "name": "abstract"
+    },
+    {
+      "id": "566332c6-6fb9-488b-803b-a35867c7c3be",
+      "name": "brain"
+    },
+    {
+      "id": "9c6dcb41-b5a0-4dff-b9c9-7a096d78efa9",
+      "name": "ctor"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    }
+  ],
+  "user": {
+    "id": "55928963",
+    "firstName": "Vladimir",
+    "lastName": "Bronnikov",
+    "displayName": "Vladimir Bronnikov",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKGMQfqEfayZ1tuwgeGIL18Mu3JBzGJRG4938-2Y3c2_2T1jw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b2540385-2426-4ac1-9f37-720df2f4c8f1",
+      "title": "We want to create an app that allows a human to play against a computer using a simple version of the game's rules CTOR.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@55928963/CTOR-H-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55928963",
+      "projectId": "5e58b587-bfee-40eb-98f0-c208e0a8d783",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:25:17.902Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T17:43:26.450Z",
+      "updatedAt": "2026-03-26T13:25:18.312Z"
+    },
+    {
+      "id": "f1313e0d-6a2c-46ed-9722-d53903e10169",
+      "title": "\u201cBased on the new abstract strategy game CTOR, we are building an AI ecosystem for studying collective intelligence, with an AI game\u2011playing bot as the first core module.\u201d",
+      "description": "Yes, I've updated my idea. Initially, I planned to create a modular game engine, but I realized I wouldn't have enough time in three weeks. So, I decided to make a prototype to fine-tune the interface and the AI \u200b\u200bheuristic algorithm. We're still a long way from a finished product for the market. But you can check out prototypes (and play against an AI bot) created on different platforms: Claude, Lovable, Replit, VO / Vercel, Antigravity / Google.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@vlad287/CTOR-H-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55928963",
+      "projectId": "5e58b587-bfee-40eb-98f0-c208e0a8d783",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-05T14:35:23.727Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T16:07:47.923Z",
+      "updatedAt": "2026-04-05T14:35:24.391Z"
+    },
+    {
+      "id": "116114ce-f5ff-4418-8800-0c9b3badf07d",
+      "title": "Week 3 - Launch",
+      "description": "We finished MVP for PC and mobile platforms. Any peoples can play with AI for New Genius Abstract game. Our next step of monetization - going to LinkedIn like B2B client.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@vlad287/CTOR-H-AI-1-Buildathon",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55928963",
+      "projectId": "5e58b587-bfee-40eb-98f0-c208e0a8d783",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T12:12:47.507Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T12:12:42.833Z",
+      "updatedAt": "2026-04-09T12:12:47.772Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

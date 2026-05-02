@@ -1,0 +1,236 @@
+{
+  "id": "1e45a4ea-de93-4dc9-b5f8-0a26234f7dee",
+  "name": "Future Mirror AI",
+  "description": "Future Mirror AI is a life simulation engine that shows users where their current habits, effort, and decisions will realistically lead \u2014 and how to change that future.\n\nUsers input their goal, daily effort, skill level, and consistency. The system generates a structured future across 6 months, 2 years, and 5 years, revealing outcomes, risks, and optimized paths.\n\nKey System:\n- Predictor \u2192 Maps behavior to realistic outcomes\n- Critic \u2192 Identifies risks and blind spots\n- Optimizer \u2192 Creates an improved future path\n- Narrator \u2192 Converts outputs into immersive life stories\n\nCore Features:\n- Timeline projections (6 months, 2 years, 5 years)\n- Identity evolution analysis\n- Risk and failure breakdown\n- Optimized future simulation\n- Daily and weekly action system\n- Future identity card (shareable)\n\nExperience:\n- Interactive timeline-based UI\n- Cinematic and visually engaging design\n- Transforms abstract goals into clear, visual futures\n\nTech Stack:\n- Frontend: React + Vite (TypeScript), Tailwind CSS, Framer Motion\n- Backend: Express.js\n- AI: OpenAI GPT with structured prompt pipelines\n\nThis is not a chatbot \u2014 it\u2019s a personal life intelligence system.",
+  "thumbnailUrl": "/objects/uploads/5ccf3caa-7a68-4216-884b-5a896904162a",
+  "demoUrl": "https://future-mirror.replit.app/",
+  "replitProjectUrl": "https://replit.com/@56714359/Future-Mirror",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Moni_Power",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56714359",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-28T07:25:57.765Z",
+  "updatedAt": "2026-04-02T19:33:55.181Z",
+  "tags": [
+    {
+      "id": "877b2824-61d2-47fe-ac27-3a520ee033aa",
+      "name": "ai simulation"
+    },
+    {
+      "id": "7244a7a4-b604-4280-a212-617614f61832",
+      "name": "life planning"
+    },
+    {
+      "id": "5599a5c6-5e16-42f5-902b-3224003d6b44",
+      "name": "multi agent ai"
+    },
+    {
+      "id": "b569f911-8511-47fd-89e8-e50c09eed762",
+      "name": "ai path engine"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    }
+  ],
+  "user": {
+    "id": "56714359",
+    "firstName": "Sri",
+    "lastName": "Monishan Robert Kumar",
+    "displayName": "Sri Monishan Robert Kumar",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLFt_DRIqEA9e_vkPogZw-usPzNRFuoIss8rDM6hjWN-jnp2WQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "15f4ab9d-4514-4c1c-adc6-246a3ca33c9e",
+      "title": "People make life decisions blindly without a system to realistically predict outcomes, risks, and long-term consequences.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56714359",
+      "projectId": "1e45a4ea-de93-4dc9-b5f8-0a26234f7dee",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-28T22:54:58.818Z",
+      "isLate": true,
+      "createdAt": "2026-03-28T22:54:55.365Z",
+      "updatedAt": "2026-03-28T22:54:59.085Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

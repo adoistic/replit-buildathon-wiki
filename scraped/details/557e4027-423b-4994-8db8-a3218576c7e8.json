@@ -1,0 +1,254 @@
+{
+  "id": "557e4027-423b-4994-8db8-a3218576c7e8",
+  "name": "Business Audit",
+  "description": "AI-powered \"Business X-Ray\" that diagnoses the health of an entire company in under three minutes. By analyzing 10 critical modules\u2014from tech-stack efficiency to reputation layers\u2014ARGUS identifies \"Critical Gaps,\" scores system health, and provides a prioritized roadmap for repair. It is the first decision-support engine designed to turn raw data into high-intent service opportunities",
+  "thumbnailUrl": "/objects/uploads/808ca012-c425-43e9-af94-396f4ae5a572",
+  "demoUrl": "https://mystiq-prospect-health.replit.app/",
+  "replitProjectUrl": "https://replit.com/@Yssstudio/Mystiq-Prospect-Health",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53429680",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 3,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T21:14:11.377Z",
+  "updatedAt": "2026-04-09T09:02:36.940Z",
+  "tags": [
+    {
+      "id": "de492779-3024-43e1-ba68-d1e1b3da234c",
+      "name": "business"
+    },
+    {
+      "id": "fdecdc1e-0cdf-4849-b6a7-ebba8947d487",
+      "name": "business breif"
+    },
+    {
+      "id": "131c3675-9cb2-4729-9479-b5fb1ba7174e",
+      "name": "business growth"
+    },
+    {
+      "id": "f6f53141-579c-42ad-81b4-e581622f72d5",
+      "name": "market analysis"
+    },
+    {
+      "id": "f66b5343-4841-4e26-b1e6-a4a6719272f6",
+      "name": "insights"
+    }
+  ],
+  "user": {
+    "id": "53429680",
+    "firstName": "Broderick",
+    "lastName": null,
+    "displayName": "Broderick",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIjkR1OtXRoMABJzOfLOmbDjEPjz9ksNquQJRQ2I_6UnyVJKjk=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "bcb84e37-8869-4456-b436-1e7dbf38fff1",
+      "title": "The issue we\u2019re targeting is Systemic Fragmentation. We saw brilliant companies failing because they had 'Tech Debt' they couldn't see and 'Brand Gaps' they couldn't measure",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Yssstudio/Mystiq-Prospect-Health",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53429680",
+      "projectId": "557e4027-423b-4994-8db8-a3218576c7e8",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-05T16:52:04.999Z",
+      "isLate": true,
+      "createdAt": "2026-04-05T16:52:01.769Z",
+      "updatedAt": "2026-04-05T16:52:05.307Z"
+    },
+    {
+      "id": "254fdb10-58a4-4eb2-830a-8bd8adcffaec",
+      "title": "We developed Mystiq to be the 'MRI' for the modern business. It\u2019s for the agencies who want to close better deals and the founders who are tired of guessing where their growth is stalled.",
+      "description": "We changed how we scored the questions",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Yssstudio/Mystiq-Prospect-Health",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53429680",
+      "projectId": "557e4027-423b-4994-8db8-a3218576c7e8",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-05T17:36:11.913Z",
+      "isLate": true,
+      "createdAt": "2026-04-05T17:36:08.116Z",
+      "updatedAt": "2026-04-05T17:36:12.178Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

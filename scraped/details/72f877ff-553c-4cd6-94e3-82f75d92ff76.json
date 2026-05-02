@@ -1,0 +1,260 @@
+{
+  "id": "72f877ff-553c-4cd6-94e3-82f75d92ff76",
+  "name": "Orbit",
+  "description": "A mobile-first personal relationship manager for serious connectors. Orbit helps you track every person you meet, log interactions, set follow-up cadences, and measure relationship health, so your network never goes cold.",
+  "thumbnailUrl": "/objects/uploads/930a2bdf-bbcc-4362-aa98-00b9f7ba63b0",
+  "demoUrl": "https://orbit-connect-8bitpayton.replit.app/landing/",
+  "replitProjectUrl": "https://replit.com/@8bitpayton/Orbit-Connect",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "41914517",
+  "legacyTags": [
+    "#networking",
+    "#personal-tools",
+    "#relationship-management",
+    "#productivity",
+    "#audhd"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:11:43.485Z",
+  "updatedAt": "2026-04-10T17:00:50.531Z",
+  "tags": [
+    {
+      "id": "e9630486-d9a2-4497-8ab2-a196c63ef6e1",
+      "name": "audhd"
+    },
+    {
+      "id": "11854ac6-5f97-421a-a5ab-55977b377444",
+      "name": "adhd"
+    },
+    {
+      "id": "fdd6d2ec-b718-45c2-b036-372507982ecf",
+      "name": "networking"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "b67cccf2-36bb-4df1-8fdd-20232b9d3758",
+      "name": "personal tools"
+    }
+  ],
+  "user": {
+    "id": "41914517",
+    "firstName": "Payton",
+    "lastName": "Lenz",
+    "displayName": "Payton Lenz",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1767469105269_3e77e3c39e58f14cd4bcd2951285ed59.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "24a43e73-cc38-4b13-891e-b619fc24b79d",
+      "title": "Most people lose valuable relationships not because they don't care, but because they have no system to remember who to follow up with and when.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@8bitpayton/Orbit-Connect",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41914517",
+      "projectId": "72f877ff-553c-4cd6-94e3-82f75d92ff76",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T16:08:28.715Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T16:08:28.752Z",
+      "updatedAt": "2026-03-26T16:08:28.752Z"
+    },
+    {
+      "id": "e328d06c-2c7c-4794-a43f-c01397f90d91",
+      "title": "People let their most important relationships go cold not  because they don't care, but because they have no system  that tells them when to reach out and what to say.",
+      "description": "No pivot yet, the core vision held. Key goals for the following week are to implement a better onboarding process to really make that seamless and easy and have better copy around the core value of the product when it comes to maintaining your orbit. Currently have this sent out publicly, not only to people within my internal network but also to several slacks I'm involved with and discords. Seeing really good traffic and getting a lot of great feedback from people. \nKey updates: \n- Cadence-aware relationship health scoring with red/yellow/green \n  rings and left border system on contact cards\n- Two-tag system per contact: Relationship Type (sets follow-up \n  cadence thresholds) + Ecosystem Role (informs AI nudge angle)\n- AI nudge system using Jesse Itzler's 3 C's framework \n  (Compliment, Congratulate, Console + Curiosity default) with \n  classification badges persisting from dashboard to contact profile\n- Voice note parsing for Layer 2 interaction memory, speak \n  naturally, AI fills all 5 reflection fields automatically\n- Dynamic tag re-evaluation, after every interaction logged, \n  AI suggests relationship type updates based on evolving context\n- Copy nudge button and follow-up flag system (amber lightning bolt)\n- AI-suggested Relationship Type from \"How we met\" field on \n  Add Contact form\n- Recall 3 onboarding flow for zero-contact users\n- LinkedIn CSV import with review queue\n- Google Contacts OAuth import\n- Stripe Pro tier at $12/month via Stripe Checkout (Sandbox)\n- Waitlist page with live counter\n- Demo mode with 12 realistic pre-populated contacts\n- Demo Log Interaction intercept toasts\n- Google OAuth sign-in with session cookies and protected routes\n- Recent Activity feed showing Layer 2 life context\n- Mobile responsive layout + PWA conversion\n- Admin feedback page with CSV export and in-app feedback modal\n- Privacy page with founder voice copy\n- Stripe webhook registered and signature verification active\n- AI cost protection across all 5 endpoints with per-user rate \n  limiting, caching, and database-backed tracking\n- Budget throttle ($1/user/day) and global kill switch ($10/day) \n  to prevent runaway API costs\n- Nudge cache with 24-hour TTL, AI only regenerates when new \n  interaction data exists\n- Light mode redesign with warm off-white backgrounds and \n  premium card system\n- Post-nudge copy feedback modal (demo mode only)\n- Pre-signup intent capture modal\n- Cost tracking tables migrated to persistent database storage",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@8bitpayton/Orbit-Connect",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41914517",
+      "projectId": "72f877ff-553c-4cd6-94e3-82f75d92ff76",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:59:38.791Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:59:33.242Z",
+      "updatedAt": "2026-04-02T15:59:39.127Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

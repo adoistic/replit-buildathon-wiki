@@ -1,0 +1,260 @@
+{
+  "id": "82f4f4eb-b9d2-4fd8-9e95-2086e19eb3f2",
+  "name": "Habitforge",
+  "description": "HabitForge is a psychology-powered habit builder designed for busy Indian students, professionals, and families. Unlike simple checkbox trackers, it uses proven principles from Atomic Habits (James Clear), Tiny Habits (BJ Fogg), and behavioral science to create personalized, progressive plans that actually stick.",
+  "thumbnailUrl": "/objects/uploads/ff5a5be1-dbda-4fae-ba4f-a43ce6f2c371",
+  "demoUrl": "https://f47f155e-b1e9-47ab-9140-80e1cd4edf58-00-19b5x46v5rj51.expo.kirk.replit.dev/",
+  "replitProjectUrl": "https://replit.com/@nawazoppo123/Habit-Forge",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54207077",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 6,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T19:21:55.278Z",
+  "updatedAt": "2026-03-27T12:10:10.224Z",
+  "tags": [
+    {
+      "id": "b5b036db-255e-4d58-8435-c3bee6d6f15c",
+      "name": "addiction"
+    },
+    {
+      "id": "229b85a6-0ee1-4e9f-a986-e226645be0ca",
+      "name": "accomplishment"
+    }
+  ],
+  "user": {
+    "id": "54207077",
+    "firstName": "Nawaz",
+    "lastName": null,
+    "displayName": "Nawaz",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLZt4EAU-FMCkgUoHjxxFL6IBvoSbnOAKCprEBSbw049nrXZA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a20c843b-9efc-4a3f-b113-bb1db858a6fa",
+      "title": "Many people in busy Indian cities like Hyderabad struggle to build good habits or break bad ones because generic trackers lack psychology-backed guidance, realistic progressive scheduling, and adaptation to real-life obstacles like traffic, family duties, and unpredictable routines, leading to repeated failures and frustration.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nawazoppo123/Habit-Forge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54207077",
+      "projectId": "82f4f4eb-b9d2-4fd8-9e95-2086e19eb3f2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T10:53:26.863Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T10:52:45.941Z",
+      "updatedAt": "2026-03-27T10:53:27.532Z"
+    },
+    {
+      "id": "6eed992c-81df-4b25-880f-decf5f04b885",
+      "title": "Helping people build or break habits",
+      "description": "I made changes to make the app more encouraging adapting japanese philosophy,",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nawazoppo123/Habit-Forge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54207077",
+      "projectId": "82f4f4eb-b9d2-4fd8-9e95-2086e19eb3f2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-05T18:46:59.759Z",
+      "isLate": true,
+      "createdAt": "2026-04-05T18:46:55.636Z",
+      "updatedAt": "2026-04-05T18:47:00.027Z"
+    },
+    {
+      "id": "0ac9e9de-8b82-4b74-ac28-e55a3ef43a1b",
+      "title": "Week 3 - Launch",
+      "description": "Build in public aggressively \u2014 Sharing daily progress, before/after screenshots, and \"how Agent 4 helped\" threads on X, LinkedIn, and the official Buildathon Discord. I'm posting short, honest videos showing the calm UI, AI-generated habit plans, and real activity capture (photo/voice proof) to attract early feedback.\nShareable assets \u2014 Using one-tap WhatsApp-ready streak cards and beautiful progress summaries that users can easily forward to friends/family. This creates organic virality among students and young professionals in Hyderabad and India.\nTargeted community reach \u2014 Posting in Indian student/tech groups (JEE/college WhatsApp/Telegram communities, Hyderabad-based Reddit/Facebook groups) where habit struggles like exam focus, traffic-disrupted routines, and procrastination are very real. Also sharing in Replit's gallery and using Replicash to boost visibility.\n\nThe goal isn't just downloads \u2014 it's real users who stick because the app actually helps them build lasting habits. By solving a painful, relatable problem for Indian users and making sharing effortless, I'm focusing on organic, high-quality growth rather than paid ads",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nawazoppo123/Habit-Forge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54207077",
+      "projectId": "82f4f4eb-b9d2-4fd8-9e95-2086e19eb3f2",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T17:46:12.600Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T17:46:08.491Z",
+      "updatedAt": "2026-04-08T17:46:12.864Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

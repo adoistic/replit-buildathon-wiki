@@ -1,0 +1,272 @@
+{
+  "id": "00dee665-8f4f-4fe6-8297-3aca65cfc16b",
+  "name": "NSDM AI ARENA",
+  "description": "NSDM AI Arena is a gamified practice platform where digital marketers solve real SEO, PPC, ORM, SMM, Branding and disasters through interactive challenges and visual puzzle games, earning badges and climbing a global leaderboard to prove their skills. The Power of This App: Search Engine + Voice Eva Tutor its Amazing \n1. Learn By Doing, Not Watching \ud83c\udfae\n\nStop watching 10-hour courses\nSolve actual broken websites\nFix real penalized blogs\nRecover failed migrations\nEvery scenario = Real client disaster from 11 years of work\n\n2. Visual Puzzle Games \ud83e\udde9\n\nLink Building Network Game \u2014 Route backlink connections through quality domains while avoiding spam sites\nHidden node quality (discover on connect)\nStrategic pathfinding required\nGrade S for perfect routing\n\n3. Competitive & Rewarding \ud83c\udfc6\n\nGlobal ELO leaderboard\nCompete against 247+ marketers\nUnlock 8 badges (Bronze \u2192 Grandmaster)\nWin certifications, coupons, consulting credits, cash prizes\nProfile = Verified skills clients can hire\n\n4. Real Pattern Recognition \ud83e\udde0\n\nDiagnose issues under time pressure\nPrioritize fixes by business impact\nMake decisions like a senior marketer\nBuild muscle memory through repetition\n\n5. Multi-Discipline Future \ud83d\ude80\n\nNow: 12 SEO challenges (On-Page, Technical, Off-Page, Local)\nNow: 2 PPC Game, 2 Challenge\nNext: LinkedIn Marketing, Meta Ads, Snapchat Ads, Influencer Marketing\nFuture: Live 1v1 battles, Battle Royale tournaments\nFuture: Multi Player Battle\nFuture: Live Practice, Test, Challenge and Podcast to Showcase",
+  "thumbnailUrl": "/objects/uploads/6f22e71d-d5c9-4491-9f9d-ee199d76ac46",
+  "demoUrl": "https://discovereva.com/",
+  "replitProjectUrl": "https://replit.com/@nsdmind/NSDM-AI-Arena",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51755595",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 15,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-31T17:08:49.207Z",
+  "updatedAt": "2026-04-09T04:17:18.354Z",
+  "tags": [
+    {
+      "id": "231a8b35-8203-4215-ac60-81201c9a3b76",
+      "name": "agentic ai"
+    },
+    {
+      "id": "6e9c27a2-b342-44f2-964e-fce10a40801c",
+      "name": "edtech"
+    },
+    {
+      "id": "70d307bb-a544-45a7-8a9c-281b551e1e98",
+      "name": "gamification"
+    },
+    {
+      "id": "d39bd0b2-0ddd-4774-842a-baf1199dd901",
+      "name": "seo"
+    },
+    {
+      "id": "641acabe-6cee-41e4-afac-3ec7f1fcc2a3",
+      "name": "career"
+    }
+  ],
+  "user": {
+    "id": "51755595",
+    "firstName": "Narayan",
+    "lastName": "Shukla",
+    "displayName": "Narayan Shukla",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIHwvQ3GOrkt5R_5HRdZv8P8pPvzARkFx5Rr-07oNUiqjEiIw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "62d1fb5d-7237-4309-b6b0-135fe3bde361",
+      "title": "NSDM AI Arena is a gamified practice platform where digital marketers solve real SEO, PPC, SMM disasters through interactive challenges and visual puzzle games, earning badges and climbing a global leaderboard to prove their skills.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nsdmind/Stage-Checker",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51755595",
+      "projectId": "00dee665-8f4f-4fe6-8297-3aca65cfc16b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-01T18:25:25.795Z",
+      "isLate": true,
+      "createdAt": "2026-04-01T18:25:22.298Z",
+      "updatedAt": "2026-04-01T18:25:26.154Z"
+    },
+    {
+      "id": "f33e47fa-8834-4901-bde5-d45bdff6a2d5",
+      "title": "Solve the problem of learning of digital marketing and become a theoretical expert, change to real merit expert by solving real case or problems.",
+      "description": "We have made some changes, welcome screen, Tour, Update the qestion mode on the Live game section, Add Digital resource inside a section. From time to time we will update the seo, geo and aeo updates",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nsdmind/NSDM-AI-Arena",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51755595",
+      "projectId": "00dee665-8f4f-4fe6-8297-3aca65cfc16b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T16:02:09.649Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T16:02:06.185Z",
+      "updatedAt": "2026-04-02T16:02:09.909Z"
+    },
+    {
+      "id": "499a0ae8-df68-4bfd-8dc9-8020841d7c5b",
+      "title": "Week 3 - Launch",
+      "description": "NSDM Arena \u2014 Week 3 Buildathon Update\nThe LeetCode for Digital Marketers. Built live on Replit.\n\nWhat We've Shipped in 3 Weeks\nWhen we started this build, the idea was simple but bold: why does every developer have LeetCode to practice, but digital marketers have nothing? No coding challenge platform exists for SEO, PPC, GEO, or social media strategy. Marketers learn by watching videos and taking courses \u2014 passive, forgettable, and disconnected from real problems.\n\nNSDM Arena changes that.\n\nHere's what we've built so far:\n\nThe Core Platform\n\nFull-stack React + Express + PostgreSQL on Replit \u2014 zero external hosting\n32 published knowledge articles across 6 disciplines: SEO, PPC, GEO (Generative Engine Optimisation), AEO (Answer Engine Optimisation), SMM, and ORM\nGame Arcade with real gameplay \u2014 Link Building Network strategy game, PPC Budget Battle Mode, more coming\nChallenges system, global Leaderboard, and a Roadmap page tracking what's coming next\nUniversal Smart Search\n\nLocation-aware search that detects your city/country via timezone\nVoice search, category filtering, and live API suggestions\nSearch across challenges, articles, games, and experts simultaneously\nEva \u2014 The AI Marketing Tutor\n\nFloating AI tutor powered by Claude (Anthropic), trained specifically on digital marketing\n7-layer security pipeline: injection filtering, rate limiting, daily usage caps, conversation history control, tier-based token limits\nThis week: implemented Anthropic Prompt Caching \u2014 the heavy system prompt (platform context + knowledge index) is now cached server-side. Follow-up messages in a conversation cost 10% of a normal call. Cost per message dropped from ~$0.024 \u2192 ~$0.008, making \"unlimited\" Eva chat viable at $9/month with 73% gross margin\nIn-memory context cache: 2 fewer DB queries per message, refreshes every 10 minutes\nMonetisation Architecture\n\nPricing page live: Free \u2192 Arena Pass ($9/mo or $79/yr) \u2192 Pro/Agency ($29/mo)\nMonthly/annual toggle with 27% savings badge\nAdd-ons: certificates, tournament entries, Eva Power Sessions, team seats\nSEO & Discoverability\n\nFull Open Graph + Twitter Card meta, JSON-LD structured data (Organization, WebSite, SoftwareApplication, EducationalOrganization schemas)\nsitemap.xml, robots.txt, web manifest \u2014 ready for indexing\nWhat's in the Pipeline\nSingle-player Challenges \u2014 timed SEO audits, PPC keyword matching, GEO content structuring. Scored, ranked, replayable\nPPC Battle Mode \u2014 allocate a simulated $500 budget, choose keywords and bids, see your ROAS outcome vs. the algorithm\nGlobal Expert Map \u2014 location-based search for digital marketing experts, filterable by discipline and city\nMultiplayer Tournaments \u2014 Season 2 bracket-style competition, cash prizes, live scoring\nCertificate System \u2014 pass a challenge set, earn a shareable credential\nVoice-enabled Eva \u2014 locked for Arena Pass users, TTS already implemented and waiting for payment integration\nStripe + Google Auth \u2014 wiring up in Phase 2\nWhy This Is Different\n1. No one has built this.\nThere are coding challenge platforms (LeetCode, HackerRank), no-code platforms, and marketing course libraries (Udemy, Coursera). There is no gamified, challenge-based, AI-assisted learning platform for digital marketers. The TAM is massive \u2014 4.7 million digital marketing jobs globally, all needing continuous skill development.\n\n2. The AI economics actually work.\nMost \"AI-powered\" products at $9/month lose money on power users. We solved it with Anthropic's prompt caching: the ~3,000-token system prompt is cached server-side and reused across a conversation at 10% cost. Combined with a slim knowledge index and in-memory DB caching, Eva is profitable from Day 1 at the free tier limit and scalable at $9.\n\n3. It's built for a global audience from the start.\nLocation detection, timezone-based city resolution, India GST billing notes in the pricing FAQ, and discipline coverage (GEO/AEO are distinctly important in non-English markets) \u2014 this is not a US-only product.\n\n4. Esports aesthetic meets professional education.\nNavy + gold, real-time leaderboards, season numbering, ELO scores \u2014 it feels like a game, not a course. That's intentional. The platforms that win in adult education will be the ones learners want to open.\n\nBuilt Entirely on Replit\nThe entire stack \u2014 React frontend, Express API server, PostgreSQL database, Drizzle ORM, Claude integration, admin CMS \u2014 runs and deploys on Replit. No external servers, no Docker, no DevOps. Three weeks of shipping, zero infrastructure headaches.\n\nLive now: nsdm-arena.replit.app\nLive url: discovereva.com\n\nNSDM Arena \u2014 Every digital marketing skill. One arena.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51755595",
+      "projectId": "00dee665-8f4f-4fe6-8297-3aca65cfc16b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T04:02:12.680Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T04:02:09.090Z",
+      "updatedAt": "2026-04-08T04:05:45.923Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

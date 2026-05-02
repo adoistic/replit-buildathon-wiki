@@ -1,0 +1,272 @@
+{
+  "id": "b82e89c3-dab0-4e97-b484-9a7ec6a01096",
+  "name": "CardGenius",
+  "description": "The average American leaves $750/year on the table by using the wrong credit card. CardGenius is a zero-friction web app that tells you exactly which of your cards to use at any store, restaurant, or website \u2014 in under 10 seconds. No account needed. \n\nJust pick your cards and start winning.\n\n",
+  "thumbnailUrl": "/objects/uploads/d6c98121-5be3-40b3-8a2a-3f08ae70ff1c",
+  "demoUrl": "https://mycardgenius.replit.app/",
+  "replitProjectUrl": "https://replit.com/@luisgomez2026/Card-Genius",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55530139",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 38,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T13:47:06.463Z",
+  "updatedAt": "2026-04-16T20:33:58.927Z",
+  "tags": [
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "5c3de5e6-17eb-447a-a945-9bf274d9d79f",
+      "name": "finance"
+    },
+    {
+      "id": "765ba809-299e-48d4-8c1d-493607e40fb3",
+      "name": "personal finance"
+    },
+    {
+      "id": "ce9db5dd-0734-4e62-ba5f-1c89a954ab4e",
+      "name": "credit recovery"
+    },
+    {
+      "id": "81e6c627-d2b4-4d53-be53-dbc95ae70804",
+      "name": "educational app"
+    }
+  ],
+  "user": {
+    "id": "55530139",
+    "firstName": "Luis",
+    "lastName": "Gomez",
+    "displayName": "Luis Gomez",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774511222212_8fb2a983784cd23552efe82b276f4760.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "be8f4905-dd6b-452d-bb15-17c5475c1aa9",
+      "title": "The average American carries 3\u20134 credit cards, each with different cashback rates, rotating bonus categories, and limited-time offers buried in fine print. Every time they swipe, they're probably leaving money on the table \u2014 not because they're careless, but because the system is designed to be confusing.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55530139",
+      "projectId": "b82e89c3-dab0-4e97-b484-9a7ec6a01096",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T18:36:33.657Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:36:30.341Z",
+      "updatedAt": "2026-03-26T18:36:33.925Z"
+    },
+    {
+      "id": "5c647fa6-bdbc-47a1-8962-a9e6092d11cf",
+      "title": "People with multiple credit cards leave hundreds of dollars in rewards on the table every year because they don't know which card to use for each purchase",
+      "description": "No major pivot \u2014 same core idea, sharper execution.\n\nThis week I focused on reducing friction and improving clarity:\n\n\u2022\tAdded Stripe integration for seamless payments\n\u2022\tIntroduced a no-onboarding option so users can try the app instantly\n\u2022\tImproved visual branding \u2014 better logos, app icons, and navigation\n\u2022\tMade the card optimizer the hero feature, everything else became secondary\n\u2022\tShifted to a freemium model with 3 clear pricing tiers",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@luisgomez2026/Card-Genius",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55530139",
+      "projectId": "b82e89c3-dab0-4e97-b484-9a7ec6a01096",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T22:05:40.027Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T22:05:36.710Z",
+      "updatedAt": "2026-04-01T22:05:40.290Z"
+    },
+    {
+      "id": "0fd6ecb0-0c16-4067-9c49-39bbba97d748",
+      "title": "Week 3 - Launch",
+      "description": "The core message is simple: you're leaving money on the table every single day. Every purchase you make could be earning you cash back or points.\n\nTo get that message out, I'm starting close and working outward:\n- Friends, family, and coworkers are my first wave.\n\n- I'm active on X, LinkedIn, TikTok, Reddit, the Buildathon Discord, and even my AI course community where I shared what Replit helped me build.\n\n- Standing in checkout lines and showing people how to use their card to earn money on that exact purchase. It's simple, it's human, and it works.\n\n-  I'm targeting personal finance newsletters to get in front of readers who already care about optimizing their money. \n\n- I'm also looking to build partnerships with YouTube channels and social media creators in the personal finance space \u2014 people who already have the audience I want to reach.\n\nThe product sells itself once people see it. My job is just to get it in front of the right eyes.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@luisgomez2026/Card-Genius",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55530139",
+      "projectId": "b82e89c3-dab0-4e97-b484-9a7ec6a01096",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T07:09:44.520Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T07:09:41.095Z",
+      "updatedAt": "2026-04-08T07:09:44.779Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

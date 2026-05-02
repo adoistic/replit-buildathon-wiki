@@ -1,0 +1,254 @@
+{
+  "id": "0e18d784-9fd2-4ecd-b5bf-30b7f993e45b",
+  "name": "VerifID",
+  "description": "Counterfeit food, pharmaceuticals, and consumer goods pose a serious public health and economic threat in Africa. Consumers often lack simple tools to verify product authenticity or stay informed about recalls. We focus on Nigeria, Africa's largest consumer market and population.\nWe propose a partnership with NAFDAC and leading manufacturers to deploy a mobile-first product verification platform that enables:\n\u2022\tInstant product authentication via QR/code scan\n\u2022\tReal-time recall alerts\n\u2022\tConsumer reporting of suspected counterfeit goods\nThis initiative will strengthen consumer trust, regulatory enforcement, and brand protection.",
+  "thumbnailUrl": "/objects/uploads/1c56ab1a-70a1-4465-975e-26492a9d7d37",
+  "demoUrl": "https://verifid.replit.app/",
+  "replitProjectUrl": "https://replit.com/@imohkon/Authentic-Guard",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44781963",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T21:58:39.766Z",
+  "updatedAt": "2026-03-27T04:12:34.093Z",
+  "tags": [
+    {
+      "id": "8e0ef701-0134-4ab3-8f0c-829cf418e2cf",
+      "name": "consumer safety"
+    },
+    {
+      "id": "7beb3465-dff8-468e-ad21-aab9263b7f0d",
+      "name": "recall alert"
+    },
+    {
+      "id": "99c3913d-d373-40e6-b28e-fa2b0db2c095",
+      "name": "brand protection"
+    },
+    {
+      "id": "eb353bca-6799-4a62-bead-01d31a42cb5a",
+      "name": "consumer trust"
+    },
+    {
+      "id": "c048ec32-bbdd-4f87-abf5-bcad5f61d282",
+      "name": "counterfeits"
+    }
+  ],
+  "user": {
+    "id": "44781963",
+    "firstName": "Imoh",
+    "lastName": "Okon",
+    "displayName": "Imoh Okon",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL1JOb4M5Hho9BYRF9x3WCVblN0297TcmsHxZz9l-33zAUr6w=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "ed98d874-8eba-4595-a79c-da7360f486a4",
+      "title": "Counterfeit food, pharmaceuticals, and consumer goods pose a serious public health and economic threat in Nigeria, but consumers often lack simple tools to verify product authenticity or stay informed about recalls.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44781963",
+      "projectId": "0e18d784-9fd2-4ecd-b5bf-30b7f993e45b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T23:33:14.283Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T23:06:09.900Z",
+      "updatedAt": "2026-03-25T23:33:14.283Z"
+    },
+    {
+      "id": "3b1a3b22-9173-4de3-9e43-f585c6b99959",
+      "title": "Counterfeit foods, medications, and consumer products remain a major public health and economic threat in Nigeria, but consumers lack simple tools to verify product authenticity or stay informed about recalls.",
+      "description": "I updated my idea this week. I integrated real-time product alert and recall dataset by the Nigerian regulatory body called National Agency for Food and Drug Administration and Control (NAFDAC) to my app. In addition to English Language, I included the three widely spoken local Nigerian Languages (Hausa, Yoruba, and Igbo) to further penetrate and reach more people. I included functionalities and unique features that cater to the three main target audience (NAFDAC regulatory agency, manufacturers, and consumers). I also created a partnership pitch deck.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44781963",
+      "projectId": "0e18d784-9fd2-4ecd-b5bf-30b7f993e45b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T06:21:39.853Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T06:21:36.284Z",
+      "updatedAt": "2026-04-02T13:53:58.750Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

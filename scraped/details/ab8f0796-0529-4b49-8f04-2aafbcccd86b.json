@@ -1,0 +1,264 @@
+{
+  "id": "ab8f0796-0529-4b49-8f04-2aafbcccd86b",
+  "name": "shopflow ai",
+  "description": "Our focus is on small shop owners (such as grocery stores, salons, local retailers, and service providers) who do not have the time, budget, or technical knowledge to create and manage their own websites.\n\nWe aim to onboard at least 8 small local businesses and provide them with a simple solution where they can create their own online store using our shared domain (for example: shopname.ourplatform.com).\n\nThe platform allows shop owners to:\n\nEasily set up their digital shop without coding\nAdd and manage products using a simple interface (or WhatsApp)\nReceive and manage orders\nTrack inventory\nShare their shop link with customers\n\nThis solution is designed to replace manual work and help small businesses go digital quickly, increasing their reach and sales without complexity.",
+  "thumbnailUrl": "/objects/uploads/a64ad541-7450-4d1b-8982-f831410ec766",
+  "demoUrl": "https://whats-app-commerce-hub.replit.app/",
+  "replitProjectUrl": "https://replit.com/@56513270/WhatsApp-Commerce-Hub",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56513270",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 22,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-30T17:23:16.136Z",
+  "updatedAt": "2026-04-09T19:42:48.769Z",
+  "tags": [
+    {
+      "id": "d0c0faee-67c8-4dd0-988c-8e1b641e483b",
+      "name": "small business"
+    },
+    {
+      "id": "d815e725-d7d2-4d47-b810-7af299e959a4",
+      "name": "whatsapp"
+    },
+    {
+      "id": "167d2e34-6977-42c8-a345-88e1f1f7a235",
+      "name": "subdomain"
+    }
+  ],
+  "user": {
+    "id": "56513270",
+    "firstName": "AutoNXT",
+    "lastName": "Replit",
+    "displayName": "AutoNXT Replit",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJq2D0ST8Fiz3B7hql7Fiv9kSnH-Jsk5a1GLbo5CobAuYiTjw=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "abffd497-d968-4dca-b8b0-70bba6899b95",
+      "title": "Small business owners struggle to create and manage an online store due to lack of time, technical knowledge, and simple tools.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56513270/WhatsApp-Commerce-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56513270",
+      "projectId": "ab8f0796-0529-4b49-8f04-2aafbcccd86b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-31T16:03:26.267Z",
+      "isLate": true,
+      "createdAt": "2026-03-31T16:03:22.790Z",
+      "updatedAt": "2026-03-31T16:03:26.526Z"
+    },
+    {
+      "id": "8c6069e0-5f64-4609-b90f-b9e57f42b3ea",
+      "title": "Small business owners struggle to create and manage an online store due to lack of time, technical knowledge, and simple tools.",
+      "description": "Yes, I refined the idea to focus more on category-specific dashboards (like retail, restaurant, rental, etc.) to provide a better and more tailored experience for different types of businesses.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56513270/WhatsApp-Commerce-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56513270",
+      "projectId": "ab8f0796-0529-4b49-8f04-2aafbcccd86b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T17:05:35.590Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T17:05:31.952Z",
+      "updatedAt": "2026-03-31T17:05:35.906Z"
+    },
+    {
+      "id": "14bef784-3b7e-466a-9851-b802e289f8c8",
+      "title": "Week 3 - Launch",
+      "description": "My strategy is to target small business owners through:\n\nDirect outreach in local markets\nWhatsApp-based sharing and referrals\nSimple demo videos showing ease of use\nFocusing on word-of-mouth growth\nOffering free onboarding to early users\n\nThe goal is to make adoption easy and organic.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56513270/WhatsApp-Commerce-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56513270",
+      "projectId": "ab8f0796-0529-4b49-8f04-2aafbcccd86b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T15:09:41.813Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T15:09:37.021Z",
+      "updatedAt": "2026-04-07T15:09:42.143Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

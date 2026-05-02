@@ -1,0 +1,272 @@
+{
+  "id": "d0302b48-a308-4661-a2eb-7b65d653c3b5",
+  "name": "QuoteFlow AI",
+  "description": "QuoteFlow AI helps local contractors and countertop shops capture leads, draft quotes faster, and create follow-up and marketing content from one simple workflow. I built it from real experience running Venezia Marble, where I saw how many profitable jobs get lost because follow-up is delayed, quoting is still manual, and finished projects never get turned into consistent marketing. My goal is to give small business owners a practical AI system that saves time, improves response speed, and helps them book more of the right jobs. Built to help small business owners respond faster, quote smarter, and grow with better systems.",
+  "thumbnailUrl": "/objects/uploads/dcdaeb2d-bcc6-4ec0-a14e-0dcc8cf79902",
+  "demoUrl": "https://replit.com/@lombafabiano/Quote-Flow-1",
+  "replitProjectUrl": "https://replit.com/@lombafabiano/Quote-Flow-AI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49576339",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T20:11:49.096Z",
+  "updatedAt": "2026-04-03T18:45:39.064Z",
+  "tags": [
+    {
+      "id": "7d318f6c-78bc-49ed-a10c-a796513088b1",
+      "name": "local business"
+    },
+    {
+      "id": "9ce1405c-b2dc-4846-a462-1e3332b596e8",
+      "name": "contractors"
+    },
+    {
+      "id": "e7c8d9cc-d2ee-429d-b627-bd5f96d3d919",
+      "name": "quoting"
+    },
+    {
+      "id": "9988180a-04d4-4544-875e-d0ba18b1d8a3",
+      "name": "lead generation"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    }
+  ],
+  "user": {
+    "id": "49576339",
+    "firstName": "Fabz",
+    "lastName": null,
+    "displayName": "Fabz",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775242623779_69bacaf9e3785e95885e8f52f55fbbd8.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "945ecc56-89e4-4805-b7ee-a2e5c5c32be7",
+      "title": "I built QuoteFlow AI to help local contractors respond faster, quote faster, and grow with better systems",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49576339",
+      "projectId": "d0302b48-a308-4661-a2eb-7b65d653c3b5",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T22:55:32.949Z",
+      "isLate": false,
+      "createdAt": "2026-03-28T20:19:57.039Z",
+      "updatedAt": "2026-04-02T22:55:32.949Z"
+    },
+    {
+      "id": "0e67b0e3-a053-40d2-8752-977e8cb07799",
+      "title": "Local contractors and countertop shops lose profitable jobs because lead follow-up is slow, quotes are still manual, and finished projects rarely get turned into consistent marketing.",
+      "description": "I made the idea more focused and much stronger this week. Instead of building a broad AI tool for contractors, I narrowed it into QuoteFlow AI, a practical workflow system designed to help local contractors and countertop businesses capture leads, generate quotes faster, follow up with customers, and create marketing content from completed jobs. I also moved beyond the landing page and built a working MVP with real product screens and mobile-first usability. I made this change because focus creates clarity, and clarity makes the product more useful, more believable, and easier for judges and future users to understand right away.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49576339",
+      "projectId": "d0302b48-a308-4661-a2eb-7b65d653c3b5",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T22:59:28.262Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T22:59:25.508Z",
+      "updatedAt": "2026-03-31T22:59:28.528Z"
+    },
+    {
+      "id": "ee5d6bbd-f01e-401d-8a05-41fc427775c9",
+      "title": "Week 3 - Launch",
+      "description": "I\u2019m distributing QuoteFlow AI through founder-led storytelling, direct outreach, and practical product demos. I\u2019m sharing the project through BuildHub, Replit, social media, and my personal network, with a strong focus on local contractors, countertop shops, and small business owners who understand this pain firsthand. I\u2019m posting progress updates, demo videos, screenshots, and the story behind why I built it from real experience running Venezia Marble. I\u2019m also engaging with other builders in the Replit community, gathering feedback, and using that feedback to improve both the product and the way I present it. My goal is to build trust by showing real workflows, real business value, and a product that solves a real problem.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@lombafabiano/Quote-Flow-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49576339",
+      "projectId": "d0302b48-a308-4661-a2eb-7b65d653c3b5",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T12:18:45.979Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T12:18:41.834Z",
+      "updatedAt": "2026-04-09T12:18:46.245Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

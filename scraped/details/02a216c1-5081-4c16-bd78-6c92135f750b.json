@@ -1,0 +1,331 @@
+{
+  "id": "02a216c1-5081-4c16-bd78-6c92135f750b",
+  "name": "AutoRoute",
+  "description": "AutoRoute turns any link into a smart marketing tool.\nShorten and track links, then route users, split test destinations, and add email gates \u2014 all without touching your website.\nTurn any page into a lead magnet. Optimise campaigns faster, without dev support.\nTrack everything. Change anything. No code required.\nControl the journey at the link level.",
+  "thumbnailUrl": "/objects/uploads/e7f13499-bd74-4108-908c-7dbf550e2b88",
+  "demoUrl": "https://aurou.link/r/d116db3b",
+  "replitProjectUrl": "https://replit.com/@SeanThompson12/AutoRoute",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "21573952",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 4,
+  "peakFavorites": 70,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T12:07:43.443Z",
+  "updatedAt": "2026-04-17T17:01:26.715Z",
+  "tags": [
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "6d7cad8e-efcb-4aa9-89eb-abd1c5eae635",
+      "name": "crm"
+    },
+    {
+      "id": "7e5a86da-3580-4071-afb1-705d7d827343",
+      "name": "split testing"
+    },
+    {
+      "id": "2361fe3c-7daa-40ac-9238-b509ef6b6c97",
+      "name": "optimisation"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    }
+  ],
+  "user": {
+    "id": "21573952",
+    "firstName": "Sean",
+    "lastName": "Thompson",
+    "displayName": "Sean Thompson",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "3025847f-10f9-426c-a900-2fb37c84312f",
+      "title": "Adding split tests, email gates, custom routing, or click based automations, has always required a dev. Now marketers can create complex routing for marketing campaigns without the dev requirement.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21573952",
+      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:59:00.868Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:59:00.903Z",
+      "updatedAt": "2026-03-26T19:51:24.456Z"
+    },
+    {
+      "id": "167f04ff-810a-44c4-a05b-a9728eb3081e",
+      "title": "Email gating, split testing, and analytics and really useful tools for marketers, but often hard to access or dependant on installing tags on a site. AutoRoute gives marketers some powerful tools without any dev dependency.",
+      "description": "I've stuck to the main idea, but made a few updates to make it more marketable.\nThe description on the homepage is more feature focussed to make it less generic.\nOriginally I spoke about it being for 'routing' users, but I think more popular features are likely to be the stats and the email gate.\nThe other features are there, but I think my initial marketing push will be around 'turn anything into a lead magnet'.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@SeanThompson12/AutoRoute",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21573952",
+      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T20:51:51.751Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T17:43:53.238Z",
+      "updatedAt": "2026-04-01T20:51:52.077Z"
+    },
+    {
+      "id": "d9f311d7-dba2-40b1-949e-70b9b15c0ee3",
+      "title": "Week 3 - Launch",
+      "description": "Long term, I think search will be the main growth channel - people will come in with a specific use case in mind, so I\u2019ll focusing on SEO and PPC around those intents.\n\nShort - medium term though, and on an ongoing, I\u2019m creating short videos and content that explain real use cases and target specific marketing pain points.\n\nI\u2019m also sharing the product in marketing communities like Discord, Reddit, and WhatsApp groups to get feedback and bring in early users.\n\nI am having to actively avoid my Linkedin as there's another story I need to tell there at the moment for my main job!",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@SeanThompson12/AutoRoute",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "21573952",
+      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:38:16.601Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:20:19.227Z",
+      "updatedAt": "2026-04-09T15:38:17.051Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "9a9779d5-a605-49bc-87ab-a4bd65aaf526",
+      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
+      "prizeId": "8417c7e1-da6f-4b09-a3d6-c08913af8b88",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:30:20.669Z",
+      "prize": {
+        "id": "8417c7e1-da6f-4b09-a3d6-c08913af8b88",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - At Large",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "At Large",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 2,
+        "createdAt": "2026-03-26T18:56:51.535Z"
+      }
+    },
+    {
+      "id": "883b6c28-2b0d-4d65-aed5-e7db9e7417f7",
+      "projectId": "02a216c1-5081-4c16-bd78-6c92135f750b",
+      "prizeId": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
+      "checkpointId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-03-28T18:03:59.686Z",
+      "prize": {
+        "id": "6c2b9f87-fb69-4f1a-b207-88c802d3487d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (At Large)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "At Large",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 16,
+        "createdAt": "2026-03-26T18:56:53.099Z"
+      }
+    }
+  ]
+}

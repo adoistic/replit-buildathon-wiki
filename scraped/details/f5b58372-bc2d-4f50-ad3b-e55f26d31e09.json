@@ -1,0 +1,274 @@
+{
+  "id": "f5b58372-bc2d-4f50-ad3b-e55f26d31e09",
+  "name": "Rep Plot",
+  "description": "The average renovation goes $15,000 over budget. Not because contractors are bad \u2014 but because somewhere along the way, what you meant and what actually got built weren\u2019t the same thing.\n\nRep Plot is my attempt to fix that.\n\nYou just describe your home the way you naturally would \u2014 and it turns into a real, usable floor plan in seconds.\n\nNo CAD. No learning curve. No back-and-forth trying to explain what you meant. If you can picture it, you can lay it out.\n\nFrom idea \u2192 something real, in about a minute.\n\n//\n\nWe\u2019re honestly grateful to be a Buildathon finalist. If you shared feedback for us, scored us, or invested in us \u2014 thank you. That support matters more than you think.\n\nIf you\u2019ve got a minute, try it. Break it. See what works, what doesn\u2019t.\n\nThe most helpful thing right now is real feedback and honest scoring \u2014 that\u2019s how this gets better.\n\nAnd if you\u2019ve got any Replicash left and think this is worth backing, we\u2019d appreciate it.\n\n//\n\nColor and website name were inspired by Replit. \n\nFeatured comments - \u201cNice work. Good luck in the buildathon\u201d \u2014 Ryammar, Reddit 2026. (Officially the comment that\u2019ll keep me going until I run out of credits)",
+  "thumbnailUrl": "/objects/uploads/a123b0ad-34c0-46a3-9376-4749e0c0d90a",
+  "demoUrl": "https://repplot.com",
+  "replitProjectUrl": "https://replit.com/@KhizerHusain/Rep-Plot",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "13298573",
+  "legacyTags": [
+    "game"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 35,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:54:46.238Z",
+  "updatedAt": "2026-04-16T17:41:25.112Z",
+  "tags": [
+    {
+      "id": "ca4d9dd8-cedc-48fd-b52f-82d9b2aa4bcd",
+      "name": "real estate"
+    },
+    {
+      "id": "be95a47a-f03b-48e3-a7d1-aeba5c8ee988",
+      "name": "replit"
+    },
+    {
+      "id": "68643bc9-26ef-41ca-a3be-829fc1fc7b29",
+      "name": "floorplan"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "d7257e5d-415e-41b7-b91e-f969318e76a5",
+      "name": "cad"
+    }
+  ],
+  "user": {
+    "id": "13298573",
+    "firstName": "Khizer",
+    "lastName": "Husain",
+    "displayName": "Khizer Husain",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "45ecc111-4f99-4604-a5a7-64b811fcdb99",
+      "title": "Rep Plot turns anyone's vision, from games or words, and turns it into construction ready blueprints.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "13298573",
+      "projectId": "f5b58372-bc2d-4f50-ad3b-e55f26d31e09",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T13:24:41.619Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T13:24:41.653Z",
+      "updatedAt": "2026-03-26T13:25:44.554Z"
+    },
+    {
+      "id": "9bfb1f5a-d4f2-4fa4-95ad-66d6b8fec4a1",
+      "title": "I want to make it easier for folks to build a home from a floor plan!",
+      "description": "We kept the same idea -- as we came up with it the night before the week 1 deadline -- but we were able to spend a lot of time building features and talking with brokerages.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@KhizerHusain/Rep-Plot",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "13298573",
+      "projectId": "f5b58372-bc2d-4f50-ad3b-e55f26d31e09",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-07T20:09:45.088Z",
+      "isLate": true,
+      "createdAt": "2026-04-07T20:09:41.211Z",
+      "updatedAt": "2026-04-07T20:09:45.349Z"
+    },
+    {
+      "id": "c3e3487a-a4ce-45f5-a775-53954a00fb6d",
+      "title": "Week 3 - Launch",
+      "description": "I'm going to previous coworkers that I know need a tool like this. I also have scheduled calls with several brokerages that renovate homes, and they often want to quickly visualize and annotate floorplans for expansions/bathroom additions. It's been quite easy to drop a link now that I've bought a domain, and the beta feedback has been overwhelmingly positive. \n\nAlso -- week 2 video (really audio) will do some wonders on LinkedIn when I make the post buildathon post.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@KhizerHusain/Rep-Plot",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "13298573",
+      "projectId": "f5b58372-bc2d-4f50-ad3b-e55f26d31e09",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T11:26:32.640Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T10:47:50.807Z",
+      "updatedAt": "2026-04-09T11:26:32.910Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

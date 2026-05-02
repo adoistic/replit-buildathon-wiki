@@ -1,0 +1,272 @@
+{
+  "id": "f394c489-124a-4a6e-9594-7e0eed8b0048",
+  "name": "AgendaPilot.ai",
+  "description": "AgendaPilot is a real-time AI meeting coach that listens to your meetings and keeps them on track. Paste your agenda, hit start, and voice recognition detects which topics you're covering as you speak \u2014 progress bars fill in real time.\n\nThe problem: 71% of meetings are unproductive. Agendas get abandoned. Conversations drift. Nobody remembers who owns what. AgendaPilot fixes all three.\n\nCore features: real-time voice-powered agenda tracking with auto-generated keyword detection, AI coaching (smart transition prompts, drift detection, probing questions), and post-meeting analysis including AI summaries, action item extraction, CRAID logs, follow-up email templates, meeting flow diagrams, mind maps, and meeting score gamification.\n\nThe differentiator: Council Mode. It sends your meeting transcript to 11 frontier AI models in parallel \u2014 GPT-5.4, Claude Opus 4.6, Gemini 3.1 Pro, Grok 4.20, and 7 more \u2014 then synthesizes consensus, unique insights, and where models disagree. No other meeting tool does this.\n\n31 features shipped in 17 days. Three pricing tiers (Free trial with all Pro features, Basic $2.99/mo, Pro $5/mo) via Stripe. Magic link auth via Resend. PostgreSQL database. PWA installable on Android/iOS. Omi AI wearable integration. Privacy-first: audio is never stored.\n\nBuilt entirely with Replit Agent 4. Multi-artifact submission: web app, landing page, pitch deck (/pitch), blog, changelog, interactive demo, PWA, and mobile app framework. Creative use of OpenRouter for multi-model AI (Council Mode), Stripe for billing, and Resend for auth.\n\nTry it free at agendapilot.ai. No credit card required.\n",
+  "thumbnailUrl": "/objects/uploads/bc9d280d-e6eb-4ca5-81c2-bd7d83879be8",
+  "demoUrl": "https://agendapilot.ai",
+  "replitProjectUrl": "https://replit.com/@tiwarineelank/AgendaPilot-V4",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "34728754",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-03T16:30:11.195Z",
+  "updatedAt": "2026-04-09T18:19:33.064Z",
+  "tags": [
+    {
+      "id": "ef5482c9-b34c-4b12-8e08-a29128210879",
+      "name": "voice"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "3e15541a-93ff-4e61-89f8-cdf77f95e6b6",
+      "name": "meetings"
+    },
+    {
+      "id": "85eea2fb-e2d8-413c-aec4-02a37283b05a",
+      "name": "flask"
+    }
+  ],
+  "user": {
+    "id": "34728754",
+    "firstName": "neelank",
+    "lastName": "tiwari",
+    "displayName": "neelank tiwari",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c945f328-c91f-4f56-97ce-ce965c72604c",
+      "title": "Most meetings run over, skip agenda items, and end without clear action items because there's no real-time accountability for staying on track.",
+      "description": "No pivot \u2014 refined the execution. Added Council Mode (11 frontier AI models analyze meetings in parallel), onboarding walkthrough for new users, enhanced CRAID extraction with priority levels and owners, and follow-up email template generation. The core concept \u2014 real-time voice-powered agenda tracking with AI coaching \u2014 remained the same throughout.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34728754",
+      "projectId": "f394c489-124a-4a6e-9594-7e0eed8b0048",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-07T21:17:26.447Z",
+      "isLate": true,
+      "createdAt": "2026-04-07T20:32:46.951Z",
+      "updatedAt": "2026-04-07T21:17:26.710Z"
+    },
+    {
+      "id": "6ca5bfee-a17c-4bc7-bf5d-905babfaf4af",
+      "title": "Most meetings run over, skip agenda items, and end without clear action items because there's no real-time accountability for staying on track.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34728754",
+      "projectId": "f394c489-124a-4a6e-9594-7e0eed8b0048",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-07T21:17:03.169Z",
+      "isLate": true,
+      "createdAt": "2026-04-07T21:16:59.183Z",
+      "updatedAt": "2026-04-07T21:17:03.430Z"
+    },
+    {
+      "id": "4659b0f9-8565-4b41-9dfe-9a37d7a4c3d9",
+      "title": "Week 3 - Launch",
+      "description": "LinkedIn organic content targeting meeting-heavy professionals \u2014 consultants, project managers, team leads. I have 1,900+ followers in the medical device and quality management space who live in meetings all day. Launch post will lead with the hook: \"What if 11 AI models attended your meeting?\" to spotlight Council Mode as the differentiator. Cross-posting to my QMS.Coach newsletter (31 high-ICP subscribers), Substack, and the Med-Tech Money Talks Skool community. Product Hunt launch planned post-buildathon. Also targeting the Omi wearable community since AgendaPilot already integrates with their hardware \u2014 that's a built-in distribution channel of early adopters who already wear a device for meeting capture. Cold outreach to 5-10 meeting-heavy professionals this week asking them to try one real meeting with AgendaPilot and give feedback.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@tiwarineelank/AgendaPilot-V4",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34728754",
+      "projectId": "f394c489-124a-4a6e-9594-7e0eed8b0048",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T01:58:01.840Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T21:21:54.616Z",
+      "updatedAt": "2026-04-09T01:58:02.231Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

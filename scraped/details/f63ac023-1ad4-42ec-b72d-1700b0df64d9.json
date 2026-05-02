@@ -1,0 +1,264 @@
+{
+  "id": "f63ac023-1ad4-42ec-b72d-1700b0df64d9",
+  "name": "LTASports.com - 1 partner and sponsor acquired.. more to come",
+  "description": "An app that gives individuals the ability to talk about their favorite sports teams with other sport enthusiast. ",
+  "thumbnailUrl": "/objects/uploads/6de99855-0e9a-41a6-89e7-d06090807d9e",
+  "demoUrl": "http://letstalkaboutsports.com",
+  "replitProjectUrl": "https://replit.com/@delbny/LTASports",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54727803",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 15,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T11:32:36.034Z",
+  "updatedAt": "2026-04-17T13:08:32.478Z",
+  "tags": [
+    {
+      "id": "ff8fa954-ca62-4d6c-852f-f173ca41a5f6",
+      "name": "chat"
+    },
+    {
+      "id": "35e9c486-a938-480b-881f-1f50f0d58298",
+      "name": "sports"
+    },
+    {
+      "id": "b57a5033-e506-4c2e-965c-e42689169cf0",
+      "name": "sportsteams"
+    }
+  ],
+  "user": {
+    "id": "54727803",
+    "firstName": "Delbra",
+    "lastName": "Brown",
+    "displayName": "Delbra Brown",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKPlKj1oZPFP4NOm0LeKQ-gNHF33QTSWvpb8crESBlNkad9cqZL=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4c0bba29-0ea0-47c6-8042-ab21e961c829",
+      "title": "A social sports app where fans connect, chat, and share real-time opinions on games, teams, and trending sports topics from their phones or desktops.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54727803",
+      "projectId": "f63ac023-1ad4-42ec-b72d-1700b0df64d9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T23:03:51.301Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T11:58:14.645Z",
+      "updatedAt": "2026-03-25T23:03:51.301Z"
+    },
+    {
+      "id": "5fd551f4-af72-4258-9080-c2da176766b2",
+      "title": "Sports fans lack a dedicated, real-time, community-driven space to discuss games with relevant, like-minded fans as events unfold",
+      "description": "The Big Idea - LTASports transforms passive sports viewing into a fully interactive, competitive, and social experience\u2014all in one place.\nNo more searching across platforms\u2014everything happens in one place, in real time. \n\nAfter the initial concept of identifying teams and how users would navigate through the site and chat with other users, when I initially created the app in replit, it suggested the name LTASports. At first I secured the domain letstalkaboutsports.com and because of this suggestion, because of the shortened name, I knew if it was available I needed to secure it and since it was, I also secured LTASports.com.\n\nAfter adding the initial setup, I wanted to add additional features that would make users on the app feel like they were a part of a community so I did pivot by adding the following additional features;\n\n\ud83c\udf0d LTASports Universe - See the community come alive.\nVisualize where users are across the world in real time and feel part of a global network of passionate supporters.\n\n\ud83d\udcca Live Game Hub - Stay connected before, during, and after every game:\nInstantly view final scores from yesterday\nBrowse upcoming matchups\nJump into dedicated chat rooms for each game\n\n\ud83c\udfaf Pick\u2019em Competition\nTurn your sports knowledge into competition:\nPredict winners of upcoming games\nCompete against other users\nClimb a live leaderboard\nIt\u2019s not just about watching\u2014it\u2019s about proving you know the game better than everyone else.\n\n\ud83e\udd16 LTA Agent (AI Insights) - Meet your built-in sports analyst.\nThe LTA Agent provides predictions and insights on upcoming games\u2014then challenges you to beat it.\nAgree or go against the agent\nTest your instincts vs AI\nBack up your takes with results",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54727803",
+      "projectId": "f63ac023-1ad4-42ec-b72d-1700b0df64d9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T22:56:12.973Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T14:00:49.699Z",
+      "updatedAt": "2026-04-01T12:29:14.309Z"
+    },
+    {
+      "id": "e6ed07dd-c637-4fa5-a5c6-5efcf4187681",
+      "title": "Week 3 - Launch",
+      "description": "STRATEGIC PARTNERSHIP ALIGNMENT\nBefore I could acquire customers, I knew I needed to align with the right partner and develop and establish buy-in to the app.\nA sports platform isn\u2019t just about features\u2014it\u2019s about credibility, access, and relationships. And that\u2019s exactly what this unlocks.\n\nWe\u2019re not building in isolation. We\u2019re building with partners and affiliates who bring over 40 years of deep-rooted relationships across the entire sports ecosystem\u2014pro, semi-pro, college, and even high school. That kind of network isn\u2019t something you can replicate with code alone. It means access to athletes, coaches, decision-makers, and corporate partners who already trust the vision.\n\nAnd those partnerships don\u2019t just sit in the background\u2014they become part of the platform. Brands get visibility. Affiliates get ownership. Everyone involved has a stake in the success.\n\nFrom a product standpoint, this is where it really comes together:\n\nThe app already integrates live sports powered by ESPN, giving users real-time games to engage with other registered users where they can actively chat and react during those live events, creating a social layer around sports consumption. Establishing and showing the functionality of the app was needed in order to show future partners and sponsors what the vision of this app is all about.\n\nThrough a strategic partnership with \u201cWhat\u2019s Going On,\u201d connected to Fox Sports Radio in Rochester, we\u2019re expanding into community-driven sports culture. We\u2019re bringing in HBCUs, opening the door for schools to promote Homecomings and major events directly on the platform.\n\nThis where the Meet-Up feature\u2014which changes everything.\nThis isn\u2019t just watching games anymore. Users can:\n\nDiscover events\nPlan their entire game-day experience\nPurchase tickets\nCoordinate activities around the events they care about\n\nThat\u2019s not just engagement or just a sports app, \"it\u2019s a social + event + engagement ecosystem.\u201d\n\nWhat makes this especially powerful is the structure behind it. Partners aren\u2019t just collaborators\u2014they\u2019re affiliates with real investment in the outcome. That alignment creates momentum, sustainability, and scale.\n\nAnd at the center of all of this is a clear direction: building something that connects sports, community, and technology in a way that feels natural and exciting.\n\nThe foundation is there. The network is there. The product is evolving fast.\n\nMARKETING\nOur go-to-market strategy is built on partnership-driven distribution and network amplification.\nBy leveraging established relationships across professional, semi-professional, collegiate, and high school sports, we are embedding LTASports directly into existing sports ecosystems. Our partners\u2014including athletes, media personalities, and corporate affiliates\u2014actively promote the platform within their networks, creating organic user acquisition and immediate credibility.\n\nThrough direct alignment with sports organizations and media channels, we position LTASports as a central hub for fan engagement, driving users to the platform where they can interact, discover events, and participate in real-time conversations.\n\nIn parallel, we will monetize and scale growth through:\n\nStrategic paid advertising and sponsorships\nInfluencer and athlete partnerships to expand reach and engagement\nBrand collaborations that integrate seamlessly into the user experience\n\nThis hybrid approach\u2014combining organic network effects with scalable paid growth\u2014enables efficient user acquisition while maintaining strong community authenticity.\n\nLTASports.com isn\u2019t just an idea anymore\u2014it\u2019s becoming a platform with real reach, real partnerships, and real potential.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54727803",
+      "projectId": "f63ac023-1ad4-42ec-b72d-1700b0df64d9",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T09:58:03.557Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T00:07:49.487Z",
+      "updatedAt": "2026-04-09T15:25:41.425Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

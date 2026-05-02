@@ -1,0 +1,272 @@
+{
+  "id": "b0182d55-0db7-42ed-8c19-775b525de94e",
+  "name": "Chunky Munster - The Ultimate Dev Toolset",
+  "description": "Chunky Munster is a growing toolbox of super-simple, no-BS, web tools for people who build things.\nNeed to quickly extract emails from messy text? Convert JSON?  Need an invoice generator ? Count words? Decode something? Convert file formats ? Want to test your typing speed ? We got you ! \nWe\u2019re building a clean, dark, neon-powered collection of tools that just work \u2014 no signups, no nonsense.\n\nWe have just 'LAUNCHED' an epic SPACE CALENDAR that give you the latest space news, satellite missions, rocket launches and even the lunar cycles all in one place ! \n\nConsider this the tool sets of tool sets !!\n\nBookmark it - Like it - Love it - Support it ! \n\nEven a share is so much appreciated. \n\nThank you so much for all of your kind words and support.\n\nThis has been a project full of fun, despair, late nights, laughs, frustration, joy and everything else combined. \n\nToo infinity and beyond. \n\nPeace !\n\nwww.chunkymunster.com \n\nWho\u2019s ready? \n\n#ChunkyMunster #WebTools #ProductivityTools #DeveloperTools",
+  "thumbnailUrl": "/objects/uploads/d0ea4735-d705-4f9d-b34e-ff02bdaaa1fc",
+  "demoUrl": "https://www.chunkymunster.com/",
+  "replitProjectUrl": "https://replit.com/@chunkymunster/Chunky-Munster-Apps-Tools",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56915572",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 23,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-31T22:38:28.306Z",
+  "updatedAt": "2026-04-10T04:09:38.098Z",
+  "tags": [
+    {
+      "id": "818da82a-6d96-48df-a77c-54e9a54ebe80",
+      "name": "dev tools"
+    },
+    {
+      "id": "0ba07810-59ae-4868-a332-7d1f70678515",
+      "name": "developer tools"
+    },
+    {
+      "id": "0a7ffd02-98a2-4d17-a212-03978edf3853",
+      "name": "pdf generator"
+    },
+    {
+      "id": "6e54ced0-76d6-4342-b708-b0654585f33f",
+      "name": "calendar"
+    },
+    {
+      "id": "69d02023-fb09-4060-8694-ca8251b6ebc6",
+      "name": "agent tools"
+    }
+  ],
+  "user": {
+    "id": "56915572",
+    "firstName": "Chunkymunsterapps",
+    "lastName": null,
+    "displayName": "Chunky Munster",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1Rp5-CNiTBCw_au_FrVj7e1e5TbEf8Dhq8mkIEmemIitB-f4=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4a8398fd-b810-433a-bd2e-97317d9d8312",
+      "title": "A one stop shop for all types of text tools. calendars, calculators and converters",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@chunkymunster/Chunky-Munster-Apps-Tools",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56915572",
+      "projectId": "b0182d55-0db7-42ed-8c19-775b525de94e",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-09T15:13:36.539Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T14:57:30.586Z",
+      "updatedAt": "2026-04-09T15:13:36.867Z"
+    },
+    {
+      "id": "76aba259-0f53-4128-aa4e-342be1012b02",
+      "title": "I want to create a helpful one stop shop for all types of text tools. calendars, calculators, scrapers, formatters and converters so you dont have to scour google for various tools across multiple websites.",
+      "description": "Many updates across the whole board - image ratio issues and lack of colour consistency",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@chunkymunster/Chunky-Munster-Apps-Tools",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56915572",
+      "projectId": "b0182d55-0db7-42ed-8c19-775b525de94e",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T15:53:06.602Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T14:59:16.810Z",
+      "updatedAt": "2026-04-09T15:53:06.865Z"
+    },
+    {
+      "id": "d675dbbc-4004-4fe3-9840-5219abf23f93",
+      "title": "Week 3 - Launch",
+      "description": "I have my own domain now. I have started sharing across all platforms. I have a facbook page and an X account now. \nI have done over 100 posts / shares so far. That's actually over 100 on FB and at least 80+ on X !! I have supercharged my SEO to a point i don't think it can be superceded, only time will tell.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@chunkymunster/Chunky-Munster-Apps-Tools",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56915572",
+      "projectId": "b0182d55-0db7-42ed-8c19-775b525de94e",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:52:21.270Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T15:01:37.614Z",
+      "updatedAt": "2026-04-09T15:52:21.529Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

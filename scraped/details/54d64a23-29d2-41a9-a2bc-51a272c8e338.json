@@ -1,0 +1,254 @@
+{
+  "id": "54d64a23-29d2-41a9-a2bc-51a272c8e338",
+  "name": "YouRange",
+  "description": "52% of professionals identify as generalists. They've worked across multiple industries, functions, and titles. They're good at what they do. But ask them \"so what do you do?\" and the answer takes five minutes, three caveats, and still doesn't land.\n\nThe hiring market was built for specialists. Job boards filter by title. ATS systems match keywords. Recruiters scan resumes in six seconds looking for a clean, linear story. If your career doesn't fit that mold, the system makes you feel like the problem. You're not.\n\nRange is a career positioning tool for people whose breadth is a feature, not a bug. The core product is a 7-question situational quiz that identifies which of five generalist archetypes you are ,Connector, Integrator, Serial Explorer, Adaptive Specialist, or Portfolio Architect, and gives you three things you can use right away:\n\n1.A career reframe that explains why your nonlinear path actually makes sense\n2.A positioning statement you can put on LinkedIn, in a cover letter, or use the next  time someone asks what you do\n3.Recommended roles that specifically reward your kind of cross-domain thinking\n\nNo account required. No AI language anywhere. No \"pick a lane\" advice. Range starts with recognition. We know exactly who you are and delivers language that turns breadth into a competitive advantage.\n\nThe target user is a professional in their late 20s to early 40s with experience across two or more meaningfully different industries or functions. \nThe kind of person who got curious, followed the thread, built real skill in every chapter, and now can't make a resume that tells the whole story.\n\nRange is live and actively being built. More coming soon.",
+  "thumbnailUrl": "/objects/uploads/68dc154d-b90b-45a9-a9e6-50becbf776b3",
+  "demoUrl": "https://yourange.app/",
+  "replitProjectUrl": "https://replit.com/@MeLabSpace/Range",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "45808364",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 19,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:23:43.040Z",
+  "updatedAt": "2026-04-17T18:03:02.750Z",
+  "tags": [
+    {
+      "id": "0da3970c-5eb2-4ff8-bde5-4cce752a3da2",
+      "name": "identity"
+    },
+    {
+      "id": "6e126b48-6ad6-4ecd-88a6-ad005595781d",
+      "name": "workforce"
+    },
+    {
+      "id": "641acabe-6cee-41e4-afac-3ec7f1fcc2a3",
+      "name": "career"
+    },
+    {
+      "id": "342cf9ab-58cb-41fa-a21f-d0c57356ca27",
+      "name": "generalists"
+    },
+    {
+      "id": "4cf323e3-4e93-41b0-a151-0aa76075ac59",
+      "name": "storytelling"
+    }
+  ],
+  "user": {
+    "id": "45808364",
+    "firstName": "D",
+    "lastName": "Y",
+    "displayName": "DY",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIEH36deOdU1zlP4fAQ47Knh4PiVSalh3Zakeymd55o0DVxUg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "0e0c953b-d740-4d1e-9076-d468ae2c73b5",
+      "title": "Generalists have no place that simultaneously validates who they are, translates what they've done, and connects them to roles that actually reward breadth.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@MeLabSpace/Facet",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45808364",
+      "projectId": "54d64a23-29d2-41a9-a2bc-51a272c8e338",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:56:59.363Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:40:35.211Z",
+      "updatedAt": "2026-03-26T15:56:59.623Z"
+    },
+    {
+      "id": "ba785548-800e-418b-bbf6-acb2d148b4bb",
+      "title": "The job market has a word for specialists. For professionals whose value comes from breadth, the language still doesn't exist. Range is building it.",
+      "description": "Narrowed from three features (quiz, positioning lab, job board) to one: the generalist archetype quiz. Redesigned the entire landing page as a single-feature funnel. Built a full in-app results page with a partial email gate (3 free sections, more after email). Added a founder section, rewrote all quiz answers for mobile readability, stripped the copy down significantly, and added an archetype-matched job board as a coming-soon preview inside the gated results.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@MeLabSpace/Range",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45808364",
+      "projectId": "54d64a23-29d2-41a9-a2bc-51a272c8e338",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:59:00.697Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T04:43:06.134Z",
+      "updatedAt": "2026-04-02T15:59:01.020Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

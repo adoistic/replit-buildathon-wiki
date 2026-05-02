@@ -1,0 +1,175 @@
+{
+  "id": "2e86dd54-d3ca-4bef-8d75-cc23a2a5949c",
+  "name": "NutraOS",
+  "description": "NutraOS is an AI-powered operating system for nutrition clinics that streamlines patient intake, generates personalized nutrition plans, tracks progress, predicts patient drop-off, and helps clinics improve outcomes while growing revenue.",
+  "thumbnailUrl": "/objects/uploads/9e6f1ccc-7b9f-46a4-86a9-bbd40bd6f72d",
+  "demoUrl": "https://demo.com",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+  "userId": "25028158",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 0,
+  "communityTagSyncedAt": "2026-05-02T15:17:23.643Z",
+  "createdAt": "2026-05-02T15:17:22.376Z",
+  "updatedAt": "2026-05-02T17:20:04.024Z",
+  "tags": [
+    {
+      "id": "f2820930-4b99-4295-83c6-5f4da0e6f172",
+      "name": "1 day build"
+    }
+  ],
+  "user": {
+    "id": "25028158",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Hamdy",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJZLIU_dcFpozyuAWZ7AYmsqn2Exdr20eEVOKC0YXhR9OM=s96-c"
+  },
+  "buildathon": {
+    "id": "c18c51f4-428d-414c-a797-cdf62fd11058",
+    "name": "Replit 10 Year Buildathon",
+    "slug": "replit-10-year-buildathon",
+    "headline": "Replit Agent is free on May 2nd",
+    "description": "Replit Agent is free for everyone to celebrate our 10th birthday \ud83c\udf89 Enter our 24-hour build-a-thon for a chance to win from over $100K in prizes.",
+    "heroImageUrl": "/objects/uploads/675e5726-8d8f-4179-aa3a-f6f21fd8a3a2",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=45PTD_q9r0w",
+    "startDate": "2026-05-02T12:00:00.000Z",
+    "endDate": "2026-05-03T12:00:00.000Z",
+    "isActive": true,
+    "isFeatured": true,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "finalist",
+      "winner",
+      "missing_checkpoint"
+    ],
+    "topQualifierStatuses": null,
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": null,
+    "heroCallouts": "[{\"icon\":\"Clock\",\"text\":\"24hrs to Build\"},{\"icon\":\"Trophy\",\"text\":\"$100k+ in Prizes\"},{\"icon\":\"Star\",\"text\":\"Community Voting\"},{\"icon\":\"Gift\",\"text\":\"Free Agent for All\"}]",
+    "teamsEnabled": false,
+    "enforceProjectEligibility": false,
+    "requireReplitProject": false,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 50,
+    "adminWeight": 30,
+    "crowdWeight": 20,
+    "communityTag": "replit10-buildathon",
+    "rulesContent": "<h2><strong>Eligibility:</strong></h2><p>The Contest is subject to all applicable federal, state, and local laws and regulations. Void where prohibited. Employees of Replit, Inc., (\u201cSponsor\u201d), their respective affiliates, subsidiaries, advertising and promotion agencies, suppliers and their immediate family and/or household members of each are not eligible.</p><h2><strong>Agreement to Rules:</strong></h2><p>By participating, you agree to be bound by these Rules, and you represent and warrant that you meet the eligibility requirements set forth herein. In addition, you agree to accept the decisions of Sponsor as final and binding as they relate to the contest and any winning or payment.</p><h2><strong>Contest Period:</strong></h2><p>Entries will be accepted online during the Contest Period or when Sponsor declares the Contest ended (via an update to the Contest Period), whichever occurs sooner.</p><h2><strong>Entry requirements:</strong></h2><p>The entry must fulfill all Contest requirements as specified to be eligible to win. Entries that are not complete or do not adhere to the rules may be disqualified at the sole discretion of Sponsor. You may not enter more times than indicated by using accounts, identities or devices in an attempt to circumvent the rules. If you use fraudulent methods or otherwise attempt to circumvent the rules your submission may be removed from eligibility at the sole discretion of Sponsor<strong>.</strong></p><h2><strong>Prizes; Odds:</strong> \u00a0</h2><p>The specifics of the prize shall be solely determined by the Sponsor. No cash or other prize substitution permitted except at Sponsor's discretion. The prize is non-transferable. Any and all prize related expenses, including without limitation any and all federal, state, and/or local taxes shall be the sole responsibility of the winner. Acceptance of prize constitutes permission for Sponsor to use the winner's name, likeness, and entry for purposes of advertising and trade without further compensation, unless prohibited by law. The odds of winning depend on the number of eligible entries received.</p><h2><strong>Winner selection and notification:</strong></h2><p>Winners of the Contest will be selected based on the specified criteria. Sponsor shall have no liability for a winner's failure to receive notices due to winners' spam, filter, or other settings or provision of incorrect or otherwise non-functioning contact information. If the selected winner cannot be contacted, is ineligible, fails to claim the prize within 15 days from the time award notification was sent, or fails to timely return a completed and executed declaration and releases as required, prize may be forfeited, and an alternate winner(s) selected.</p><p>The receipt by winner of the prize offered in this Contest is conditioned upon compliance with any and all federal and state laws and regulations. ANY VIOLATION OF THESE OFFICIAL RULES BY ANY WINNER (AT SPONSOR'S SOLE DISCRETION) WILL RESULT IN SUCH WINNER'S DISQUALIFICATION AS WINNER OF THE CONTEST AND ALL PRIVILEGES AS WINNER WILL BE IMMEDIATELY TERMINATED.</p><h2><strong>Rights Granted by you:</strong></h2><p>By entering this content you understand that Sponsor, anyone acting on behalf of Sponsor, or its respective licensees, successors and assigns will have the right, where permitted by law, without any further notice, review or consent to print, publish, broadcast, distribute, and use, worldwide in any media now known or hereafter in perpetuity and throughout the world, your entry, including, without limitation,\u00a0 its contents including images, and winner's name, portrait, picture, voice, likeness, image or statements as publicity or information and for trade, advertising, and PR purposes without any further compensation.</p><h2><strong>Terms:</strong></h2><p>Sponsor<strong> </strong>reserves the right, in its sole discretion to cancel, terminate, modify or suspend the Contest should (in its sole discretion) a virus, bug, non-authorized human intervention, fraud or other causes beyond its control corrupt or affect the administration, security, fairness or proper conduct of the Contest. In such case, Sponsor may select the recipients from all eligible entries received prior to and/or after (if appropriate) the action taken by Sponsor.\u00a0 Sponsor<strong> </strong>reserves the right at its sole discretion to disqualify any individual who tampers or attempts to tamper with the entry process or the operation of the Contest or violates these Terms &amp; Conditions.</p><p>Sponsor<strong> </strong>has the right, in its sole discretion, to maintain the integrity of the Contest, to void votes for any reason, including, but not limited to; multiple entries where the contest does not allow for multiple entries. Sponsor<strong> </strong>reserves the right to enjoin and seek damages from any person violating these rules or interfering with the Contest to the fullest extent permitted by law.</p><h2><strong>Limitation of Liability:</strong></h2><p>By entering you agree to release and hold harmless Sponsor<strong> </strong>and its subsidiaries, affiliates, advertising and promotion agencies, partners, representatives, agents, successors, assigns, employees, officers and directors from any liability, illness, injury, death, loss, litigation, claim or damage that may occur, directly or indirectly, whether caused by negligence or not, from (i) such entrant's participation in the Contest and/or his/her acceptance, possession, use, or misuse of any prize or any portion thereof, (ii) technical failures of any kind; (iii) the unavailability or inaccessibility of any Internet service; (iv) unauthorized human intervention in any part of the entry process; (v) electronic or human error which may occur in the administration of the Contest or the processing of entries.</p><h2><strong>Disputes:</strong></h2><p>THIS CONTEST IS GOVERNED BY THE LAWS OF CALIFORNIA, WITHOUT RESPECT TO CONFLICT OF LAW DOCTRINES. Any and all disputes which cannot be resolved between the parties and causes of action arising out of or connected with this Contest, shall be resolved individually, without resort to any form of class action, exclusively before a court located in San Francisco, California, having jurisdiction. Further, in any such dispute, under no circumstances will participant be permitted to obtain awards for, and hereby waives all rights to claim punitive, incidental, or consequential damages, including reasonable attorneys' fees, other than participant's actual out-of-pocket expenses (i.e. costs associated with entering this Contest), and participant further waives all rights to have damages multiplied or increased.</p><h2><strong>Privacy Notice</strong>:\u00a0</h2><p>Information submitted with an entry is subject to the Privacy Notice stated at<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://replit.com/site/privacy\"> https://replit.com/site/privacy</a> .</p><h2><strong>Winners List &amp; Sponsor:</strong></h2><p>To obtain a copy of the winner's name(s) or a copy of these Official Rules, mail your request along with a stamped, self-addressed envelope to: Replit, Inc. 1001 E. Hillsdale Blvd, Foster City, CA 94404. Requests must be received no later than thirty (30) days after the Contest Period closes.</p><p></p>",
+    "submissionGracePeriodMinutes": null,
+    "createdBy": "49930869",
+    "createdAt": "2026-04-28T20:46:54.980Z"
+  },
+  "submissions": [
+    {
+      "id": "88e8b98a-b1be-4893-bcfe-1a0bb29f7859",
+      "title": "Hamdy",
+      "description": "NutraOS is an AI-powered Nutrition Clinic Operating System that helps dietitians and wellness teams onboard patients, create personalized plans, monitor adherence, analyze health data, and automate follow-ups \u2014 all from one enterprise platform.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "userId": "25028158",
+      "projectId": "2e86dd54-d3ca-4bef-8d75-cc23a2a5949c",
+      "formId": "3d1c68f8-0438-478e-b687-eaaaad5a903d",
+      "submittedAt": "2026-05-02T17:20:01.814Z",
+      "isLate": false,
+      "createdAt": "2026-05-02T17:19:57.728Z",
+      "updatedAt": "2026-05-02T17:20:01.814Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "b7ffadbe-f8d0-408e-9607-be1466e676b5",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Progress in 24 hours",
+      "description": "How far did you get in 24 hours? Show us the before-and-after. We're looking at the difference between where you started and where you ended up.",
+      "maxScore": 10,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Little visible progress between start and end",
+        "No clear before/after to evaluate",
+        "Project appears to be a finished older work with no new development"
+      ],
+      "highIndicators": [
+        "Significant progress shown over the 24-hour window",
+        "Clear before-and-after demonstration",
+        "Ambitious scope tackled within the time limit"
+      ]
+    },
+    {
+      "id": "82f71eff-6ab8-445a-9df2-00fd8a195705",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Execution",
+      "description": "Does the project actually work? Is it polished? We're looking at functionality, design, and the overall craft of what you built.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "App crashes or has broken core features",
+        "Rough, incomplete UI",
+        "Critical bugs in main user flow"
+      ],
+      "highIndicators": [
+        "Stable, fully functional build",
+        "Polished, thoughtful design",
+        "Core features work end-to-end"
+      ]
+    },
+    {
+      "id": "0dfe8554-b102-4fd3-8ae8-4a21f9b51561",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Story",
+      "description": "Did your video and social post make us feel something? We want to see the human behind the build \u2014 what you were going for, why it matters, and how it came together.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "No narrative or context behind the build",
+        "Generic, faceless submission",
+        "No social post or video"
+      ],
+      "highIndicators": [
+        "Compelling story about what was built and why",
+        "Personality and authenticity come through",
+        "Strong video that shows the human and the work"
+      ]
+    },
+    {
+      "id": "598d9239-e176-461e-961f-db5cca287a5a",
+      "buildathonId": "c18c51f4-428d-414c-a797-cdf62fd11058",
+      "name": "Use of Agent",
+      "description": "Are you pushing what's possible with Replit Agent? We want to see creative, ambitious use of the tools \u2014 not just a default prompt.",
+      "maxScore": 10,
+      "weight": 1,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "- Minimal or surface-level use of Agent",
+        "Default outputs with little iteration",
+        "No evidence of working with Agent's capabilities"
+      ],
+      "highIndicators": [
+        "Deep, iterative use of Agent throughout the build",
+        "Creative prompting or workflow choices",
+        "Clearly leveraged Agent to do more than would otherwise be possible"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,277 @@
+{
+  "id": "5d8b0eae-e513-47fb-824a-2f0855ae171a",
+  "name": "Rafiq (Muslim Companion App)",
+  "description": "A companion app which lists mosques and restaurants on an app, providing both residents and travellers with helpful options helping them to decide where to eat and pray. The app can provide halal certificates of restaurants, prayer timings, community gatherings etc. These halal organisations can also use our app to attract people as a useful alternative to social media platforms like Facebook and Instagram.",
+  "thumbnailUrl": "/objects/uploads/46f17aa4-c886-405c-8f3a-23d6d93e9b55",
+  "demoUrl": "https://rafiq--ZaksterK.replit.app",
+  "replitProjectUrl": "https://replit.com/@ZaksterK/Rafiq",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Rafiq",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56580368",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T07:04:17.043Z",
+  "updatedAt": "2026-04-16T13:03:21.916Z",
+  "tags": [
+    {
+      "id": "85d05ba4-3813-48d8-a941-08195c642a32",
+      "name": "mapping"
+    },
+    {
+      "id": "760780fc-b0bb-4c50-97e6-dbec378309a2",
+      "name": "travel"
+    },
+    {
+      "id": "3794bfa8-38a4-431a-9a2a-56d0b51fb9fa",
+      "name": "islam"
+    },
+    {
+      "id": "38809278-f6e4-409f-87b0-1fd75e9f7253",
+      "name": "muslim friendly"
+    }
+  ],
+  "user": {
+    "id": "56580368",
+    "firstName": "Zaki",
+    "lastName": "Khalid",
+    "displayName": "Zaki Khalid",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ9Xwq34r5T2qDHegvuS87gAUQTY-QEXWag8B7Wd9j_aJILt46l=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "8aaed1f5-532c-4362-842b-e0ba047c783f",
+      "title": "A companion app to help Muslims find halal-certified restaurants and mosques nearby.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ZaksterK/Rafiq",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56580368",
+      "projectId": "5d8b0eae-e513-47fb-824a-2f0855ae171a",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:57:11.685Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:54:49.155Z",
+      "updatedAt": "2026-03-26T15:57:12.017Z"
+    },
+    {
+      "id": "10e40d7a-3b56-4000-91ff-b2b0e2fceb12",
+      "title": "Rafiq helps Muslims quickly find trusted mosques and halal restaurants wherever they are, solving the frustration of not knowing where to pray or eat in an unfamiliar city.",
+      "description": "We added exciting features which improves the usability of the companion app such as a means to give Sadaqah and Zakat (Charity) and allow users to find the Qibla (direction for prayer). Our idea with this was to make our website more of a companion app so that users can do multiple things. We also improved the user interface to make it easier for the user to interact with our website.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ZaksterK/Rafiq",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56494166",
+      "projectId": "5d8b0eae-e513-47fb-824a-2f0855ae171a",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T18:58:24.338Z",
+      "isLate": true,
+      "createdAt": "2026-03-30T18:32:57.082Z",
+      "updatedAt": "2026-04-08T18:58:24.662Z"
+    },
+    {
+      "id": "a4e22c79-31a1-4af0-a8a3-e0ee569cfc73",
+      "title": "Week 3 - Launch",
+      "description": "We have centered the website around building a community and fostering organic growth through word of mouth. Muslims don't stick to one mosque, rather they travel and visit other mosques out of curiosity and convenience which should allow us to grow. We are also considering a marketing campaign to advertise Rafiq over social media platforms to get in touch with a younger audience whom we hope will be more active on the website - creating mosques/restaurants listings and community events. \n\nIn the longer-term it would certainly help to convert Rafiq into a mobile app allowing users to access it through their phones with an easily findable app on the playstore or app store.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ZaksterK/Rafiq",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56580368",
+      "projectId": "5d8b0eae-e513-47fb-824a-2f0855ae171a",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:28:08.642Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T11:33:32.939Z",
+      "updatedAt": "2026-04-09T15:28:09.069Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "56494166",
+      "firstName": "Saad",
+      "lastName": "Agboatwala",
+      "displayName": "Saad Agboatwala",
+      "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKgxfAJubKUMdr5ApnBqx0-wAp0GixPXeK1xrXd135gnJ6gdKA=s96-c",
+      "inviteId": "2738729b-8596-4c77-b898-dca0ba687314"
+    }
+  ],
+  "awards": []
+}

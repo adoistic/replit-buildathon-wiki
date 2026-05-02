@@ -1,0 +1,254 @@
+{
+  "id": "50828024-0fb8-4e06-b1ca-9c7a2ac356d9",
+  "name": "With-AI Secure Workspace",
+  "description": "With-AI Secure Workspace is a privacy-first enterprise AI platform that lets teams use powerful AI models through a governed interface with masking, secure routing, and auditability built in.",
+  "thumbnailUrl": "/objects/uploads/c38d51cc-1c3c-47ed-ae7d-647ec799ad38",
+  "demoUrl": "https://ai-secure-workspace.replit.app/",
+  "replitProjectUrl": "https://replit.com/@withaiagency/AI-Secure-Workspace",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53514497",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 2,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:30:17.892Z",
+  "updatedAt": "2026-03-27T16:52:02.523Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "5d8d9a21-262f-4ff0-8674-3b53f4dae1b1",
+      "name": "privacy"
+    },
+    {
+      "id": "5bffbe24-84f4-4f76-b634-24f8069184e3",
+      "name": "ai security"
+    },
+    {
+      "id": "447c4fc5-e780-45a7-b8b1-6687616dea98",
+      "name": "enterprise"
+    },
+    {
+      "id": "69d02023-fb09-4060-8694-ca8251b6ebc6",
+      "name": "agent tools"
+    }
+  ],
+  "user": {
+    "id": "53514497",
+    "firstName": "With",
+    "lastName": "AI",
+    "displayName": "With AI",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "55d202fb-e811-4cc2-9247-042721d8bf03",
+      "title": "Enterprises risk leaking sensitive employee and customer data (emails, IDs, phone numbers) and sensitive documents every time their teams use AI tools like ChatGPT or Claude, creating massive compliance violations under regulations like PDPL and GDPR.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53514497",
+      "projectId": "50828024-0fb8-4e06-b1ca-9c7a2ac356d9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T18:39:12.561Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:39:09.719Z",
+      "updatedAt": "2026-03-26T18:39:12.820Z"
+    },
+    {
+      "id": "0d6b4552-f89e-4b6b-b592-a1abdf9e1098",
+      "title": "Enterprises risk massive compliance violations (PDPL, GDPR, HIPAA) every time employees use AI tools because sensitive data like emails, phone numbers, national IDs, and credit cards are sent unmasked to external AI providers - With-AI Secure Workspace intercepts, detects, and masks PII in real-time before it ever reaches the AI model.",
+      "description": "Yes, I evolved from a basic PII masking proof-of-concept into a full enterprise platform. Key additions this week: (1) Real AI integration with Gemini Flash, masked messages get actual AI responses, (2) Security Operations Center dashboard with live interception feed and compliance scoring, (3) Policy Engine supporting PDPL/GDPR/HIPAA framework auto-configuration with test sandbox, (4) Team workspace with per-member PII tracking, (5) Landing page with animated demo, pricing tiers, and waitlist. We also leveraged Replit Agent 4's parallel task system to build multiple artifacts simultaneously, web app, pitch deck slides, and Slack bot connector, all in one project. The pivot was from \"demo\" to \"deployable enterprise product.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@withaiagency/AI-Secure-Workspace",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53514497",
+      "projectId": "50828024-0fb8-4e06-b1ca-9c7a2ac356d9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:59:06.678Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:59:00.797Z",
+      "updatedAt": "2026-04-02T15:59:07.042Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

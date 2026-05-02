@@ -1,0 +1,268 @@
+{
+  "id": "7e71168e-bd5d-40f7-b187-8a32e76f8115",
+  "name": "My Brand Builder",
+  "description": "My Brand Builder is a place between having your own dedicated website and improvement from Link In Bio as they are super ugly! ",
+  "thumbnailUrl": "/objects/uploads/06c941c7-3dd7-4298-bc4e-e1f83c5e199d",
+  "demoUrl": "https://MyBrandBuilder.replit.app",
+  "replitProjectUrl": "https://replit.com/@ChrisMakeSense/Brand-Builder",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42870597",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 18,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T17:08:52.570Z",
+  "updatedAt": "2026-04-10T15:10:41.211Z",
+  "tags": [
+    {
+      "id": "8fa8c95f-d05e-4da7-b683-e630a874feb6",
+      "name": "brand help"
+    },
+    {
+      "id": "6086b0c0-abcd-4b50-93da-93a0410722ab",
+      "name": "brand kit"
+    },
+    {
+      "id": "e00d54af-6363-4ab0-8dd1-e647ee7d35a9",
+      "name": "website"
+    },
+    {
+      "id": "b7dd3cca-02de-4e77-93e4-a3d467d9c219",
+      "name": "personal hub"
+    }
+  ],
+  "user": {
+    "id": "42870597",
+    "firstName": "Chris",
+    "lastName": "Hallett",
+    "displayName": "Chris Hallett",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "ba0fd918-1591-4f73-a82e-ffab38ac7093",
+      "title": "It is solving that ugly link in bio problem and a place you can share proudly with your followers and community but also share with clients to get paid real money!",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42870597",
+      "projectId": "7e71168e-bd5d-40f7-b187-8a32e76f8115",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T18:15:48.698Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:15:45.955Z",
+      "updatedAt": "2026-03-26T18:15:48.960Z"
+    },
+    {
+      "id": "3518cb8f-776e-4782-907a-697ab9510c70",
+      "title": "We are solving they ugly link in bio and giving people the ability to have a website just to have a web presence without needing a full website",
+      "description": "Well.....The Pivot/update was after several tiktok lives of doing live build events we started talking with actual users who were like 'I need a website but not like a full website which why I use linktree or beacons.ai' and it was all alongside that or they use link-in-bio to keep everything in one place but feel its very restrictive with what they can post or it becomes very messy!   So I pivoted and made updates with ability to change colours, add links for other places, showcase work,  I am currently trying to see how we could add a shop & payment marketplace where small businesses will be able to load there products up and showcase them and etc,  kinda like Esty or shopify as spoke to many people who came on the live to said this too as they love a place they can sell there side hussle stuff or showcase there unique craft items as they just use Esty for that. \n\nOur Huge pivot was taken from our TikTok users who liked the colour green on the landing page!",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ChrisMakeSense/Brand-Builder",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42870597",
+      "projectId": "7e71168e-bd5d-40f7-b187-8a32e76f8115",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T13:10:20.430Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T23:31:08.848Z",
+      "updatedAt": "2026-04-08T13:10:21.238Z"
+    },
+    {
+      "id": "a527f9eb-98bf-478f-813f-bec2c06e1404",
+      "title": "Week 3 - Launch",
+      "description": "So my market is on social media and I have already spoken to a few people about switching from there current link in bios to my app and we have some real users already doing this.   I also be using heavy on TikTok including a chat with a major TikTok Agency who is happy to promote us with there clients.   I also done TikTok videos and social media videos which my way to distribute is to be that calling out and one my best TikTok videos was me roasting folk linktree accounts and they converted to use my app instead!",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ChrisMakeSense/Brand-Builder",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42870597",
+      "projectId": "7e71168e-bd5d-40f7-b187-8a32e76f8115",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T19:34:49.672Z",
+      "isLate": false,
+      "createdAt": "2026-04-06T23:37:56.945Z",
+      "updatedAt": "2026-04-08T19:34:50.458Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

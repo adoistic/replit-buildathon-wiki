@@ -1,0 +1,272 @@
+{
+  "id": "77e2aa9c-cb29-405a-b24d-26bddba3ee9b",
+  "name": "Cosy Cosmos Story Maker",
+  "description": "Cosy Cosmos Story Maker is an interactive storytelling app that creates short, illustrated choose-your-own-adventure and bedtime stories for children and families.\n\nUsers enter a character name, choose a story world and mood, and the app presents a magical multi-page story using carefully designed, pre-developed storylines and illustrations. This ensures a consistent, high-quality storytelling experience while keeping the magic simple and engaging.\n\nThe app allows users to explore story paths, view illustrated pages, share their stories, and download a finished version. Over time, Cosy Cosmos Story Maker will evolve into a playful storybook platform, with plans for narration, saved story journals, expanded story worlds, and optional AI-enhanced story creation.",
+  "thumbnailUrl": "/objects/uploads/cf3599be-53e8-441a-8aa9-182b1390d299",
+  "demoUrl": "https://cosy-cosmos-maker.replit.app",
+  "replitProjectUrl": "https://replit.com/@Astroshelle/Cosy-Cosmos-Maker",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48353210",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 15,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T03:40:16.014Z",
+  "updatedAt": "2026-04-16T13:08:58.255Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "247a49a9-c14e-4ab6-b303-d8f783bebbcb",
+      "name": "creative tools"
+    },
+    {
+      "id": "eaed389a-a557-4141-bbd8-4f90da5c4b54",
+      "name": "fun"
+    },
+    {
+      "id": "db4c6e50-2ce7-416e-aa90-fabce9c97364",
+      "name": "kids"
+    },
+    {
+      "id": "1745a85a-c25e-472a-8dbc-297a3bcdd294",
+      "name": "books"
+    }
+  ],
+  "user": {
+    "id": "48353210",
+    "firstName": "Astroshelle",
+    "lastName": "Shelle",
+    "displayName": "Astroshelle Shelle",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775110977826_ffd1ecef6420acd59d132b18249883b5.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6fb30184-69ba-4c4f-a18e-c5945d423f91",
+      "title": "Making storytelling fun, creative, and accessible by helping anyone generate personalized illustrated children\u2019s stories instantly without needing writing or design skills.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Astroshelle/Cosy-Cosmos-Maker",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48353210",
+      "projectId": "77e2aa9c-cb29-405a-b24d-26bddba3ee9b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T04:53:31.102Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T05:16:38.394Z",
+      "updatedAt": "2026-03-26T04:53:31.933Z"
+    },
+    {
+      "id": "525c6ead-2bb2-4931-832d-8f920b64fdd5",
+      "title": "Children consume stories passively\u2014especially at bedtime\u2014but rarely get to be part of them in a personalised, magical interactive way.",
+      "description": "Yes \u2014 I shifted from an AI-generated story tool to a structured, interactive \u201cchoose your own adventure\u201d experience using thoughtfully pre-crafted story paths. This reduced complexity, improved performance, and ensured a high-quality, emotionally engaging experience where children actively shape the story. The goal is to turn storytelling into an experience children feel, not just watch and create a more meaningful product where children actively shape the story.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48353210",
+      "projectId": "77e2aa9c-cb29-405a-b24d-26bddba3ee9b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:16:09.987Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T05:51:48.721Z",
+      "updatedAt": "2026-04-02T14:18:44.499Z"
+    },
+    {
+      "id": "1b9b6e39-4062-4e04-880b-e2918aa1a4d8",
+      "title": "Week 3 - Launch",
+      "description": "I\u2019m building Cosy Cosmos as a growing ecosystem rather than a single app \u2014 with each experience connecting back to a central magical world.\n\nMy distribution strategy includes:\n\n\u2022 Microsoft Store launch (primary channel)\nI\u2019m publishing multiple lightweight PWA apps to validate ideas quickly and reach users organically.\nhttps://apps.microsoft.com/detail/9ng6z7p1292q?hl=en-US&gl=AU\n\n\u2022 Social content (short-form video)\nI\u2019m creating short, visual storytelling clips (8\u201320 sec) showing magical moments from the apps \u2014 designed for TikTok, YouTube Shorts, and Instagram. PS - I'm not a video editor but have loved creating these! \nhttps://youtu.be/1wZ26rqdWLs\nhttps://youtu.be/4BQ6tkNjTzw\nI'm not a social media girl but I've just done my first post in Reddit on Replit forum (long time reader first time poster!)\nhttps://www.reddit.com/r/replit/comments/1sgdz9l/cosy_cosmos_story_maker_i_quit_for_this/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button\n\n\u2022 Website hub (cosycosmosstudio.com)\nAll apps live under one cosy, branded space where users can explore, discover, and move between experiences.\n\n\u2022 Cross-promotion between apps\nEach app gently introduces others in the Cosy Cosmos suite, creating a connected journey.\nHave started animated storybooks, relaxation minecraft fireplace videos my daughter & hubby are going to do - soon to be posted on youtube - all to link back to the Cosy Cosmos Studio  (central hub) and/or links to Story Maker app \n\n\u2022 Emotional storytelling approach\nRather than \u201cselling apps,\u201d I\u2019m inviting people into a feeling \u2014 calm, creativity, and escape \u2014 which builds stronger engagement.\n\nLong-term, I see this growing into books, print products, and interactive storytelling experiences all connected to the same world.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Astroshelle/Cosy-Cosmos-Maker",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48353210",
+      "projectId": "77e2aa9c-cb29-405a-b24d-26bddba3ee9b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T04:25:12.512Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T13:17:08.686Z",
+      "updatedAt": "2026-04-09T04:25:13.234Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

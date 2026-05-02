@@ -1,0 +1,302 @@
+{
+  "id": "f88c0872-07a0-4683-99eb-a878c319ad04",
+  "name": "SNAP",
+  "description": "SNAP is a calming, ADHD-friendly productivity app built for people who struggle with traditional to-do lists. Instead of overwhelming you with tasks, SNAP asks how you're feeling first, then surfaces only the tasks that match your energy. Quick wins when you're drained. Deep work when you're on fire.\n\nSNAP includes a guided 5-step onboarding, Focus Mode with haptic feedback and voice check-ins, a Brain Dump for offloading thoughts, streak tracking, confetti on completion, and a post-task distraction reflection powered by AI. Over time, it learns your patterns, your peak hours, your best task types by energy level, and your daily habits, surfacing personalized insights without you ever having to track anything manually.\n\nSNAP doesn't ask you to change how you work. It shapes itself around you.",
+  "thumbnailUrl": "/objects/uploads/ec7531db-1148-4e5d-85e7-0b0e765778d3",
+  "demoUrl": "https://snapapp.replit.app/landing/",
+  "replitProjectUrl": "https://replit.com/@bernaljonathan7/SNAP",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "52591578",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 42,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T16:31:59.615Z",
+  "updatedAt": "2026-04-17T16:48:02.038Z",
+  "tags": [
+    {
+      "id": "11854ac6-5f97-421a-a5ab-55977b377444",
+      "name": "adhd"
+    },
+    {
+      "id": "9ac8a7d9-5271-4d15-b02f-769bdc056a81",
+      "name": "focus"
+    },
+    {
+      "id": "9266f9a3-0ea5-433f-9046-0f6b7faa254d",
+      "name": "lock in"
+    },
+    {
+      "id": "c91f6438-9801-4fe2-8f54-20abc80c2e3d",
+      "name": "distraction"
+    },
+    {
+      "id": "6735ff3b-14bb-48af-ae63-408412dd75d8",
+      "name": "energy"
+    }
+  ],
+  "user": {
+    "id": "52591578",
+    "firstName": "Jonathan",
+    "lastName": "Iraheta",
+    "displayName": "Jonathan Iraheta",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "73086538-00ee-4878-a90f-fdf1a7d0d406",
+      "title": "Making focus easy through catering to your personality.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@bernaljonathan7/SNAP",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52591578",
+      "projectId": "f88c0872-07a0-4683-99eb-a878c319ad04",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:45:32.343Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:45:32.377Z",
+      "updatedAt": "2026-03-26T15:45:32.377Z"
+    },
+    {
+      "id": "d355bd6c-1832-49f1-ba9f-459ac2b7ee58",
+      "title": "A personalized support system for individuals who tend to get distracted.",
+      "description": "Small Changes: Landing Page Clean Up, Removed Cluttered UI, Made Sure Onboarding Worked Correctly (Phone Version), Tweaked Logo/Icon Placements, Added More Branding\n\nLarge Changes: Added Website/App Blocking System, Added Guide System for First Time Users, Updated Interactive Features Within Landing Page, Redid Animation Video\n\nI definitely pivoted. At first it was just going to be an app but after I took Raymmar's advice, I realized that getting people to download an app is a bit of a difficult task. I decided to make it easier for some people by making an extension, which doesn't seem like a big burden especially for a laptop user. I also decided to integrate what other apps/extensions use; features such as website blocking. Though I know I won't reinvent the wheel by using their well-known features, I know that I'll at least level the playing field. Which is an important starting base when competing in the software/app market.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@bernaljonathan7/SNAP",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52591578",
+      "projectId": "f88c0872-07a0-4683-99eb-a878c319ad04",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T11:46:10.053Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T07:56:33.410Z",
+      "updatedAt": "2026-04-02T11:46:10.439Z"
+    },
+    {
+      "id": "94340056-a3a3-4bfe-abd1-056d99464c7b",
+      "title": "Week 3 - Launch",
+      "description": "Currently I have been making social media pages specifically on Instagram and TikTok, preparing to make carousel slides and post daily. I expect a good amount of traction from daily posting, specifically within the student community which I am in. I have a heavy following of students as well.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@bernaljonathan7/SNAP",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52591578",
+      "projectId": "f88c0872-07a0-4683-99eb-a878c319ad04",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T08:32:19.512Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T08:32:15.446Z",
+      "updatedAt": "2026-04-09T08:32:19.838Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "2abf4df4-9cca-418f-ab60-0c9fc1b7d922",
+      "projectId": "f88c0872-07a0-4683-99eb-a878c319ad04",
+      "prizeId": "8def8d55-6fc4-4205-9b1b-7fa7e759b56d",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:48:12.964Z",
+      "prize": {
+        "id": "8def8d55-6fc4-4205-9b1b-7fa7e759b56d",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Most Improved",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Most Improved",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 5,
+        "createdAt": "2026-03-26T18:56:51.731Z"
+      }
+    }
+  ]
+}

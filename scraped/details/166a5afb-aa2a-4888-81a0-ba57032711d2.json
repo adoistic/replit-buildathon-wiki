@@ -1,0 +1,272 @@
+{
+  "id": "166a5afb-aa2a-4888-81a0-ba57032711d2",
+  "name": "Buy Digital Shares of Cura\u00e7ao Real World Assets.",
+  "description": "This application, developed for the 2026 Replit Agent 4 Buildathon, is a full-stack \"vibe-coded\" platform designed to accelerate Cura\u00e7ao\u2019s transition from fossil fuel dependency to a decentralized, prosumer-led energy economy.\n\nThe Vision\n\nThe platform transforms passive energy consumers into active prosumers\u2014individuals who both consume and produce renewable energy\u2014by providing the data, tools, and investment pathways needed to scale rooftop solar across the island. By aggregating individual solar and storage (BESS) capacity, the app lays the foundation for a Virtual Power Plant (VPP) that can stabilize the local grid and reduce exposure to volatile global oil markets.",
+  "thumbnailUrl": "/objects/uploads/20b695f6-c744-4f0a-a3fd-33f23b2da694",
+  "demoUrl": "https://placestogowc.com/?bypass_code=xdDmYuIKKKyfvaJF",
+  "replitProjectUrl": "https://replit.com/@stevebcano/Buildathon-Starter",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56094966",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 6,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T01:11:00.018Z",
+  "updatedAt": "2026-04-10T16:36:19.472Z",
+  "tags": [
+    {
+      "id": "fb374246-8f7a-4dfc-a47d-385df32da632",
+      "name": "fractional"
+    },
+    {
+      "id": "6735ff3b-14bb-48af-ae63-408412dd75d8",
+      "name": "energy"
+    },
+    {
+      "id": "96d9bc85-fd43-4ebb-9045-42f7614367c0",
+      "name": "rwa"
+    },
+    {
+      "id": "6b208e5d-6b2f-4661-b43d-e1cf6976e258",
+      "name": "e mobilty"
+    },
+    {
+      "id": "5ed47da2-e470-437a-850f-d173a79b8047",
+      "name": "loyalty"
+    }
+  ],
+  "user": {
+    "id": "56094966",
+    "firstName": "SteveB",
+    "lastName": "Cano",
+    "displayName": "SteveB Cano",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCEIq9P2JF-6o8u2p-IRSN0f0JXY-YHNTN-GhrEYw_0suuvg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a23cac03-3140-42bb-bd34-80adc3b45948",
+      "title": "Today, Cura\u00e7ao is at a turning point. We are moving from being passive consumers to active prosumers.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@stevebcano/Buildathon-Starter",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56094966",
+      "projectId": "166a5afb-aa2a-4888-81a0-ba57032711d2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T04:26:57.739Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T03:18:41.283Z",
+      "updatedAt": "2026-03-27T04:26:58.409Z"
+    },
+    {
+      "id": "640c644a-5fe6-40e3-9765-630b9b0eb60e",
+      "title": "Democratize Solar. One Panel and Token at a Time.",
+      "description": "Yes, we took a strategic pause on our Week 1 video for the #ReplitBuildathon. Why? Because in Cura\u00e7ao, building the future of energy means building with the Regulatory Authority (RAC), not around them. They\u2019re working on a broader framework for the end of the year, and we\u2019ve decided to align our full integration with their vision.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@stevebcano/Buildathon-Starter",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56094966",
+      "projectId": "166a5afb-aa2a-4888-81a0-ba57032711d2",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T00:57:22.727Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T00:57:18.430Z",
+      "updatedAt": "2026-04-08T00:57:23.059Z"
+    },
+    {
+      "id": "19ecef02-5cd6-47b3-84e5-2cebc9716959",
+      "title": "Week 3 - Launch",
+      "description": "We already signed a collaboration agreement with a community association to setup the solar community program for them for the first 2000 Solar DER's, thanks to our first video posting on linkedin, addressing the energy price fuel component. Next we are meeting with the Regulatory Authority of Curacao, on how we can access there data on energy in real time. The challenge is now to have the system Architecture worked on Replit canvas, to present this to potential investors.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56094966",
+      "projectId": "166a5afb-aa2a-4888-81a0-ba57032711d2",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T11:58:20.048Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T11:58:16.073Z",
+      "updatedAt": "2026-04-09T11:59:10.059Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "d4b0ba2f-ad98-4fe5-b9c5-ec77872e53fd",
+  "name": "Rippr",
+  "description": "Rippr is a mobile-native social TCG trading platform that makes trading cards feel as exciting as opening them. Think Tinder meets CardMarket \u2014 swipe to match with traders, get AI-powered card grading in seconds, and build unlimited wishlists across Pokemon, Magic, Yu-Gi-Oh and more. We're solving the #1 pain in TCG trading: finding the right trader for your cards without overpaying on fees. 5% commission, no listing fees, no flat per-transaction charges. Built for collectors, investors and community.",
+  "thumbnailUrl": "/objects/uploads/94891686-05ce-4f8b-9c5c-1190b2ba6e90",
+  "demoUrl": "https://rippr.ch",
+  "replitProjectUrl": "https://replit.com/@dstoj0/Rippr-Rip-Trade-Match",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39428905",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 23,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:10:49.239Z",
+  "updatedAt": "2026-04-15T22:06:06.123Z",
+  "tags": [
+    {
+      "id": "ac642779-df60-4c42-a13f-82712b130566",
+      "name": "tcg"
+    },
+    {
+      "id": "ca189214-34fd-4305-87be-c743730ac465",
+      "name": "trading"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "9e2f4ab9-2578-46b0-9e43-671837e51798",
+      "name": "mobile"
+    },
+    {
+      "id": "0108dd0d-3571-46d8-92b4-11954686d368",
+      "name": "marketplace"
+    }
+  ],
+  "user": {
+    "id": "39428905",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "dofficial",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f98f1b33-867d-4f1b-8f6c-b5bd60c5bf82",
+      "title": "Trading raw TCG cards online means trusting blurry photos and paying 15% fees \u2014 Rippr gives you AI condition checks, swipe matching, and 5% fees so every card is worth trading.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@dstoj0/Rippr-Rip-Trade-Match",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39428905",
+      "projectId": "d4b0ba2f-ad98-4fe5-b9c5-ec77872e53fd",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T09:50:06.799Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T09:50:06.834Z",
+      "updatedAt": "2026-03-26T09:50:06.834Z"
+    },
+    {
+      "id": "d3295c56-ef98-468e-8437-b45e63b1f5f1",
+      "title": "Trading card collectors are forced to juggle 4-5 broken apps and WhatsApp groups because no single platform combines card scanning, cross-market pricing, condition grading, trustworthy deals, and social trade matching.",
+      "description": "No pivot \u2014 same vision, sharper execution. We narrowed from 25+ card categories to 6 MVP games (Pokemon, MTG, Yu-Gi-Oh, Lorcana, One Piece, Dragon Ball) to ship faster and validate the core loop.\n\nKey discovery this week: CardMarket and TCGPlayer APIs are both closed to new developers. Instead of treating this as a blocker, we turned it into our moat - we built an independent multi-source pricing engine using 4 different price sources.\n\nWhat Replit enabled this week: We integrated 10 external APIs (6 card data sources + 4 pricing sources + scanning + eBay OAuth), synced 149,745 cards across 2,057 sets into our Supabase database, and deployed a working full-stack marketplace - all from the Replit browser IDE with Replit AI as co-pilot. The AI agent was critical for writing the complex card sync services, handling eBay's OAuth flow, and building the pricing aggregation layer. One-click deploys kept us shipping hourly.\n\nNext: Connect escrow payments, mutual seller ratings, and UI polish - Mobile App gonna be the crown of this project - all staying in Replit.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39428905",
+      "projectId": "d4b0ba2f-ad98-4fe5-b9c5-ec77872e53fd",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T18:49:02.251Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T06:14:41.172Z",
+      "updatedAt": "2026-04-01T18:49:18.306Z"
+    },
+    {
+      "id": "74244118-d8d8-4312-b85e-dc87e6e3d105",
+      "title": "Week 3 - Launch",
+      "description": "Our distribution strategy focuses on three channels:\n\n1. Community seeding: We launched on a Sunday evening and within 2 hours had 25+ active users, 50 swipes, and 22 listed cards - all organic, word-of-mouth through TCG collector communities in Switzerland/Germany/Austria/Italy.\n\n2. Social media content: We're producing branded homemade video content, where we explain the benefits on real situations like on a card show how fast you find out the prices or how you can discover new cards with just swiping for Instagram Reels and TikTok to reach collectors where they already spend time. LinkedIn and X posts document our build-in-public journey.\n\n3. Niche-first growth: Rather than spreading thin across all TCGs, we're going deep in couple of trading & sport card communities in Switzerland/Germany/Austria/Italy/France first to build real liquidity in one vertical before expanding. We are joining Reddit groups and TCG Community Forums to build a reputation and fan base.\n\n--------------------------------------\nSmall Update about User activity, which we are very proud to have already:\n-51 registered and active users\n-131 card listings\n-407 swipes\n-8 matches\n-1 pending deal proposal\n-2 sales\n-tones of user feedbacks through every Chanel, we got even videos showing and explaining bugs or improvements, very active community we are building around Rippr",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39428905",
+      "projectId": "d4b0ba2f-ad98-4fe5-b9c5-ec77872e53fd",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T18:55:08.618Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T18:03:21.981Z",
+      "updatedAt": "2026-04-09T04:09:07.457Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

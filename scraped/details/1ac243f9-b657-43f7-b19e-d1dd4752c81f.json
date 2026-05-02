@@ -1,0 +1,272 @@
+{
+  "id": "1ac243f9-b657-43f7-b19e-d1dd4752c81f",
+  "name": "Spot my Lift",
+  "description": "TEST FLIGHT IS LIVE - EXPO LINK:\nhttps://a0901049-a710-4e85-ad4a-7300d7f57dfc-00-1fqd1drb4gn1r.expo.spock.replit.dev/onboarding\n\nHey there, I'm Hannah, I\u2019m a certified personal trainer! Every day I see new gym members stand in front of machines with no idea what the machines do or how they use them. Nobody has fixed this barrier to entry. \n\nUntil now.\nThis app is a product of knowledge, understanding, experience, feedback and empathy. Spot My Lift is a mobile app that lets you point your phone at gym equipment and instantly know what it is and how to use it. Within seconds of scanning, you\u2019ll see a form demo, a body map showing which muscles are being worked & recommended rep ranges, all written in plain english that a complete beginner can understand.\n\nWhat\u2019s made it different is how it\u2019s been built \u2014 I\u2019m face to face with members every day. I\u2019ve had the luxury of testing it in real time and getting raw feedback. Every feature has been shaped by real members testing it with me. Telling me what makes sense, and what doesn\u2019t; It\u2019s been fine tuned by the exact people it\u2019s built for. \n\nDesigned by a trainer, built for a beginner, and shaped by the people that have been in your shoes. ",
+  "thumbnailUrl": "/objects/uploads/3fb8e3d0-8480-46eb-8e85-62b59a9161ac",
+  "demoUrl": "https://spotmylift.replit.app/",
+  "replitProjectUrl": "https://replit.com/@hannah-100/Spot-My-Lift",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56512939",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 45,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T11:33:57.767Z",
+  "updatedAt": "2026-04-16T20:34:17.138Z",
+  "tags": [
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    },
+    {
+      "id": "f4988493-6b73-4879-874b-8b5568bf105d",
+      "name": "fitness"
+    },
+    {
+      "id": "66c60551-000c-4f92-9cb9-f1788c4b1bc4",
+      "name": "ai assistant"
+    },
+    {
+      "id": "f36728fa-f762-4f08-bee5-485385397f2c",
+      "name": "workout planner"
+    },
+    {
+      "id": "dea62cf6-65d0-40ae-8a2d-8a42e4e58299",
+      "name": "accessibility"
+    }
+  ],
+  "user": {
+    "id": "56512939",
+    "firstName": "Hannah",
+    "lastName": "B",
+    "displayName": "Hannah B",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775226729747_679addca538aa2bc69e08f99bf6231c1.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2694da53-655f-45aa-907b-bbde01958a20",
+      "title": "Gym beginners not knowing how to use any of the machines and feeling overwhelmed",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@hannah4341/Gym-Guide",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56512939",
+      "projectId": "1ac243f9-b657-43f7-b19e-d1dd4752c81f",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:26:52.462Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:26:52.498Z",
+      "updatedAt": "2026-03-26T15:26:52.498Z"
+    },
+    {
+      "id": "4cf3063c-291c-453e-bf0e-420e74701e05",
+      "title": "Gym anxiety, confusion, and the uncertainty that inexperienced gym users struggle with",
+      "description": "After watching last week's livestream and taking on the feedback recommending builders to move away from \"AI powered\" branding everywhere, I decided to pivot away from the previous title of \"SpotBot\" to distance the app away from being seen as bot/ai. At the end of the day, it isn't artificial intelligence; it's professional intelligence that I have accumulated from a decade of studying sports & fitness.\n\nThe idea remained the same. I amended some of the app coding to outsource the database in Supabase, to allow more references images to be stored. After testing the app with a client in one of my sessions, I added in zoom options, as we realised the one camera setting wasn't versatile enough in a busy gym. One of the other big additions this week was adding in an \"is this right?\" confirmation when the app identifies the machine - if the user says yes, their scanned image is then added to the database, so the app is refined and improved from every scan attempt. on the flip side, every incorrect scan attempt also helps improve the algorithm, as the user can select the machine from a list of other likely options, again, feeding back more data into the code, that the app can learn from. \n\nOther than that - same concept, same pitch! #ScanPlanHan",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@hannah-100/Spot-My-Lift",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56512939",
+      "projectId": "1ac243f9-b657-43f7-b19e-d1dd4752c81f",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T19:14:00.890Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T21:40:53.757Z",
+      "updatedAt": "2026-04-01T19:14:01.214Z"
+    },
+    {
+      "id": "6865e2ed-19e7-4963-ac4b-262751596073",
+      "title": "Week 3 - Launch",
+      "description": "expo link: exp://a0901049-a710-4e85-ad4a-7300d7f57dfc-00-1fqd1drb4gn1r.expo.spock.replit.dev\n\nMy first marketing method is the same thing that I've done for years as a personal trainer - talking to the people that I see struggling in the gym. I teach group exercise classes designed for members who are new to resistance training, that's 25 faces all on me, while I tell them that I've built a solution to their gym anxiety. Word of mouth is an extremely valuable tool, and all of my clients know people that need to get into the gym but are too confused or afraid to start. I've also spoke to other personal trainers about it, in my gym, and other gyms, that are happy to help. The feedback, support and comments I've seen on the buildathon have also been overwhelmingly full of people who are excited to try this app on launch. I'm making business cards with the QR code that I can distribute at the gym in person, and give to local businesses. for global distribution, I'll be promoting the app on instagram, YouTube and X. I have curated a lot of connections in the fitness industry, so a reshare from them will be hugely helpful. I'm also proud of the landing page I have created, so I will be sharing that around as well.\n\nI'll be talking to the gym that I work at, and other local gyms, about adding QR codes on the machines, and advertising my app that way as well. My gym franchise has TV's which exclusively run ads, so that's on my agenda as well.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56512939",
+      "projectId": "1ac243f9-b657-43f7-b19e-d1dd4752c81f",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:44:11.282Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T15:33:49.595Z",
+      "updatedAt": "2026-04-09T14:51:06.562Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

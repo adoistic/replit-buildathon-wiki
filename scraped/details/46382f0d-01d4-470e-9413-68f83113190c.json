@@ -1,0 +1,257 @@
+{
+  "id": "46382f0d-01d4-470e-9413-68f83113190c",
+  "name": "DocRecall",
+  "description": "A little brother\u2019s love for his big sister with cancer turned into an AI that never forgets.\n\nDocRecall\nYour AI-Powered Medical Consultation Co-Pilot\n\nThe Problem\nManaging a serious illness is overwhelming. Patients face a massive cognitive load during appointments, trying to absorb complex medical information, medication changes, and next steps while under stress. Accurately relaying that dense information to worried family members adds an exhausting secondary burden.\n\nInspired by a family member's battle with stage 4 cancer.\n\nThe Solution\nDocRecall is an intelligent web app that acts as a personal medical scribe and interactive knowledge base. It captures the doctor's exact words, turns them into clear actionable insights, and gives both patients and their support network a secure way to fully understand the care plan.\n\nCore Features\nOne-Tap Scribe & Summarize: Using browser-based audio, users record their consultation. The audio is instantly transcribed and summarized into clean bullet points highlighting key takeaways and medication changes.\n\nStrict-Grounded RAG Chatbot: A conversational agent that answers questions based only on the consultation transcript. A \"Knowledge Toggle\" prevents hallucinations by grounding responses in the doctor's actual words with direct citations.\n\nPrep Module: The AI automatically generates suggested follow-up questions for the next visit, so critical tracking never falls through the cracks.\n\nSecure \"Circle of Care\" Sharing: Users can create an expiring magic link to share specific visits with family. Guests get a read-only portal where they can review the summary and ask questions about that appointment \u2014 removing the communication burden from the patient.",
+  "thumbnailUrl": "/objects/uploads/f61ce13a-29c3-4048-978c-730f108c2813",
+  "demoUrl": "https://agent-buildathon.replit.app/app/",
+  "replitProjectUrl": "https://replit.com/@seancanaus/Agent-Buildathon",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "52320693",
+  "legacyTags": [
+    "healthcare",
+    "#ai&health"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 21,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:25:39.909Z",
+  "updatedAt": "2026-04-10T17:02:15.840Z",
+  "tags": [
+    {
+      "id": "034da6ab-cfed-4fb7-bcdf-979080e105e8",
+      "name": "heath"
+    },
+    {
+      "id": "64f60cd0-e947-481b-a0b5-2bfc59ce7978",
+      "name": "ai agent health"
+    },
+    {
+      "id": "1abcb30d-db4a-4bf0-8aa5-0a9c95c34bfc",
+      "name": "digital health"
+    },
+    {
+      "id": "53a37133-5f4c-409f-b8da-e277d36bc055",
+      "name": "healthcare"
+    },
+    {
+      "id": "5a04190d-3599-434f-9cb5-e9ae7c3a68cc",
+      "name": "ai health"
+    }
+  ],
+  "user": {
+    "id": "52320693",
+    "firstName": "Sean",
+    "lastName": "Campbell",
+    "displayName": "Sean Campbell",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774214208497_7df5915a495d16a1167e11225db12016.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "8f12aead-93e4-4370-aa16-12d37e880f9b",
+      "title": "Patients battling serious illnesses face overwhelming cognitive load and brain fog during doctor appointments, struggling to absorb complex medical details and medication changes under intense stress, then exhausting themselves trying to accurately relay that critical information to worried family members.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@seancanaus/Agent-Buildathon",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52320693",
+      "projectId": "46382f0d-01d4-470e-9413-68f83113190c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T05:19:33.693Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T05:19:33.744Z",
+      "updatedAt": "2026-03-26T05:19:33.744Z"
+    },
+    {
+      "id": "bc08c941-ea60-4a79-96c3-b61f998a9052",
+      "title": "My sister has Stage 4 cancer and sees multiple doctors. She would often forget half of what was said during her appointments and struggled to keep the whole family updated. Constantly calling back doctors and nurses to confirm details became incredibly stressful.",
+      "description": "Yes, I made a significant pivot this week.\nAfter sharing DocRecall with my sister\u2019s cancer support groups, I was surprised by the overwhelming response. Nearly everyone was going through the exact same struggles: forgetting important details from doctor appointments, feeling stressed about keeping family members updated, and constantly having to call back doctors or nurses for clarification.\nBecause of this strong feedback, I\u2019ve decided to build DocRecall for everyone \u2014 not just my sister. My new plan is to turn it into a free web app for all patients and families facing serious illnesses. To make this sustainable, I\u2019ve also decided to start a nonprofit to fund the project and to hopefully keep the app completely free.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52320693",
+      "projectId": "46382f0d-01d4-470e-9413-68f83113190c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T05:51:17.722Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T20:20:43.782Z",
+      "updatedAt": "2026-04-02T15:39:34.917Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,277 @@
+{
+  "id": "4bad207a-860c-4f51-8eb5-b7fd5c4c9c16",
+  "name": "Storage Monster - Microsoft 365 Clean Up",
+  "description": "Enterprises worldwide are paying thousands every month for storage they don't need. Stale files, duplicate content, and version bloat quietly drain your budget \u2014 our scanner finds every byte of waste and tells you exactly what to cut.\n\nMicrosoft 365 provides a pooled quota of 1 TB base + 10 GB per licensed user. Once exceeded, extra storage costs $0.20 per GB per month \u2014 roughly $2,400 per TB per year. Many companies end up paying tens or hundreds of thousands of dollars annually for space they don\u2019t need.\n\nThe real culprit isn\u2019t new data \u2014 it\u2019s hidden bloat:\n\nExcessive versioning: Default settings keep up to 500 versions per file. A single 50 MB PowerPoint with 200 versions can silently consume 10 GB.\n\nDuplicates and ROT data: 20\u201330% of enterprise files are often duplicates; up to 50% of data in large tenants is stale or unused.\n\nInvisible storage hogs: Recycle bins count toward quota for 93 days, while lift-and-shift migrations and unchecked Teams/SharePoint sprawl add terabytes of forgotten content.\n\nResult?\n\nMany enterprises waste significant budgets on redundant data. Without proactive cleanup, costs keep rising, performance slows, and compliance risks grow.\nScan your Microsoft SharePoint and OneDrive for old files, duplicates, excessive versions, and hidden storage bloat.\n\nThis intelligent scanner analyzes your entire Microsoft 365 tenant in minutes \u2014 surfacing stale files untouched for years, duplicate documents scattered across sites and libraries, version history bloat (one 25 MB file with 200 versions can consume 5\u201310 GB), and hidden culprits like recycle bin remnants and forgotten Teams storage. Get a clear, actionable dashboard with exact insights and one-click recommendations to clean, archive, or delete \u2014 without disrupting daily work.\n\nHuge market opportunity\n\nMicrosoft 365 powers over 450 million commercial seats worldwide. Nearly every enterprise relies on SharePoint and OneDrive, yet most lack automated governance for storage optimization.",
+  "thumbnailUrl": "/objects/uploads/d14fea9e-8bc9-4e5c-b0c8-4822f598f94c",
+  "demoUrl": "https://sharepoint-storage-monster.com",
+  "replitProjectUrl": "https://replit.com/@marcelhaas1/Storage-Monster-Microsoft-365-Clean-Up",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44915212",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:16:30.609Z",
+  "updatedAt": "2026-04-08T10:42:42.812Z",
+  "tags": [
+    {
+      "id": "8e3c54b5-de19-40bc-af6d-2cf4ac627de1",
+      "name": "sharepoint"
+    },
+    {
+      "id": "08d03042-f90e-4e06-888a-9368fc4ecdb7",
+      "name": "microsoft"
+    },
+    {
+      "id": "b444fdbb-b517-4cb9-b579-c9fbd4a5d9b2",
+      "name": "azure"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    }
+  ],
+  "user": {
+    "id": "44915212",
+    "firstName": "Marcel",
+    "lastName": "Haas",
+    "displayName": "Marcel Haas",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775828678883_b842486ae5f9c097e4a73610d0f03203.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "879dad64-13e0-4083-bb35-6bda50000052",
+      "title": "Reducing SharePoint and Onedrive Storage Cost",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@marcelhaas1/SharePoint-Storage-Monster",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44915212",
+      "projectId": "4bad207a-860c-4f51-8eb5-b7fd5c4c9c16",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:24:26.649Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T18:55:46.837Z",
+      "updatedAt": "2026-03-26T15:24:26.974Z"
+    },
+    {
+      "id": "1b739c14-56fa-4484-8644-ef77db3b8f0c",
+      "title": "Save Microsoft 365 Storage Cost for Enterprises worldwide",
+      "description": "Please review our detailed changelog on the development process on our website:\n\nhttps://sharepoint-storage-monster.com/changelog\n\nChangelog Summary (Storage Monster \u2013 Microsoft 365 Cleanup Tool)\nAll releases are from April 2026, listed most recent first.\nv0.9.89 \u2013 Unified Files View\nBiggest change: The four separate finding pages (Stale, Large Files, Version Bloat, Sensitive) + the new Duplicates page have been merged into one single tabbed \u201cFiles\u201d view.\n\nSummary dashboard with one card per finding type (count + reclaimable bytes).\nInteractive Recharts horizontal bar chart showing reclaimable storage by type.\nAdaptive table columns that change depending on the active tab.\nNew /files/summary API endpoint (fast parallel counts).\nClean URL routing (/files/stale, /files/large, etc.) and sidebar now collapsed to a single \u201cFiles\u201d item.\nAll previous bulk actions (Move to Recycle Bin, Trim Versions, exports, etc.) fully preserved.\n\nv0.9.78 \u2013 Scan Engine Quality Pass\nFocus on real-time visibility, duplicate accuracy, and production stability.\n\nLive activity log \u2013 dark terminal panel inside each running scan card (polled every 3 s).\nProgress bar now smoothly interpolates orange \u2192 green.\nDuplicate detection fixed (now uses only size + lowercase filename, matching the scanner).\nMinimum duplicate size raised to 10 MB to eliminate false positives.\nPowerShell scanner updated to v2.1.0.\nProduction database now auto-migrates on startup.\nZombie-scan and inverted-timestamp bugs fixed.\n\nv0.9.68 \u2013 Site Sets + 3-Step Scan Wizard + Sites Coverage\nMajor dashboard and scanning workflow overhaul.\n\nSite Sets \u2013 create, name, and manage groups of SharePoint sites for targeted scanning.\n3-step full-screen Scan Wizard (select sites/sets \u2192 choose scan type \u2192 review & confirm).\nNew \u201cSkip Version History Scan\u201d toggle for faster scans on huge tenants.\nSites page redesigned: pagination (50/page), 6-column layout, per-site scan coverage with finding counts + mini-badges + reclaimable bytes.\nFilter pills: All | Has Issues | Scanned | Not Scanned.\nPowerShell scanner v2.0.0 adds Exchange mailbox scanning + five new finding types (sp_site_summary, od_drive_summary, ex_mailbox_summary, etc.).\n\nv0.9.58 \u2013 UX & Branding Polish\nVisual and usability cleanup across the marketing site and app.\n\nSimplified blue data-rows logo (consistent header/footer).\n\u201cPreview\u201d badge added next to logo.\nLive status indicator (green pulsing dot) in header.\nFooter reorganized into clear columns; brand block refreshed.\nROI calculator now uses more conservative defaults (10 TB / 25% waste).\nBetter page flow and minor fixes (duplicate H1, hero headline spacing).\n\nv0.9.43 \u2013 PowerShell Scanner v3\nHuge performance & reliability upgrade for the local scanner.\n\nParallel runspace scanning (-Concurrency 1\u201320, default 4) \u2013 dramatically faster on large tenants.\nCheckpoint-based resume (-CheckpointPath) \u2013 pick up interrupted scans without restarting.\nOneDrive per-drive quota summaries via Graph Reports API (new od_drive_summary finding).\nChunked API uploads (2,000 findings per batch) \u2013 no more payload limits on 100 k+ finding scans.\nDuplicate threshold raised to 100 KB.\nUpdated HTML report and local-scan guide.\n\nOverall theme of the month: Big consolidation and polish \u2014 one unified Files experience, much smoother scanning workflow, better performance/resume capability, and cleaner UX/branding.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@marcelhaas1/Storage-Monster-Microsoft-365-Clean-Up",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44915212",
+      "projectId": "4bad207a-860c-4f51-8eb5-b7fd5c4c9c16",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T12:20:58.109Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T12:20:53.856Z",
+      "updatedAt": "2026-04-09T12:20:58.443Z"
+    },
+    {
+      "id": "3d1f713c-798e-43c6-85bb-57bf2075fe66",
+      "title": "Week 3 - Launch",
+      "description": "We have added a dedicated slide \"Distribution\" in the investor pitch deck. Thank you for checking there. \n\nhttps://sharepoint-storage-monster.com/investor-pitch/",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@marcelhaas1/Storage-Monster-Microsoft-365-Clean-Up",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44915212",
+      "projectId": "4bad207a-860c-4f51-8eb5-b7fd5c4c9c16",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:05:08.825Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:05:04.456Z",
+      "updatedAt": "2026-04-09T15:05:09.156Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "48625608",
+      "firstName": "Cristiano",
+      "lastName": "Rego",
+      "displayName": "Cristiano Rego",
+      "profileImageUrl": "https://storage.googleapis.com/replit/images/1777452130188_cda826b9f45af945580835f73b700794.jpeg",
+      "inviteId": "99dfa302-cb9a-475e-8244-f2c222e32078"
+    }
+  ],
+  "awards": []
+}

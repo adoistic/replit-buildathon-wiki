@@ -1,0 +1,272 @@
+{
+  "id": "bc7681b8-9ad4-4ab8-b81a-56be801557a1",
+  "name": "StageReel: KeynoteSpeakers.",
+  "description": "Turns the audience's feedback on a talk into a video for LinkedIn in seconds. Not days... ",
+  "thumbnailUrl": "/objects/uploads/4dde5e90-6db1-4290-90fa-e90fc37a7c3d",
+  "demoUrl": "https://StageReel.org",
+  "replitProjectUrl": "https://replit.com/@DanSodergren/StageReel",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39435620",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T23:00:59.131Z",
+  "updatedAt": "2026-04-16T13:13:50.696Z",
+  "tags": [
+    {
+      "id": "5d3fe06e-b607-40ae-9467-df0060e57152",
+      "name": "speaker"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "9e8a8742-89fe-445d-8a06-24f2c6f117e6",
+      "name": "linkedin"
+    },
+    {
+      "id": "6ad7cad1-2478-481a-ad1f-f36190b20227",
+      "name": "video"
+    },
+    {
+      "id": "9e2f4ab9-2578-46b0-9e43-671837e51798",
+      "name": "mobile"
+    }
+  ],
+  "user": {
+    "id": "39435620",
+    "firstName": "Dan",
+    "lastName": "Sodergren",
+    "displayName": "Dan Future Of Work Sodergren",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775134240640_4ef885950b63bbcb78a189a68f7b6b88.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6d403bb5-4f6c-4881-9621-514e6a274b88",
+      "title": "Speakers don't produce enough content for linkedin so StageReel captures that feedback and turns it into LinkedIn-ready content instantly.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@DanSodergren/Talk-Momentum",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39435620",
+      "projectId": "bc7681b8-9ad4-4ab8-b81a-56be801557a1",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T12:50:04.723Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T12:19:14.229Z",
+      "updatedAt": "2026-03-27T12:50:04.986Z"
+    },
+    {
+      "id": "31a9e91f-abff-4271-8d6d-64e3897e2cf4",
+      "title": "StageReel created video content for keynotespeaker audience feedback in seconds not hours like before.",
+      "description": "I added in tagging... But not sure it worked.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@DanSodergren/StageReel",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39435620",
+      "projectId": "bc7681b8-9ad4-4ab8-b81a-56be801557a1",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-08T08:16:30.614Z",
+      "isLate": true,
+      "createdAt": "2026-04-08T08:16:25.911Z",
+      "updatedAt": "2026-04-08T08:16:31.254Z"
+    },
+    {
+      "id": "1da78b6d-81aa-4ea9-92e7-a7d48f91333f",
+      "title": "Week 3 - Launch",
+      "description": "StageReel will be distributed through a focused, speaker-first strategy targeting independent keynote speakers without marketing teams. As a keynote speaker, I have direct access to an initial cohort of approximately 50 speakers drawn from my peer network and existing users of my speaker tools, including SpeakerProfile, SpeakerBlog, SpeakerPost, and SpeakerPrice. These users will form the founding group and provide early validation, feedback, and visible adoption within the keynote speaking community.\nThe launch will be supported by demonstration content shared with my LinkedIn audience of 25,000 followers, including approximately 200 keynote speakers, showing how StageReel functions as an AI marketing assistant that turns talks into testimonials, video reels, and LinkedIn content. StageReel will also be introduced through a speaker-focused podcast, with a live walkthrough and invitation to early access. In parallel, StageReel will be cross-promoted across the existing speaker tool ecosystem, where it complements existing tools by automatically generating post-event marketing content.\nWe will also explore partnerships with speaker agencies to offer StageReel to their speaker rosters. The product is positioned as supporting speakers\u2019 visibility and post-event marketing, which strengthens both the speaker and their agent relationship rather than competing with it. This creates a targeted distribution model combining peer networks, ecosystem users, content-led visibility, and agency partnerships.\nBecause keynote speakers deliver a limited number of talks per year, initial traction will be measured by signups, onboarding completion, and intent to use rather than immediate live-event usage.\nLaunch KPIs (first 7 days)\nPrimary KPI\n20\u201330 speaker signups from the initial network and launch content\nSecondary KPIs\n15\u201320 speakers completing onboarding (profile created and ready to use)\n10\u201315 speakers confirming a future talk where StageReel will be used\n5\u201310 speakers connecting LinkedIn or enabling content generation\n5\u201310 qualitative feedback responses from founding users\n2\u20135 early paid conversions or payment commitments\nThese KPIs focus on intent, readiness, and early commitment rather than live-event usage, which aligns with the lower frequency of keynote speaking engagements. Early success is defined by building a pipeline of speakers prepared to use StageReel at their next event, while validating willingness to pay for an AI-driven marketing assistant designed specifically for solo keynote speakers.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@DanSodergren/StageReel",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39435620",
+      "projectId": "bc7681b8-9ad4-4ab8-b81a-56be801557a1",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:03:35.391Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T12:41:53.578Z",
+      "updatedAt": "2026-04-09T15:03:35.879Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

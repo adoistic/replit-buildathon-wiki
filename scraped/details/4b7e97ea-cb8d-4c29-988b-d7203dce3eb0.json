@@ -1,0 +1,272 @@
+{
+  "id": "4b7e97ea-cb8d-4c29-988b-d7203dce3eb0",
+  "name": "Senior Golf Tour Europe",
+  "description": "A full-stack tournament management platform built for Senior Golf Tour Europe, a real professional golf tour running 14 events across 8 countries. This isn't a demo \u2014 it's a production app solving a real client's problem, replacing their outdated Wix site with a premium tournament platform that handles everything from discovery to registration.\nThe platform includes a public-facing website with tournament calendar, individual event pages with live countdown timers, status indicators, and inline registration \u2014 plus a password-protected admin panel where the non-technical tour operator manages all 14 tournaments through an intuitive tabbed editor (fees, schedules, accommodation, results, images). Every admin change goes live instantly across all pages.\nBuilt entirely with Replit Agent, starting from a design spec and iterating through prompts. The visual design targets the premium sports segment \u2014 think Rolex and Four Seasons, not generic templates. Custom colour palette, optimised typography with text-rendering: optimizeLegibility, brand-coloured scrollbars, gold text selection, and images served at retina quality.\nThe client saw the prototype and responded: \"This looks absolutely fantastic!\" \u2014 before we'd even discussed pricing. Built from zero to working MVP with admin panel in under a week.\nWhat makes it special:\n\nReal client, real revenue, real problem solved\nNon-technical client can manage everything himself\nPremium visual quality that matches the prestige of the tour\nFull CRUD admin panel with database-backed dynamic pages\nBuilt to scale \u2014 adding a new tournament takes 10 minutes in the admin panel",
+  "thumbnailUrl": "/objects/uploads/feccadaa-225c-44af-bdfb-0bd0ca1e7485",
+  "demoUrl": "https://senior-golf-tour.replit.app/",
+  "replitProjectUrl": "https://replit.com/@42777932/Senior-Golf-Tour",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42777932",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 19,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T19:39:15.994Z",
+  "updatedAt": "2026-03-31T23:39:28.621Z",
+  "tags": [
+    {
+      "id": "41bf13ca-a4bb-49f7-963c-716c246974ab",
+      "name": "ai website"
+    },
+    {
+      "id": "fe851d3d-0be3-40cb-ba9d-9ea8973e52af",
+      "name": "event management"
+    },
+    {
+      "id": "90ee8683-54dc-48da-8a88-3a416fb29aae",
+      "name": "agent4buildathon"
+    },
+    {
+      "id": "77552c73-6a7a-4ce1-8368-bc5ee8e2aec9",
+      "name": "brand design"
+    },
+    {
+      "id": "0362ce98-1c6d-4743-b1b3-f11b020e9620",
+      "name": "golf"
+    }
+  ],
+  "user": {
+    "id": "42777932",
+    "firstName": "Hans",
+    "lastName": "Dalen",
+    "displayName": "Hans Dalen",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJOTGct1DI5tDcs4ZL6yjgfJ07KOCFPwvEj6D1W9NZ1DvNhZQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c9d558a0-0880-44cb-920b-e003c4adce22",
+      "title": "A prestigious European golf tour running 14 events across 8 countries was stuck on an outdated Wix site with no online registration, no admin control, and a digital presence that didn't match the quality of the experience on the course.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@42777932/Senior-Golf-Tour",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42777932",
+      "projectId": "4b7e97ea-cb8d-4c29-988b-d7203dce3eb0",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:51:11.974Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T19:58:36.137Z",
+      "updatedAt": "2026-03-26T20:51:12.241Z"
+    },
+    {
+      "id": "1b1d3c95-c0cc-4341-b95f-db4517e4b63b",
+      "title": "Redesign an excisting website into a full stack tournament manager platform",
+      "description": "This week has been focused on strengthening the platform and turning the website into a more effective sales and operations engine.\n\nI\u2019ve refined the admin system to make it faster and more intuitive to manage, while also laying the groundwork for a full Golf Genius integration \u2014 including registrations, tee times, live scoring, and order of merit across professionals, men net, and ladies net.\n\nAt the same time, I\u2019ve enhanced the sponsor sections to give partners better visibility and value, and developed a more flexible multi-accommodation setup to support multiple hotels seamlessly.\n\nAll of this is part of a larger shift: transforming the website from a static page into a streamlined, high-performing sales machine.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42777932",
+      "projectId": "4b7e97ea-cb8d-4c29-988b-d7203dce3eb0",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T06:22:51.014Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T20:02:58.527Z",
+      "updatedAt": "2026-03-31T19:55:37.910Z"
+    },
+    {
+      "id": "7905ceba-fa29-4c09-8828-91477fbc7240",
+      "title": "Week 3 - Launch",
+      "description": "This project is already sold and live, so distribution is driven through real results. I use it as a flagship case on my website and push it actively on LinkedIn, Facebook, and Instagram where the audience is a perfect fit. It also fuels direct outreach, where I lead with proof instead of promises. The key here is that this isn\u2019t a one-off \u2014 it\u2019s a model I can replicate across similar clients and scale fast.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@42777932/Senior-Golf-Tour",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42777932",
+      "projectId": "4b7e97ea-cb8d-4c29-988b-d7203dce3eb0",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:19:03.416Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:18:59.512Z",
+      "updatedAt": "2026-04-09T15:19:03.742Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

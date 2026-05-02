@@ -1,0 +1,257 @@
+{
+  "id": "b1726d25-af04-4475-be96-cf0883a70a48",
+  "name": "Luxury Stay Hub",
+  "description": "With KALLAS, I didn\u2019t just build a website; I engineered a 365-day Revenue Engine for a 13-room boutique hotel in Heraklion, Crete. Leveraging the full-stack power of Replit, I transformed the challenge of 'off-season' vacancies into a strategic advantage.\nWhy KALLAS wins:\nThe Intelligence: A built-in Dynamic Pricing Engine that automates revenue\u2014calculating live rates based on occupancy and seasonality, just like enterprise-grade software.\nThe Strategy: Our 'Winter Magnet' logic (Stay 3, Pay 2) activates automatically to ensure the hotel breathes life even in March, maximizing yield when others stay empty.\nThe Control: A robust Role-Based Access Control (RBAC) system that gives the Manager an operational 'Command Center' and the Admin a 'Financial Cockpit' to track commission savings vs. OTAs.\nThe Experience: A mobile-first, native-feeling UI with gesture-based room discovery and multilingual support for a global audience.\nKALLAS is proof that with Replit Agent, a single visionary can build a sophisticated, professional SaaS that empowers small business owners to reclaim their profits and manage their legacy with 100% transparency.\nWelcome to the Urban Oasis. Welcome to the future of Boutique Hospitality.",
+  "thumbnailUrl": "/objects/uploads/80e5ac4a-6ee6-49f2-8326-2662d4aff48b",
+  "demoUrl": "https://luxury-stay-hub.replit.app/kallas.html",
+  "replitProjectUrl": "https://replit.com/@iuliagogreen/Luxury-Stay-Hub",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "47334646",
+  "legacyTags": [
+    "#music society",
+    "#builder"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:39:33.895Z",
+  "updatedAt": "2026-04-10T17:13:24.231Z",
+  "tags": [
+    {
+      "id": "c3a13134-fb37-4564-848d-5bb6a8bd64a5",
+      "name": "hospitality"
+    },
+    {
+      "id": "a05492c1-6e14-40ba-8336-d6fc738296e2",
+      "name": "business vision"
+    },
+    {
+      "id": "760780fc-b0bb-4c50-97e6-dbec378309a2",
+      "name": "travel"
+    },
+    {
+      "id": "7ab68941-3c66-4e0f-97a8-71a4bfa422e9",
+      "name": "tourism"
+    },
+    {
+      "id": "8c13656a-63de-43fd-a3d6-40bd5d0f55e2",
+      "name": "builder"
+    }
+  ],
+  "user": {
+    "id": "47334646",
+    "firstName": "Julia",
+    "lastName": "Kasimati",
+    "displayName": "Julia Brinza",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLvLRojn-5A4frYdIiaYy5YZc5bce2pH8QEgQLLcCT-YfYHs-aL=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "dbd90358-f706-4267-8e71-f6ef12ec3117",
+      "title": "An app that solves small businesses configuration and point destinations - their vision, their goals.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@iuliagogreen/Luxury-Stay-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47334646",
+      "projectId": "b1726d25-af04-4475-be96-cf0883a70a48",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-28T19:54:30.379Z",
+      "isLate": true,
+      "createdAt": "2026-03-28T19:54:27.018Z",
+      "updatedAt": "2026-03-28T19:54:30.652Z"
+    },
+    {
+      "id": "23a19934-25c0-49be-ace7-35dd83eff0e5",
+      "title": "Empowering small bussinesess grow by visualizing theyr product into Repplit space. And then, crete progressive versions for their products - services",
+      "description": "Yes. \u0399 evolved from a static visual landing page into a functional Full-Stack SaaS prototype. The major update was the integration of a Dynamic Pricing Engine that automatically adjusts rates based on occupancy and seasonality, alongside a 'Winter Magnet' logic to ensure year-round business viability.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "47334646",
+      "projectId": "b1726d25-af04-4475-be96-cf0883a70a48",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T18:19:58.622Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T18:19:55.343Z",
+      "updatedAt": "2026-04-02T15:59:20.898Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

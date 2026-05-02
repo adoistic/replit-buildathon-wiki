@@ -1,0 +1,236 @@
+{
+  "id": "0d15e1ea-ac8f-4da1-bf5a-5e51ceb661f2",
+  "name": "TerritoryIQ",
+  "description": "Imagine you have to knock on doors or call people to sell something, but you don\u2019t know where to start.\n\nSome houses are a waste of time. Some are perfect. The problem is\u2026 they all look the same.\n\nTerritoryIQ is like a smart map that helps you figure out where to go.\n\nYou put in a list of addresses, and it turns them into a map with colors and scores. The best opportunities stand out first, so you know who to talk to today instead of guessing.\n\nAs you work, you rate each lead based on what you learn, and the app keeps track of everything for you. Who you talked to, who said \u201cnot now,\u201d and who might be ready soon.\n\nEvery day, it gives you a short list of the best people to visit, based on your activity, your scores, and how long it\u2019s been since you last reached out.\n\nInstead of walking around hoping to get lucky, you follow the map and go straight to the right doors.",
+  "thumbnailUrl": "/objects/uploads/52db3e80-a346-43ba-9044-e13e81b66d86",
+  "demoUrl": "https://territory-iq.replit.app/",
+  "replitProjectUrl": "https://replit.com/@42665546/Territory-IQ",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42665546",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 4,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T12:26:04.984Z",
+  "updatedAt": "2026-04-10T12:11:35.307Z",
+  "tags": [
+    {
+      "id": "0a68decc-b385-4968-9cb1-300ce2455b46",
+      "name": "sales tools"
+    },
+    {
+      "id": "40477362-6fda-44d9-8add-d953eebee36d",
+      "name": "field sales"
+    },
+    {
+      "id": "e34aa914-e036-43fc-93bd-a3d7ddd10a1f",
+      "name": "lead tracking"
+    },
+    {
+      "id": "9797b3a8-c3e3-4c65-b7e6-54f754bdd36e",
+      "name": "maps"
+    },
+    {
+      "id": "6d7cad8e-efcb-4aa9-89eb-abd1c5eae635",
+      "name": "crm"
+    }
+  ],
+  "user": {
+    "id": "42665546",
+    "firstName": "Wilson",
+    "lastName": "Pun",
+    "displayName": "Wilson Pun",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "1a9bb901-4dcf-450e-803a-184a662e0d4d",
+      "title": "Local sales reps waste time chasing the wrong leads because they don\u2019t have a clear, simple way to see who to contact, where to go, and what to do next.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@42665546/Territory-IQ",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42665546",
+      "projectId": "0d15e1ea-ac8f-4da1-bf5a-5e51ceb661f2",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:26:55.406Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:26:55.443Z",
+      "updatedAt": "2026-03-26T15:26:55.443Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

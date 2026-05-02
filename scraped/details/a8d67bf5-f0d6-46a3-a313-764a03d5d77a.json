@@ -1,0 +1,263 @@
+{
+  "id": "a8d67bf5-f0d6-46a3-a313-764a03d5d77a",
+  "name": "BRAHMA TATVA OS",
+  "description": "\ud83d\udd31 Brahma Tatva OS \u2014 AI Workspace for Builders & Breakers\n\nMost tools force you to choose \u2014 build OR secure.\nBrahma Tatva OS does both, in one unified system.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\ude80 What is Brahma Tatva OS?\nA full-stack AI workspace with two powerful environments:\n\u26a1 Hacker Mode \u2192 Find vulnerabilities\n\ud83d\udcbb Developer Mode \u2192 Build & debug systems\n\nNo context switching. No fragmented tools. Just one intelligent workspace.\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u26a1 Hacker Mode (Real Security Testing)\n\u2022 Live HTTP reconnaissance across 60+ endpoints\n\u2022 DNS subdomain enumeration\n\u2022 Server fingerprinting via real response headers\n\u2022 AI-ranked vulnerabilities with CVSS (0\u201310) scoring\n\u2022 Direct CVE lookup integration\n\u2022 One-click Markdown security reports (with risk + fixes)\n\u2022 Real-time terminal with live scan streaming\n\n\ud83c\udfaf Demo Mode included\n\u2192 Instantly loads a real-world scenario with\n12 endpoints + 7 vulnerabilities (no setup needed)\\\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udcbb Developer Mode (AI Engineering Desk)\n\n\u2022 Code review \u2192 security issues + logic bugs\n\u2022 API inspection \u2192 auth gaps + misconfigs\n\u2022 SQL debugger \u2192 execution plan + optimization\n\u2022 Log analysis \u2192 anomalies + attack patterns\n\u2022 Architecture review \u2192 system design + bottlenecks\n\n\ud83e\udd16 All powered by a persistent AI chat\n\u2192 Remembers context across the session\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\n\u2699\ufe0f Tech Stack\n\n\u2022 React + Vite (Frontend)\n\u2022 Express + Drizzle ORM (Backend)\n\u2022 PostgreSQL (Database)\n\u2022 Replit Auth (Secure login)\n\u2022 OpenAI (AI engine)\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501",
+  "thumbnailUrl": "/objects/uploads/e347bf0c-b8dc-42cd-bafc-7fc3f9fb9b57",
+  "demoUrl": "https://BrahmaTatva.replit.app",
+  "replitProjectUrl": "https://replit.com/@RoboNetwork/Brahma-TATVA-os",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "TATVA",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "7253924",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 9,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T07:10:11.652Z",
+  "updatedAt": "2026-03-27T05:39:40.040Z",
+  "tags": [
+    {
+      "id": "69b7e9c4-5f24-40cc-9b88-ae15b08e239d",
+      "name": "cybersecurity"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "9d4c626a-a4be-4df8-9e3a-694dd4f21089",
+      "name": "full stack"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "0ba07810-59ae-4868-a332-7d1f70678515",
+      "name": "developer tools"
+    }
+  ],
+  "user": {
+    "id": "7253924",
+    "firstName": "Harsh",
+    "lastName": "Bardhan",
+    "displayName": "Harsh Bardhan",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1633269362517_3302a6ceff4733be560b501ba28b7411.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "be20d8f1-bb38-4679-938c-5114ba8cc446",
+      "title": "Security researchers and developers currently juggle multiple disconnected tools and workflows, leading to inefficiency, missed vulnerabilities, and context switching \u2014 and Brahma Tatva OS solves this by unifying AI-powered security testing and development analysis into a single intelligent workspace.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "7253924",
+      "projectId": "a8d67bf5-f0d6-46a3-a313-764a03d5d77a",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:22:40.893Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:22:40.928Z",
+      "updatedAt": "2026-03-26T15:26:46.643Z"
+    },
+    {
+      "id": "49968706-0e21-4a82-a532-694afceb34da",
+      "title": "(1.) One Stop Solution for Bug Hunters, where they can get and save all the Recon reports, track of what they checked and all, (2.) For devlopers who want to review their code for security angle, can analyse all types of codes, learn SQL, Architecture and all,  (3.) Users who want to explore the operating systems and choose which one is best for them to use, can test more than 35 OS , including windows and Linux distros, now use and select your favourite one.",
+      "description": "Added a new feature: Users can explore and test over 35 operating systems, including Windows and Linux distributions, to choose the one that best suits their needs.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@RoboNetwork/Brahma-TATVA-os",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "7253924",
+      "projectId": "a8d67bf5-f0d6-46a3-a313-764a03d5d77a",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T13:23:05.361Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T13:23:01.534Z",
+      "updatedAt": "2026-04-02T13:23:05.684Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "37065090",
+      "firstName": "Tanvi",
+      "lastName": "Jamwal",
+      "displayName": "Tanvi Jamwal",
+      "profileImageUrl": null,
+      "inviteId": "d59576e6-3ec2-4a0e-aec4-d93b91968d00"
+    }
+  ],
+  "awards": []
+}

@@ -1,0 +1,281 @@
+{
+  "id": "5a427665-5713-49af-a3b9-7f0ebad6ee15",
+  "name": "DoFirst: Priority Matrix",
+  "description": "A todo app for when you have way too much to do \ud83e\udee0\n\nNot 2 or 3 tasks. Dozens! Every day. \ud83e\udd26\n\nIt is built for people who are juggling a lot and need a clear way to decide what matters now.\n\nThe app uses the Eisenhower Matrix to sort tasks by urgency and importance. Simple system, but surprisingly effective.\n\nI've used it \"on paper\" for years. And, I can attest that it just works\u2122.\n\nThe goal is simple: help people get clarity, focus, and momentum when everything feels important.",
+  "thumbnailUrl": "/objects/uploads/88a8bf2d-ef18-4cd4-acc1-ab1aea414dfe",
+  "demoUrl": "https://dofirst.app/",
+  "replitProjectUrl": "https://replit.com/@nikolabreznjak/DoFirst",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "The App Shop",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "39484443",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T12:24:28.199Z",
+  "updatedAt": "2026-04-15T21:52:09.052Z",
+  "tags": [
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "160650f9-73f3-449e-adde-7e08da0fb2fd",
+      "name": "todo"
+    },
+    {
+      "id": "2d0cdea6-106a-430a-9c17-e5dceb3b1417",
+      "name": "task tracking"
+    },
+    {
+      "id": "8bbbd8fd-c07a-47aa-9624-67c3c1d84697",
+      "name": "ai productivity"
+    },
+    {
+      "id": "a349e9f0-c487-4578-8164-774a115889de",
+      "name": "utility tool"
+    }
+  ],
+  "user": {
+    "id": "39484443",
+    "firstName": "Nikola",
+    "lastName": "Bre\u017enjak",
+    "displayName": "Nikola Bre\u017enjak",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIzyz0eq3ey1198gR0Iq5IuXBBUitr-08sUU-6eNRxOrEVi4B_Q=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f42d0c0c-0215-417b-a4fc-044a57408b19",
+      "title": "Task management is hard until you find the system that works.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39484443",
+      "projectId": "5a427665-5713-49af-a3b9-7f0ebad6ee15",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:59:05.052Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T19:59:02.411Z",
+      "updatedAt": "2026-03-26T19:59:47.029Z"
+    },
+    {
+      "id": "ba368849-85d9-494d-8a32-d026276a518b",
+      "title": "Problem I\u2019m solving is: people juggling dozens of tasks need a simple system to separate what is important from what is just urgent.",
+      "description": "The name \ud83e\udd26 - we did a market research only to realize that PriorityMatrix is \"a trademark that has achieved incontestable status (Section 15 accepted in 2021)\". Meaning it has the highest level of legal protection available under US trademark law.\n\nSo, we had to go back to the drawing board and came up with: DoFirst. That actually works out great because DoFirst is the name of the first (and most important) quadrant - the one where you put your important && urgent tasks.\n\nAlso, we were able to snag the dofirst.app domain for a reasonable price. So, in the end, really happy about this outcome \ud83d\udcaa\n\nThe second pivot was the way we guide people through the initial 3 steps: brain dump, organize, focus. No other app (based on the above research) does that - so we felt really good about it. Especially because this is exactly how we did it when doing it \"on paper\".",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nikolabreznjak/DoFirst",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39484443",
+      "projectId": "5a427665-5713-49af-a3b9-7f0ebad6ee15",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:26:04.295Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T11:02:14.698Z",
+      "updatedAt": "2026-04-02T15:26:04.810Z"
+    },
+    {
+      "id": "f0f668e3-0794-4774-b26b-3054b03674bb",
+      "title": "Week 3 - Launch",
+      "description": "Posting on Twitter, my blog, and dev.to. Considering to buy ads as well.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@nikolabreznjak/DoFirst",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "39484443",
+      "projectId": "5a427665-5713-49af-a3b9-7f0ebad6ee15",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:03:15.143Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:03:09.817Z",
+      "updatedAt": "2026-04-15T21:51:44.324Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "39893707",
+      "firstName": "Matija",
+      "lastName": "Lesar",
+      "displayName": "Matija Lesar",
+      "profileImageUrl": "https://storage.googleapis.com/replit/images/1740643551359_78a6bc9e5d1cae5ac4d6c34d55d486a4.png",
+      "inviteId": "bd020ed1-c0cc-49c5-9d72-77d7c36393ca"
+    }
+  ],
+  "awards": []
+}

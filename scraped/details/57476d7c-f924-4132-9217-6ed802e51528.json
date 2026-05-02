@@ -1,0 +1,242 @@
+{
+  "id": "57476d7c-f924-4132-9217-6ed802e51528",
+  "name": "BoriCollective",
+  "description": "BoriCollective is a marketplace for Artisans and Vendors of Unique and Bespoke products who are based in Puerto Rico. They can sell their goods to any purchaser on the island or abroad. BoriCollective aims to support small artisans, artists and entrepreneurs on the island with an easy to use platform with large reach and great customer experience.\n\nArtisans and artists should be focused on their craft, BoriCollective helps busy crafters with exposure; via a digital storefront, marketing with digital and Out of Home advertising for the platform  and logistics tools to track orders, manage inventory and send bulk communications to their most loyal followers. \n\nBoriCollective is a digital marketplace where the Puerto Rican experience is always only a tap away.\n\nBoriCollective's two revenue channels are the nominal monthly membership fees that vendors pay to be featured on the platform. And a percentage that is paid by the consumer as a processing fee. Vendor membership start at $10 a month. Processing fees are 2.5% of the total sale before tax.\n",
+  "thumbnailUrl": "/objects/uploads/0bfcb14d-838f-4927-8265-d04c4d9f7f18",
+  "demoUrl": "https://dual-market--jaredbernhart.replit.app/bori-pitch/",
+  "replitProjectUrl": "https://replit.com/@jaredbernhart/Dual-Market",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "41869810",
+  "legacyTags": [
+    "puerto rico",
+    "#marketplace",
+    "e-commerce",
+    "handmade",
+    "artisan"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 2,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T19:07:24.908Z",
+  "updatedAt": "2026-04-10T17:09:35.932Z",
+  "tags": [
+    {
+      "id": "8eb72b93-8f05-4beb-86b9-59ea92c21a24",
+      "name": "artisan"
+    },
+    {
+      "id": "f19c0e86-efc7-42ec-9da9-be02f3edf700",
+      "name": "handmade"
+    },
+    {
+      "id": "62bd60f1-d5ba-4042-bafe-16122e51ff5b",
+      "name": "puerto rico"
+    },
+    {
+      "id": "0108dd0d-3571-46d8-92b4-11954686d368",
+      "name": "marketplace"
+    },
+    {
+      "id": "1ae7d04c-d4c9-4a35-a3a3-08d317571368",
+      "name": "e commerce"
+    }
+  ],
+  "user": {
+    "id": "41869810",
+    "firstName": "Jared",
+    "lastName": "Bernhart",
+    "displayName": "Jared Bernhart",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLqPU8X87WDqK0yNgX78nw4vU6TMaTWIHQxT6dPwojeAUXHuMPr=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "5113e42a-b79f-4d59-8a15-28e3560fa96a",
+      "title": "Puerto Rican Culture and Traditional Craft are walking the line between - fading and having  global attention ( think Bad Bunny Super Bowl),  90% of Artisans do not have an online presence outside of Facebook so Customers can only find these brands by  happenstance, say at events or by Word of Mouth.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jaredbernhart/Dual-Market",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41869810",
+      "projectId": "57476d7c-f924-4132-9217-6ed802e51528",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:10:14.811Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:10:14.847Z",
+      "updatedAt": "2026-03-26T15:10:14.847Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

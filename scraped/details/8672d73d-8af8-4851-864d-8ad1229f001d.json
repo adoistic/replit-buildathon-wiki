@@ -1,0 +1,272 @@
+{
+  "id": "8672d73d-8af8-4851-864d-8ad1229f001d",
+  "name": "\ud83d\ude80 EraseAI \u2014 The AI Firewall for Machine Unlearning",
+  "description": "\ud83d\udd25 Overview\n\nEraseAI is an AI firewall and machine unlearning engine that gives developers control over what AI systems are allowed to remember.\n\nUnlike traditional approaches that require costly retraining, EraseAI enables selective removal of sensitive, incorrect, or regulated data \u2014 both at the dataset level and during inference.\n\n\ud83e\udde0 Problem\n\nModern AI systems retain data they shouldn\u2019t:\n\nPersonally identifiable information (PII)\nProprietary or copyrighted data\nBiased or toxic content\n\nOnce learned, this data is extremely difficult to remove without retraining entire models \u2014 which is expensive, slow, and often impractical.\n\nThis creates major risks in:\n\nPrivacy (GDPR \u201cRight to be Forgotten\u201d)\nEnterprise compliance\nAI safety and trust\n\n\ud83d\udca1 Solution\n\nEraseAI introduces a programmable control layer for AI systems:\n\n\ud83d\udd25 Machine Unlearning API \u2014 remove specific knowledge\n\ud83d\udee1\ufe0f AI Firewall \u2014 block or suppress sensitive outputs in real time\n\ud83e\uddfe Audit Logs \u2014 track what was removed and why\n\u26a1 No retraining required\n\n\ud83c\udfd7\ufe0f How It Works\n\nEraseAI sits between users and AI models:\n\nIntercepts prompts and responses\nApplies governance policies (PII, IP, custom rules)\nSuppresses or removes sensitive knowledge\nLogs all actions for auditability\n\nAdditionally:\n\nDataset versioning enables pre-training control\nImpact verification ensures changes are effective\n\n\ud83c\udf0d Impact\n\nEraseAI enables:\n\nSafer enterprise AI adoption\nRegulatory compliance at scale\nUser control over AI memory\n\nIt transforms AI from a black box into a controllable system.\n\n\ud83d\udd2e Future\n\nEnterprise integrations\nAutomated compliance certification\nFine-tuned model unlearning\nGovernance dashboard",
+  "thumbnailUrl": "/objects/uploads/10063b1c-1190-4af2-96f9-dbeffe486cda",
+  "demoUrl": "https://eraseai.ai",
+  "replitProjectUrl": "https://replit.com/@firdousmahmood2/Erase-AI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "34205744",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T09:01:52.230Z",
+  "updatedAt": "2026-04-10T01:32:05.459Z",
+  "tags": [
+    {
+      "id": "5bffbe24-84f4-4f76-b634-24f8069184e3",
+      "name": "ai security"
+    },
+    {
+      "id": "f6276f56-ecae-4d44-9e91-70b237ff578a",
+      "name": "ai firewall"
+    },
+    {
+      "id": "75812270-8375-4338-ad88-7adb423056cc",
+      "name": "ai governance"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "d5a5418e-aa26-4d87-9897-7a92221778fa",
+      "name": "b2b saas"
+    }
+  ],
+  "user": {
+    "id": "34205744",
+    "firstName": "Firdous",
+    "lastName": "Mahmood",
+    "displayName": "Shaikh Firdous Mahmood",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775538780220_cff4b36a6d7f4a3a76a17e8125f36db9.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "b0454df3-a29f-4393-ad5f-ccbc190d0b45",
+      "title": "AI models can\u2019t forget once trained \u2014 we solve it at the data level before retraining",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@firdousmahmood2/Erase-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34205744",
+      "projectId": "8672d73d-8af8-4851-864d-8ad1229f001d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T10:17:20.725Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T10:17:17.751Z",
+      "updatedAt": "2026-03-27T10:17:21.005Z"
+    },
+    {
+      "id": "22edd272-8907-47b4-bc13-8d286803e3c5",
+      "title": "EraseAI solves the problem of AI models retaining sensitive, biased, or harmful data by providing a full-stack platform for dataset unlearning \u2014 enabling developers to detect, erase, and verify removal of unwanted knowledge from AI training data for privacy compliance and fairness.",
+      "description": "This week we significantly expanded EraseAI's capabilities beyond basic data erasure. We added a Dataset Intelligence Engine that performs deep column-level profiling, bias auditing (proxy bias, class imbalance, skew detection), and generates actionable ML pipeline recommendations with Python code snippets. We also upgraded CSV parsing to be lossless, built a full Dataset Profile UI with severity-badged bias findings and category-filtered recommendations, and integrated ML feedback with exportable reports. The core idea remains the same \u2014 AI machine unlearning \u2014 but the platform now covers the full data governance lifecycle: detect, analyze, profile, fix, erase, and verify.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@firdousmahmood2/Erase-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34205744",
+      "projectId": "8672d73d-8af8-4851-864d-8ad1229f001d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T09:04:48.367Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T09:04:44.201Z",
+      "updatedAt": "2026-03-31T09:04:48.629Z"
+    },
+    {
+      "id": "379b758e-d072-4c26-8016-7d8dd05c6da9",
+      "title": "Week 3 - Launch",
+      "description": "We are executing a multi-channel distribution strategy focused on the Asia-Pacific AI security market:\n\nSEO & Content Marketing: We have built 4 targeted landing pages optimized for high-intent keywords \u2014 \"AI firewall,\" \"ChatGPT data leak prevention,\" \"AI prompt security,\" and \"API key protection.\" We maintain a blog with in-depth articles on AI security topics. Our sitemap is submitted to Google Search Console and we are building domain authority at eraseai.ai.\n\nDirect Outreach: We have compiled a researched prospect list of 24 enterprise targets across Hong Kong, Singapore, and Southeast Asia \u2014 including HSBC (600+ AI use cases), DBS Bank (25,000 employees on their internal GPT), AIA Group, Grab, and Sea Group. Each prospect has a documented buying signal and target contact title (CISO, CTO, VP Engineering).\n\nSocial Media & Video: We have produced three product videos \u2014 a full platform explainer (81 seconds), an AI Firewall demo (37 seconds), and a Personal Mode video (22 seconds) \u2014 designed for LinkedIn, X, and YouTube distribution targeting security and AI communities.\n\nInvestor Pipeline: We have identified 18 VC funds and government programs in Hong Kong and Singapore with active cybersecurity/AI theses \u2014 including Cyberport Macro Fund, Hong Kong Government's HKD 3 billion AI Subsidy Scheme, Singtel Innov8, Vertex Ventures, and Wavemaker Partners.\n\nPartnerships: Targeting integration with developer platforms (VS Code, Replit, Xcode) and positioning EraseAI as the default AI security layer for regulated industries under HKMA and MAS governance frameworks.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@firdousmahmood2/Erase-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "34205744",
+      "projectId": "8672d73d-8af8-4851-864d-8ad1229f001d",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T02:25:42.480Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T00:23:40.162Z",
+      "updatedAt": "2026-04-09T02:25:42.746Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "7222e093-e32a-4088-814c-8f291f4e44f9",
+  "name": "Akkam - Afaan Oromo for Little Learners",
+  "description": "Afaan Oromo is one of the most widely spoken languages in Africa, yet in the diaspora, it\u2019s rapidly being lost especially among children.\n\nToday, there are no modern, engaging platforms designed to help kids learn Afaan Oromo in a way that feels natural or enjoyable. Most options are either outdated, unstructured, or not built for how kids actually learn.\n\nAt the same time, the demand is clear. Parents consistently express a strong desire for their children to retain the language and stay connected to their culture but they lack the tools to do it effectively.\n\nWe\u2019re building an interactive, kid-focused learning experience that combines storytelling, play, and real-world context to make Afaan Oromo engaging, memorable, and part of a child\u2019s daily life.\n\nThe goal isn\u2019t just language learning, it\u2019s cultural preservation through a format kids actually enjoy.",
+  "thumbnailUrl": "/objects/uploads/07cd99ef-6928-4aee-8426-fc2a44045af4",
+  "demoUrl": "https://akkam.replit.app/akkam-landing/",
+  "replitProjectUrl": "https://replit.com/@yakemo/Learning-Play",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54512055",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 9,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T15:24:03.777Z",
+  "updatedAt": "2026-04-09T23:28:10.946Z",
+  "tags": [
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "603733c6-af3b-4c10-a900-a00fac6c3739",
+      "name": "kids game"
+    },
+    {
+      "id": "db4c6e50-2ce7-416e-aa90-fabce9c97364",
+      "name": "kids"
+    },
+    {
+      "id": "bddc809c-817f-4765-9887-451958b1d307",
+      "name": "languages"
+    },
+    {
+      "id": "7e3c3a65-9b38-44f8-b768-2b4d4c98b5b6",
+      "name": "culture"
+    }
+  ],
+  "user": {
+    "id": "54512055",
+    "firstName": "Yasin",
+    "lastName": "Mohammed",
+    "displayName": "Yasin Mohammed",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "814eae6d-59dd-4054-995f-001d16f3e0d5",
+      "title": "Rypl handles the conversations, filters the noise, and builds real loyalty, trained on your voice, your story, and everything that makes your business yours.",
+      "description": "We explain more in the video but its not just about engagement so we also added moderation.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@yakemo/Rypl",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54512055",
+      "projectId": "7222e093-e32a-4088-814c-8f291f4e44f9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T16:00:08.282Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T16:00:04.768Z",
+      "updatedAt": "2026-04-02T16:00:08.546Z"
+    },
+    {
+      "id": "413658d0-03ab-4559-a89b-eabb6ec9b842",
+      "title": "Rypl handles the conversations, filters the noise, and builds real loyalty, trained on your voice, your story, and everything that makes your business yours.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@yakemo/Rypl",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54512055",
+      "projectId": "7222e093-e32a-4088-814c-8f291f4e44f9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T16:01:07.911Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T16:01:05.122Z",
+      "updatedAt": "2026-04-02T16:01:08.175Z"
+    },
+    {
+      "id": "7888ea2b-9089-4c96-a036-29f22c7d8149",
+      "title": "Week 3 - Launch",
+      "description": "We\u2019re starting with a high-trust distribution channel, our immediate community, to rapidly validate engagement and iterate. Once we confirm retention and real usage, we\u2019ll expand through community partnerships and organic content that showcases real user behavior.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@yakemo/Learning-Play",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54512055",
+      "projectId": "7222e093-e32a-4088-814c-8f291f4e44f9",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:58:42.518Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:58:39.322Z",
+      "updatedAt": "2026-04-09T15:58:43.076Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

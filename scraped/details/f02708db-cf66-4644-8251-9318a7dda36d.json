@@ -1,0 +1,323 @@
+{
+  "id": "f02708db-cf66-4644-8251-9318a7dda36d",
+  "name": "RedactInBrowser",
+  "description": "Try it on IOS -Document redaction for the everyday Joe or Jane.  Enabling users to get the full use of AI and while also keeping their private information private.  We have a webapp - main use as well as a chrome extension and Apple app (both still in testing but available to try!  All built on Replit\n https://redact-app.replit.app/redactiq-extension/\nhttps://redact-app.replit.app/redactiq-ios/",
+  "thumbnailUrl": "/objects/uploads/004fab44-e430-4453-b2de-be6499bec2bd",
+  "demoUrl": "https://www.redactinbrowser.com",
+  "replitProjectUrl": "https://replit.com/@proptech2024/RedactinBrowser",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54679778",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 69,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T00:38:46.440Z",
+  "updatedAt": "2026-04-17T17:11:51.041Z",
+  "tags": [
+    {
+      "id": "0a9f3a3b-b468-4194-8acb-3324c246d45e",
+      "name": "compliance"
+    },
+    {
+      "id": "d0c0faee-67c8-4dd0-988c-8e1b641e483b",
+      "name": "small business"
+    },
+    {
+      "id": "9e502ad2-9fc8-472b-9a8d-eb951c20eee2",
+      "name": "digital security"
+    }
+  ],
+  "user": {
+    "id": "54679778",
+    "firstName": "Tasha",
+    "lastName": null,
+    "displayName": "Tasha",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "ff3594ab-da60-4604-b490-9f870c1f3ec4",
+      "title": "Professionals waste hours manually redacting sensitive documents \u2014 and one missed piece of personal information can cost them a client, a fine, or their license",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54679778",
+      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T02:25:57.834Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T01:36:17.657Z",
+      "updatedAt": "2026-03-26T02:25:57.834Z"
+    },
+    {
+      "id": "707c3453-8944-4498-81bc-386d319669b7",
+      "title": "Removes your personal/business information from documents before they reach an AI chatbot \u2014 so you get the help without the exposure",
+      "description": "Leaned in more to the personal use.  More a mind shift than a product shift.  Fully working MVP for certain file types also waitlist is wired up to Google Sheets.  Be sure to give it a spin - we added some cool features bulk upload, anonymize -shoutout to BetaBloom for the idea, and sample data to try it out https://redact-app.replit.app/redactiq-samples/ . \n98% Replit built - got some help with refining the logo and blog post from Claude.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54679778",
+      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T00:41:01.201Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T02:51:05.962Z",
+      "updatedAt": "2026-04-02T00:40:13.038Z"
+    },
+    {
+      "id": "91520bed-e35f-4006-98fe-975294b38a29",
+      "title": "Week 3 - Launch",
+      "description": "Posting on LinkedIn got a like from an Influencer that has 55k followers, submitted to AppSumo, I have another Facebook influencer on deck if AppSumo doesn't work, and I'll run some paid ads as well.  Also sharing in my network where it has value - I've had some valuable feedback for more features.  I say us in the video - it's me and my product lol we are an us -after 10 takes I figured I'd just own it  :).\nCheck out our chrome extension- https://redact-app.replit.app/redactiq-extension/",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@proptech2024/RedactinBrowser",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54679778",
+      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T01:40:46.608Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T19:59:50.758Z",
+      "updatedAt": "2026-04-09T01:40:47.011Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "5bc9758a-8708-4a7f-83dc-22d48e47778e",
+      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
+      "prizeId": "c0d160e3-60c3-4667-a4ee-c74600655ec6",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:33:39.249Z",
+      "prize": {
+        "id": "c0d160e3-60c3-4667-a4ee-c74600655ec6",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Best Use of Agent 4",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Best Use of Agent 4",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 7,
+        "createdAt": "2026-03-26T18:56:51.862Z"
+      }
+    },
+    {
+      "id": "97c33d9c-5f4e-4974-b1c0-99599a26c315",
+      "projectId": "f02708db-cf66-4644-8251-9318a7dda36d",
+      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
+      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-03T15:53:25.466Z",
+      "prize": {
+        "id": "006f4aee-54d3-41e0-9237-33371287715e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 1st Place",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$3,500 Cash",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 11,
+        "createdAt": "2026-03-26T18:56:52.400Z"
+      }
+    }
+  ]
+}

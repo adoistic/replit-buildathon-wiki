@@ -1,0 +1,272 @@
+{
+  "id": "880505c8-71f6-44b3-a670-e130d04cd4d7",
+  "name": "Offline Survival Guide",
+  "description": "A fully offline survival system designed for the moments that matter most\u2014when the grid goes down, the signal disappears, or help isn\u2019t coming.\nFrom injuries and emergencies to water, food, shelter, and power, this app gives you clear, immediate instructions for what to do next\u2014anywhere, anytime.\nNo internet. No loading. No guesswork.\nJust the knowledge you need to stay alive.\n\nhttps://youtu.be/DTRkMoI8kUw",
+  "thumbnailUrl": "/objects/uploads/2f4d6bad-943e-4d41-9f29-bb54807dcd81",
+  "demoUrl": "https://grid-down-survival.replit.app",
+  "replitProjectUrl": "https://replit.com/@mollykburchard/Grid-Down-Survival",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53842256",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 51,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T00:59:57.922Z",
+  "updatedAt": "2026-04-14T06:06:14.376Z",
+  "tags": [
+    {
+      "id": "e599b425-3ea9-42b6-93e9-828190758e07",
+      "name": "survival"
+    },
+    {
+      "id": "6b5ffc6f-19e4-4fe2-adc6-872305e4c6c2",
+      "name": "offline"
+    },
+    {
+      "id": "6b776a8d-0a45-424e-84b9-feae51c72d2a",
+      "name": "ai guide"
+    },
+    {
+      "id": "7e161ca1-8a92-430b-a136-3a89742ff0c7",
+      "name": "camping"
+    },
+    {
+      "id": "ef3539ec-8245-4b21-b132-99c45625ad5a",
+      "name": "emergency"
+    }
+  ],
+  "user": {
+    "id": "53842256",
+    "firstName": "molly",
+    "lastName": "burchard",
+    "displayName": "Molly (offline Survival Guide)",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKblckavV1DeC9NFQzyZFZFDBxUOSaKF_hpo3hHjSTqEF_NI36nIg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4f4399d3-3876-49c4-9eae-1e48ec7e2319",
+      "title": "Surviving emergencies without service /off-grid.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53842256",
+      "projectId": "880505c8-71f6-44b3-a670-e130d04cd4d7",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T09:14:40.579Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T09:12:15.980Z",
+      "updatedAt": "2026-03-26T09:14:40.845Z"
+    },
+    {
+      "id": "09b191f6-1082-4485-a95f-5b8aa71af125",
+      "title": "Surviving without internet or grid",
+      "description": "Fully functional now with more guides",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mollykburchard/Grid-Down-Survival",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53842256",
+      "projectId": "880505c8-71f6-44b3-a670-e130d04cd4d7",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T13:35:45.855Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T13:35:41.971Z",
+      "updatedAt": "2026-04-02T13:35:46.183Z"
+    },
+    {
+      "id": "07642c68-0229-4543-83b4-e4af0569f708",
+      "title": "Week 3 - Launch",
+      "description": "I am discussing partnerships with some major companies on this. Mainly ones that work in emergency prevention. I cant discuss who yet but I am very excited. I currently am working on a deep update on its SEO, optimizing it to also be seen by AI agents in addition to people. My main goal is to help as many people as possible in a crisis.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53842256",
+      "projectId": "880505c8-71f6-44b3-a670-e130d04cd4d7",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T08:33:36.691Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T08:33:33.094Z",
+      "updatedAt": "2026-04-09T08:34:15.024Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

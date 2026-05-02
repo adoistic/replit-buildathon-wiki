@@ -1,0 +1,260 @@
+{
+  "id": "868fd481-4f4b-4821-9fd8-7315c3c357a0",
+  "name": "NextNudge",
+  "description": "Ever feel completely stuck staring at your to-do list? You\u2019re not lazy - you\u2019re probably just overwhelmed. Studies show that 74% of Gen Z experience chronic task paralysis, causing anxiety and procrastination. Many also get overwhelmed with countless productivity apps to help them manage it all. That\u2019s where NextNudge (an AI-assisted mobile app) comes in.\n\nNextNudge prioritizes tasks, guides you through each task step-by-step, breaks down big tasks into simple, actionable steps, advises you if you get stuck, reminds you to take breaks, and motivates you along the way. Its thorough step-by-step approach helps you start, stay focused, and finish - one small nudge at a time. \n\nKey features include:\n- Autopilot Mode: automatically moves you through all your tasks based on priority and deadlines\n- One-Task Mode: work on one task only\n- Guided Task Mode (for both Autopilot and One-Task): focuses on one task with a timer, breaking it into small subtasks, allowing breaks, and giving advice if you get stuck; move to the next task only after finishing the current one\n- Task Breakdown: turn big scary tasks into simple step-by-step actions; e.g., \"Write an essay\": open document, gather resources, outline, write, review, submit\n- Built-in Breaks: short breaks based on time and the amount of work to prevent burnout\n- Progress Tracking & Motivation: celebrate each step with streaks and points",
+  "thumbnailUrl": "/objects/uploads/04f6b1a5-4e1a-4e33-8ebf-c41f1f5142c8",
+  "demoUrl": "https://next-nudge--abrruslan1.replit.app/nextnudge-mobile/",
+  "replitProjectUrl": "https://replit.com/@abrruslan1/Next-Nudge",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "52646692",
+  "legacyTags": [
+    "productivity",
+    "ai",
+    "#ai",
+    "#productivity",
+    "mentalhealth"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:08:37.033Z",
+  "updatedAt": "2026-04-10T16:56:54.989Z",
+  "tags": [
+    {
+      "id": "ea02e526-a1a6-43ec-9fad-4a4bc386fdfd",
+      "name": "mentalhealth"
+    },
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    },
+    {
+      "id": "9e2f4ab9-2578-46b0-9e43-671837e51798",
+      "name": "mobile"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    }
+  ],
+  "user": {
+    "id": "52646692",
+    "firstName": "Ruslan",
+    "lastName": null,
+    "displayName": "Ruslan",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "7635cafe-bffc-4424-bd14-77645cd01f44",
+      "title": "People get stuck and unproductive when faced with overwhelming tasks, and existing productivity tools only add more complexity instead of helping them start.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@abrruslan1/Next-Nudge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52646692",
+      "projectId": "868fd481-4f4b-4821-9fd8-7315c3c357a0",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:56:18.698Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:56:18.734Z",
+      "updatedAt": "2026-03-26T15:56:18.734Z"
+    },
+    {
+      "id": "504fb279-d18d-4461-bcc5-03c31120be0a",
+      "title": "Users get stuck and unproductive when faced with overwhelming tasks, and existing productivity tools only add more complexity instead of helping them start and finish the task from 0 to 1..",
+      "description": "I added features to gamify the app, including 1) the capybara character as a digital companion, 2) a points system so that after completing a task, the users get a certain number of points based on the time they spent focusing, 3) a virtual store where users can use the points earned to \"buy\" items for their capybara, and 4) the option to add friends by username and see their capybaras in the same field.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52646692",
+      "projectId": "868fd481-4f4b-4821-9fd8-7315c3c357a0",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:55:56.536Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:55:52.960Z",
+      "updatedAt": "2026-04-02T15:59:08.138Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

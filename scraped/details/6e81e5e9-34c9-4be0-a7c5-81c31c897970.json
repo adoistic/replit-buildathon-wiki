@@ -1,0 +1,274 @@
+{
+  "id": "6e81e5e9-34c9-4be0-a7c5-81c31c897970",
+  "name": "Elio.Bot",
+  "description": "Elio is the only all-in-one AI agent platform built exclusively \nfor coaches and therapists.\n\nWhile tools like Coachvox handle inbound chat and platforms like \nUpheal handle session notes, no single platform combines both \u2014 \nplus proactive lead prospecting \u2014 into one autonomous system.\n\nElio does all three:\n\u2192 Finds and qualifies ideal clients before they find you\n\u2192 Books appointments through natural language scheduling\n\u2192 Transcribes sessions and auto-generates SOAP notes\n\n122,000+ coaches and therapists are currently paying for 3-5 \nseparate tools to do what Elio does in one place. We're built \non Replit Agent 4 to put their entire practice on autopilot.\n\nFocus 100% on your clients. Elio handles everything else.",
+  "thumbnailUrl": "/objects/uploads/20460bfe-51ff-4f55-8089-0f3ee67d1d57",
+  "demoUrl": "https://elio.bot",
+  "replitProjectUrl": "https://replit.com/@gerhill/Elio-Coach",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51036104",
+  "legacyTags": [
+    "#coaching",
+    "#wellness",
+    "personal assistant",
+    "#notetaking",
+    "#video"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:58:16.651Z",
+  "updatedAt": "2026-04-14T05:36:29.807Z",
+  "tags": [
+    {
+      "id": "d494c6f1-7096-4d99-b86a-71da904a1891",
+      "name": "coaching"
+    },
+    {
+      "id": "b9500f18-0091-4835-8400-699dabd4e84d",
+      "name": "notetaking"
+    },
+    {
+      "id": "6ad7cad1-2478-481a-ad1f-f36190b20227",
+      "name": "video"
+    },
+    {
+      "id": "971f3be8-14d2-4390-b562-5e7128df1a05",
+      "name": "wellness"
+    }
+  ],
+  "user": {
+    "id": "51036104",
+    "firstName": "Gerard",
+    "lastName": "Hill",
+    "displayName": "Gerard Hill",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774550976960_e0da8b5fca32950c03d47d70763fb147.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2b4c2adf-8187-430b-87a1-745ed99dab25",
+      "title": "Coaches and therapists are burning out on admin, not on client work \u2014 Elio puts the entire practice on autopilot",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@gerhill/Elio-Coach",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51036104",
+      "projectId": "6e81e5e9-34c9-4be0-a7c5-81c31c897970",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T03:38:39.871Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T03:38:37.301Z",
+      "updatedAt": "2026-03-27T03:38:40.135Z"
+    },
+    {
+      "id": "69597d0e-1a01-4d2b-8ba3-e5a84f26c11d",
+      "title": "Coaches and therapists waste 10+ hours per week on admin \u2014 Elio is the only all-in-one AI platform that automates lead prospecting, appointment scheduling, session recording, transcription, and clinical note generation in a single system built exclusively for practitioners.",
+      "description": "No pivot \u2014 the core vision stayed consistent: an autonomous AI practice management system built exclusively for coaches and therapists. This week we focused on completing the full session pipeline: video recording \u2192 AssemblyAI transcription with speaker diarization \u2192 automatic SOAP note generation, plus lead prospecting, appointment management, and the AI Readiness Diagnostic. The system now runs end-to-end from finding a client to documenting their session automatically.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@gerhill/Elio-Coach",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51036104",
+      "projectId": "6e81e5e9-34c9-4be0-a7c5-81c31c897970",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T14:01:07.964Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T01:48:53.699Z",
+      "updatedAt": "2026-04-09T14:01:08.385Z"
+    },
+    {
+      "id": "77d15c8a-2e3f-48f3-939e-7855c15433cb",
+      "title": "Week 3 - Launch",
+      "description": "Three channels: (1) Direct LinkedIn outreach to coaches and therapists in Canada and UK \u2014 using Elio's own AI prospecting feature to find and message ideal users, dogfooding the product from day one. (2) Posting in coaching-focused communities: Facebook groups for life coaches and therapists, Reddit (r/therapists, r/lifecoaching), and the Replit community forum with the full build story. (3) Warm outreach to Gerard's existing network of 15+ years as a clinical hypnotherapist (RTT, QHHT, Life Between Lives) \u2014 these are practitioners who already understand the admin burden firsthand. Target: 10 beta users in the first two weeks, with feedback loops to inform the Clerk auth and Stripe billing build.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51036104",
+      "projectId": "6e81e5e9-34c9-4be0-a7c5-81c31c897970",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:00:21.600Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T01:58:35.933Z",
+      "updatedAt": "2026-04-09T14:01:29.467Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

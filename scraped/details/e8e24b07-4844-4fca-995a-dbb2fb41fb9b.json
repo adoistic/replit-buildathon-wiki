@@ -1,0 +1,272 @@
+{
+  "id": "e8e24b07-4844-4fca-995a-dbb2fb41fb9b",
+  "name": "Family Time",
+  "description": "A library of biblical fun for the whole family!\n\nHow I got here:\nAI can be an amazing tool for productivity, but it has been built for single player mode. No other tool has been so effective in shaping how people think. People\u2019s habits are changing from starting their research with a google search to starting with an AI Agent. It\u2019s undeniable that agents are getting increasingly accurate in the feedback they give, however our reliance on them can cause coworkers with a domain specific issue, to interface with an AI agent rather than a fellow coworker with 20 years experience, or cause a kid to prefer asking an AI agent questions instead of their parents. Because AI is becoming a frequent touch point in people's lives, it  needs to do a better job at facilitating connection between humanity, because we were made to be in community with each other.\n\nSo how the mission began: how can I use AI to help facilitate more connection. And to start with I'm focusing on families as my starting point. I\u2019m not sure how the idea will evolve but the hope is that what comes out of it promotes more intentional interactions between one another, in a way that feels balanced, not intrusive and helpful to all people involved.\n\nHow it evolved: I narrowed down the problem and refined the first iteration of how I wanted to approach solving it. The initial question was: How might we use AI to facilitate more connection? This evolved into: How might we use AI to facilitate more connection within Christian homes? This gave me a clearer focus and a better way to assess how the experience aligns with the audience I\u2019m targeting.\n\nThe first expression of this solution: I am building a multiplayer game with the purpose of helping people learn and remember Bible verses in a fun way.\n\nWhat I'm hoping to achieve at the end of this hackathon: Lots of signups from those interested or curious about the future of biblically based play!",
+  "thumbnailUrl": "/objects/uploads/00071bd7-acf3-4217-bae0-9f848ce07697",
+  "demoUrl": "https://itsfamilytime.ca",
+  "replitProjectUrl": "https://replit.com/@CDKaku/Family-Time",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55990614",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 19,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T00:24:22.842Z",
+  "updatedAt": "2026-04-09T15:57:57.385Z",
+  "tags": [
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    },
+    {
+      "id": "ad80d312-a971-4db5-8bbe-4b558c36faea",
+      "name": "multiplayer"
+    },
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "80be003f-12a5-41f5-b0dc-39a4089c1f50",
+      "name": "connections"
+    },
+    {
+      "id": "3b477f95-a447-4846-8a0d-d160cad3ff36",
+      "name": "play"
+    }
+  ],
+  "user": {
+    "id": "55990614",
+    "firstName": "CDK",
+    "lastName": null,
+    "displayName": "CDK",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "cf8c7b99-6399-48ac-ba8f-cff487e92366",
+      "title": "My mission is simple: How can I use AI to help facilitate more connection",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55990614",
+      "projectId": "e8e24b07-4844-4fca-995a-dbb2fb41fb9b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T04:00:48.325Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T04:00:43.768Z",
+      "updatedAt": "2026-03-27T04:00:48.595Z"
+    },
+    {
+      "id": "146b2994-0979-488e-a254-3a93ff4d497f",
+      "title": "I am building an ecosystem of interactive experiences meant to facilitate connection.",
+      "description": "I narrowed down the problem and refined the first iteration of how I wanted to approach solving it. The initial question was: How might we use AI to facilitate more connection? This evolved into: How might we use AI to facilitate more connection within Christian homes?\n\nThis gave me a clearer focus and a better way to assess how the experience aligns with the audience I\u2019m targeting.\n\nThe game is coming along well. This is my first game build using Replit, and I\u2019ve been really enjoying the process. I also did some research on the industry and found that there is definitely a need I can help address.\n\nI made more progress on the landing page and the character selection screen, but this week I focused mainly on game mechanics. The core idea is simple: it\u2019s a co-op game where players compete to finish a Bible verse first by rounding up the correct \u201cword sheep\u201d into their pens.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@CDKaku/Family-Time",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55990614",
+      "projectId": "e8e24b07-4844-4fca-995a-dbb2fb41fb9b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:57:40.825Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T16:53:37.721Z",
+      "updatedAt": "2026-04-02T15:57:41.087Z"
+    },
+    {
+      "id": "cbdb12e9-3658-4a10-9718-0b417b074158",
+      "title": "Week 3 - Launch",
+      "description": "Sharing the vision on YouTube and having conversations with friends and church leaders to spread awareness. From there, I\u2019m reaching out to my broader church network to invite early alpha testers and gather meaningful feedback.\nMy goal is to build a growing list of people who are interested both now and in the future so I can better understand their needs and shape more diverse, valuable experiences that truly serve my audience.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@CDKaku/Family-Time",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55990614",
+      "projectId": "e8e24b07-4844-4fca-995a-dbb2fb41fb9b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T11:26:13.080Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T10:23:19.085Z",
+      "updatedAt": "2026-04-09T11:26:13.346Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

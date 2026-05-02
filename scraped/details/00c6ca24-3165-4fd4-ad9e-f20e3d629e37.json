@@ -1,0 +1,272 @@
+{
+  "id": "00c6ca24-3165-4fd4-ad9e-f20e3d629e37",
+  "name": "OjaExpress",
+  "description": "Skip the stress of the market \u2014 OjaExpress helps busy households and small food businesses reliably get fresh market ingredients without visiting crowded markets.\n\nIn cities like Lagos, going to the market can be time-consuming, stressful, and unpredictable. OjaExpress solves this by connecting users with trusted market runners who shop and deliver fresh produce quickly and efficiently.\n\nUsers can simply type or send a voice note of their market list, and the platform converts it into a structured order, assigns a runner, and tracks delivery in real time.\n\nOjaExpress bridges the gap between traditional markets and modern convenience, making everyday life easier for busy professionals, families, and small food vendors.",
+  "thumbnailUrl": "/objects/uploads/28b79ae5-a494-46c0-a0f8-82c882a151ed",
+  "demoUrl": "https://7985bb64-df8f-4d07-98a6-d67c0a9c56fb-00-2azc20rfxzam0.riker.replit.dev/",
+  "replitProjectUrl": "https://replit.com/@estherokhukpe/OjaExpress",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56324536",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 22,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T15:37:39.520Z",
+  "updatedAt": "2026-04-15T21:49:24.267Z",
+  "tags": [
+    {
+      "id": "0108dd0d-3571-46d8-92b4-11954686d368",
+      "name": "marketplace"
+    },
+    {
+      "id": "475da6a9-b0ef-4686-b984-794a82e75e7f",
+      "name": "food"
+    },
+    {
+      "id": "07bbf0bd-351e-40b8-aec1-97bae6e08263",
+      "name": "logistics"
+    },
+    {
+      "id": "c6233844-2cb9-4a7b-b346-60acac5a0992",
+      "name": "delivery"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    }
+  ],
+  "user": {
+    "id": "56324536",
+    "firstName": "Esther",
+    "lastName": "Okhukpe",
+    "displayName": "Esther Okhukpe",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLWNo3tPcv2wXrYQ5yDorXDuzeHTYL_bHWjsW1Ss5nakqpbrAhhpQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "ff347f1d-9355-46c1-acbd-6faa5f0145d9",
+      "title": "In busy cities like Lagos in Nigeria, going to the market is stressful, time-consuming, and unpredictable. Between traffic, crowds, and pricing issues, many people don\u2019t have the time or energy to shop regularly.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56324536",
+      "projectId": "00c6ca24-3165-4fd4-ad9e-f20e3d629e37",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T12:17:46.196Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T12:17:46.231Z",
+      "updatedAt": "2026-03-26T12:17:46.231Z"
+    },
+    {
+      "id": "d19b02b7-be28-442f-b3f6-6c4c4c9d355a",
+      "title": "Busy people in cities like Lagos struggle to buy fresh market ingredients because visiting local markets is time consuming, stressful, and unpredictable.",
+      "description": "Yes. I refined the concept to focus more clearly on a marketplace-style ingredient catalog rather than a general errand platform.\n\nI also improved the user experience by organizing ingredients into categories such as vegetables, proteins, oils and spices, and grains and staples.\n\nI added real ingredient images and improved the homepage messaging so users clearly understand that OjaExpress helps them order fresh market ingredients instead of cooked food.\n\nThis week I focused on improving the structure and usability of the app.\n\nI updated the homepage messaging to clearly communicate the value of OjaExpress, added ingredient categories, and introduced real ingredient images to make the product catalog more intuitive.\n\nThese changes help users quickly find market ingredients and understand how the platform works.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@estherokhukpe/OjaExpress",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56324536",
+      "projectId": "00c6ca24-3165-4fd4-ad9e-f20e3d629e37",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T15:37:19.199Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T15:28:21.069Z",
+      "updatedAt": "2026-04-01T15:37:19.598Z"
+    },
+    {
+      "id": "264bfb46-1d89-45af-b623-e9af0f3563e1",
+      "title": "Week 3 - Launch",
+      "description": "OjaExpress will initially focus on the city of Lagos, Nigeria, where the challenge of time-consuming and stressful market shopping is very common due to traffic, busy schedules, and crowded markets.\n\nThe current prototype was built during the Replit Agent 4 Buildathon, and I plan to continue developing the platform on Replit once my monthly usage limit resets. The next steps include refining the ordering flow, improving the product catalog, and eventually building a mobile-friendly experience to make the platform easier for everyday users.\n\nFor early distribution, the focus will be on busy households and small food vendors within Lagos neighborhoods, since they frequently need fresh ingredients and represent high-frequency users.\n\nInitial marketing will rely on community-driven channels such as WhatsApp groups, neighborhood communities, and social media platforms like Instagram and TikTok, where local services are often discovered and shared. Short demo videos and product walkthroughs will be used to show how OjaExpress simplifies market shopping.\n\nAs the platform evolves, OjaExpress can introduce scheduled deliveries, weekly market baskets, subscription options, and repeat ordering options to encourage repeat customers, consistent usage and make operations and service more predictable.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@estherokhukpe/OjaExpress",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56324536",
+      "projectId": "00c6ca24-3165-4fd4-ad9e-f20e3d629e37",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T10:28:05.454Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T09:24:29.805Z",
+      "updatedAt": "2026-04-07T10:28:05.845Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

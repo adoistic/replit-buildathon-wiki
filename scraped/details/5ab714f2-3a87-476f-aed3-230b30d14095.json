@@ -1,0 +1,281 @@
+{
+  "id": "5ab714f2-3a87-476f-aed3-230b30d14095",
+  "name": "Hogwarts Quest",
+  "description": "Step into an interactive, AI-powered Hogwarts adventure where magic meets agents. In Hogwarts Quest, players explore a dynamic 3D world\u2014boarding the Hogwarts Express, discovering hidden notes, and completing magical challenges\u2014all guided by intelligent agents that adapt the storyline in real time.\n\nEarn points, unlock house achievements, and shape your own wizarding journey through immersive gameplay, personalized quests, and evolving narratives.\n\nThis isn\u2019t just a game\u2014it\u2019s a living magical experience powered by AI.",
+  "thumbnailUrl": "/objects/uploads/b16ae4cb-0ec1-4db3-b8f6-dba443769e32",
+  "demoUrl": "https://hogwarts-quests.replit.app",
+  "replitProjectUrl": "https://replit.com/@baheldeepti/Hogwarts-Agent-Quest",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Potions Masters",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51385206",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 33,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T02:41:19.885Z",
+  "updatedAt": "2026-04-14T04:01:37.526Z",
+  "tags": [
+    {
+      "id": "d562e7bc-2bea-407d-babb-1253f6447e85",
+      "name": "aiagents"
+    },
+    {
+      "id": "728abf27-692c-4e75-90f4-07d48e4bd731",
+      "name": "magical"
+    },
+    {
+      "id": "a3a6f58b-88f0-4055-b667-e6cda82e2f61",
+      "name": "replit agent 4"
+    },
+    {
+      "id": "58f0696e-eb52-400e-b48f-24cb8756901c",
+      "name": "hogwarts"
+    },
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    }
+  ],
+  "user": {
+    "id": "51385206",
+    "firstName": "Deepti",
+    "lastName": "Bahel",
+    "displayName": "Deepti Bahel",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a6a8dbe4-9a72-42ff-b348-c13b7a1a371b",
+      "title": "Interactive games lack real-time personalization, making player experiences repetitive instead of dynamically evolving.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51385206",
+      "projectId": "5ab714f2-3a87-476f-aed3-230b30d14095",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T04:31:43.591Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T04:46:46.276Z",
+      "updatedAt": "2026-03-26T04:31:43.591Z"
+    },
+    {
+      "id": "1cc8a490-fb34-4724-a2d7-91381756552b",
+      "title": "Traditional browser games lack intelligent, adaptive storytelling \u2014 Hogwarts Quest uses AI agents to deliver a personalized 3D wizarding world where characters respond dynamically, performance is analyzed in real-time, and every player's journey is unique.\"",
+      "description": "es \u2014 this week marked a major evolution from concept to fully playable experience. We went from a basic prototype to a polished, multi-level AI-powered game with a professional pitch deck:\n\nLevel 1 (Platform 9\u00be): Built a complete 3D level with physics-based exploration, collectible items (enchanted notes, potions, crystals), NPC interactions with AI-generated dialogue, a timed Platform 9\u00be barrier challenge with animated brick doors and sound effects, auto-boarding the Hogwarts Express with a cinematic train sequence featuring Harry, Ron, and Hermione, and an AI-powered Sorting Hat that analyzes your actual gameplay performance to suggest your true Hogwarts house.\n\nLevel 2 (Diagon Alley): Expanded the world with a second fully explorable 3D level featuring iconic shops, new NPCs with unique AI personalities, wand-choosing and rune-matching mini-games, proximity-triggered immersive activities (group photos, Butterbeer with Hagrid, pranking Ron with Fred & George's water balloon mini-game, classroom trivia with McGonagall/Snape/Luna), and a Marauder's Map showing real-time player, NPC, and item positions.\n\nAI Agent Integration: Every interaction is agent-driven \u2014 Hermione AI chat (WhatsApp-style conversation powered by GPT), AI avatar generation from uploaded photos (wizard portrait transformation), AI narrative generation for each scene, AI personality analysis and Sorting Hat reasoning, and AI-powered challenge scoring with personalized performance feedback.\n\nInvestor Pitch Deck: Created a 10-slide professional pitch deck with actual in-game screenshots showcasing the Hogwarts acceptance letter, Hermione AI chat, Sorting Hat analysis, level completion rewards, and house assignment \u2014 demonstrating this isn't a mockup but a real, playable product built entirely with AI agents on Replit. Check game here: Hogwarts Quest\nhogwarts-quests.replit.app",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51385206",
+      "projectId": "5ab714f2-3a87-476f-aed3-230b30d14095",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T04:21:29.731Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T04:21:26.145Z",
+      "updatedAt": "2026-03-31T04:23:23.201Z"
+    },
+    {
+      "id": "7150c31a-2bdd-4d7d-b6fd-9926352bfd0b",
+      "title": "Week 3 - Launch",
+      "description": "Aethermoor Quest lives as a browser-based app \u2014 no downloads, no installs, just a link. Deepti and Ayushi Ajay Walia have built a multi-channel distribution strategy that is community-first and partnership-driven.\nOn the content side, we have been actively posting on Twitter, Reddit communities, and publishing Medium articles documenting our build process \u2014 targeting both the AI builder crowd and the gaming community. We are also creating short-form reels of the AR hand gesture spell casting feature on Instagram and LinkedIn that are already getting organic traction.\nOn the community side, we are distributing through Women Applying AI (WAAI) Boston, Women Build Apps, and WiDS Ambassador networks \u2014 communities where we already have trust and an engaged audience of builders and AI enthusiasts. The Replit Agent4 Buildathon itself has been a strong visibility channel within the broader builder ecosystem.\nFor partnerships, we are actively looking to collaborate with:\n\nTencent's Lightspeed Studios and KRAFTON, Inc. \u2014 as strategic gaming industry partners who are deeply investing in AI-native and immersive game experiences, and whose infrastructure and global reach could help us scale Aethermoor Quest far beyond the browser\nReplit and Anthropic \u2014 as builder advocates and early adopters of agent-based development\nAI learning platforms like Brilliant, Coursera, and Khan Academy \u2014 to bring gamified AI-native learning experiences to students\nEdTech communities and school districts \u2014 given the cultural storytelling and mythology layer we have built into our games (GOPA, MythosKids), there is a natural fit with multicultural education initiatives\nGaming and WebXR communities \u2014 r/webdev, r/gamedev, and indie game showcases like itch.io for broader reach beyond the AI builder audience\nWomen in Tech organizations \u2014 WiDS, Girls Who Code, and AnitaB.org as distribution partners who champion tools built by and for underrepresented builders\n\nOur longer term goal is to get Aethermoor Quest in front of educators, parents, students, and major gaming studios as a proof point that AI-native interactive experiences can be both technically ambitious and culturally meaningful \u2014 and that two women builders can ship something that belongs at the table with the best in the industry.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51385206",
+      "projectId": "5ab714f2-3a87-476f-aed3-230b30d14095",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T03:26:13.040Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T03:26:09.565Z",
+      "updatedAt": "2026-04-09T15:36:41.485Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "42300474",
+      "firstName": "Ayushi",
+      "lastName": "Walia",
+      "displayName": "Ayushi Walia",
+      "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocINUVLR70KVzXI-OdBUfN4yEgUrKgHTFHA2swqeBUSatU9QOg=s96-c",
+      "inviteId": "f6546227-b8da-4ec3-a0d3-01817374032f"
+    }
+  ],
+  "awards": []
+}

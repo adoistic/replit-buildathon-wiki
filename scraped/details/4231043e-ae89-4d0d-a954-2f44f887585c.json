@@ -1,0 +1,272 @@
+{
+  "id": "4231043e-ae89-4d0d-a954-2f44f887585c",
+  "name": "Takeaway Roulette",
+  "description": "Takeaway Roulette\nBecause \"I don't mind\" is not an answer.\n\nEvery friend group, every couple, every office has the same argument: what should we order tonight? Takeaway Roulette solves it in one spin. Built for UK and USA users, it's a slot machine for fast food \u2014 pick your vibe, hit spin, and let fate decide.\n\nWhat it does:\nA mobile-first React web app covering 58+ restaurants across 16 categories. Users filter by cuisine, choose who they're ordering for, and unlock four core features:\n\nSlot Machine Spin \u2014 animated reel with food emoji confetti on every result\nAI Chaos Dares \u2014 OpenAI generates a dare specific to your restaurant and meal in real-time (e.g. \"Eat your entire Nando's in complete silence. Not one word.\")\nGroup Mode \u2014 up to 20 people spin together live, vote, and share a dare\nNear Me \u2014 4 radius scans of the Google Places API surface ~80 real local restaurants within 2 miles\nFreemium model: 3 free spins/day. One-time lifetime Premium unlock for \u00a30.99 / $0.99. No subscription, ever. Stripe payments fully integrated.\n\nHow it was built \u2014 entirely with Replit Agent 4:\n\n4 artifacts: marketing landing page, the roulette app, a REST API (Express + PostgreSQL), and a component preview sandbox\nIntegrations: OpenAI (Chaos Dares), Google Places (Near Me), Stripe (payments), Resend (email), PostgreSQL (spin tracking + live SSE stats stream)\nFull legal coverage: Terms & Conditions, Privacy Policy, allergy disclaimer, AI content disclaimer \u2014 all GDPR-aligned\nTwo pitch decks and an animated progress video \u2014 built as React components, no video editor\nSocial sharing with OG image, Twitter card, sitemap, robots.txt, canonical URLs\nCustom domain: takeawayroulette.app \u2014 live, indexed, and deployed\nWeek 1: Idea, slot machine, basic spin logic, landing page \u2014 shipped in under 24 hours.\nWeek 2: Group Mode, Near Me, AI Chaos Dares, Stripe payments, progress video.\nWeek 3: Legal pages, premium model, social sharing, pitch deck, brand polish, confetti.\n\nThree weeks. One developer.",
+  "thumbnailUrl": "/objects/uploads/5e99dd2b-4bd3-4662-aeb4-83dd22cec065",
+  "demoUrl": "https://takeawayroulette.app",
+  "replitProjectUrl": "https://replit.com/@jaytgoodman/Takeaway-Roulette",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42636831",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 30,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T10:36:13.381Z",
+  "updatedAt": "2026-04-16T20:35:29.381Z",
+  "tags": [
+    {
+      "id": "eaed389a-a557-4141-bbd8-4f90da5c4b54",
+      "name": "fun"
+    },
+    {
+      "id": "a3a6f58b-88f0-4055-b667-e6cda82e2f61",
+      "name": "replit agent 4"
+    },
+    {
+      "id": "55b659c2-19a6-4825-aa1d-de2dfa5b833e",
+      "name": "fullstack"
+    },
+    {
+      "id": "4022832d-1c41-415b-a401-7ea76dd900fc",
+      "name": "fastfood"
+    },
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    }
+  ],
+  "user": {
+    "id": "42636831",
+    "firstName": "Jay",
+    "lastName": "Goodman",
+    "displayName": "Jay Goodman",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1771933999360_2fa6a5582fe36a0b610f950ba11075a4.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4723705d-3ff0-47b0-9d9d-75e362a2cf45",
+      "title": "Deciding what to order for takeaway takes longer than it should! Takeaway Roulette eliminates the endless back-and-forth by spinning a random restaurant and picking for you.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42636831",
+      "projectId": "4231043e-ae89-4d0d-a954-2f44f887585c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T12:21:45.408Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T12:21:45.443Z",
+      "updatedAt": "2026-03-26T13:27:06.757Z"
+    },
+    {
+      "id": "5f0478d8-5de1-4cb1-98e6-c6e8ee804eaa",
+      "title": "Nobody can ever agree on where to order! Takeaway Roulette ends the debate with a single spin.",
+      "description": "I updated Takeaway Roulette! Week 2 for me has been game on! Spent a lot of time and $$$ and was all about turning a fun concept into a real product people want to pay for.\n\nThe core idea stayed the same, but almost everything around it was upgraded based on what users actually said after Week 1. (Inside and outside the Replit community)\n\nThe spin mechanics got a complete overhaul. The slot machine now has a smooth, cinematic reel animation that feels satisfying to watch, and the roulette wheel was rebuilt from scratch with proper physics-based ball movement, momentum that decelerates naturally, and a result that lands exactly where it should. These weren't cosmetic changes. For me, a premium product needs to feel premium, which directly supports both Design and Functionality scores.\n\nGoogle Places API was added in direct response to user feedback. People kept asking whether it could find restaurants near them, so I built it. Free users see the default global list, and premium users unlock location-based discovery that pulls actual local restaurants within a set radius. Listening to users and shipping fast. (Thanks Replit !)\n\nResend email integration was added so users who join the waitlist or sign up actually hear from us. Branded confirmation emails, feature announcements, and subscription receipts. It builds a relationship and a retargetable audience.\n\nStripe payments launched at \u00a31/$1, yours to keep forever. This introductory pricing is intentional, low friction to convert, lifetime value retained. Premium unlocks the roulette wheel, AI Chaos Mode dares, Near Me, and Group Mode.\n\nFree users get 3 spins per day, but can earn 2 bonus spins by sharing their result on social media via the in-app prompt. This is a deliberate distribution mechanic so every share is organic publicity and puts the app in front of new audiences.\n\nGroup Mode was completely revamped. The host creates a private room, friends join via a shareable link or code with no account needed, and the host spins for everyone simultaneously. If the group isn't happy, members can collectively vote to veto and re-spin. The result - restaurant, meal, and dare lands on every screen at the same moment. It turns a solo app into a social experience.\n\nEvery change this week was made to turn Takeaway Roulette from a demo into something people would actually pay for, share, and come back to. \ud83d\udc4c\ud83c\udffb",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jaytgoodman/Takeaway-Roulette",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42636831",
+      "projectId": "4231043e-ae89-4d0d-a954-2f44f887585c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:56:34.019Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:04:31.743Z",
+      "updatedAt": "2026-04-02T15:56:34.351Z"
+    },
+    {
+      "id": "d01175f6-eab7-4cd8-9d42-05d58b96f9dd",
+      "title": "Week 3 - Launch",
+      "description": "Distribution Strategy for Takeaway Roulette:\n\n1. Built-in viral loops\nThe product distributes itself to a certain degree, ive purposely built it this way. Every Group Mode session requires the host to share a link with friends. Those friends land on the app with zero friction. Every Chaos Dare result is shareable to social media, putting the brand in front of new audiences organically.\n\n2. Freemium as a growth engine\nThe free tier (3 spins/day) removes any barrier to try. Users hit the paywall naturally through usage, not through a hard sales pitch. The \u00a30.99/$0.99 lifetime price is deliberately impulse-buy level. Low enough that the conversion decision takes seconds.\n\n3. Landing page & SEO\ntakeawayroulette.app targets people actively searching for \"what to order tonight\" type queries. The page is optimised for UK and US markets with relevant content, fast load times, and clear CTAs.\n\n4. Social shareability by design\nThe slot machine spin, food emoji confetti, and Chaos Dares are all inherently screenshot-worthy moments. Users are incentivised to share their result (\"The app told me to eat a KFC Zinger in complete silence for 10 minutes\") free word-of-mouth advertising.\n\n5. Replit Buildathon exposure\nParticipating in the Buildathon provides direct visibility to the Replit community of builders, early adopters. A highly engaged audience for a consumer product like this.\n\n6. Group Mode network effect\nEach group of up to 20 people using the app represents multiple potential individual users. One premium user in a group exposes the product to everyone else in the session.\n\n7. Getting over my fear of uploading constantly to social media. I have a wife and 3 children, I dont have much time to do social media anymore but I will make this a priority, even if its uploading once or twice a day to TikTok or X. Its about spreading the word and getting this app out there!\n\n8. Maybe / Hopefully / Ideally / Love to collab with big resturant chains in the future and/or the Delivery Company themselves which will in turn bring in affiliate revenue.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@jaytgoodman/Takeaway-Roulette",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42636831",
+      "projectId": "4231043e-ae89-4d0d-a954-2f44f887585c",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:04:40.585Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:27:23.825Z",
+      "updatedAt": "2026-04-09T14:04:40.976Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,276 @@
+{
+  "id": "6e4e462a-6965-4426-9136-482edacdbb3b",
+  "name": "Green Edge",
+  "description": "GreenEdge is a golf intelligence platform that combines fan-facing analytics and prediction contests with machine learning that gets smarter every week. \n\nUse Green Edge to compare golfers, uncover hidden opportunities, and follow the game with deeper insight. With easy-to-understand player intelligence and crowd-backed signals, Green Edge turns complex golf data into a simpler, more exciting experience for fantasy users and golf lovers alike.\n\nCore features:\n\nAI-powered player insights that analyze strokes gained trends, recent performance, and tournament history to highlight strong picks before each event.\n\nFantasy-focused tournament tools that help users compare golfers, spot value plays, and make sharper roster decisions faster.\n\nCrowd-backed signals that show where community conviction is building, giving users another layer of confidence before they lock in picks.\n\nSimple explanations behind every edge so users understand why a golfer stands out, not just that the app likes the pick.\n\nUser benefits:\n\nMake better picks with less guesswork by turning advanced golf data into clear, easy-to-use insights.\n\nSave time preparing for each tournament with one place to review form, fit, and fantasy value.\n\nEnjoy golf more deeply by following each event with smarter context around players, course fit, and momentum.\n\nBuild more confidence in your lineup decisions with a blend of machine learning, golf analytics, and crowd conviction.",
+  "thumbnailUrl": "/objects/uploads/fc31c2d5-4839-4197-b198-585d496b06ea",
+  "demoUrl": "https://www.green-edge.app",
+  "replitProjectUrl": "https://replit.com/@ft5nfnyt6b/Green-Edge",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55400855",
+  "legacyTags": [
+    "#ai",
+    "golf",
+    "analytics"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:00:18.920Z",
+  "updatedAt": "2026-04-07T21:23:40.133Z",
+  "tags": [
+    {
+      "id": "0362ce98-1c6d-4743-b1b3-f11b020e9620",
+      "name": "golf"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "35e9c486-a938-480b-881f-1f50f0d58298",
+      "name": "sports"
+    },
+    {
+      "id": "4d59e9bc-81d4-4b28-9a12-0d797fa29e54",
+      "name": "machine learning"
+    },
+    {
+      "id": "77c1a352-6836-425a-8d39-30c17bfa8d0b",
+      "name": "analytics"
+    }
+  ],
+  "user": {
+    "id": "55400855",
+    "firstName": "Cal",
+    "lastName": "bradley",
+    "displayName": "Cal bradley",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e264875b-ba39-4742-998f-a51ec0684901",
+      "title": "Green Edge is a golf analytics and betting technology company that provides a data-driven platform for predicting player performance and informing golf wagering decisions.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55400855",
+      "projectId": "6e4e462a-6965-4426-9136-482edacdbb3b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:28:55.630Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T17:42:20.527Z",
+      "updatedAt": "2026-03-26T19:45:09.804Z"
+    },
+    {
+      "id": "7ba22489-dfaa-4df0-a655-1385c697bfca",
+      "title": "Turning golf\u2019s data chaos into probabilistic clarity for fans and DFS players.",
+      "description": "This week I didn\u2019t do a hard pivot, I evolved the idea. I now think of GreenEdge less as \u201cjust a golf analytics + DFS app\u201d and more as a golf intelligence platform. The consumer products Edge Cards, contests, and forecasting games exist to help make smarter decisions, but it also serves as a learning engine that generates data and improves the models over time. The big shift is that I\u2019m explicitly designing that front end to train a disciplined, portfolio-style golf wagering strategy in the background, rather than stopping at picks or the user experience.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ft5nfnyt6b/Green-Edge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55400855",
+      "projectId": "6e4e462a-6965-4426-9136-482edacdbb3b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T22:02:03.963Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T15:47:28.886Z",
+      "updatedAt": "2026-04-02T22:02:04.353Z"
+    },
+    {
+      "id": "0b6f217d-b355-4494-bea4-aad5d241b42e",
+      "title": "Week 3 - Launch",
+      "description": "Launching Green Edge around the Masters was a deliberate strategy to align with the pinnacle of golf excitement, engagement, and media attention. The tournament captures global interest, offering the perfect platform to showcase our technology\u2019s predictive power, attract passionate golf audiences, and establish Green Edge as the go-to intelligence brand during the sport\u2019s most iconic moment. \n\nWe are using meta, google and email campaigns and traditional personal outreach to connect with our initial audiences broken down as follows.\n\nConsumer segments:\nRecreational golfers and golf bettors: Everyday golf fans who want smarter tournament picks, betting edges, and easier to use analytics than traditional stats sites. They are being targeted on Instagram and Facebook with performance creative, awareness ads, short-form content, and retargeting built from site visitors and email audiences, while Google captures active intent from people already searching for golf predictions, tournament picks, and betting insights.\n\nSerious golf analytics users: \nMore data-driven users who care about model quality, predictive edge, and testing their own thinking against AI-generated forecasts. They are being targeted through more analytical messaging on Google, retargeted social campaigns, and community infiltration across golf and sports betting groups on Discord where advanced users are likely to engage deeply with the model.\n\nOwned audience\nLocal Austin golf audience: Golfers connected to Austin-area courses who are highly relevant because they already participate in the sport and are more likely to convert into engaged early users. We built this audience by sourcing golf-course mailing lists in Austin, verifying contacts with Hunter.io, emailing nearly 4,000 people for awareness, and then retargeting that same audience online while also expanding it with lookalike audiences on Meta and Google.\n\nB2B segments\nUniversity analytics and statistics programs: Professors and leading departments in sports analytics, statistics, and quantitative programs who may use Green Edge as a teaching, research, or applied prediction tool. This group is being targeted primarily through direct outbound email and partnership exploration rather than broad paid social, making it a more focused B2B channel for pilot programs and credibility-building.\n\nGolf podcasts and YouTube creators: Media creators who need compelling analytics, predictions, and storylines to strengthen their golf content and differentiate their coverage. They are being targeted through direct outreach with a partnership angle, positioning Green Edge as an analytics engine that can power recurring content, audience engagement, and sponsored integrations.\n\nExpert communities\nSports betting and golf betting communities: Competitive, model-aware users who enjoy pressure-testing predictions and finding exploitable edges. Our strategy here is to seed Green Edge into betting groups and attract analytics-savvy challengers to \u201cbeat the model,\u201d which both drives awareness and creates a feedback loop that can improve the product over time through sharper user interaction.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55400855",
+      "projectId": "6e4e462a-6965-4426-9136-482edacdbb3b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:14:53.375Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:14:49.671Z",
+      "updatedAt": "2026-04-09T15:28:45.251Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

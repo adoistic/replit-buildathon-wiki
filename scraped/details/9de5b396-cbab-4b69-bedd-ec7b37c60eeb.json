@@ -1,0 +1,242 @@
+{
+  "id": "9de5b396-cbab-4b69-bedd-ec7b37c60eeb",
+  "name": "Play CHS",
+  "description": "PlayCHS is a Charleston-specific playground navigation app built for the parents, nannies, caregivers, and kids who know that not all playgrounds are created equal.\nCharleston has 67+ public playgrounds \u2014 and zero good ways to find the right one. Does it have shade? Is it fenced? Is there a bathroom nearby? What's the age range? Is it stroller-accessible? Right now, the only way to answer those questions is word of mouth, a random Facebook post, or showing up and hoping for the best.\nPlayCHS fixes that.\nThe app features a curated, searchable directory of Charleston-area playgrounds with detailed amenity filters, photos, maps, community ratings, and a local events layer \u2014 so you can find the perfect spot in under a minute, not after three wrong turns and a meltdown.\nBut PlayCHS isn't just a utility. It's a community platform for one of Charleston's most active and underserved groups: families with young children navigating a fast-growing city that doesn't always build infrastructure as fast as it builds condos. The events layer lets local organizations, nonprofits, and small businesses connect with families exactly where they already are \u2014 outside, together, in the neighborhoods they love.\nThe monetization model is hyperlocal and values-aligned: featured listings, sponsored amenity tags, and ticketed community events \u2014 no invasive ads, no selling user data.\nPlayCHS is built to be investable, scalable to other cities, and genuinely useful from day one. It starts in Charleston because Charleston is home. But every city has playgrounds. Every city has parents. And none of them have this.",
+  "thumbnailUrl": "/objects/uploads/31726c38-3fd1-4593-90d9-8b414d76f58e",
+  "demoUrl": "https://playchs.replit.app/",
+  "replitProjectUrl": "https://replit.com/@kait13/Charleston-Playground-Guide",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51512540",
+  "legacyTags": [
+    "#kids",
+    "#pareting",
+    "#play",
+    "#outside",
+    "#chslocal"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 1,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:00:45.450Z",
+  "updatedAt": "2026-04-02T20:59:24.231Z",
+  "tags": [
+    {
+      "id": "88d17e7f-122c-440c-b492-728819c2a172",
+      "name": "chslocal"
+    },
+    {
+      "id": "db4c6e50-2ce7-416e-aa90-fabce9c97364",
+      "name": "kids"
+    },
+    {
+      "id": "81dbcf8d-ed0c-4f0f-8871-d4620ad65e8b",
+      "name": "outside"
+    },
+    {
+      "id": "6e1b50f4-561a-4fae-a183-41552a431964",
+      "name": "pareting"
+    },
+    {
+      "id": "3b477f95-a447-4846-8a0d-d160cad3ff36",
+      "name": "play"
+    }
+  ],
+  "user": {
+    "id": "51512540",
+    "firstName": "Kait",
+    "lastName": "Fariello",
+    "displayName": "Kait Fariello",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "9a5daa6a-7630-4333-a743-438743c623d9",
+      "title": "PlayCHS is a Charleston playground navigation app that helps parents instantly find the right playground \u2014 filtered by shade, fencing, bathrooms, age range, and more \u2014 with community ratings, photos, maps, and a local events layer built to connect families with the city they love.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kait13/Charleston-Playground-Guide",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51512540",
+      "projectId": "9de5b396-cbab-4b69-bedd-ec7b37c60eeb",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T14:10:23.161Z",
+      "isLate": true,
+      "createdAt": "2026-03-27T14:10:20.644Z",
+      "updatedAt": "2026-03-27T14:10:23.455Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

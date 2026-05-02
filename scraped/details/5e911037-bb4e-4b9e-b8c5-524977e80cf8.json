@@ -1,0 +1,278 @@
+{
+  "id": "5e911037-bb4e-4b9e-b8c5-524977e80cf8",
+  "name": "PrepMergency",
+  "description": "PrepMergency \u2013 Instant Lessons. Zero Panic. \n\nPrepMergency is a high-speed, AI-powered web application designed to solve one of education\u2019s most common but overlooked problems: teachers walking into classrooms unprepared\u2014often with no time, no resources, and no plan.\n\nIn real schools, this happens every day. A teacher is absent. A substitute is called in. A free period disappears. And suddenly, someone is standing in front of 30+ learners with nothing but pressure and a ticking clock. The result is predictable: disengagement, discipline issues, and lost learning time.\n\nPrepMergency changes that in seconds.\n\nWith a single click, the app generates a complete, structured lesson tailored to the classroom context. Each lesson includes a quick starter activity, a guided core task, and an instant assessment\u2014ensuring that even the most unexpected lesson becomes purposeful and engaging.\n\nAt the heart of PrepMergency is a powerful General Knowledge Engine, featuring a growing bank of structured multiple-choice questions enhanced by AI. This system doesn\u2019t just provide content\u2014it adapts, scales, and supports both teaching and learning. Teachers can instantly generate quizzes, reinforce concepts, and maintain control of the classroom, while learners stay engaged through interactive and rewarding challenges.\n\nThe platform is designed with real classrooms in mind:\n\nFast, intuitive interface for high-pressure situations\nAI-generated content that is structured and classroom-ready\nGamified quiz elements to drive learner engagement\nScalable question banks that evolve over time\n\nPrepMergency is not just a tool\u2014it is a safety net for teachers and a momentum engine for learning. It transforms moments of panic into moments of confidence, ensuring that no lesson is ever wasted.\n\nFrom chaos to control. From unprepared to unstoppable. In under a minute.",
+  "thumbnailUrl": "/objects/uploads/c774f73b-2ee6-4949-83a0-799abfff04e7",
+  "demoUrl": "https://lesson-generator.replit.app/",
+  "replitProjectUrl": "https://replit.com/@lourensbb/PrepMergency",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54503873",
+  "legacyTags": [
+    "#emergency-lesson",
+    "#lesson-starter",
+    "#backup-activity",
+    "#lesson-ideas",
+    "#zero-prep"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 19,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:40:50.186Z",
+  "updatedAt": "2026-04-14T05:49:49.282Z",
+  "tags": [
+    {
+      "id": "153241ea-fe31-49fe-8d0f-8ee2210a228d",
+      "name": "backup activity"
+    },
+    {
+      "id": "3108c00b-ca1e-4904-aaaa-b11cc13cc35f",
+      "name": "emergency lesson"
+    },
+    {
+      "id": "2da921fb-6bb4-4685-b978-1768505fe9f1",
+      "name": "lesson ideas"
+    },
+    {
+      "id": "3c15a218-9005-4435-815f-be8b8bb714c1",
+      "name": "lesson starter"
+    },
+    {
+      "id": "2b2d3557-50f8-4811-8904-868ca1efca87",
+      "name": "zero prep"
+    }
+  ],
+  "user": {
+    "id": "54503873",
+    "firstName": "Lourens",
+    "lastName": "Breytenbach",
+    "displayName": "Lourens Breytenbach",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1770854341548_dd1f4fdb5b04d1ad565a96c7879c48ae.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "88e3a2fc-f6c3-4944-96c5-456d2435f0b1",
+      "title": "PrepMergency stops the panic of unplanned and unprepared (substitute) teaching by giving stressed teachers instant, zero-prep lessons on their phones that actually keep kids engaged without needing any technology.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54503873",
+      "projectId": "5e911037-bb4e-4b9e-b8c5-524977e80cf8",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T00:15:59.501Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T00:15:34.959Z",
+      "updatedAt": "2026-03-26T00:15:59.501Z"
+    },
+    {
+      "id": "3ea5ef15-bdc7-4a46-9ac2-4d316fc09931",
+      "title": "Teachers are frequently thrust unprepared into classrooms without lesson plans or resources, resulting in personal trauma, chaotic lessons, lost learning time, awful student behaviour, and unnecessary stress for everyone involved \u2014 until now.",
+      "description": "No major pivot \u2014 the core idea of delivering instant emergency lesson plans to unprepared teachers remains exactly the same. This week I spent dozens of hours vibe-coding and significantly expanded the content database with many  new, high-energy student activities and resources. I went back and forth hundreds of times with Replit's Agent to get a more solid structure in place. I even developed a 55-point checklist that i named \"PrepMergency Quality Control Protocol\" to force the agent to check its work!. Also, working closely with the Replit Agent 4 and other AI's, I created and trained Mr. Caius Dent, a fully trained AI personal assistant character who now guides teachers through the platform. He is surprisingly bright. I also built out the complete backend infrastructure, integrated secure payments and membership sign-ups via Kit.com, set up automated follow-up emails, added professional terms & conditions plus disclaimers, and cleaned up every broken link and empty folder for a polished user experience. While we still have work to do to fully connect all the modules, this has been an exciting build journey and I\u2019m even more convinced that PrepMergency is an essential resource every teacher needs. This is a lot of fun for a 55-year-old!",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54503873",
+      "projectId": "5e911037-bb4e-4b9e-b8c5-524977e80cf8",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T19:50:10.794Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T15:30:34.330Z",
+      "updatedAt": "2026-03-30T19:53:33.216Z"
+    },
+    {
+      "id": "b57eca17-cd12-48bc-8b44-4568933f4695",
+      "title": "Week 3 - Launch",
+      "description": "I can mention a few tools and strategies. For this app,  distribution is now a multi-channel system - and it\u2019s already in motion.\nThere\u2019s a Launching hub, like a \u201cmini-app\u201d inside PrepMergency space named the MARKETING & LAUNCH CONTROL: https://prepmergency.com/team-hub  \nIt is a low-tech system of marketing the site/app in a \u201cworkshop\u201d where my team are able to do the work of getting our message out there about this app. \nThen you have the full 16-slide pitch deck, publicly accessible: https://prepmergency.com/pitch-deck/\nThere is a complete SALES KIT for my small team of helpers to use as it grows and for my first members and affiliates to use: https://prepmergency.com/sales-kit/index  \nNext is it has the email sequences for autoresponders and follow-up messages.  \nThe curious visitor can see the \u201cMore Info\u201d setup: https://prepmergency.com/more-info\nI thought it was necessary to include an  investor demo site  dedicated to be like an explainer portfolio:\nhttps://prepmergency.com/investors\nI threw in a  judges landing page \u2013 just for you guys! But also for the sales landing pages on various websites:\nIt has tailored context, live demo links, and our full story: https://prepmergency.com/judges\nYou know the explainer video  is important\nhttps://prepmergency.com/video\nWe are sharing a \"Tell Me More\" deep-dive page: \nhttps://prepmergency.com/tell-me-more\nHere is a big dream plan for getting schools and institutions to buy a License from us:\na School License page: \nhttps://prepmergency.com/school\nAn SEO content strategy   - this is a big one - A public SEO guide page: \nhttps://prepmergency.com/seo-guide (and we\u2019re already showing up in Google for relevant searches).\nYou guys at  Replit coincidentally just reseased that awesome SEO tool so we\u2019ve already used it\nWe are sharing our free eBook lead magnet: \nhttps://prepmergency.com/ebook\nKit.com is sending out the follow-ups .\nBut then we have the Community & word-of-mouth engine  - it\u2019s a built-in Community tab where teachers share lessons \u2014 pure organic distribution. We use the Waitlist & referral capture: \nhttps://prepmergency.com/join\nLastly there is Gamification as a retention & sharing mechanic  with your users getting XP points, ranks, streaks, and Ms Tshabalala \u2014 our AI teaching mascot.\nSo to sum up  We\u2019ve built the funnel, the content, the community hooks, and the institutional pathway \u2014 and the product is live for anyone to use right now.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@lourensbb/PrepMergency",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54503873",
+      "projectId": "5e911037-bb4e-4b9e-b8c5-524977e80cf8",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T23:08:37.732Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T23:08:32.599Z",
+      "updatedAt": "2026-04-08T23:08:37.999Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

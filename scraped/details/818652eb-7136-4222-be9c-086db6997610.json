@@ -1,0 +1,254 @@
+{
+  "id": "818652eb-7136-4222-be9c-086db6997610",
+  "name": "Disha, your wings for your dreams",
+  "description": "Every Indian family has dreams. Very few have a plan. And almost none are prepared for the night those plans are threatened.\nDisha is a family financial life platform built for India's aspirational middle class \u2014 the families earning \u20b910\u201350 lakhs who are building wealth, planning futures, and leaving their loved ones completely unprepared for a crisis.\nAt its heart is a simple but radical idea: your dreams and your protection should live in the same place.\nThe Dream Builder lets you type a feeling \u2014 \"Zara's first trip to the ocean\" \u2014 and turns it into a personalised savings roadmap with real AI-researched costs. As your family hits each milestone, a blurred photograph of your dream slowly comes into focus. Piece by piece. Milestone by milestone. Your family builds it together.\nBeneath the dreams lives a family vault \u2014 a private space where you upload the documents that matter most and choose exactly who in your family can access them, and how. Not a document dump. A trust architecture. Your spouse gets emergency-only access to your health insurance \u2014 she'll never see the policy, but if she ever needs it, Disha will answer every question she has.\nWhich matters because of this: it is 2:07am. Your husband is inside. Your phone is at 11%. You don't know if you have insurance. You don't know where he keeps anything. You tap one button. In three seconds, Disha tells you: \"Yes. Star Health. Fortis Malar is cashless. You don't need to pay anything upfront tonight.\" The policy number goes to your WhatsApp. It never appears in the chat.\n\u20b92,00,000 crore sits unclaimed with Indian financial regulators today \u2014 not because Indians don't save, but because the families they left behind couldn't find what was theirs. Disha was built to make sure that never happens to your family.",
+  "thumbnailUrl": "/objects/uploads/175e6b13-f4ec-4ae7-b05f-a4bf24af792f",
+  "demoUrl": "https://disha-udaan.replit.app/disha-app/",
+  "replitProjectUrl": "https://replit.com/@kamalikapoddar/Family-Dream-Planner-Vault",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38437141",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T09:08:24.583Z",
+  "updatedAt": "2026-04-10T16:32:57.245Z",
+  "tags": [
+    {
+      "id": "24ba6682-ecdb-469d-9add-043a8e569e12",
+      "name": "fintech"
+    },
+    {
+      "id": "5c3de5e6-17eb-447a-a945-9bf274d9d79f",
+      "name": "finance"
+    },
+    {
+      "id": "78558084-f5c1-4a04-89ef-bc98ef13068f",
+      "name": "goal tracking"
+    },
+    {
+      "id": "33bf973d-9263-4a39-b65a-ec6bed970183",
+      "name": "family dream"
+    },
+    {
+      "id": "7244a7a4-b604-4280-a212-617614f61832",
+      "name": "life planning"
+    }
+  ],
+  "user": {
+    "id": "38437141",
+    "firstName": "Kamalika",
+    "lastName": "Poddar",
+    "displayName": "Kamalika Poddar",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL5USFFVFk_5n193wYsdUeCjfZmrtB5JlfcrO2MsorkuhHSuYky=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "cf9978a7-fecb-4b03-950d-df0e07d99166",
+      "title": "Indian families spend their lives building wealth together \u2014 but when a crisis hits, nobody knows where anything is.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38437141",
+      "projectId": "818652eb-7136-4222-be9c-086db6997610",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:13:08.548Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T11:30:47.487Z",
+      "updatedAt": "2026-03-26T14:14:15.397Z"
+    },
+    {
+      "id": "0eec891b-941d-40fd-b493-16b8a6b54de8",
+      "title": "Most Indian families have no plan for their dreams and no way to help each other in an emergency \u2014 Disha is the financial home they've always wanted, never had.",
+      "description": "The pivot was to narrowly define the scope for the MVP. Originally I wanted to build AI sub-agents that can cater to any kind of dream, be it:\n- a dream to start a new family\n- a dream wedding\n- a dream house\n- a dream vacation\n- dream education\n- anything a person and their family can aspire for\nHowever the training of the model was taking way too much time so now I have narrowly focused only on one piece, which is the dream to go on a vacation to the Maldives, a very specific, narrow niche dream. I am making sure that the AI agent does not hallucinate and is able to do the appropriate research in order to get the cost estimates and break the dream down into appropriate milestones that can be achieved by the users and their family collaborators.\n\nThe next pivot was that while I am still allowing for all kinds of documents to be uploaded, I am only training the agent to read medical insurance and medical insurance policy documents alone and vectorizing that doc type for now. This is because the Disha emergency bot's biggest use case is to access the medical insurance policy doc, get the terms from that, and then securely send the policy number to the SOS contact persons. \n\nIn the future of course I will be extending it to all other doc types, like, for example:\n- will property documents\n- bank account statements\n- equity and debt dematerialized holdings etc.\n\nAnd the AI agents will also be trained to read their terms and conditions so that if there is an emergency situation, it can respond with the relevant details about the particular financial assets that the persons are querying. \n\nI also moved away from the older family-based rising technique simply because the MVP was then expanding in scope for me to manage family seats. If a person had a genuinely big family, then that would have actually left out a lot more users and made the whole picture feel incomplete. \n\nOn the dream creation and the dream milestone bit, also I've refined my ideas a bit. Previously it was just about marking contributions which were financial. Now I have included non-financial research and task-oriented milestones as well because that is what keeps the momentum going. \nI also didn't have very many gamifications earlier so I have worked on that as well in this particular week to ensure that we are using Nir Eyal's hook model in order to keep customers coming back and working on their dreams. \nThe next pivot, which I think is the most important one, is with respect to the way that the agents are handling zero-knowledge proofs when it comes to emergency access of the documents. Previously I was using, or was under the impression of using, only one agent for the Disha emergency chat, which I have now split into between multiple agents. This is to ensure that no one is able to prompt their way and inject their way and get sensitive policy identification details from the agents.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kamalikapoddar/Family-Dream-Planner-Vault",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38437141",
+      "projectId": "818652eb-7136-4222-be9c-086db6997610",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T12:45:21.167Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T10:08:01.444Z",
+      "updatedAt": "2026-04-02T12:45:21.554Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

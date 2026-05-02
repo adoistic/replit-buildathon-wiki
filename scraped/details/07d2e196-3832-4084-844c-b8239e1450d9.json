@@ -1,0 +1,278 @@
+{
+  "id": "07d2e196-3832-4084-844c-b8239e1450d9",
+  "name": "Paw Revival",
+  "description": "Paw Revival is a AI-powered virtual memorial social platform that transforms grief of losing a beloved pet into a living, intelligent and lasting tribute.\nUsing advanced multi-agent AI, we create rich digital memorials where every detail is intelligently generated and personalized. Our AI Plant Matcher analyzes your pet\u2019s personality traits and climate zone to recommend the perfect living plant. The Multi-agent AI system can generate emotional epitaphs, full life stories, and memories from photos, videos, voice recordings of the owner, and key phrases. Users can regenerate content in different styles, edit everything, add unlimited photos and videos, and build a complete Digital Sanctuary page.\nThe community can \u201cSend Love\u201d to public memorials, creating a warm social layer around each tribute.\nIn addition, users can choose physical kits so the memory literally blooms into a real plant grown from their pet\u2019s ashes.\nBuilt live with Replit Agent 4 during the Agent 4 Buildathon \u2014 from idea to a full multi-agent AI memorial experience in just days.\nTurning individual grief into collective, intelligent remembrance and growth \u2014 one living memorial at a time.",
+  "thumbnailUrl": "/objects/uploads/a4925e05-934c-493c-9603-d4f3c4ba5cbf",
+  "demoUrl": "https://pawrevival.com",
+  "replitProjectUrl": "https://replit.com/@mikefedorenko/Paw-Revival",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56019680",
+  "legacyTags": [
+    "ai",
+    "d2c",
+    "canvas-api",
+    "e-commerce",
+    "react"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:00:02.021Z",
+  "updatedAt": "2026-04-15T21:29:49.764Z",
+  "tags": [
+    {
+      "id": "5599a5c6-5e16-42f5-902b-3224003d6b44",
+      "name": "multi agent ai"
+    },
+    {
+      "id": "a75ed716-79b0-47a1-a97a-7cc8179a83ef",
+      "name": "pet legacy ai"
+    },
+    {
+      "id": "99b75d33-77aa-4014-b1ab-908f3130c422",
+      "name": "ai memorial"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "90ee8683-54dc-48da-8a88-3a416fb29aae",
+      "name": "agent4buildathon"
+    }
+  ],
+  "user": {
+    "id": "56019680",
+    "firstName": "Mikhail",
+    "lastName": "Fedorenko",
+    "displayName": "Mikhail Fedorenko",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "acc41a11-229b-41eb-8581-19f8e2fc531e",
+      "title": "When people lose a beloved pet, their memory often fades away with time \u2014 Paw Revival turns that grief into a living, permanent memorial that grows into a real plant.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mikefedorenko/Paw-Revival",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56019680",
+      "projectId": "07d2e196-3832-4084-844c-b8239e1450d9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:57:18.051Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:57:18.086Z",
+      "updatedAt": "2026-03-26T15:57:18.086Z"
+    },
+    {
+      "id": "f9d64347-09d2-482c-802e-8c8f7a22aac3",
+      "title": "We are modernizing the outdated end-of-life pet industry by replacing generic urns with premium \"Phygital\" memorials\u2014combining a physical plant with a permanent digital sanctuary and AI-generated epitaphs.",
+      "description": "Yes, we made two critical updates this week regarding our business model and AI architecture:\n\nBusiness Pivot: We eliminated the subscription model ($9/mo) and shifted exclusively to premium one-time payments ($69 Lifetime / $129 Phygital Kit). Grief tech subscriptions create a \"guilt tax\" and high churn. One-time payments provide 99% immediate margins on the digital tier and align with ethical branding.\n\nArchitecture Update (Deep AI Integration): We transitioned from a simple \"AI text generator\" to a fully AI-driven ecosystem. AI is now embedded in every layer: it autonomously generates the personalized sanctuaries and dynamic epitaphs on the backend, while on the frontend, we heavily leveraged AI agents to seamlessly integrate enterprise analytics (PostHog/Clarity) into our admin dashboard without writing custom chart components. AI is no longer just a feature; it's our core operating system.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mikefedorenko/Paw-Revival",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56019680",
+      "projectId": "07d2e196-3832-4084-844c-b8239e1450d9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:49:19.420Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:49:09.103Z",
+      "updatedAt": "2026-04-02T15:49:19.868Z"
+    },
+    {
+      "id": "7e70db8d-b5c7-4ea2-b658-f956534d5f11",
+      "title": "Week 3 - Launch",
+      "description": "Multi-channel distribution strategy built \ninto the product itself:\n\n1. Instagram & LinkedIn auto-publishing \u2014 \nadmin panel generates posts from 50 keyword \nprompts, published via Meta Graph API daily\n\n2. Custom influencer outreach tool \u2014 built \nin admin panel to find pet loss micro-\ninfluencers by hashtag, track outreach \nstatus, and send personalized DMs with \nStripe promo codes (100% off Digital Sanctuary)\n\n3. SEO content engine \u2014 blog articles \ntargeting \"gift for someone who lost a pet\" \nand \"how to cope with pet loss\" \u2014 already \nindexed by Google\n\n4. Stripe promotion codes \u2014 gift card system \nfor influencer gifting, redeemable at checkout\n\n5. Google Search Console \u2014 sitemap submitted, \n4 JSON-LD structured data blocks validated\n\nTarget market: 70M+ US pet owners who lose \na pet annually \u2014 a $300M+ underserved market",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mikefedorenko/Paw-Revival",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56019680",
+      "projectId": "07d2e196-3832-4084-844c-b8239e1450d9",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T21:10:53.549Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T21:10:49.861Z",
+      "updatedAt": "2026-04-07T21:10:53.880Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

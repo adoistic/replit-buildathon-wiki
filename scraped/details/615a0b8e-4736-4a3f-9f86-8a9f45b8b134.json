@@ -1,0 +1,272 @@
+{
+  "id": "615a0b8e-4736-4a3f-9f86-8a9f45b8b134",
+  "name": "BloomSocials (Your AI Content Atomization Engine)",
+  "description": "10min Interactive App Demo is LIVE NOW \ud83d\ude80 Would love some feedback/scoring \ud83d\udc9b.\n\nI've decided to cloned LinkedIn, Instagram, and X. Why? To fix one of the biggest time sinks in marketing: content repurposing. \n\nToday that process is messy, manual, and mentally exhausting. Rewriting for every platform, reviewing in docs and spreadsheets, scheduling one post at a time.\n\nBloomSocials changes this. Upload a blog post or newsletter and AI atomises it into channel-ready posts. Preview and edit them inside cloned feed simulators \u2014 visually, in context, the way your audience will actually see them.\n\nRefine. Approve. Bulk schedule. One source asset in, a full campaign out.",
+  "thumbnailUrl": "/objects/uploads/52a033b6-950d-4be1-b370-00b109ab4ecc",
+  "demoUrl": "https://feedbloom.replit.app/feedbloom-landing/",
+  "replitProjectUrl": "https://replit.com/@julsie77/Content-Atomizer",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56564006",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 37,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T23:10:48.990Z",
+  "updatedAt": "2026-04-14T05:48:32.975Z",
+  "tags": [
+    {
+      "id": "b7b08787-fda8-4efd-bd54-6f7808f50e8b",
+      "name": "social media"
+    },
+    {
+      "id": "ba2e91f7-3b74-4cbc-9931-69eec9d32df7",
+      "name": "automation"
+    },
+    {
+      "id": "cc075a57-4c68-4282-96ad-2bb1eb9b25cd",
+      "name": "content creation"
+    },
+    {
+      "id": "3f416b3a-6eed-4718-8da1-f36c7148e955",
+      "name": "marketing"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    }
+  ],
+  "user": {
+    "id": "56564006",
+    "firstName": "Julie",
+    "lastName": "Zhu",
+    "displayName": "Jules",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "12365312-51ce-47b4-ab9c-40edbdff7c66",
+      "title": "Design an AI engine for repurposing/atomizing pillar content into marketing campaigns for LinkedIn, Insta, and X - a process that is currently messy, manual, and mentally exhausting.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56564006",
+      "projectId": "615a0b8e-4736-4a3f-9f86-8a9f45b8b134",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-02T15:56:30.553Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T13:51:25.668Z",
+      "updatedAt": "2026-04-02T15:56:30.814Z"
+    },
+    {
+      "id": "77f1c143-ac40-4f2f-8b23-4c0f531f115d",
+      "title": "Design an AI engine for repurposing/atomizing pillar content into marketing campaigns for LinkedIn, Insta, and X - a process that is currently messy, manual, and mentally exhausting.",
+      "description": "Transparently, this is the first week I've submitted. Last week I was having a lot of trouble deciding what idea to build. In going through my work week, I experienced the exact pain point that FeedBloom is designed to solve for. It's a pain point that I think content marketers will know well. Keen to clone LinkedIn, Insta, and X!",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56564006",
+      "projectId": "615a0b8e-4736-4a3f-9f86-8a9f45b8b134",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:55:42.101Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:55:37.054Z",
+      "updatedAt": "2026-04-02T15:55:42.366Z"
+    },
+    {
+      "id": "746c1a8e-0b09-41ad-bbbe-9b6e2903d8ed",
+      "title": "Week 3 - Launch",
+      "description": "The product is currently in interactive demo mode - fully clickable, full workflow. This is intentional. Before building the full product, I'm validating product-market fit: talking to real users, understanding their pain and priorities, and making sure I'm building the right thing before going all-in. Tokens are expensive and it\u2019s easy to bias yourself early on! Replit makes it possible to move fast once I feel confident on product-market fit though.\n\nICP: Content marketers, solopreneurs, and small marketing teams already creating pillar content (blogs, newsletters, long-form) who are struggling to repurpose it consistently across channels.\n\nPHASE 1 - OUTREACH & VALIDATION (NOW):\nPosted the demo video on LinkedIn (tagged @Replit - would love a comment!!!). Running direct outreach to ICP via LinkedIn and cold email using Claude for prospect research and Instantly for outbound sequencing. The goal is to find early 'evangelist'-style customers and actually work closely with them. \n\nPHASE 2 - NICHE DISTRIBUTION: \nThere's a growing niche of YouTube and Instagram creators reviewing AI tools. Plan is to get it into the hands of creators in this space for organic reviews. This is the initial credibility tick and a potential viral lever.\n\nPHASE 3 - FLYWHEEL:\nOnce operational, Bloom Socials uses its own content atomization engine to distribute itself - turning its own updates into multi-platform campaigns. The product becomes its own inbound marketing pipeline. Everything now is about building the momentum to get that flywheel spinning.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56564006",
+      "projectId": "615a0b8e-4736-4a3f-9f86-8a9f45b8b134",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T10:59:15.586Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T10:59:10.585Z",
+      "updatedAt": "2026-04-09T11:03:02.771Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

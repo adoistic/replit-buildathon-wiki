@@ -1,0 +1,274 @@
+{
+  "id": "65a4b561-af13-4bee-9816-8a78ec816cbe",
+  "name": "Educational Assistance",
+  "description": "An educational assistance app with a multi-agent architecture offers personalized learning profiles, adaptive content delivery, and progress tracking. It integrates with existing platforms like Khan Academy and EdX, providing curated resources and AI-driven recommendations for teachers, parents, and students. The app ensures data privacy and security while offering a responsive, lightweight web-based application accessible on various devices.\n\nThe app should offer offline capabilities, touch-friendly navigation, and integration with existing school systems like Google Classroom. It should prioritize security and privacy, align with curriculum standards, and provide detailed progress reports. Additionally, the app should offer adaptive test preparation, personalized study plans, and efficient data processing through cloud-based solutions and modular design.",
+  "thumbnailUrl": "/objects/uploads/490491c7-6321-4c94-aee0-8ca500f85a78",
+  "demoUrl": "https://study-pal-clarkdjcr.replit.app/",
+  "replitProjectUrl": "https://replit.com/@12280511/Study-Pal",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "12280511",
+  "legacyTags": [
+    "#aipoweredlearning",
+    "#assessments",
+    "#education",
+    "#smartlearning",
+    "#childsafe"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 26,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:20:28.199Z",
+  "updatedAt": "2026-04-16T13:35:25.241Z",
+  "tags": [
+    {
+      "id": "14c3a9e9-1f05-462c-bffb-7ec1ad601bed",
+      "name": "assessments"
+    },
+    {
+      "id": "7be1d0f4-b6a9-4178-be63-675dc559f55a",
+      "name": "childsafe"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "8b990dcb-9741-430b-af3e-73c5a7e96f8d",
+      "name": "smartlearning"
+    }
+  ],
+  "user": {
+    "id": "12280511",
+    "firstName": "Don",
+    "lastName": "Clark",
+    "displayName": "Don Clark",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "761860b8-269e-40ae-b04c-2dff7e1af749",
+      "title": "Adaptive educational solution for all students regardless of learning style.  AI Agents supply recommendations and learning paths with Parent and Teacher approval.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "12280511",
+      "projectId": "65a4b561-af13-4bee-9816-8a78ec816cbe",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:39:33.052Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T20:01:02.435Z",
+      "updatedAt": "2026-03-26T19:44:59.717Z"
+    },
+    {
+      "id": "fcb865a4-946e-4ac2-a9d9-9d5c7bc530c1",
+      "title": "Provide Students a custom learning path, and surface those recommendations to teachers and parents for approval \u2014 before the student ever sees them.",
+      "description": "Industry research and expert reviewers all agree that learning \"styles\" are extreemly difficult to accurately measure.  So the initial measurement techniques were changed into actual progress evaluations based on grade level and core educational metrics.  The actual thrust is still the same - to get students to develop interests based on investigative and challenging concepts instead of memorizing the correct responses to standard test questions.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@12280511/Study-Pal",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "12280511",
+      "projectId": "65a4b561-af13-4bee-9816-8a78ec816cbe",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T02:40:23.739Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T04:11:54.788Z",
+      "updatedAt": "2026-04-02T02:40:24.069Z"
+    },
+    {
+      "id": "ce5cafb4-6971-47b0-ade5-4091a9df3417",
+      "title": "Week 3 - Launch",
+      "description": "Target district is Charolette Mechlenburg School District -  16th largest in the USA.  I have all their contact information and have prepared sequential periodic emails to be sent to each one of the decision makers.  Waiting on final API from educational content provider at Rice University.  App iOS already configured to match the API details and also has additional backup content providers while I'm waiting for this final addition to the application.  Once final API key is received - ten students and 3 teachers as well as 10 sets of parents will be seeded into the app for final testing.  Once all tests are completed, the application will be reviewed and commented on by several teachers, then emails will go out asking for functional demonstration and integration with their existing systems. All data for the letters and real time in person presentations are in canvas waiting for completion of alpha testing.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "12280511",
+      "projectId": "65a4b561-af13-4bee-9816-8a78ec816cbe",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T02:35:56.793Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T21:10:00.125Z",
+      "updatedAt": "2026-04-09T02:42:11.507Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

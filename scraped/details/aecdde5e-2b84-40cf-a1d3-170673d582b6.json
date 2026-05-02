@@ -1,0 +1,302 @@
+{
+  "id": "aecdde5e-2b84-40cf-a1d3-170673d582b6",
+  "name": "Word Drop",
+  "description": "Word Drop blends the best parts of Tetris, word search, and Scrabble into a single real-time experience.\n\nInstead of taking turns, players react instantly as letters fall from above, forming words under pressure to keep the board from filling up  just like Tetris, but with vocabulary and strategy layered in.\n\nIt combines the pattern recognition of word search with the scoring satisfaction of Scrabble, all inside a fast-paced arcade loop that rewards both quick thinking and smart decision-making.\n\nWhat makes Word Drop stand out is that it is not just about finding words, it is about doing it under pressure, chasing higher scores, and now competing with others through leaderboards and multiplayer modes like VS, co-op, and challenge friends.\n\nThe result is a game that\u2019s easy to learn, challenging to master, and highly engaging , built for replayability, competition, and fun while pushing players to constantly improve their speed, accuracy, and strategy, ",
+  "thumbnailUrl": "/objects/uploads/beb510bb-63e6-4a7a-9bf7-f51d1b792070",
+  "demoUrl": "https://www.word-drop.app/",
+  "replitProjectUrl": "https://replit.com/@angelolivera331/Word-Drop",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48322622",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 43,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T05:26:22.154Z",
+  "updatedAt": "2026-04-16T20:49:26.381Z",
+  "tags": [
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    },
+    {
+      "id": "c77d89a0-9bbf-40e4-8260-1d514b15a2a2",
+      "name": "mobile game"
+    },
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    },
+    {
+      "id": "5f3ee83e-c628-422e-97ec-2a1246f1714a",
+      "name": "arcade"
+    },
+    {
+      "id": "7b5e89d5-b9e5-4678-a36a-7f4348244f2c",
+      "name": "strategy game"
+    }
+  ],
+  "user": {
+    "id": "48322622",
+    "firstName": "Angel",
+    "lastName": "Olivera",
+    "displayName": "Angel Olivera",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLG2pzKtC_nOeIfKM9D7GrlsZ38cDkFOGaLlzvUf9SiXsI2skw_=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2b198cfc-1aac-4c62-9f75-ee2711e4ea4e",
+      "title": "Problem trying to solve is when you're bored and you need a new game that can get very addictive; then pick up Word Drop and start playing today, challenge friends, play solo.!",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@angelolivera331/Word-Drop",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48322622",
+      "projectId": "aecdde5e-2b84-40cf-a1d3-170673d582b6",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T16:35:56.787Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T02:25:22.187Z",
+      "updatedAt": "2026-03-26T16:35:57.462Z"
+    },
+    {
+      "id": "d68ea999-79ca-4894-855b-5ab4b613cb0e",
+      "title": "word search games are too static, a game for those who want something more",
+      "description": "I wouldn't say I pivoted off my idea. My idea has been in my head for 10 years, and it's pretty solid. As I worked on it with Replit, there are some changes I did make, but overall, from last week to this week, it wasn't a pivot, but just great milestones in visuals and functionality. What I did pivot was my pitch. This is my first buildathon, In the first week, I did not really share my vision, this week I wanted to make sure others could share in my vision and learn how i got here. I look forward to every step of this buildathon, and the growth it brings me.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@angelolivera331/Word-Drop",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48322622",
+      "projectId": "aecdde5e-2b84-40cf-a1d3-170673d582b6",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T16:27:10.186Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T16:01:14.836Z",
+      "updatedAt": "2026-04-02T16:27:10.713Z"
+    },
+    {
+      "id": "dd8a3b28-2caa-4c9e-b07c-f2a288883f77",
+      "title": "Week 3 - Launch",
+      "description": "I\u2019m preparing to launch Word Drop on the Apple App Store, and I\u2019m actively getting people to play it now through direct sharing and multiplayer. One of my biggest focuses is getting users into the multiplayer experience, challenging their friends, and telling me how it feels in real use. I\u2019ve been spreading the word to friends and encouraging them to play together, and it\u2019s been exciting to see how quickly people get hooked once they start competing. My immediate distribution strategy is a combination of App Store launch, direct outreach, multiplayer-driven sharing, and feedback from real players.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@angelolivera331/Word-Drop",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48322622",
+      "projectId": "aecdde5e-2b84-40cf-a1d3-170673d582b6",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T14:57:01.345Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T14:56:57.778Z",
+      "updatedAt": "2026-04-09T14:57:01.667Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "47190948-cbce-4899-8534-2009e09757d3",
+      "projectId": "aecdde5e-2b84-40cf-a1d3-170673d582b6",
+      "prizeId": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+      "checkpointId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-03T15:54:58.168Z",
+      "prize": {
+        "id": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Underdog)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Underdog",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 15,
+        "createdAt": "2026-03-26T18:56:52.995Z"
+      }
+    }
+  ]
+}

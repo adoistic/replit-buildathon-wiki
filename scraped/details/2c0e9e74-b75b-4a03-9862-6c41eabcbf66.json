@@ -1,0 +1,272 @@
+{
+  "id": "2c0e9e74-b75b-4a03-9862-6c41eabcbf66",
+  "name": "To Build or Not To Build",
+  "description": "*WE ARE LIVE! AND IT'S FREE*\nBuilt by vibe coders for vibe coders - This tool analyses your idea against the blueprint of a successful startup, letting you know if it's worth building and how to position it for the real market.\n\n\u26a0\ufe0f This is not a generic AI tool\n\u274c Not another AI wrapper\n\u274c No generic answers or guesswork\n\u274c Not a chatbot\n\u2705 Automates the research you should be doing before a single prompt is made\n\u2705 Only controlled, trusted sources are used as reference: Y Combinator, CB Insights, Kauffman Foundation founder research, and more.\n\nIn a world where anyone can turn an idea into code with a few prompts, the real problem is no longer building - it\u2019s knowing what\u2019s worth building and how to build it for the market.\n\nMost people waste months building ideas that will never work in the real world. This tool cuts through this.\n\nPaste your idea or a URL, and it runs a structured analysis report across 13 signals, from problem clarity and market timing to monetisation, competitors' landscape and failure risk...I personally will no longer be building without running my idea through this report first.",
+  "thumbnailUrl": "/objects/uploads/0691f2fc-ee2d-45ed-bc20-ccb0f09f6039",
+  "demoUrl": "https://buildornot.replit.app/",
+  "replitProjectUrl": "https://replit.com/@odmlawal/To-Build-or-Not-To-Build",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38323746",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 31,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:56:08.160Z",
+  "updatedAt": "2026-04-16T13:22:15.683Z",
+  "tags": [
+    {
+      "id": "aa4dec71-56c9-46a0-90b5-2f0ecebe84f4",
+      "name": "vibe coding"
+    },
+    {
+      "id": "0417fb94-8e7d-49c7-8f5b-a1993622aed5",
+      "name": "creator"
+    },
+    {
+      "id": "821852c8-a9f4-4f55-a0b7-993aa8570b55",
+      "name": "startup"
+    },
+    {
+      "id": "8c13656a-63de-43fd-a3d6-40bd5d0f55e2",
+      "name": "builder"
+    },
+    {
+      "id": "9c897488-7bba-498b-bfb1-2e5c70f567e0",
+      "name": "entrepreneurs"
+    }
+  ],
+  "user": {
+    "id": "38323746",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Jeebs",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIvJMIs0AmzIYlT6OUT6W2jAX1Dfab3FxPud8qdOtBaDUPLZUY=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4a01b5e3-c609-4062-83e8-483760eaf602",
+      "title": "Just because you can prompt a build...doesn't mean it's time to quit your 9-5",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38323746",
+      "projectId": "2c0e9e74-b75b-4a03-9862-6c41eabcbf66",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T08:14:03.589Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T08:14:03.623Z",
+      "updatedAt": "2026-03-26T08:15:08.105Z"
+    },
+    {
+      "id": "e4997f12-397b-4697-8659-1109cba9f3f3",
+      "title": "The barrier to building is gone, but there\u2019s no reliable way to decide what\u2019s worth building.",
+      "description": "- Dimension signal count went from 8 to 13 dimensions\n - Pricing refined from a bundle pack to 2 tiers only: $4.99 and $9.99\n - Users can now save their analysis without having to create an account - each result is pinned with a user ID and sent to their email\n - Ensure that the home page now shouts \"trust\" and not just another AI wrapper tool",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@odmlawal/To-Build-or-Not-To-Build",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38323746",
+      "projectId": "2c0e9e74-b75b-4a03-9862-6c41eabcbf66",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T13:25:23.063Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T13:25:19.375Z",
+      "updatedAt": "2026-04-02T13:25:23.327Z"
+    },
+    {
+      "id": "ff422868-abae-42d3-ac15-512b32760e38",
+      "title": "Week 3 - Launch",
+      "description": "Currently just LinkedIn, but I am aware I need to utilise platforms where the target audience is, for example, Reddit, X, Replit communities and Indie Hackers communities and possibly TikTok.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@odmlawal/To-Build-or-Not-To-Build",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38323746",
+      "projectId": "2c0e9e74-b75b-4a03-9862-6c41eabcbf66",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T13:02:55.629Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T13:02:51.626Z",
+      "updatedAt": "2026-04-08T13:02:56.022Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

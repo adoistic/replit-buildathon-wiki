@@ -1,0 +1,272 @@
+{
+  "id": "9ec5c493-0682-48c4-af2c-65b51bff75c3",
+  "name": "KeepsakeVault",
+  "description": "A digital scrapbook app where parents can capture children\u2019s memorable moments (quotes, photos, videos, mannerisms, funny words) with export capabilities to common formats. The core problem is that parents struggle to preserve fleeting childhood memories systematically, often relying on fragmented solutions like photo albums, social media, or notes apps that lack specialized organization for children\u2019s developmental milestones.\n\nWe're live now @ https://keepsakevault.app!",
+  "thumbnailUrl": "/objects/uploads/bfe05a99-6776-43a1-8557-69f81603f622",
+  "demoUrl": "https://childhood-archive.replit.app",
+  "replitProjectUrl": "https://replit.com/@cbutcher3/Childhood-Archive",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "46119909",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 21,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T16:24:34.923Z",
+  "updatedAt": "2026-04-16T20:34:10.223Z",
+  "tags": [
+    {
+      "id": "63dc2661-207b-4487-bbd2-eb49611b3945",
+      "name": "audio video"
+    },
+    {
+      "id": "db4c6e50-2ce7-416e-aa90-fabce9c97364",
+      "name": "kids"
+    },
+    {
+      "id": "408a6bf9-7aff-452b-8795-7bb96d59064f",
+      "name": "parenting"
+    },
+    {
+      "id": "5330bc7e-80a8-4810-a6e7-a57f0f9ee5d1",
+      "name": "family"
+    },
+    {
+      "id": "97fd84fd-a359-40e3-af07-16a6c5ea31d2",
+      "name": "family memories"
+    }
+  ],
+  "user": {
+    "id": "46119909",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Claton Butcher",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2bf5dfe5-62d1-4b48-be24-c8bd873b1b77",
+      "title": "Parents are drowning in thousands of unorganized photos and fleeting memories, so I\u2019m building QuipVault\u2014the private, AI-powered digital archive that turns your child\u2019s daily, lovable, quoteable chaos into a permanent family heirloom.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@cbutcher3/Childhood-Archive",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46119909",
+      "projectId": "9ec5c493-0682-48c4-af2c-65b51bff75c3",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:57:14.861Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:57:14.897Z",
+      "updatedAt": "2026-03-26T15:57:14.897Z"
+    },
+    {
+      "id": "dcae20e5-987c-4a94-bc10-7fc1edc6966b",
+      "title": "KeepsakeVault solves the problem of scattered and lost childhood memories by providing a centralized, secure digital time capsule for parents to curate and preserve their child\u2019s life story for future handoff.",
+      "description": "1. Full rebrand: QuipVault \u2192 KeepsakeVault\nRenamed every display string, app name, and user-facing copy across the mobile app, API, and marketing website. Bundle ID (app.quipvault) stays unchanged for App Store continuity.\n\n2. Domain & identity migration\nMigrated from quipvault.app to keepsakevault.app \u2014 email sender, API references, webhook URLs, and website all updated.\n\n3. Marketing website launched\nBuilt a full marketing site at keepsakevault.app \u2014 landing page, pricing page, privacy policy, terms of service, and account deletion page (required for Google Play compliance).\n\n4. Brand identity work\nExplored logo directions on canvas (key motifs, jewelry box, keepsake chest variants). Landed on the embroidered chest as the brand mark. The chest icon is now live in the app on both the login screen (replacing the \"KV\" circle) and the onboarding welcome screen.\n\n5. Native in-app purchases via RevenueCat\nWired up full iOS/Android IAP \u2014 entitlements (premium, family_vault), packages, and App Store product IDs configured. The app now handles purchase flow natively, syncs subscription state to the server, and falls back to Stripe for web purchasers. Security review passed.\n\n6. Annual subscription pricing\nAdded yearly plans: $49.99/yr (Premium) and $89.99/yr (Family Vault), alongside the existing monthly plans ($6.99 and $12.99). Free trial support built in \u2014 7 days on Premium Annual, 14 days on Family Vault Annual, reading directly from App Store Connect via RevenueCat.\n\n7. Paywall redesign (annual-first)\nRebuilt the paywall modal \u2014 annual plan shown as the primary gold-bordered card with a \"Best Value\" badge and trial-aware copy (\"Try free for N days\"). Monthly shown as a secondary option. Premium and Family Vault switchable in-modal.\n\n8. \"Family Vault\" naming (was \"Family Archive\")\nCompleted a full rename of all internal identifiers, Stripe metadata, RevenueCat entitlement/package IDs, TypeScript types, env vars, and seed scripts to use family_vault consistently.\n\n9. Investor pitch deck\nBuilt a 7-slide pitch deck with the Heirloom aesthetic \u2014 AI-generated imagery, Playfair Display headlines, gold/cream/navy palette. Covers: problem, solution, features, market size ($8B), business model (all three tiers), and closing.\n\n10. Admin Dashboard\nCurrently building a robust admin dashboard, Enabling us to create free user accounts, which are necessary for App Store review, track business KPIs, and various features.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@cbutcher3/Childhood-Archive",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46119909",
+      "projectId": "9ec5c493-0682-48c4-af2c-65b51bff75c3",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:56:31.137Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T05:04:16.456Z",
+      "updatedAt": "2026-04-02T15:56:31.396Z"
+    },
+    {
+      "id": "c7bc9817-99e3-41b7-a5d3-c90f3e2de459",
+      "title": "Week 3 - Launch",
+      "description": "Keepsake Vault We'll be on both app stores and the web version. We've created social media pages, will share them, and will use Facebook groups and homeschool groups we're part of, as well as our referral program.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@cbutcher3/Childhood-Archive",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "46119909",
+      "projectId": "9ec5c493-0682-48c4-af2c-65b51bff75c3",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:59:00.085Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:58:53.982Z",
+      "updatedAt": "2026-04-09T15:59:00.345Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

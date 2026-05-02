@@ -1,0 +1,278 @@
+{
+  "id": "d08b9bb3-286a-4ea5-bd03-754e5867af39",
+  "name": "Community Wayfinder",
+  "description": "Community Wayfinder - a white-label platform for real estate agents building community.\n\nCommunity Wayfinder is a personal interactive community Website and mobile apps for Real Estate Agents, integrated with social media and a CRM API.\n\nWe will provide value through free AI Agents, enabling people to explore community restaurants, neighborhoods, attractions, events, and schools integrated with social media assets and public websites. Realtors will link to their own social media, creating a feedback loop.\n\nThis will incentivize people to download the App and register, creating a Lead Magnet database and a Real Estate Funnel. \n\nUsers will register with their email address to name their personal Agent, with a seamless profile and Agent history across the website and the app(s).\n\nThe MVP website is based on my community of Port Aransas, Texas. then Apple/Android Apps.\n\nCommunity Wayfinder Developer/Architect: Will Foster, eXp Realty\n@PortABeachLife on YouTube, IG, TikTok, and X\n",
+  "thumbnailUrl": "/objects/uploads/2c7d30b2-471a-4100-89ce-8aac673cdec2",
+  "demoUrl": "https://www.PortABeachLife.Fun",
+  "replitProjectUrl": "https://replit.com/@mywillfoster/Wayfinder-AI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51534324",
+  "legacyTags": [
+    "ai agents",
+    "community website",
+    "real estate",
+    "crm connectivity",
+    "apple android apps"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:00:05.988Z",
+  "updatedAt": "2026-04-15T21:29:22.413Z",
+  "tags": [
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "b7b08787-fda8-4efd-bd54-6f7808f50e8b",
+      "name": "social media"
+    },
+    {
+      "id": "57382ffa-eb91-4e77-bf49-7a056c6eaade",
+      "name": "crm connectivity"
+    },
+    {
+      "id": "ca4d9dd8-cedc-48fd-b52f-82d9b2aa4bcd",
+      "name": "real estate"
+    },
+    {
+      "id": "e874cce4-869a-4748-a366-1b9aa0476e4f",
+      "name": "ai agents"
+    }
+  ],
+  "user": {
+    "id": "51534324",
+    "firstName": "Will",
+    "lastName": "Foster",
+    "displayName": "Will Foster",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "be402790-548b-488c-a6b2-2b0c2fb6512a",
+      "title": "Wayfinder AI is a Real Estate lead magnet that gives users an AI Agent they can name, helping them explore Port Aransas (Port A) as a visitor, buyer, or seller.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@willfoster/portawayfinderai",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51534324",
+      "projectId": "d08b9bb3-286a-4ea5-bd03-754e5867af39",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T18:48:04.294Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T16:48:26.195Z",
+      "updatedAt": "2026-03-26T18:48:04.554Z"
+    },
+    {
+      "id": "5bba1a6e-a9ed-401a-8d3f-e8ca164df38c",
+      "title": "Real Estate sales lead magnet and funnel connected to your CRM",
+      "description": "No major pivots- refinement.\n\nSlide 1 \u2014 Problem\n\u2022\tAgents buy clicks, but they do not own the customer journey.\n\u2022\tConsumers in destination markets want local discovery first and real estate second.\n\u2022\tMost agent sites feel transactional too early, so trust never forms.\n\u2022\tOur insight is that travel intent and purchase intent often start as the same conversation.\nSlide 2 \u2014 Solution\n\u2022\tWe flip the order: fun first, transaction second.\n\u2022\tThe AI guide, community content, and local utility become the top of funnel.\n\u2022\tThat creates warmer, better-profiled leads than paid portal traffic alone.\n\u2022\tPort Aransas is the test market; the scalable product is a white-label platform for agents.\nSlide 3 \u2014 MVP / Test Market\n\u2022\tThe MVP is already live and demonstrates the full thesis in one place.\n\u2022\tPort Aransas is a strong test market because tourism and real estate overlap naturally here.\n\u2022\tThe live product proves we can package local discovery, AI help, and real estate conversion in one experience.\n\u2022\tOur next job is to measure whether this behavior turns into owned leads at better economics than traditional agent funnels.\nSlide 4 \u2014 Why now\n\u2022\tAgents already spend on technology and lead generation, so this is not a behavior-change bet from zero.\n\u2022\tThe market is telling us it wants tools that save time and improve client experience.\n\u2022\tAI lets us combine local content, qualification, and conversion in one surface instead of five disconnected tools.\n\u2022\tThat makes the category feel newly possible right now.\nSlide 5 \u2014 Market\n\u2022\tThe real market is not one town; it is a white-label category for agents in lifestyle and destination markets.\n\u2022\tThere are still 1.45 million REALTORS\u00ae in the U.S., which is a large software buyer base.\n\u2022\tThe travel economy matters because attention around place and experience is enormous.\n\u2022\tPort Aransas is the wedge, not the limit.\nSlide 6 \u2014 Business model\n\u2022\tWe should sell this as software first, not as a media business first.\n\u2022\tWhite-label SaaS is the cleanest early revenue model for agents and teams.\n\u2022\tUsage-based automation can expand revenue later.\n\u2022\tThe local business and nonprofit layer adds stickiness and monetization, but it should not distract from the SaaS core.\nSlide 7 \u2014 Go-to-market\n\u2022\tWe should sell to markets where lifestyle is already the lead magnet.\n\u2022\tThat makes destination, second-home, and resort-style markets the best first customers.\n\u2022\tPort Aransas is our proof point; Gulf Coast and similar markets are the expansion path.\n\u2022\tThis is a focused wedge, not a generic national rollout.\nSlide 8 \u2014 Moat\n\u2022\tThe moat is the combination of place-specific content and intent data.\n\u2022\tEvery question, save, click, and conversion teaches the system what real demand looks like.\n\u2022\tCRM outcomes make the data more valuable than simple pageview analytics.\n\u2022\tOver time this becomes a smarter funnel, not just a prettier website.\nSlide 9 \u2014 Recommended pivots\n\u2022\tTo increase desirability, the MVP should evolve from one market site into a repeatable platform.\n\u2022\tA persistent user profile will make the product feel more like an assistant and less like a one-visit site.\n\u2022\tThe nonprofit and local business layer deepens local value before a real estate transaction exists.\n\u2022\tCRM sync and nurture automation are essential because agents pay for outcomes, not just captured emails.\nSlide 10 \u2014 Build-a-thon / Angel story\n\u2022\tThe right frame for this stage is not massive traction; it is a clear wedge and a believable expansion path.\n\u2022\tFor judges, we want them to see a live product with a smart insight.\n\u2022\tFor angels, we want them to see the repeatable platform inside the local MVP.\n\u2022\tThe immediate ask is pilots, design partners, and early angel support to validate the category.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mywillfoster/Wayfinder-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51534324",
+      "projectId": "d08b9bb3-286a-4ea5-bd03-754e5867af39",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T16:00:56.426Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T15:37:02.654Z",
+      "updatedAt": "2026-04-02T16:00:56.879Z"
+    },
+    {
+      "id": "7c6c9576-b074-488f-9f25-648de9e03aba",
+      "title": "Week 3 - Launch",
+      "description": "I entered the Content Challenge to help make a buy-in video to my socials- @PortABeachLife at YT, IG, TikTok, and X... 10,000's of followers, to help me bend and break the website. Then the Apps.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51534324",
+      "projectId": "d08b9bb3-286a-4ea5-bd03-754e5867af39",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:52:15.408Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T16:48:42.133Z",
+      "updatedAt": "2026-04-09T15:58:31.372Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

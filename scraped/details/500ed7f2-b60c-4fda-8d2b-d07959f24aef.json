@@ -1,0 +1,278 @@
+{
+  "id": "500ed7f2-b60c-4fda-8d2b-d07959f24aef",
+  "name": "Momentum - Energy-aware planning",
+  "description": "Most planning tools help you optimise your schedule. Momentum helps you understand it. Built around a simple insight: energy is the missing variable in every planning tool people actually use. Not time. Not priority. Energy. It fluctuates daily, affects everything, and no existing tool accounts for it.\n\nPlan your week around realistic energy capacity, adapt as things change, reflect on how it actually felt, and bring those learnings into the following week.\n\n- The Why: Energy. Visibility. Reflection.\n- The What: Most planners capture your week. Momentum helps you complete it.\n- The How: Plan, adapt, reflect, learn.\n\nShaped by my own experience of burnout and overcommitment, and influenced by three disciplines that already apply this thinking: burnout recovery practices, athletic training load management, and product sprint planning.\n\n\n**User**\nPeople navigating full modern lives who keep wondering why their weeks collapse despite good intentions. Whether that's balancing work, workouts, social commitments, or all three.\n\n**Goal**\nA weekly rhythm that's realistic and repeatable. Not a perfect plan, but one that can absorb change without collapsing. And one that gets smarter the longer you use it.\n\n**What's broken**\nPlanning tools optimise for output. More done, fewer skipped, better streaks. They rarely surface:\n\nEnergy misalignment, Patterns of avoidance, The role of recovery\nWhy the same things keep getting skipped\n\nFailure mode: \nOver-planning. one disruption. cascading reschedules. overwhelm. abandonment.\n",
+  "thumbnailUrl": "/objects/uploads/b47704dd-1cbf-4286-a4ae-c2d6c2f4007a",
+  "demoUrl": "https://momentumplanner.co",
+  "replitProjectUrl": "https://replit.com/@beegravy/Momentum-Energy-awareness-planner",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "54308972",
+  "legacyTags": [
+    "#planner",
+    "#burnout",
+    "#productivity",
+    "#journaling",
+    "#ai&health"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 40,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T21:06:55.783Z",
+  "updatedAt": "2026-04-16T20:47:57.849Z",
+  "tags": [
+    {
+      "id": "b89a2fa6-286f-45fd-91cd-f4bc8165b8f5",
+      "name": "wellbeing"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "20b66800-2274-4274-be79-346ccd3f02c2",
+      "name": "planner"
+    },
+    {
+      "id": "9e880827-b372-41cd-b2da-cec4ae19674a",
+      "name": "journaling"
+    },
+    {
+      "id": "5a04190d-3599-434f-9cb5-e9ae7c3a68cc",
+      "name": "ai health"
+    }
+  ],
+  "user": {
+    "id": "54308972",
+    "firstName": "Billie",
+    "lastName": "Gray",
+    "displayName": "Billie Gray",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIrVfRINVhDpYYfGGY8lWrGDzS436S94AoQGp_faLrzcWUecg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "1cdb9343-3d92-4b71-b36f-51e598eccbe9",
+      "title": "weekly planning based on energy to avoid burnout and cancelling plans",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@beegravy/Energy-Planner",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54308972",
+      "projectId": "500ed7f2-b60c-4fda-8d2b-d07959f24aef",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T21:00:47.115Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T21:38:31.216Z",
+      "updatedAt": "2026-03-26T21:00:47.532Z"
+    },
+    {
+      "id": "1a8cb133-e16a-48f4-ad04-e76b26ebebbc",
+      "title": "Most people plan their week around time, not energy. When life gets in the way and the plan falls apart, Momentum helps you understand why, adapt without guilt, and build a rhythm that actually lasts.",
+      "description": "NO PIVOT - In week one I jumped straight into the product to get a prototype of the core functionality up and working with a design already in my head. Having an early proto helped me refine the product, and test with a few real users beyond myself to get early insights.\n\nThis week I pulled back a bit first and did the framing work properly. I defined the MVP scope, and built out the landing page to communicate what Momentum actually is and who it's for. Then switched back to building. \nThis week, Reppi and I have shipped cross device syncing (sign up), progress updates, weekly reflection and AI summary features, and tightened up the task system.\n\nI've made the call to cut the day view, deeper insights and paid plans from v1. \nThe weekly planning and reflection concept is the core for now, and I want to validate that before adding too many layers.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@beegravy/Momentum-Energy-awareness-planner",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54308972",
+      "projectId": "500ed7f2-b60c-4fda-8d2b-d07959f24aef",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T13:09:27.219Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T07:13:14.557Z",
+      "updatedAt": "2026-04-02T13:09:27.624Z"
+    },
+    {
+      "id": "fbe563a8-7055-4ae3-a7ed-e3225bf39949",
+      "title": "Week 3 - Launch",
+      "description": "I have shared the building of this project on my social networks (Linked in, Instagram)\n\n**Distribution this week:**\n- LinkedIn official launch post \n- Dense Discovery post on my profile\n- Post on reddit wellness and productivity communities. \n- Facebook and instagram launch posts\n- I will get my social network to cross post to their networks\n- Reach out to newsletter and website (the Good list)\n\n**Opportunities:**\n- I have reached out to Dense Discovery for a feature, a highly engaged community of 50k users (most likely target audience) \n- I was contacted by a podcast to do a feature on energy awareness and planning (thats nieche)",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@beegravy/Momentum-Energy-awareness-planner",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "54308972",
+      "projectId": "500ed7f2-b60c-4fda-8d2b-d07959f24aef",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:55:26.374Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T18:33:52.725Z",
+      "updatedAt": "2026-04-09T15:55:26.699Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

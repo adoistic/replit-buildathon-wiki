@@ -1,0 +1,256 @@
+{
+  "id": "fe1df509-a482-4a52-a06a-37b197a819dc",
+  "name": "Diabetts",
+  "description": "This project is very close to my heart. Three years ago, my son was diagnosed with diabetes, and our family experienced the ups and downs of managing the condition. We quickly realized that essential equipment and accessories are often overpriced, not always available, and rarely designed with children and parents in mind.\n\nMy wife and I decided to change that. Dia Betts is an online store dedicated to making life easier for diabetics and their families. Our mission is to provide affordable, accessible, and thoughtfully designed products \u2014 from essential supplies to custom gear for kids and parents \u2014 all in one place. By offering competitive prices and tailored solutions, we aim to remove barriers and give families peace of mind, knowing they can access what they need without compromise.\n\nTechnical Implementation:\n\nBackend Development: Built with modern frameworks, integrating Stripe and AddPay for secure, flexible payment processing.\n\nCore Features: Product catalog, user-friendly checkout, subscription options, and inventory management.\n\nScalability: Designed to grow with the community, leveraging cloud hosting and database solutions.\n\nFuture Enhancements: Personalized recommendations, loyalty rewards, and community-driven content.\n\nImpact:  \nDia Betts is more than just a shop; it\u2019s a commitment to community, empathy, and innovation. Through this platform, we want to empower families like ours to focus less on costs and availability, and more on living full, healthy lives",
+  "thumbnailUrl": "/objects/uploads/1dd27c49-4f6f-4501-b907-3da9466ea7b5",
+  "demoUrl": "https://dia-betts.replit.app/",
+  "replitProjectUrl": "https://replit.com/@serverffdsa/Dia-betts",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "44748120",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 25,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T08:49:15.994Z",
+  "updatedAt": "2026-04-16T13:15:43.684Z",
+  "tags": [
+    {
+      "id": "4ec2aa1f-2724-4f8a-96c8-c89fd91c3f95",
+      "name": "dia betts"
+    }
+  ],
+  "user": {
+    "id": "44748120",
+    "firstName": "Jaco",
+    "lastName": "Nell",
+    "displayName": "Jaco Nell",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1769070342859_d66726fb6f97db64e0c519690b321071.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6ecd716b-10cb-485a-9de9-d782bc54253f",
+      "title": "Building the Online store from start to finish, but too incorporate some of the plug ins like stripe, and also some of my other projects like lynxgauge CRM to help orders. Also not sure how to upload an explainer video on youtube",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44748120",
+      "projectId": "fe1df509-a482-4a52-a06a-37b197a819dc",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T06:24:04.715Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T06:24:04.750Z",
+      "updatedAt": "2026-03-26T11:14:45.804Z"
+    },
+    {
+      "id": "8f21e93a-a4a5-4d08-97de-577ddf380e0e",
+      "title": "Our focus is to support newly diagnosed and diabetic patients by offering not just affordable products, but solutions that make their lives easier and more comfortable.",
+      "description": "We decided to Split the Backend and Customer oreders. etc. To make the back end a lighter, and we incorporated some of our other Replit Program.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@serverffdsa/Dia-betts",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44748120",
+      "projectId": "fe1df509-a482-4a52-a06a-37b197a819dc",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T07:03:37.694Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T09:28:19.681Z",
+      "updatedAt": "2026-04-01T07:03:38.351Z"
+    },
+    {
+      "id": "de7192dd-79e9-463a-aef6-20b73c0f9d19",
+      "title": "Week 3 - Launch",
+      "description": "Dia Betts Marketing Strategy\n\n1. Audience Persona\nPrimary: Parents of children newly diagnosed with diabetes, plus young adults (teens\u201320s) learning to manage their condition.\n\nSecondary: Extended family members and caregivers who want to support.\n\n2. Value Proposition\n\u201cDia Betts supports families and young people navigating diabetes with affordable products, practical guidance, and a caring community.\u201d\n\nEmphasize family support, education, and empowerment.\n\n3. Goals (First 6 Months)\nBuild trust with parents and young adults.\n\nReach 1,000 followers on Instagram (youth-focused) and Facebook (parent-focused).\n\nCreate 3 educational resources (guides, infographics, or short videos).\n\nGenerate 500 newsletter sign-ups with a \u201cFamily Starter Pack\u201d incentive.\n\n4. Channels\nInstagram & TikTok: For younger audience \u2014 short, relatable content (tips, lifestyle hacks, myth-busting).\n\nFacebook: For parents \u2014 community support, product info, educational posts.\n\nWhatsApp Business: Direct communication for parents (easy ordering, quick answers).\n\nEmail Newsletter: Family-focused guides, recipes, and product highlights.\n\n5. Content Strategy\nEducational: \u201cHelping Your Child Adjust to Diabetes\u201d or \u201cTop 5 School Lunch Tips.\u201d\n\nYouth Engagement: Fun reels like \u201cDiabetic-friendly snack hacks\u201d or \u201cDay in the life with diabetes.\u201d\n\nCommunity Stories: Parents sharing how Dia Betts helped their child.\n\nVisuals: Bright, approachable branding with family-friendly tone.\n\n6. Campaign Ideas\nLaunch Campaign: \u201cDia Betts \u2013 Supporting Families, Empowering Kids.\u201d\n\nMonthly Theme: e.g., \u201cApril: School Lunch Solutions,\u201d \u201cMay: Youth Empowerment.\u201d\n\nInteractive Campaign: Q&A sessions with a dietician or young diabetic ambassador.\n\nStarter Pack Giveaway: Free downloadable guide for parents + discount code for first purchase.\n\n7. Timeline (First 3 Months)\nWeek 1\u20132: Launch Instagram & Facebook with family-focused branding.\n\nWeek 3\u20134: Post 3x weekly (mix of parent tips + youth reels).\n\nMonth 2: Run a small ad campaign targeting parents of diabetic kids in Gauteng & Western Cape.\n\nMonth 3: Introduce \u201cFamily Starter Pack\u201d incentive + first live Q&A session.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@serverffdsa/Dia-betts",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "44748120",
+      "projectId": "fe1df509-a482-4a52-a06a-37b197a819dc",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T09:59:39.361Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T09:02:21.198Z",
+      "updatedAt": "2026-04-08T09:59:39.750Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

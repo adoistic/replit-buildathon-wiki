@@ -1,0 +1,254 @@
+{
+  "id": "6b183fc4-94e4-456a-9e22-153da7d82a50",
+  "name": "Lavish AI Lounge",
+  "description": "Lavish AI Beauty Lounge is an AI-powered skin analysis platform that helps users understand their skin concerns and connects them with the right aesthetic treatments at spas near them. Users scan their face through a mobile app, receive a personalized analysis with treatment recommendations, and can submit a consultation request directly to a local spa \u2014 with their skin summary automatically included. On the other side, spas subscribe to the platform to receive those pre-qualified leads, manage their service menu, and track client progress through follow-up scans shared after appointments. The result is a two-sided platform that drives new clients to spas while giving users a guided, personalized path to the aesthetic treatments that are right for them.",
+  "thumbnailUrl": "/objects/uploads/8b107a7c-95e2-4316-91c7-3e8982cff30a",
+  "demoUrl": "https://lavish-ai-beauty-lounge.replit.app/",
+  "replitProjectUrl": "https://replit.com/@kmenz99/LAVISH-AI-Beauty-Lounge",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55659109",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 4,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:45:42.257Z",
+  "updatedAt": "2026-03-27T06:57:46.427Z",
+  "tags": [
+    {
+      "id": "fb190839-4b04-40b8-9bbb-daf51876da05",
+      "name": "scan"
+    },
+    {
+      "id": "7912af12-840a-45cc-8cf7-459b239783df",
+      "name": "beauty"
+    },
+    {
+      "id": "73ddfd94-04fc-46e9-a3ba-741ddff4573f",
+      "name": "spa"
+    },
+    {
+      "id": "95e051d3-81d6-4016-b65d-3a48df183a01",
+      "name": "aesthetic"
+    },
+    {
+      "id": "f3ad4bc2-33df-40b9-90c0-2d1ea18ea3ad",
+      "name": "skin"
+    }
+  ],
+  "user": {
+    "id": "55659109",
+    "firstName": "Kyle",
+    "lastName": "Mensing",
+    "displayName": "Kyle Mensing",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJjGGuoph9NEEiZ5AgV3ywXSRezuZa6Xj7bnbRfIF5_08jeVQ=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "5b26b179-1bec-4b13-a189-7cb9e7b43d73",
+      "title": "Matching Med Spa owners and clients based on scan suggestions, services offered, and distance to each other.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kmenz99/LAVISH-AI-Beauty-Lounge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55659109",
+      "projectId": "6b183fc4-94e4-456a-9e22-153da7d82a50",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T00:31:34.020Z",
+      "isLate": false,
+      "createdAt": "2026-03-27T00:31:31.857Z",
+      "updatedAt": "2026-03-27T00:31:34.289Z"
+    },
+    {
+      "id": "7320a8c3-605e-47d6-b780-7f1487c2da84",
+      "title": "Lavish AI is an app I built this week that connects people who want personalized skincare advice with nearby spas and medical aesthetic clinics.",
+      "description": "Here's how it works: a consumer opens the mobile app, takes a few photos of their face making different expressions, and an AI analyzes their skin \u2014 scoring things like hydration, texture, and tone. The app then shows them nearby spas that specialize in treating their specific concerns, and the consumer can send their skin analysis directly to up to 3 spas as a consultation request. The spa sees the full skin report before the first conversation, so no time is wasted.\n\nThere are two sides to the business: consumers pay a small monthly fee for unlimited scans, and spas pay a monthly or yearly subscription to receive those inbound leads.\n\nDid I pivot this week? Yes, a few small tweaks after talking with a spa owner and my business partner in depth about what she needs and wants in this tool.\n\nWe changed from one scan to 4 with different expressions, but everything else \u2014 the AI skin analysis, the spa dashboard, the lead pipeline \u2014 stayed true to the original plan.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kmenz99/LAVISH-AI-Beauty-Lounge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55659109",
+      "projectId": "6b183fc4-94e4-456a-9e22-153da7d82a50",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:25:21.733Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T00:56:53.520Z",
+      "updatedAt": "2026-04-02T15:25:22.060Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

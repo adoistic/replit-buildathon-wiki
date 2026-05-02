@@ -1,0 +1,272 @@
+{
+  "id": "d320018e-0165-45ab-b456-c71156170ac7",
+  "name": "BaitShield > Call Agent > Scambaiting Defense > anti-Vishing > anti-Voice-Cloning > Call-Filtering",
+  "description": "BaitShield is an AI-powered call agent designed to block and actively answer scam calls.\n\nBaitShield offers a comprehensive suite of defensive features, including:\n- scambaiting defense and anti-scam protection\n- anti-vishing and anti-voice-cloning technology\n- advanced call-filtering\n- community engagement and gamification\n\nInstead of ringing your phone, suspicious calls are intercepted by an AI voice agent that poses as a believable decoy, keeps scammers talking, wastes their time, and gathers useful intelligence, giving you the extra satisfaction of hearing their growing frustration.\n\nWhen a call looks legitimate, BaitShield quickly hands it back to you so you never miss your doctor, courier, or kids\u2019 school. \n\nWhen it\u2019s a scam, the AI switches into scambaiting mode: it follows the script just enough to waste time, loops the conversation into safe dead ends, and extracts details like callback numbers or payment instructions for reporting.\n\nThe goal is simple: protect your attention, protect vulnerable relatives, and quietly make scam operations less profitable, one wasted call at a time.\n\nEverything has been built end-to-end on Replit: website, video, slide deck, and the iOS/Android app.\n\n=====\n04.17 UPDATE \u2192 Partnered with Telnyx for full tech stack voice architecture.\n04.12 UPDATE \u2192 Refined business strategy and marketing plan. New use case for Enterprise security.\n04.08 UPDATE \u2192 New video presentation: how the app works, the tech stack behind it, and the personal story that inspired BaitShield.\nURL \u2192 https://share.descript.com/view/b8OOxRfxYkw\n03.30 UPDATE \u2192 app v.0.95 improved tech stack to reduce costs without compromising call quality.\n03.29 UPDATE \u2192 app v.0.9 now available to test on Expo Go.\n03.28 UPDATE \u2192 new technical architecture section published on the website.\n03.26 UPDATE \u2192 added app demo to showcase the iOS UI/UX. ",
+  "thumbnailUrl": "/objects/uploads/fd2be918-a0bd-43ad-871d-56f2c28b3204",
+  "demoUrl": "https://baitshield.com",
+  "replitProjectUrl": "https://replit.com/@matteo-global/BaitShield-App-Videos-Pitch-Deck",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "Scam the Scammer",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40853323",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 25,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:47:39.775Z",
+  "updatedAt": "2026-04-17T18:58:32.914Z",
+  "tags": [
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    },
+    {
+      "id": "67687361-2243-460b-a7be-9852cc3df11c",
+      "name": "scambaiting"
+    },
+    {
+      "id": "8f35a4a0-f1b8-40e8-b5ce-75b9ecadb7bb",
+      "name": "call protection"
+    },
+    {
+      "id": "480760bf-57a9-482a-98ed-bde07e1a18f6",
+      "name": "anti scam"
+    },
+    {
+      "id": "18c07a92-c881-4989-b14f-d51c5169abde",
+      "name": "voice agent"
+    }
+  ],
+  "user": {
+    "id": "40853323",
+    "firstName": "Matteo",
+    "lastName": "G",
+    "displayName": "Matteo G",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774372385628_bd4ffb235f4ef5daa6b55712b145b7e2.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "94764dda-f3d2-4ce4-a172-2b38d39b30c1",
+      "title": "BaitShield targets a growing market of consumers seeking active defense against the 148% surge in AI-impersonation scams.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40853323",
+      "projectId": "d320018e-0165-45ab-b456-c71156170ac7",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T22:12:40.254Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T17:03:28.097Z",
+      "updatedAt": "2026-03-25T22:12:40.254Z"
+    },
+    {
+      "id": "8414daec-6621-4f85-bfcb-c0d8fb324b03",
+      "title": "Phone users are overwhelmed by scam calls, we need a way to automatically screen them out without missing legitimate ones and actually enjoy doing it!",
+      "description": "No fundamental pivot this week: the core idea remains an OS\u2011integrated Call Concierge that detects scam calls and hands them to an AI voice persona to waste scammers\u2019 time while preserving legitimate calls for the user, and have fun while doing that.\n\nThis week\u2019s update was a technical and commercial refinement: I completed the MVP implementation across Android and iOS, audited the infrastructure (many times!), and designed lower\u2011cost back\u2011end stacks to reduce end-user per\u2011minute operating costs by roughly 60\u201370% while keeping the same user experience.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40853323",
+      "projectId": "d320018e-0165-45ab-b456-c71156170ac7",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T21:13:26.060Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T16:25:35.094Z",
+      "updatedAt": "2026-04-02T15:51:24.647Z"
+    },
+    {
+      "id": "acb0fcd8-1367-42cf-ab61-7ca0bad815bd",
+      "title": "Week 3 - Launch",
+      "description": "==== MARKET ====   \nThe Go-to-Market > Where and Why\nI will start where intent is highest: the app stores. My primary distribution is through App Store and Google Play search (ASO) around terms like \u201cscam call blocker\u201d, \u201cAI call screener\u201d, and \u201cspam protection\u201d, supported by a strong listing, video preview, and reviews.\nFrom there, I will layer on trust\u2011led organic growth (scam education content, a Scam Intelligence email brief, and founder\u2011led storytelling) plus creator partnerships with scambaiters and cybersecurity influencers who already speak to our ideal users.\n\nOnce I see healthy conversion and retention, I will scale Apple Search Ads and Google UAC on the best\u2011performing keywords, and in parallel, explore distribution partnerships with telcos and senior\u2011focused services where BaitShield can be offered as an add\u2011on safety layer.\n\n==== MARKETING ====\nThe Growth Engine > What and How\nThe focus is trust, protection, and agency, not just \u201cAI coolness.\u201d I want to position BaitShield as an AI call concierge that actively defends \"you and your family\", showing clear before/after outcomes: fewer risky calls reaching the user, more scammer time wasted, and more intelligence feeding back into the community.\n\nTactically, the marketing mix will be:\n- Win intent: ASO and search\u2011led acquisition for people already looking for protection.\n- Earn trust: education, transparent explanations of how we handle data, and visible results (XP, scammer minutes wasted, reports filed).\n- Build proof quickly: early user testimonials, scambaiter content, and small \u201cwins\u201d that are easy to share.\n\nThat mix makes the story resonate with consumers, investors, and potential partners.\n\n==== AUDIENCE ====\nThe Human Element > Focus and Output\nThree primary B2C groups:\n- Vulnerable or high\u2011risk individuals \u2013 older users and their caregivers, as well as people already targeted by repeated scam calls (like myself, receiving 2\u20133 scam or spam calls a day after my identity was leaked on the dark web).\n- High\u2011exposure professionals and small business owners \u2013 anyone who must answer unknown numbers but wants a smart safety layer between them and scammers.\n- Security\u2011conscious early adopters and scambaiting fans \u2013 people who enjoy \u201cfighting back\u201d and are motivated by the idea of wasting scammers\u2019 time and generating better intelligence.\n\nTwo secondary B2B groups:\n- Telecom operators and MVNOs, banks and fintechs dealing with APP fraud, and fraud\u2011prevention / cybersecurity vendors who can plug BaitShield\u2019s intelligence and call\u2011screening into their own offerings.\n- Regulators, consumer\u2011protection bodies, and the press, where we\u2019re not selling a product but building category awareness and trust that helps every other channel perform better.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@matteo-global/BaitShield-App-Videos-Pitch-Deck",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40853323",
+      "projectId": "d320018e-0165-45ab-b456-c71156170ac7",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:43:01.721Z",
+      "isLate": false,
+      "createdAt": "2026-04-06T23:04:11.244Z",
+      "updatedAt": "2026-04-09T15:43:02.116Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "70c1669c-4710-41cd-9469-420c6ec27b03",
+  "name": "Aithlete",
+  "description": "About this project\nAiThlete \u2014 Your AI-Powered Fitness Companion\nAiThlete is a full-featured, multilingual fitness platform. It combines AI-driven coaching with social fitness features to create a comprehensive workout experience.\n\nCore Features\nAI Trainer Chat \u2014 A conversational AI coach  that provides personalized workout advice, exercise guidance, and motivation in real-time.\nWorkout Logging \u2014 Track strength and cardio workouts with detailed exercise entries (sets, reps, weight, distance), organized by muscle group with full history and analytics.\nAI Food Scanner \u2014 Snap a photo of your meal and get instant calorie and macro breakdowns (protein, carbs, fat) using AI image analysis.\nCalorie Tracker \u2014 Set daily calorie goals, log meals manually or via the AI scanner, and monitor your nutrition with visual progress tracking.\nAI Gym Environment Scanner \u2014 Photograph gym equipment and receive AI-generated exercise suggestions tailored to available machines.\nAI Diet Plan Generator \u2014 Get personalized meal plans with shopping lists based on your fitness goals.\nSocial Wallboard (Tips & Tricks) \u2014 A community feed where users share fitness tips, with reactions, comments, and post privacy controls.\nFriends & Messaging \u2014 Add friends, view their workout activity, and communicate via a real-time private messaging system with read receipts and notifications.\nTraining Events \u2014 Create and join group training sessions with location, date, and participant limits.\nMultilingual Support \u2014 Full localization in English, Swedish, Persian with RTL support.\nAdmin Dashboard \u2014 User management, content moderation, report handling, and broadcast notifications.\nProfile Management \u2014 Customizable profiles with avatars, usernames, birth dates, password changes, and account deletion.\n\n\nStats\n40 registered users\n18+ database tables with full Row-Level Security\n6 backend functions for AI features and data processing\nFully responsive design (mobile, tablet, desktop)",
+  "thumbnailUrl": "/objects/uploads/5642a660-f993-40c6-a35a-c6d2ca708ee1",
+  "demoUrl": "https://aithlete.se/",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49219725",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-27T09:51:17.442Z",
+  "updatedAt": "2026-04-07T09:08:17.960Z",
+  "tags": [
+    {
+      "id": "bb77b8a4-e4a7-4275-b624-2ff9be2fa9a7",
+      "name": "ai agent"
+    },
+    {
+      "id": "c4621c58-c394-48ef-a084-055251f834d7",
+      "name": "coach"
+    },
+    {
+      "id": "c41fe138-be32-40c0-9f34-12e35cae5762",
+      "name": "health"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "f4988493-6b73-4879-874b-8b5568bf105d",
+      "name": "fitness"
+    }
+  ],
+  "user": {
+    "id": "49219725",
+    "firstName": "Milad",
+    "lastName": "Papoli",
+    "displayName": "Milad Papoli",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIASKt5jkixeFDvZTKKcemSwaAZcEvrtlPXmvnSZW-qg21yOg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "c2ae2a31-814b-4120-8874-7040e140c1e6",
+      "title": "People struggle to stay consistent with their fitness goals because existing tools are scattered across multiple apps, lacking personalized AI guidance and social accountability in one unified experience",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49219725",
+      "projectId": "70c1669c-4710-41cd-9469-420c6ec27b03",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-30T08:50:01.477Z",
+      "isLate": true,
+      "createdAt": "2026-03-30T08:49:58.940Z",
+      "updatedAt": "2026-03-30T08:50:02.144Z"
+    },
+    {
+      "id": "dac88626-8c41-480b-b096-3e1bcbb1ffce",
+      "title": "People struggle to stay consistent with their fitness goals because existing tools are scattered across multiple apps, lacking personalized AI guidance and social accountability in one unified experience",
+      "description": "This week we added a logout button to the main header, fixed overlapping UI elements between the calorie tracker and chat on mobile/tablet viewports, ensured the floating action menu appears consistently across all screen sizes, and optimized the layout so all key buttons remain visible without scrolling on tablet. \nTesting elements.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49219725",
+      "projectId": "70c1669c-4710-41cd-9469-420c6ec27b03",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T08:59:39.299Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T08:59:35.927Z",
+      "updatedAt": "2026-04-01T15:15:36.359Z"
+    },
+    {
+      "id": "6f2cd52b-481a-49a9-b93b-ba56a8445ff1",
+      "title": "Week 3 - Launch",
+      "description": "We're distributing AiThlete through direct web access at aithlete.se, sharing on social media (LinkedIn, X), and leveraging word-of-mouth within fitness communities. The app is a PWA-ready web app, making it instantly accessible on any device without app store friction. We plan to grow through community features like the social wallboard, friend activity feeds, and shared training events turning every user into a distribution channel.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49219725",
+      "projectId": "70c1669c-4710-41cd-9469-420c6ec27b03",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-07T09:10:55.213Z",
+      "updatedAt": "2026-04-07T09:34:28.799Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

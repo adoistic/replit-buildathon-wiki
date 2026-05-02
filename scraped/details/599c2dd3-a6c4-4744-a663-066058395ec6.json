@@ -1,0 +1,272 @@
+{
+  "id": "599c2dd3-a6c4-4744-a663-066058395ec6",
+  "name": "AGORA: The AI debate forum",
+  "description": "Enter the AGORA; \nA virtual space for debaters, activists and anyone who fears public speaking to practice their debating skills through gamified debates against an AI adversary!\n\nFeatures:\n- AI Adversary; Always adopts a counter view point to the user\n- Rhetorical flagging: critiques and comments on your debate performance live\n- Rhetorical Armoury: Review your debate skills and learn tools to help you get your ideas across\n- Gamefied system: Debates are treated like a game, letting users capture their growth with levels, badges and awards\n\nHelping people better understand and argue their view points\nA tool for an age where critical thinking is a dying skill",
+  "thumbnailUrl": "/objects/uploads/bf86943b-7b02-4c0f-b464-bd33c3df45b0",
+  "demoUrl": "https://agoradebate.replit.app/",
+  "replitProjectUrl": "https://replit.com/@mccoffeeee/Debate-Agora",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48127168",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 12,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T14:12:04.359Z",
+  "updatedAt": "2026-04-08T15:37:18.139Z",
+  "tags": [
+    {
+      "id": "a0f7f854-452d-4d9a-a096-6041dc836199",
+      "name": "game"
+    },
+    {
+      "id": "ebf1a59f-9ea9-4496-b84d-522df9d00b09",
+      "name": "debates"
+    },
+    {
+      "id": "3285d77c-5a5b-4588-bb29-3bb9f3398a3a",
+      "name": "social skills"
+    },
+    {
+      "id": "51503445-2c02-44e8-b871-46acea6f7b72",
+      "name": "human connection"
+    },
+    {
+      "id": "de20af65-ad67-4b33-8b0f-7ad5b5a898c1",
+      "name": "social impact"
+    }
+  ],
+  "user": {
+    "id": "48127168",
+    "firstName": "L",
+    "lastName": "M",
+    "displayName": "Mccoffeeee",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a3f48ad0-2422-4f49-8675-57eceb52ee97",
+      "title": "Help debaters improve their critical thinking and public speaking skills by facing an AI adversary",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mccoffeeee/Debate-Agora",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48127168",
+      "projectId": "599c2dd3-a6c4-4744-a663-066058395ec6",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-29T21:58:48.587Z",
+      "isLate": true,
+      "createdAt": "2026-03-26T23:53:09.890Z",
+      "updatedAt": "2026-03-29T21:58:48.853Z"
+    },
+    {
+      "id": "b34f4e79-3a1b-476d-b27a-1255d62395c3",
+      "title": "Critical thinking is a dying skill. We want to foster thoughtful debate in a polarized age",
+      "description": "I created 3 apps as a part of my brainstorming process. I intend to complete all 3 later.\n1. LiveJAM: A social networking application for creatives to  link up and create collaborative work IRL\n2. AGORA Debate: A debate paltform to build critical thinking and public speaking skills through live debate.\n3. Sergeant: Pomodoro app with excercises to improve and maintain your health when working a deskjob\n\nI settled on AGORA, as the most achievable and fun idea of the bunch.\nI had mockups done last week, and began implementing the key debate (gameplay) loop this week as well as profile pages.\nThe gameplay loop is working well and features engaging, ballatro style pop up cards and live scoring.\nAfter discussing with friends and other in the Discord, it's clear a multi-player debate forum is a popular feature. This will be built out as well",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@mccoffeeee/Debate-Agora",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48127168",
+      "projectId": "599c2dd3-a6c4-4744-a663-066058395ec6",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:54:02.113Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T11:46:44.662Z",
+      "updatedAt": "2026-04-02T15:54:02.439Z"
+    },
+    {
+      "id": "e2782cfb-e789-475c-9883-85e7107586ef",
+      "title": "Week 3 - Launch",
+      "description": "Reaching out to creators in the political debate space (youtube, IG etc.) - Micro influencers\nPosting on Twitter",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48127168",
+      "projectId": "599c2dd3-a6c4-4744-a663-066058395ec6",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-07T08:36:53.942Z",
+      "updatedAt": "2026-04-07T08:36:53.942Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

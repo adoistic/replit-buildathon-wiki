@@ -1,0 +1,272 @@
+{
+  "id": "678566f0-ed8d-46df-847f-69d10c20c433",
+  "name": "Workflow Translator",
+  "description": "For small business owners and operators who don\u2019t have clearly defined systems:\n\nWorkflow Translator is an agentic workflow tool that converts unstructured business processes into structured systems with clear logic, gaps, and actionable recommendations.\n\nUsers input a plain-language description of how they currently handle a workflow. The system interprets that input and generates a structured analysis including workflow stages, step-by-step process flow, identified gaps and friction points, recommended system structure, and prioritized improvements.\n\nThe concept is designed for small teams, operators, and founders who often run processes without formal systems. By translating informal workflows into structured outputs, the tool makes operational issues visible and provides a foundation for better tracking, consistency, and decision-making.\n\nTo increase realism and clarity, the output incorporates analyst-style reasoning. It classifies the process type, identifies a primary failure mode, and includes assumptions derived from the input. Recommendations are intentionally grounded and flexible, avoiding overly prescriptive or tool-specific solutions.\n\nThe interface prioritizes usability and clarity, with a single input, a structured results dashboard, and clearly defined sections. A lightweight usage limit ensures accessibility while managing compute resources.\n\nThis project demonstrates how AI can be used not just to generate content, but to structure and analyze real-world business processes in a practical, usable way.",
+  "thumbnailUrl": "/objects/uploads/5425cb15-0cbf-4d36-9099-9857eb5b1737",
+  "demoUrl": "https://workflow-translator.replit.app/",
+  "replitProjectUrl": "https://replit.com/@52059074/Workflow-Translator",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "52059074",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 32,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-05T20:36:21.152Z",
+  "updatedAt": "2026-04-09T08:35:04.826Z",
+  "tags": [
+    {
+      "id": "054b3a48-5147-46f6-9de8-b882cd4a0d5b",
+      "name": "workflow"
+    },
+    {
+      "id": "bb77b8a4-e4a7-4275-b624-2ff9be2fa9a7",
+      "name": "ai agent"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "ba2e91f7-3b74-4cbc-9931-69eec9d32df7",
+      "name": "automation"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    }
+  ],
+  "user": {
+    "id": "52059074",
+    "firstName": "Amy",
+    "lastName": "Frank",
+    "displayName": "Amy Frank",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ7bFW6naaxVqzCtvOAEw_tf_Z7Tr8JZysZ7nR0tHKl6uBjWuNX=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f1c38458-69d0-4db5-b5a8-5b59d67bc338",
+      "title": "Small businesses run on messy, undocumented processes, leading to inconsistency, errors, and no clear way to improve operations.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@52059074/Workflow-Translator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52059074",
+      "projectId": "678566f0-ed8d-46df-847f-69d10c20c433",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-06T22:01:50.367Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T22:01:46.969Z",
+      "updatedAt": "2026-04-06T22:01:50.629Z"
+    },
+    {
+      "id": "96ae088d-ea28-4e08-86bf-284c6637ffbd",
+      "title": "Small service businesses manage bookings, scheduling, and payments across disconnected tools, leading to lost information, inconsistent communication, and no reliable source of truth.",
+      "description": "No major pivot this week. I focused on refining the core experience and presenting the output more clearly, including adding a structured pitch deck to communicate the product and its value.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@52059074/Workflow-Translator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52059074",
+      "projectId": "678566f0-ed8d-46df-847f-69d10c20c433",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-06T23:20:47.199Z",
+      "isLate": true,
+      "createdAt": "2026-04-06T23:20:43.426Z",
+      "updatedAt": "2026-04-06T23:20:47.460Z"
+    },
+    {
+      "id": "5304f306-27d5-4bce-9046-342808852565",
+      "title": "Week 3 - Launch",
+      "description": "I\u2019m focusing distribution on service-based small businesses that currently run operations across fragmented tools (texts, spreadsheets, and manual coordination), where the pain is immediate and visible.\n\nMy approach is to demonstrate the product through real workflows rather than abstract explanations. I\u2019m sharing short demo videos, structured output examples, and a concise pitch deck to show the before \u2192 after transformation clearly.\n\nInitial distribution channels include:\n\u2022 LinkedIn posts targeted at operators, founders, and small business owners\n\u2022 Sharing the pitch deck and demo with relevant communities focused on operations and productivity\n\u2022 Direct outreach to service businesses to test real workflows and gather feedback\n\nRather than broad marketing, the focus is on high-signal validation \u2014 identifying where the tool creates immediate clarity and operational improvement, and refining the output based on real use cases.\n\nThe goal at this stage is to validate product-market fit by solving a specific, repeatable problem well before expanding distribution.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@52059074/Workflow-Translator",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52059074",
+      "projectId": "678566f0-ed8d-46df-847f-69d10c20c433",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T17:16:39.389Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T17:16:36.510Z",
+      "updatedAt": "2026-04-07T17:16:39.803Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

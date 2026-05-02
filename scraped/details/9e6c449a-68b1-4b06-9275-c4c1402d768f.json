@@ -1,0 +1,272 @@
+{
+  "id": "9e6c449a-68b1-4b06-9275-c4c1402d768f",
+  "name": "MindScribe",
+  "description": "Capture your thoughts before they disappear. MindScribe is a voice-first thinking tool that turns messy voice notes into structured, revisitable ideas, so your best thoughts don\u2019t get lost.\n\nEvery day, I have thoughts that matter, ideas, observations, things I want to explore and most of them disappear before I can do anything with them. Not because I don't care, but because life doesn't pause when a good thought appears. I'd be driving, or walking, or just about to fall asleep, and by the time I had something to write into, it was gone. I got tired of losing my own thinking.\n\nMindScribe is what I built to solve that. It's a thinking capture system, not a notes app, not a journal, not another productivity tool. It's the fastest way to get a thought out of your head and somewhere safe, before it vanishes. You open it, you speak, and it's saved. Transcribed, titled, and waiting for you when you're ready to come back to it. The whole experience is built around one idea: capture first, everything else later.\n\nWhat excites me most isn't the capture, it's what happens after. MindScribe is designed to grow into something that helps you rediscover your own thinking. Ideas you forgot you had. Patterns in how you think. Thoughts that were ahead of their time. I'm building this because I believe the most valuable ideas most people will ever have are already in their heads. They just need somewhere to land.\n\nI would love for you to be one of the first ones to try it! \n\nJoin early access pls :)",
+  "thumbnailUrl": "/objects/uploads/5e2db7e9-af68-41c0-aa78-93792f28370d",
+  "demoUrl": "https://mindscribe.replit.app/",
+  "replitProjectUrl": "https://replit.com/@ericjivraj/MindScribe",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "42997448",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 36,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:04:24.227Z",
+  "updatedAt": "2026-04-16T13:36:25.772Z",
+  "tags": [
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    },
+    {
+      "id": "9e880827-b372-41cd-b2da-cec4ae19674a",
+      "name": "journaling"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "662166fa-37af-450b-9bc7-c5d84ac2684b",
+      "name": "audio"
+    },
+    {
+      "id": "5fd47ce8-6e63-4a93-a2f9-0798bd6f3291",
+      "name": "self improvement"
+    }
+  ],
+  "user": {
+    "id": "42997448",
+    "firstName": "Eric",
+    "lastName": "Jivraj",
+    "displayName": "Eric Jivraj",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774379012755_f4d25b4447c450632b9de9351c62ada0.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "54188b93-6169-42b1-96d9-9e0d779601c5",
+      "title": "Capturing thoughts before they disappear",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ericjivraj/Hello-World",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42997448",
+      "projectId": "9e6c449a-68b1-4b06-9275-c4c1402d768f",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:02:14.917Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:54:13.180Z",
+      "updatedAt": "2026-03-26T19:02:15.183Z"
+    },
+    {
+      "id": "e35bf777-de39-4cfb-9ded-bec2bffea5b3",
+      "title": "People lose their best thoughts because they appear at moments when capturing them is impossible.",
+      "description": "I initially had a different idea of how I wanted MindScribe to look but after using the Replit Discord and social media to validate my idea, I've been able to shift the way the designs look so that I can start building the first iteration of the app in a building in public driven way, directly from feedback the users. Judge Steve also gave me some feedback on my landing page and mentioned I needed to make it pop more and not undersell such a great idea, so I took it on myself and made sure I improved it massively because of that useful feedback of his: https://mindscribe.io/",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ericjivraj/MindScribe",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42997448",
+      "projectId": "9e6c449a-68b1-4b06-9275-c4c1402d768f",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:40:41.683Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T10:29:52.110Z",
+      "updatedAt": "2026-04-02T15:40:42.008Z"
+    },
+    {
+      "id": "c8563457-0934-449a-9ef1-c4e1b6834401",
+      "title": "Week 3 - Launch",
+      "description": "I'm building in public via social media (instagram stories, tiktok videos, substack newsletters, youtube videos, etc). I've gathered some early access users as well in my waiting list and I have lots of people interested on my instagram who want to be the first ones to try it. I want MindScribe to be a community-shaped product, so the early access users will test and feedback and I'll iterate the product to shape to their needs and problems. Then I'll launch officially with MindScribe version 1.0.0 in the app stores and then I'll start promoting it more. I'll use Replit skills such as SEO and SDR to help me as well.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ericjivraj/MindScribe",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "42997448",
+      "projectId": "9e6c449a-68b1-4b06-9275-c4c1402d768f",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:57:32.433Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:57:27.694Z",
+      "updatedAt": "2026-04-09T15:57:32.759Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

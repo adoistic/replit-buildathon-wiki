@@ -1,0 +1,281 @@
+{
+  "id": "6decab7a-8b58-4c22-aa02-a47fcbc9a1b4",
+  "name": "ClaimCheck",
+  "description": "ClaimCheck is a web app that helps users assess PCOS and fertility-related health claims from social media, supplements, and wellness content. Users can paste a claim and get a clear verdict, red flags, an evidence snapshot, creator trust signals, and a safer next step \u2014 making it easier to spot exaggerated, misleading, or commercially driven advice online.",
+  "thumbnailUrl": "/objects/uploads/3290ade5-6814-4042-b6dc-234ecfd531b7",
+  "demoUrl": "https://dontgiveapp.replit.app/",
+  "replitProjectUrl": "https://replit.com/@MadelCarmenCarb/Health-Sync",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": "MCCT",
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "29868781",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 16,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:53:14.201Z",
+  "updatedAt": "2026-04-15T21:58:59.916Z",
+  "tags": [
+    {
+      "id": "c41fe138-be32-40c0-9f34-12e35cae5762",
+      "name": "health"
+    },
+    {
+      "id": "9ba3ab79-41f7-47a4-862b-a0ba74fffb40",
+      "name": "pcos"
+    },
+    {
+      "id": "39081615-29cd-4545-a665-8c441c1e0589",
+      "name": "fertility"
+    },
+    {
+      "id": "bdae89a6-8474-478b-bbaf-8428062a8da7",
+      "name": "womens health"
+    },
+    {
+      "id": "5a04190d-3599-434f-9cb5-e9ae7c3a68cc",
+      "name": "ai health"
+    }
+  ],
+  "user": {
+    "id": "29868781",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Maria Carbajal",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKue43IdD8TBDhxbPDD_svyPIE9xCeb4UAI6EXEz86u8RDk1npo=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "0a4a441a-f8b6-498f-929f-8e2900143408",
+      "title": "The health and fitness industry operates on a generic, one-size-fits-all model, leaving most people unable to convert the raw biometric data from their wearable devices into practical, personalized, and actionable daily recommendations.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "29868781",
+      "projectId": "6decab7a-8b58-4c22-aa02-a47fcbc9a1b4",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T18:15:36.674Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T18:15:34.290Z",
+      "updatedAt": "2026-03-26T18:15:37.001Z"
+    },
+    {
+      "id": "da430c61-652f-4ce4-9ce6-5c5844f816aa",
+      "title": "Women are exposed to misleading PCOS and fertility advice on social media and wellness product pages, but they lack a quick, trustworthy way to assess whether a claim is credible, exaggerated, or commercially driven.",
+      "description": "Yes, we pivoted from a broader health-sync / personalized wellness concept to ClaimCheck, a focused product for checking PCOS and fertility-related health claims from social media, supplements, and wellness content.\n\nWe made this change because the original idea felt too broad and crowded, while ClaimCheck addresses a more immediate, understandable problem: women are constantly exposed to viral \u201chormone balance,\u201d fertility, and PCOS advice that can be misleading, commercially motivated, or unsupported by strong evidence. \nThe new direction is much clearer, more differentiated, and easier to demonstrate.\n\nThis week we built the first frontend MVP in Replit with:\n-a new landing page with ClaimCheck branding and positioning\n-a Claim Checker flow where users paste a claim and receive a verdict, confidence score, red flags, evidence snapshot, creator trust panel, and safer next step\n-a Claim Library of reviewed examples with filters and expandable details\n-an Admin Dashboard showing a moderation/review workflow\n-a flag claim interaction so users can report questionable content\n-an AI feature to rewrite a claim more accurately, showing a safer and more evidence-aware version of misleading wording\n\nWe also cleaned up the design system, fixed TypeScript issues, and narrowed the scope to a more compelling and demo-ready product. The focus now is making ClaimCheck feel polished, trustworthy, and clearly useful. Then adding more advanced features such as screenshot-based claim extraction after this milestone.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@MadelCarmenCarb/Health-Sync",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48746461",
+      "projectId": "6decab7a-8b58-4c22-aa02-a47fcbc9a1b4",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-03T16:24:56.132Z",
+      "isLate": true,
+      "createdAt": "2026-04-01T22:33:57.060Z",
+      "updatedAt": "2026-04-03T16:24:56.537Z"
+    },
+    {
+      "id": "388454bf-5f4b-4477-97d4-7b73356c5ca7",
+      "title": "Week 3 - Launch",
+      "description": "We're targeting PCOS and fertility communities where misinformation causes the most harm. Our strategy: (1) Share the free claim checker in PCOS support groups on Reddit, Facebook, and Discord where women actively discuss supplement and treatment claims. (2) Post verified claim breakdowns as short-form content on TikTok and Instagram directly countering the influencer misinformation people see in their feeds. (3) Build an email community with weekly verdict digests so subscribers stay informed about trending health claims. (4) Partner with reproductive endocrinologists and PCOS-trained dietitians who can share ClaimCheck as a patient education tool. The product is free and designed to spread organically when someone checks a misleading claim, the shareable verdict card makes it easy to send to friends who saw the same post.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@MadelCarmenCarb/Health-Sync",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "29868781",
+      "projectId": "6decab7a-8b58-4c22-aa02-a47fcbc9a1b4",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T19:37:47.443Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T21:02:41.001Z",
+      "updatedAt": "2026-04-08T19:37:47.958Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "48746461",
+      "firstName": "Caroline",
+      "lastName": "Tamen",
+      "displayName": "Caroline Tamen",
+      "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJU7FS0WO8_FgFO5Ghm_S1ghLTFdXnbZl8SIHr7W7LfXClxjq0dXQ=s96-c",
+      "inviteId": "a179aba5-af40-4bf2-b556-ce42c2a6d4b8"
+    }
+  ],
+  "awards": []
+}

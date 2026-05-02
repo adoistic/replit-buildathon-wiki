@@ -1,0 +1,254 @@
+{
+  "id": "91670af6-2fde-4f01-a5b4-aa3ea7abf286",
+  "name": "Green Route",
+  "description": "GreenRoute is a B2C/B2B carbon intelligence platform that enables South African commuters, enterprises, and city authorities to measure, understand, and reduce the carbon cost of daily travel. We launch in Cape Town South Africa's most data-rich transit city and expand nationally within 24 months. GreenRoute is a mobile-first platform that calculates the real carbon cost of every trip a user takes, surfaces greener alternatives, and aggregates anonymised data into an enterprise and civic intelligence layer. With one of the most carbon-intensive electricity grids on the planet at 900g CO\u2082 per kWh, South Africa remains entirely without a dedicated consumer carbon tracking solution. \n\nGreenRoute steps into that void as the undisputed first mover, building a sustainable revenue base across individual subscriptions, corporate ESG licensing, and a proprietary transit dataset that will serve as the country's inaugural structured record of informal transport networks.",
+  "thumbnailUrl": "/objects/uploads/831fc500-646f-4ba6-868a-db4b8dde64f4",
+  "demoUrl": "https://greenroute.replit.app",
+  "replitProjectUrl": "https://replit.com/@Mr344/GreenRoute-Carbon-Intelligence",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55815578",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 10,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:01:35.134Z",
+  "updatedAt": "2026-03-27T11:21:08.417Z",
+  "tags": [
+    {
+      "id": "07b5e0df-2d25-4295-9ca9-853d25c9fd4b",
+      "name": "sustainability"
+    },
+    {
+      "id": "e58dbdb3-dc36-407a-82da-c7c03d6c3bc6",
+      "name": "climate"
+    },
+    {
+      "id": "6735ff3b-14bb-48af-ae63-408412dd75d8",
+      "name": "energy"
+    },
+    {
+      "id": "42440106-2cc2-4e99-bf0e-46407df48776",
+      "name": "carboncredits"
+    },
+    {
+      "id": "d86db5c5-6bc2-4bf3-ae50-a5fbecf37f9a",
+      "name": "mobile app"
+    }
+  ],
+  "user": {
+    "id": "55815578",
+    "firstName": "Mohammed",
+    "lastName": "Roqa",
+    "displayName": "Mohammed Roqa",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "841fe4ba-5995-434b-9267-d589de75d03e",
+      "title": "GreenRoute is a mobile-first platform that calculates the real carbon cost of every trip a user takes, surfaces greener alternatives and aggregates anonymized data into an enterprise and civic intelligence layer.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55815578",
+      "projectId": "91670af6-2fde-4f01-a5b4-aa3ea7abf286",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T22:54:23.240Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T22:54:20.038Z",
+      "updatedAt": "2026-03-26T22:54:23.504Z"
+    },
+    {
+      "id": "333f14b0-e0c8-4e13-8b33-5acee33e6e0d",
+      "title": "The complete absence of a South Africa-specific carbon tracking tool means that 12 million daily commuters have no way to understand, measure, or reduce the real climate cost of how they get around and GreenRoute helps commuters choose lower-carbon travel routes by showing the carbon footprint of different transport options in real time.",
+      "description": "Yes, I improve it and add more features.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Mr344/GreenRoute-Carbon-Intelligence",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55815578",
+      "projectId": "91670af6-2fde-4f01-a5b4-aa3ea7abf286",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T21:54:04.374Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T21:54:00.272Z",
+      "updatedAt": "2026-03-31T21:54:04.697Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,213 @@
+{
+  "id": "91c5c4e3-5d4d-4cb4-9761-1d0d50952237",
+  "name": "My Branches",
+  "description": "Family life is beautiful, but it can also be complicated. Between busy schedules, scattered contact information, and the challenge of keeping everyone in the loop, it's easy to lose touch with the people who matter most. My Branches solves that.\nWe're not just another organization app\u2014we're a platform built specifically for the way families actually work. From your immediate household to your extended family network, My Branches helps you:\n\u2022 Keep Everyone's Info Current \u2013 No more outdated address books or group texts asking \"What's your new address?\" Each family member maintains their own contact information, so everyone always has the latest details.\n\u2022 Plan Events That Bring You Together \u2013 Whether it's a milestone birthday, holiday gathering, or multi-generational reunion, our event planning tools help you coordinate dates, manage RSVPs, assign tasks, and keep everyone on the same page.\n\u2022 Communicate Effortlessly \u2013 Stay connected with real-time group chat designed for families. Share updates, photos, and moments without the noise of social media.\n\u2022 Never Miss a Birthday \u2013 Automatic birthday reminders ensure you never forget to celebrate the people you love.\n\u2022 Print Labels & Envelopes \u2013 Sending holiday cards or invitations? Generate address labels and envelopes directly from your family contacts.\n\u2022 Organize with Confidence \u2013 Create unlimited family groups, manage tasks together, and give admin access to the family members who help keep everything running smoothly.\nBuilt for Real Families\nWe know that families come in all shapes and sizes. That's why My Branches supports both your core household and your extended family network\u2014grandparents, aunts, uncles, cousins, and everyone in between. And because we understand that not everyone is equally tech-savvy, we've designed My Branches to be simple and intuitive for users of all ages.",
+  "thumbnailUrl": "/objects/uploads/11582f48-9bcd-4f3b-a2bb-d4aa49f54890",
+  "demoUrl": "https://mybranches.app",
+  "replitProjectUrl": null,
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38290738",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 0,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-03T17:05:33.038Z",
+  "updatedAt": "2026-04-03T17:15:03.647Z",
+  "tags": [
+    {
+      "id": "5330bc7e-80a8-4810-a6e7-a57f0f9ee5d1",
+      "name": "family"
+    },
+    {
+      "id": "b7213726-be67-4eb5-af33-1305220c6a31",
+      "name": "reunion planning"
+    },
+    {
+      "id": "97dcd934-bc14-4174-8c3a-026a979389fb",
+      "name": "event planner"
+    },
+    {
+      "id": "66a05ae4-f0cd-4997-b4c7-c90f548e6d2d",
+      "name": "family contacts"
+    }
+  ],
+  "user": {
+    "id": "38290738",
+    "firstName": "Sheila",
+    "lastName": "Potter",
+    "displayName": "Sheila Potter",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLAWHelnUQGKTpVmKHt5Rs6ArptXBAwwBnK46i69I3wUOBos7NV=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

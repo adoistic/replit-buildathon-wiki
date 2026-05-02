@@ -1,0 +1,278 @@
+{
+  "id": "5bc3942f-af85-40de-9b91-8eb4e1c07c3c",
+  "name": "RoomForge",
+  "description": "RoomForge is a collaborative environment for building live, stateful applications together inside shared rooms. Instead of passing control between teammates, everyone participates at once: the room defines a shared schema, a shared state machine, and a shared live state, while each person builds their own widgets to observe, control, and shape that system in real time.\n\nAt its core, RoomForge turns application logic into a multiplayer medium. A room is not just a document or a whiteboard \u2014 it is a living app-in-progress. As collaborators join, they can watch state change, trigger events, add new interfaces, and evolve the behavior of the room together. The result feels closer to co-building a software instrument than editing a static prototype.\n\nRoomForge combines three ideas into one product:\n\nA shared runtime where one live application state exists for everyone in the room\n\nA collaborative logic layer where the schema and state machine define what the app is allowed to do\n\nA personal interface layer where each participant assembles their own widget-based control panel for interacting with that shared system\n\nThis makes RoomForge feel like a hybrid of a collaborative prototyping tool, a visual state-machine playground, and a modular app-building kit. Teams are not just sketching an idea, they are standing inside the same live system, modifying its controls and watching its behavior unfold together.",
+  "thumbnailUrl": "/objects/uploads/23c1986c-84bc-4cc2-88be-1636de71e63b",
+  "demoUrl": "https://roomforge.replit.app/",
+  "replitProjectUrl": "https://replit.com/@JoeHsu/Room-Forge",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "1393290",
+  "legacyTags": [
+    "#ai",
+    "#collaborative",
+    "#social",
+    "#builder",
+    "#realtime"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 11,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:05:13.928Z",
+  "updatedAt": "2026-03-27T10:35:09.848Z",
+  "tags": [
+    {
+      "id": "5c04cecf-66cf-459e-ad38-1048a114022a",
+      "name": "realtime"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    },
+    {
+      "id": "581ac43e-0e09-42bf-ae7e-b8aae2c03050",
+      "name": "collaborative"
+    },
+    {
+      "id": "8c13656a-63de-43fd-a3d6-40bd5d0f55e2",
+      "name": "builder"
+    }
+  ],
+  "user": {
+    "id": "1393290",
+    "firstName": "Joe",
+    "lastName": "Hsu",
+    "displayName": "Joe Hsu",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1773809679535_5a78de0b488910a66e4e3ca28f235453.png"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "acf8a623-9d4c-4894-923e-3877b2bb1f65",
+      "title": "RoomForge is a multiplayer creative environment where teams co-build live, stateful applications in real time. Everyone has their own personal control panel into the same shared schema, state machine, and live state.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@JoeHsu/Room-Forge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "1393290",
+      "projectId": "5bc3942f-af85-40de-9b91-8eb4e1c07c3c",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T06:19:27.250Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T06:19:27.285Z",
+      "updatedAt": "2026-03-26T06:19:27.285Z"
+    },
+    {
+      "id": "a05c655a-cdce-49d9-a6fa-a176a6434dc7",
+      "title": "Make it easy to build mini-apps together with friends",
+      "description": "Did not pivot, but tried to focus more on specific usecases like group voting polls, custom surveys, room temperature voting.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@JoeHsu/Room-Forge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "1393290",
+      "projectId": "5bc3942f-af85-40de-9b91-8eb4e1c07c3c",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T15:59:14.580Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T15:59:10.764Z",
+      "updatedAt": "2026-04-02T15:59:14.993Z"
+    },
+    {
+      "id": "93bb6e0c-795c-4c67-9827-a969e00d354c",
+      "title": "Week 3 - Launch",
+      "description": "twitter posts, asking others to try it\nsince rooms are collaborative, people invite their friends",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@JoeHsu/Room-Forge",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "1393290",
+      "projectId": "5bc3942f-af85-40de-9b91-8eb4e1c07c3c",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:36:23.344Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:36:19.927Z",
+      "updatedAt": "2026-04-09T15:36:23.687Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

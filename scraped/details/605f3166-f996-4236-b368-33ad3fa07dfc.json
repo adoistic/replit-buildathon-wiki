@@ -1,0 +1,331 @@
+{
+  "id": "605f3166-f996-4236-b368-33ad3fa07dfc",
+  "name": "Spell Strike Tactical",
+  "description": "Spell Strike Tactical is a mission\u2011based spelling and vocabulary app that turns word practice into a tactical game. Students complete themed \u201coperations,\u201d earn XP, unlock ranks, and get clear explanations after every word \u2014 including context sentences, spelling rules, and origins. Designed for homeschool families and independent learners, Spell Strike makes spelling structured, motivating, and genuinely fun.",
+  "thumbnailUrl": "/objects/uploads/b39565a6-4f2d-4289-b844-603db657a8b7",
+  "demoUrl": "https://spell-strike-tactical.replit.app/",
+  "replitProjectUrl": "https://replit.com/@kvanderbeek85/Spell-Strike-Tactical",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "43229021",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 45,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T23:43:20.792Z",
+  "updatedAt": "2026-04-17T17:11:24.889Z",
+  "tags": [
+    {
+      "id": "81e6c627-d2b4-4d53-be53-dbc95ae70804",
+      "name": "educational app"
+    },
+    {
+      "id": "cefac4d3-88a2-47fa-9971-5cbb5461bcda",
+      "name": "spelling game"
+    },
+    {
+      "id": "facf6505-b58c-4b10-9c34-d7876c158465",
+      "name": "vocabulary"
+    },
+    {
+      "id": "ebcfa0bf-a825-42ad-baee-36155a21b9c8",
+      "name": "homeschooling"
+    },
+    {
+      "id": "1a122ab0-adda-406a-b595-0acc0a33b857",
+      "name": "gamified"
+    }
+  ],
+  "user": {
+    "id": "43229021",
+    "firstName": "Kelly",
+    "lastName": "Vanderbeek",
+    "displayName": "Kelly Vanderbeek",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1749082722270_c48d5e38a19c66c79eb11c3c1a0b2d4f.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "08e5be21-256b-4fa0-bb86-c2a5c9178773",
+      "title": "Students lose motivation with traditional spelling practice, so Spell Strike turns it into a mission\u2011based game that keeps them engaged and learning.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43229021",
+      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:08.700Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T07:07:45.802Z",
+      "updatedAt": "2026-03-26T20:38:08.700Z"
+    },
+    {
+      "id": "cc81dabc-7687-49e0-a3cb-be583b1e4a20",
+      "title": "Created multi player pass n play on the mobile app and kept the website strictly learning.",
+      "description": "Yes, I made a targeted update this week (more of a smart pivot than a full change in direction).\n\nI switched the voice technology for Spell Strike from ElevenLabs (a powerful cloud-based AI TTS service) to Kokoro \u2014 a lightweight, fully browser-based text-to-speech solution. I made a MultiPlayer Pass N Play for the mobile app, which is an unlockable feature through Revenue Cat.\n\n### Why the update?\n- ElevenLabs delivered great voice quality, but it relied on server-side processing, which meant potential latency, API costs, and dependency on an external service.\n- Kokoro runs 100% in the browser using an efficient 82M-parameter model (with WebGPU/WASM acceleration). This gives us:\n  - Near-instant voice generation with very low latency\n  - Better privacy (on-device, no audio uploads)\n  - No recurring API fees or usage limits\n  - Smoother integration for a web-based game experience\n\nThe core idea of Spell Strike (an interactive, voice-driven spelling and learning game) stays exactly the same \u2014 we\u2019re just making the voice system faster, more reliable, and more accessible for players.\n\n### What\u2019s next (Week 3 plans):\nI\u2019m now focusing on expanding into multiplayer add-ons to increase engagement and family play:\n- Child vs Child mode \u2014 head-to-head spelling battles between kids (perfect for siblings or friends)\n- Parent vs Child mode \u2014 collaborative or competitive rounds where parents can join in to support learning\n\nThese modes will build directly on the improved browser-based voice system, allowing real-time voice prompts, feedback, and spell-casting effects without performance issues.\n\nOverall, this change makes the project more self-contained, cost-effective, and ready for multiplayer expansion. Excited to keep building!",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43229021",
+      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T23:34:13.511Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T20:57:49.457Z",
+      "updatedAt": "2026-04-02T06:45:45.580Z"
+    },
+    {
+      "id": "6fcdfb4a-b619-46b9-b10e-42d2302f9a32",
+      "title": "Week 3 - Launch",
+      "description": "I've also begun making social media content. Partnering with homeschool influencers with no less than 1 million subscribers to get my content out there. Something I'm super excited about is that there is a homeschool news platform called World Watch News, I am in talks right now with the marketing team for them to do a piece on my app development. They are based out of Asheville, North Carolina and I am in Greenville, South Carolina, so I'm hoping they will actually come to me and do a piece on me. Fingers crossed. I've also been following a social media account that has millions of subscribers and one of the things he says is to use that Reddit community to help launch my app so I am working on that right now.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@kvanderbeek85/Spell-Strike-Tactical",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43229021",
+      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:54:51.399Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T18:36:03.874Z",
+      "updatedAt": "2026-04-09T15:54:51.965Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "af019039-02f5-4d6a-941f-5f7f0a3b249c",
+      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
+      "prizeId": "f6a28115-f889-4f85-92ee-97207e749e15",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T17:11:35.691Z",
+      "prize": {
+        "id": "f6a28115-f889-4f85-92ee-97207e749e15",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Judges Favorite",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Judges Favorite",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 4,
+        "createdAt": "2026-03-26T18:56:51.665Z"
+      }
+    },
+    {
+      "id": "2b17331c-ea8f-4cce-bacf-242aa61e94a8",
+      "projectId": "605f3166-f996-4236-b368-33ad3fa07dfc",
+      "prizeId": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:45:53.631Z",
+      "prize": {
+        "id": "1b2bd41c-0478-4e5d-8f6b-b13617ab580f",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 5x Runners-Up (Underdog)",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$1,000 Replit Credits",
+        "categoryTag": "Underdog",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 15,
+        "createdAt": "2026-03-26T18:56:52.995Z"
+      }
+    }
+  ]
+}

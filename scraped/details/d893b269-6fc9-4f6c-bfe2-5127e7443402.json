@@ -1,0 +1,264 @@
+{
+  "id": "d893b269-6fc9-4f6c-bfe2-5127e7443402",
+  "name": "Finova",
+  "description": "I\u2019m building an AI-native personal finance assistant that replaces my manual workflow across Actual Budget, Splitwise, and spreadsheets. It lets me chat, send voice notes, or upload images to track expenses, manage shared payments, and review budgets in one intuitive app.\n\nIt replaces all of it in simple, nice intuitive application that is easy to use for you.",
+  "thumbnailUrl": "/objects/uploads/319df4d1-499d-43ec-836e-c7f9f046bd03",
+  "demoUrl": "https://finance-ai-max9393.replit.app/landing/",
+  "replitProjectUrl": "https://replit.com/@56581644/FinovaAI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56581644",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 17,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T18:41:44.804Z",
+  "updatedAt": "2026-03-27T10:45:57.568Z",
+  "tags": [
+    {
+      "id": "765ba809-299e-48d4-8c1d-493607e40fb3",
+      "name": "personal finance"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "231a8b35-8203-4215-ac60-81201c9a3b76",
+      "name": "agentic ai"
+    }
+  ],
+  "user": {
+    "id": "56581644",
+    "firstName": "Martin",
+    "lastName": "Max",
+    "displayName": "Martin Max",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ1rMuKRa2GJ2Ihq87Eqs7PBXIi2rw7o6b2j0yPpkGOs9xu2w=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "21d8cc7a-48ad-44f8-8508-62f1b48535cc",
+      "title": "Managing personal finances is still too manual and fragmented across tools like trackers, bill-splitting apps, and spreadsheets, so I\u2019m building one AI-native assistant to unify and automate that workflow.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56581644/Finance-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56581644",
+      "projectId": "d893b269-6fc9-4f6c-bfe2-5127e7443402",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:58:56.744Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T19:58:54.299Z",
+      "updatedAt": "2026-03-26T19:58:57.009Z"
+    },
+    {
+      "id": "03b0a6c0-6f57-479f-b650-b9bed73fd567",
+      "title": "Managing personal finances is still not convenient and fragmented across tools like trackers, bill-splitting apps, and spreadsheets, so I\u2019m building one AI-native assistant to unify and automate that workflow.",
+      "description": "This week we built the core of a personal finance app, covering budgeting, transactions, shared expenses, and an AI agent with approval flow, enabling basic end-to-end usage.\n\nWas already:\n* Budgets & categories\n* Transactions (income/expense/transfer)\n* Basic expense splitting\n* Basic AI\n\nProgress:\n* Auth (login/register)\n* Transfer transactions\n* Accounts (banks, wallets, cash)\n* Solidified expense splitting\n* AI agent (with approval)\n\nNext:\n* AI insights\n* Improve agent UX\n* Social features (linking together with friends)\n* Notifications & recurring transactions\n* Bank integrations",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56581644/FinovaAI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56581644",
+      "projectId": "d893b269-6fc9-4f6c-bfe2-5127e7443402",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T16:00:08.375Z",
+      "isLate": true,
+      "createdAt": "2026-04-02T15:00:46.415Z",
+      "updatedAt": "2026-04-02T16:00:08.699Z"
+    },
+    {
+      "id": "d4f18653-fc12-4e82-827a-d0f09241bb6d",
+      "title": "Week 3 - Launch",
+      "description": "Showing to friends and family, creating explanatory videos and learning Jitter to make even nicer demos.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@56581644/FinovaAI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56581644",
+      "projectId": "d893b269-6fc9-4f6c-bfe2-5127e7443402",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:59:42.950Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:17:26.946Z",
+      "updatedAt": "2026-04-09T15:59:43.279Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

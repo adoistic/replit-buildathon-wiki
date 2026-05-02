@@ -1,0 +1,272 @@
+{
+  "id": "c3a5fd1a-c3a3-47e4-9e25-9aac6470c58b",
+  "name": "Dear Future Self. The letter you haven't written yet.",
+  "description": "\"The mornings were yours. You knew that. The birds, the quiet, the thing forming under your hands before the day had opinions about it. You treated that time like a savings account. Something accumulating. Available later. Later had a shape I didn't expect. Not closed, exactly. But different. The silence in it wasn't the same silence.\" (ian's future self 7 years from now)\n\nYour future self already exists. They're living with every decision you're making right now. Brain imaging research shows that when you think about your future selves, your mind treat them like strangers, not you. \n\nSo you make choices that serve today, at the expense of a person you can't quite imagine. Hindsight is nearly perfect. Foresight is nearly blind.\n\nDear Future Self closes that gap. It is a correspondence app,  you receive postcards from three versions of your future self (the probable, the preferable, the possible), each one speaking from a different horizon across time. \n\nThey see the patterns you're inside. They warn you, without alarm. They encourage you, without flattery. They care for you the way an older version of yourself would \u2014 with the particular tenderness of someone who has been exactly where you are.\nAI can't predict your future. Neither can you. But together you can imagine it vividly enough to start living differently today.\n\nThis is not a goal-setting app. It will not tell you what to want. It will help you meet the stranger you are going to become, and, give you something to say to them.\n\nDear Future Self. The letter you haven't written yet.",
+  "thumbnailUrl": "/objects/uploads/447e4592-c11a-4f12-8c4d-f59b26e6ec7f",
+  "demoUrl": "https://dear-future-self-site.replit.app/",
+  "replitProjectUrl": "https://replit.com/@ixdia/Dear-Future-Self",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "48416710",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 31,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T22:20:17.250Z",
+  "updatedAt": "2026-04-16T12:49:56.137Z",
+  "tags": [
+    {
+      "id": "e4cda93c-6cf5-4967-a8c0-a3b208a6549f",
+      "name": "neuroscience"
+    },
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "c41fe138-be32-40c0-9f34-12e35cae5762",
+      "name": "health"
+    },
+    {
+      "id": "66c60551-000c-4f92-9cb9-f1788c4b1bc4",
+      "name": "ai assistant"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    }
+  ],
+  "user": {
+    "id": "48416710",
+    "firstName": "ian",
+    "lastName": "pollock",
+    "displayName": "ian pollock",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1774677784613_4c1bb6193d0a34d90a4e10efcc3e449a.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "a26adefe-1faf-4b9d-8654-8d6dec42e35f",
+      "title": "Our brains treat our future selves as strangers, so we navigate busily toward destinations we never consciously chose, building someone else's life, one unconsidered decision at a time.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ixdia/Roast-Mirror",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48416710",
+      "projectId": "c3a5fd1a-c3a3-47e4-9e25-9aac6470c58b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-28T00:43:00.980Z",
+      "isLate": true,
+      "createdAt": "2026-03-27T09:06:49.954Z",
+      "updatedAt": "2026-03-28T00:43:01.247Z"
+    },
+    {
+      "id": "cd482927-1151-4874-9900-546a38a286a8",
+      "title": "Brain imaging shows your future self activates stranger-recognition circuits, so you make choices that serve today at the expense of a person your brain literally cannot imagine as you.",
+      "description": "es. The core interaction model evolved from a future-self conversation app to a postcard correspondence system across a branching timeline. Postcards enforce brevity, carry location, travel asynchronously, and can get lost at distant horizons. The timeline now extends from birth to currentAge+105 with the user at the center. Two AI systems are building parallel implementations from the same PRD, generating comparative evidence for an academic paper on AI-mediated design practice.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48416710",
+      "projectId": "c3a5fd1a-c3a3-47e4-9e25-9aac6470c58b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T06:52:15.804Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T20:28:40.625Z",
+      "updatedAt": "2026-04-02T06:52:27.704Z"
+    },
+    {
+      "id": "fcbcfeea-9062-4209-99b7-257a0e107d9e",
+      "title": "Week 3 - Launch",
+      "description": "Dear Future Self is moving through three channels simultaneously, each feeding the others.\nThe first is academic. The build process has been documented as primary source material for three papers targeting ACM CHI and ACM DIS, on critical tool literacy, on AI-mediated futures thinking, and on what it means to run parallel AI builds of the same product and compare the outputs. The product will be submitted as a live interactive demo at CHI 2027 alongside the papers, so conference attendees can experience it directly. A two-page Interactive Art submission to ACM Multimedia 2026 is due April 23, two weeks from now.\nThe second is pedagogical. The entire build is being used as a case study in graduate interaction design education at CSU East Bay, where the MA IxDIA program will work with the product as both a tool and a primary source. The collaboration is supported by a CLASS Faculty Excellence Award application that documents the research-practice integration. A co-synchronous graduate seminar with Hochschule Mannheim in Germany has already been using the futures thinking framework, the product gives that work a concrete artifact to build from.\nThe third is the correspondence mechanic itself. The lost postcard as a limited edition print \u2014 a sealed object carrying only branch, horizon, and world conditions, no content,  is inherently shareable without being personal. It communicates the product's thesis without exposing what anyone wrote. That is the distribution strategy the product was designed for: sharing the experience of having imagined a future, not the future itself.\nThe Art of Neuroscience competition (July 1) is the next major submission after the buildathon. Dear Future Self is built on Hershfield's fMRI research showing that the brain treats the future self as a stranger. That neuroscience is not a reference in a footnote,  it is the reason the product works the way it does. That submission writes itself.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@ixdia/Dear-Future-Self",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "48416710",
+      "projectId": "c3a5fd1a-c3a3-47e4-9e25-9aac6470c58b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T10:38:56.440Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T08:19:48.400Z",
+      "updatedAt": "2026-04-09T10:38:56.836Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

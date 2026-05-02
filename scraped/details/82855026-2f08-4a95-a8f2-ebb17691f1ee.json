@@ -1,0 +1,283 @@
+{
+  "id": "82855026-2f08-4a95-a8f2-ebb17691f1ee",
+  "name": "Listing Agent Admin System",
+  "description": "Built from real experience, for a real market, solving a real problem for listing agents - operations at scale.\n\nAfter 4 years running operations for a top-producing real estate listing agent - juggling 15+ transactions at once, managing every deadline, checklist, and client communication - I realized the systems I built by hand could become a product.\n\nLAAS is that product. It's an operations platform that acts as an Automated COO for listing agents who are successful but overwhelmed. These are agents earning six figures a month but buried in the admin work of managing dozens of active deals simultaneously. They don't need another CRM or document tool - they need someone (or something) running the business behind the scenes.\n\nThe platform manages the full lifecycle of every listing transaction - from pre-listing prep through closing - with smart checklists that auto-advance, deadline tracking that syncs with Google Calendar, AI-assisted email drafting through Gmail, a daily Morning Briefing that tells the team exactly what to focus on, and an AI assistant that actually understands listing agent operations.\n\nThere's also a course component that teaches the methodology behind the platform - the actual systems, workflows, and delegation frameworks that make it all work. The course brings people in, the platform keeps them.\n\nThis entire project - the platform, the course system, the admin panel, the AI assistant, the investor pitch deck - was built on Replit. Every feature works with real data. Nothing is faked.",
+  "thumbnailUrl": "/objects/uploads/1353191e-8d56-4a19-a662-fd108960e557",
+  "demoUrl": "https://realtorcoo.replit.app/",
+  "replitProjectUrl": "https://replit.com/@clementj11/Realtor-COO",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "45266884",
+  "legacyTags": [
+    "real estate"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 14,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T18:00:14.589Z",
+  "updatedAt": "2026-04-16T13:20:58.433Z",
+  "tags": [
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    },
+    {
+      "id": "a4a1a17f-436e-41d2-9c8c-5fd4b54b20a2",
+      "name": "training"
+    },
+    {
+      "id": "56685c59-63a4-4198-82ce-2154c017c235",
+      "name": "realtor"
+    },
+    {
+      "id": "fbdb600e-7c8c-4971-abb9-80e44b8f0fc8",
+      "name": "course"
+    },
+    {
+      "id": "ca4d9dd8-cedc-48fd-b52f-82d9b2aa4bcd",
+      "name": "real estate"
+    }
+  ],
+  "user": {
+    "id": "45266884",
+    "firstName": "Jason",
+    "lastName": "Clement",
+    "displayName": "Jason Clement",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "6a4fd79b-1340-440a-9c91-a70422990999",
+      "title": "High-producing listing agents are trapped doing $15-an-hour operational work because everything lives in their head, their admin can't operate without them, and no system exists to transfer that knowledge - so they've hit a revenue ceiling they can't break without sacrificing the life they got into real estate to build.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@clementj11/Realtor-COO",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45266884",
+      "projectId": "82855026-2f08-4a95-a8f2-ebb17691f1ee",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T12:38:45.418Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T01:07:26.017Z",
+      "updatedAt": "2026-03-26T12:38:46.205Z"
+    },
+    {
+      "id": "efec8828-79ef-4f14-937d-c7eb94e856af",
+      "title": "Built by a former COO who's lived it firsthand, this platform gives top-producing real estate agents the ability to train an admin (or not) using the tools and education it takes to handle transactions while automating the busywork that comes with running a thriving business.",
+      "description": "What started as an education tool has grown into something much bigger.\n\nThe pivot was significant, we moved from a product focused on delivering and organizing learning content, to one that handles the full weight of running a high-performing real estate operation. That means tracking transactions and automating recurring work like scheduled reminders, progress updates, and building the systems that keep everything moving without constant manual input.\n\nThe insight was that top-producing real estate agents don't just need education to train their admin, they need a way to pass that knowledge on, operationalize it, and get time back. When business is booming, the bottleneck isn't opportunity. It's bandwidth.\n\nOverall the platform gives top-producing real estate agents the ability to train an admin using the tools and education it takes to handle transactions, and automate the busywork that comes with running a thriving business.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@clementj11/Realtor-COO",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45266884",
+      "projectId": "82855026-2f08-4a95-a8f2-ebb17691f1ee",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T22:18:28.766Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T04:50:32.238Z",
+      "updatedAt": "2026-04-01T22:18:29.226Z"
+    },
+    {
+      "id": "2737301c-25d0-4a70-9fea-eb42b4527501",
+      "title": "Week 3 - Launch",
+      "description": "This product will be distributed through various forms of social media. At this stage we are running ads to build excitement about the project for its official launch. We are also working with top producing agents and brokerages to promote the project.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@clementj11/Realtor-COO",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "45266884",
+      "projectId": "82855026-2f08-4a95-a8f2-ebb17691f1ee",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T04:12:21.055Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T03:39:48.184Z",
+      "updatedAt": "2026-04-09T04:12:21.515Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "56561077",
+      "firstName": "Jennifer",
+      "lastName": "Frye",
+      "displayName": "Jennifer Frye",
+      "profileImageUrl": null,
+      "inviteId": "9e73e94d-fe12-4fd8-97f1-2cbe8524e3b2"
+    }
+  ],
+  "awards": []
+}

@@ -1,0 +1,260 @@
+{
+  "id": "0228590b-fa1f-4056-95cb-114876891d4b",
+  "name": "Field Voice",
+  "description": "Deploy AI voice agents to call businesses at scale and collect data that doesn't exist online. Inspired by the engineer who called 3,000 Irish pubs to track Guinness prices, FieldVoice democratizes large-scale phone research.\n\nDefine your question, target businesses via Google Places, configure your AI agent's voice and personality, then launch. Your agent makes hundreds of calls simultaneously while Claude extracts structured data from transcripts. Track prices, check inventory, verify hours, or update outdated statistics\u2014research that takes humans 40 hours now takes 90 minutes.\n\nPerfect for price tracking, availability checks, competitive intelligence, or filling gaps in public data. Built on ElevenAgents, Firecrawl Search, and Replit. Primary research that used to cost thousands now costs pennies per call.",
+  "thumbnailUrl": "/objects/uploads/d3ff8df9-8d73-4d9d-a887-c0aebda45a10",
+  "demoUrl": "https://fieldvoice.replit.app",
+  "replitProjectUrl": "https://replit.com/@thepapajams/Crowdsourced-Voice-AI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "31766313",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 8,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T18:37:44.575Z",
+  "updatedAt": "2026-04-03T11:49:03.114Z",
+  "tags": [
+    {
+      "id": "97caf444-af1d-4fa5-81ae-1eaf1c3525a8",
+      "name": "firecrawl"
+    },
+    {
+      "id": "0476b739-e79d-4ed7-a84b-038de48520cb",
+      "name": "elevenlabs"
+    }
+  ],
+  "user": {
+    "id": "31766313",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "User-31766313",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocIXJv-_4aGkCv1PpNtsH47ZtCrLn56FKuA8W-FX0gMH=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "dea1ee54-863a-45fe-8c31-4588c7effd6c",
+      "title": "Data that should be publicly available\u2014like prices, availability, and business information\u2014often isn't online or is outdated, making primary research expensive and time-consuming.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31766313",
+      "projectId": "0228590b-fa1f-4056-95cb-114876891d4b",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T19:46:21.392Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T19:46:18.585Z",
+      "updatedAt": "2026-03-26T19:46:21.717Z"
+    },
+    {
+      "id": "c6ad120b-8c12-4798-bf10-1a535891119d",
+      "title": "Week 3 - Launch",
+      "description": "livestream\ntwitter threads\nblog articles\ncold pitching to businesses that could use it",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@thepapajams/Crowdsourced-Voice-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31766313",
+      "projectId": "0228590b-fa1f-4056-95cb-114876891d4b",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:58:15.364Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:58:10.997Z",
+      "updatedAt": "2026-04-09T15:58:15.728Z"
+    },
+    {
+      "id": "6e51bf97-2cfa-4f41-b70f-d4e9645b8cf0",
+      "title": "We turned field research into an API powered by AI voice.",
+      "description": "i did not",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "31766313",
+      "projectId": "0228590b-fa1f-4056-95cb-114876891d4b",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": null,
+      "isLate": false,
+      "createdAt": "2026-04-09T15:59:09.145Z",
+      "updatedAt": "2026-04-09T15:59:18.581Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "47148bd7-be64-4981-a7b3-bd266f00251f",
+  "name": "LaunchLens AI",
+  "description": "LaunchLens AI helps founders, creators, and indie hackers turn a raw idea into a launch-ready product presence in minutes. It generates brand positioning, landing page copy, customer personas, social content, launch plans, and a shareable waitlist page in one premium workflow.",
+  "thumbnailUrl": "/objects/uploads/94be1586-ec6a-4b90-9da4-ddf45d4a1422",
+  "demoUrl": "https://b455ac7d-a16b-4103-942e-b3b926ebc5b5-00-3trpa5mtnaolc.spock.replit.dev/",
+  "replitProjectUrl": "https://replit.com/@agastyatejaatlu/Launch-Lens",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "41860040",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 21,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T17:24:45.269Z",
+  "updatedAt": "2026-03-27T16:45:03.393Z",
+  "tags": [
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "821852c8-a9f4-4f55-a0b7-993aa8570b55",
+      "name": "startup"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    },
+    {
+      "id": "ca65968a-3d47-4cf3-8d65-589fbaf35577",
+      "name": "launch platform"
+    },
+    {
+      "id": "69d02023-fb09-4060-8694-ca8251b6ebc6",
+      "name": "agent tools"
+    }
+  ],
+  "user": {
+    "id": "41860040",
+    "firstName": "Blaze",
+    "lastName": null,
+    "displayName": "Blaze",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "75f0609b-bdb0-4c6c-988d-becfc55ace70",
+      "title": "Turning an idea into a launch-ready product is slow and fragmented, requiring multiple tools for branding, messaging, and go-to-market execution.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41860040",
+      "projectId": "47148bd7-be64-4981-a7b3-bd266f00251f",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:38:42.752Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T20:38:40.202Z",
+      "updatedAt": "2026-03-26T20:38:43.016Z"
+    },
+    {
+      "id": "c9a2609a-1302-4183-b40b-6220bfdebf79",
+      "title": "Founders struggle to turn raw ideas into launch-ready products because branding, positioning, and go-to-market execution are fragmented across multiple tools.",
+      "description": "Yes, I refined the product from a general AI idea generator into a focused \u201cAI product launch copilot.\u201d\n\nInitially, the concept was broader, but I realized that narrowing it down to solving a very specific and high-value problem, helping users go from idea to launch would make the product more useful, easier to understand, and more impactful.\n\nI also enhanced the scope by adding structured outputs like landing page generation, waitlist functionality, and content creation to make it feel like a complete, real-world product rather than just a generation tool.\n\nThis shift improved clarity, usability, and overall product direction.\n\nLaunchLens AI is an AI-powered product launch copilot that helps founders, creators, and builders go from idea to launch-ready product in minutes.  Today, launching a product requires jumping between multiple tools for branding, messaging, landing pages, and content creation. This process is slow, fragmented, and often overwhelming especially for early-stage builders.  \n\nLaunchLens AI solves this by combining everything into a single, intelligent workflow. Users simply input their idea, and the platform generates a complete launch kit including product positioning, customer personas, landing page copy, social content, and a live waitlist page.  The goal is to compress hours of work into minutes while maintaining high-quality, production-ready output.  \n\nBuilt using Replit Agent 4, the system leverages multi-step AI workflows, structured generation, and a full-stack architecture to deliver a seamless and premium user experience.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41860040",
+      "projectId": "47148bd7-be64-4981-a7b3-bd266f00251f",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T18:55:00.589Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T18:54:56.801Z",
+      "updatedAt": "2026-03-31T19:25:38.499Z"
+    },
+    {
+      "id": "680e6cba-7f5c-4b94-b213-0408cc5bfa89",
+      "title": "Week 3 - Launch",
+      "description": "I\u2019m focusing on a multi-channel distribution strategy targeting founders, indie hackers, and student builders.\n\nOn the organic side, I\u2019m sharing LaunchLens AI through LinkedIn and X with demo videos, product breakdowns, and build-in-public updates to generate early traction and feedback. I\u2019m also posting in relevant communities such as Reddit (r/startups, r/Entrepreneur) and founder-focused groups.\n\nFor product-led growth, the app itself is designed to be shareable, each generated landing page includes a public link and waitlist, encouraging users to share their creations and bring in new users organically.\n\nAdditionally, I\u2019m planning to submit LaunchLens AI to platforms like Product Hunt and leverage short-form demo videos to increase visibility.\n\nThe goal is to combine content-driven distribution with built-in virality inside the product.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@agastyatejaatlu/Launch-Lens",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "41860040",
+      "projectId": "47148bd7-be64-4981-a7b3-bd266f00251f",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-07T17:43:10.066Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T17:43:05.350Z",
+      "updatedAt": "2026-04-07T17:43:10.328Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,278 @@
+{
+  "id": "1c6c0a89-4949-493f-bcce-4f876c923616",
+  "name": "The Learning Garden + H.BLUE Light",
+  "description": " ---\n\nThe Learning Garden\n\nA circular economy learning ecosystem for children 4\u201312. 17 worlds. 22 playable characters. Voice-first. SEN-ready. Schools collect bottle tops \u2192 get benches \u2192 fund 40 meals per tonne. School Ledger: SHA-256 sealed. Immutable. Their name forever.\n\nPioneer pipeline: age 4 to sovereign job. Teacher dashboard. H.BLUE intelligence. One thread: B66 Smethwick. The 450 bus. Built for children. Now for every child.\n\n91 pages. No login. All live. See it. \ud83c\uddef\ud83c\uddf2\ud83c\uddf5\ud83c\uddf0\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+  "thumbnailUrl": "/objects/uploads/9c6f886f-1594-4ea8-95aa-92853cb202d9",
+  "demoUrl": "https://buildathon-learn-hub.replit.app/",
+  "replitProjectUrl": "https://replit.com/@presentisjustha/Buildathon-Learn-Hub",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "49166413",
+  "legacyTags": [
+    "#edtech",
+    "sen",
+    "early years",
+    "#ai",
+    "circular economy"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 28,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T19:00:42.023Z",
+  "updatedAt": "2026-04-14T05:36:02.492Z",
+  "tags": [
+    {
+      "id": "23cf17b8-8648-4268-800a-d5f0b7a1c7e5",
+      "name": "innovation"
+    },
+    {
+      "id": "fe5bdaec-4e19-492c-8fb3-e300da763c28",
+      "name": "circular economy"
+    },
+    {
+      "id": "0cc34570-fa4f-454e-a577-deab01428cbc",
+      "name": "early years"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "6e9c27a2-b342-44f2-964e-fce10a40801c",
+      "name": "edtech"
+    }
+  ],
+  "user": {
+    "id": "49166413",
+    "firstName": "Jermaine",
+    "lastName": "Murphy",
+    "displayName": "Jermaine Murphy",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocL8xQN-hlZKCQrLfmLpFcFjV3vH1fWDkLyXCzzCMXHXtKMDqg=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f3f01a8d-929d-4626-b927-c4a487560cf0",
+      "title": "I\u2019m trying to get children to learn the circular economy before it\u2019s too late. I see this is something that could be well appreciated.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@presentisjustha/Buildathon-Learn-Hub",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49166413",
+      "projectId": "1c6c0a89-4949-493f-bcce-4f876c923616",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-27T17:06:15.195Z",
+      "isLate": true,
+      "createdAt": "2026-03-27T17:06:12.393Z",
+      "updatedAt": "2026-03-27T17:06:15.479Z"
+    },
+    {
+      "id": "6f8823a7-fbb7-4266-a9b7-20f746213df4",
+      "title": "Everyone deserves to get to see the new including mine SEN all ages or kinds-Kids don't get to see the loop but are expected to take care of it. I built voice-first, pattern-based so my son Isaac could use it. His sister Maya started using it \u2014 she reads patterns. That's when I knew it's for every kid. Bottle tops become benches. Benches become meals. They hear it. They see it. They learn it.",
+      "description": "I have my own way of doing things. It\u2019s mental reverse engineering. I see the angle in mind backwards , I accelerated that I will be doing so for the last coming week also didn't pivot. I accelerated. I start with the end goal in my head and work backwards. Merged the school side with the bigger system. Tightened the loop. The Garden, the animation, the dashboard \u2014 all to show finished first, then build back. Also times winning and they wouldn\u2019t my voice recording didn\u2019t work that\u2019s why the pitch stick is computerised but you\u2019ll see at the end. I also put a voice recording to go with the pitch stick but Replit won\u2019t let me do it. I\u2019ll keep trying to publish it and get it through.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49166413",
+      "projectId": "1c6c0a89-4949-493f-bcce-4f876c923616",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T14:58:10.455Z",
+      "isLate": false,
+      "createdAt": "2026-04-02T14:58:06.975Z",
+      "updatedAt": "2026-04-02T15:59:30.595Z"
+    },
+    {
+      "id": "bfa2f006-fa73-46df-b77b-0e452324104b",
+      "title": "Week 3 - Launch",
+      "description": "im building a digital army , 30 people i reached out to 17 responded, i have a list of 20 companies . im reaching out directly , my sons teacher will be testing demo on monday coming-easter holidays. the sytem distributes itself -every school brings more schools. every tonne brings more tonnes , word of mouth, proof of impact, thats DISATRIBUTION.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "49166413",
+      "projectId": "1c6c0a89-4949-493f-bcce-4f876c923616",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:17:44.041Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:17:39.998Z",
+      "updatedAt": "2026-04-09T15:22:25.753Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

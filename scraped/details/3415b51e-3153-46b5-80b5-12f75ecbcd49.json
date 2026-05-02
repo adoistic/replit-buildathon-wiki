@@ -1,0 +1,272 @@
+{
+  "id": "3415b51e-3153-46b5-80b5-12f75ecbcd49",
+  "name": "Smart Fuel For Bad-Ass Women",
+  "description": "Train hard. Fuel smarter.\n\nWomen are training harder than ever, but many still struggle to see results.\nOne reason is that most nutrition guidance was developed using male physiology. In fact, only around 10% of sports science studies focus exclusively on women.\n\nAs a result, many active women unintentionally under-fuel their training and under-recover. Research suggests 30\u201360% of active women do not consume enough energy relative to their workouts, which can reduce performance, slow recovery, and lead to frustrating plateaus. But also mess with their hormones and long term health benefits (leading to serious long term health issues such as hormonal issues, muscle loss, bone density, frailty, etc...).\n\nFuelling timing also matters more than people realize. Proper carbohydrate intake before training can improve workout performance by up to 20%, and distributing protein correctly across the day / workouts significantly improves muscle recovery and adaptation. Most people - especially women - don't know this, yet alone understand how to calculate this easily.\n\nAt the same time, women\u2019s metabolism changes across the menstrual cycle. Energy expenditure and nutrient utilization drastically shift between phases, yet most nutrition apps ignore this completely!\n\nThis means many women are training consistently but not fuelling their bodies in a way that supports their physiology, goals and long term health.\n\nOur solution is a simple tool that helps women align nutrition timing with workouts and hormonal cycles, making it easier to train effectively, recover properly, and finally see the results they are working (so hard) for.\n\nThis is not a macro tracking app, this is a smart nutrition / PT coach in their pockets that adapts to their very specific needs, every single day, taking into consideration all the metrics necessary to optimise results and long term health!\n\nJOIN early access to get your plans for free :)",
+  "thumbnailUrl": "/objects/uploads/f0e07186-30cb-40b0-88fb-4776bbc7e2df",
+  "demoUrl": "https://women-fuel-optimizer-1--paulineHan.replit.app",
+  "replitProjectUrl": "https://replit.com/@paulineHan/Women-Fuel-optimizer-Live",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55663592",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 16,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-25T14:08:12.282Z",
+  "updatedAt": "2026-04-10T18:35:17.903Z",
+  "tags": [
+    {
+      "id": "db7bac5d-853f-462c-83e2-e9d16125dada",
+      "name": "workout"
+    },
+    {
+      "id": "77d8aeac-869e-454e-acad-58816c5cfbed",
+      "name": "nutrition"
+    },
+    {
+      "id": "ea09dab7-8974-4be9-a219-693930c8825a",
+      "name": "biohacking"
+    },
+    {
+      "id": "db04b4dd-7728-4bf5-9e48-f916459c80cb",
+      "name": "women fitness"
+    },
+    {
+      "id": "f4988493-6b73-4879-874b-8b5568bf105d",
+      "name": "fitness"
+    }
+  ],
+  "user": {
+    "id": "55663592",
+    "firstName": "PaulineHan",
+    "lastName": null,
+    "displayName": "PaulineHan",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "2fe7b69e-f256-4754-bd8a-c19946599cde",
+      "title": "Many women train consistently but don\u2019t see results because their nutrition timing is not aligned with their workouts or hormonal cycle.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55663592",
+      "projectId": "3415b51e-3153-46b5-80b5-12f75ecbcd49",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T14:55:14.139Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T14:22:22.264Z",
+      "updatedAt": "2026-03-26T14:55:14.400Z"
+    },
+    {
+      "id": "8936f133-8d99-4b9a-8305-2c310aad6ab4",
+      "title": "Active women often train consistently but fail to see optimal results because they don\u2019t know how to fuel their workouts at the right time for their physiology and hormonal cycle - leading to long term health issues and counter-productive results..",
+      "description": "This week, I have updated the metrics and algorithms behind the app calculations in terms of nutrition / macros intake the user need to have depending on their age, weight, heights, activity levels and goals.\n\nI still need to add the email capture and concrete estimates of food quantities, so that remove the guess work entirely for the user.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@paulineHan/Women-Fuel-optimizer",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55663592",
+      "projectId": "3415b51e-3153-46b5-80b5-12f75ecbcd49",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-02T07:21:49.729Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T11:10:47.603Z",
+      "updatedAt": "2026-04-02T07:21:50.056Z"
+    },
+    {
+      "id": "8b946450-7d23-41a9-aad6-496fdfdb6cbc",
+      "title": "Week 3 - Launch",
+      "description": "I'll start sharing this with all the personal trainers at the gym group I am a member of. I'll ask them to use it with their female clients and collect feedback to fine-tune the app, understand how users use it and the value they get out of it.\nI'll document case studies & users' feedback and post about it on my social media. Of course, I am collecting emails from interested users and see how I can grow that potential customer base.\nProduct Demo: https://www.loom.com/share/90b2046f58134ef3bcf934c983739da9",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55663592",
+      "projectId": "3415b51e-3153-46b5-80b5-12f75ecbcd49",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T05:22:33.659Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T05:22:33.659Z",
+      "updatedAt": "2026-04-11T00:21:39.544Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

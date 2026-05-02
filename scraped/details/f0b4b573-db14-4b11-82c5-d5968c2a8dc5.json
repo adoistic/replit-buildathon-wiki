@@ -1,0 +1,302 @@
+{
+  "id": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
+  "name": "RevTracky Mobile App",
+  "description": "The hardest part of studying isn\u2019t knowing what to do \u2014 it\u2019s actually doing it.\nDistractions win. Motivation fades. Consistency breaks. \n\n\ud83d\udcf2 Live now on the App Stores:\n\ud83c\udf4f iOS:\nhttps://apps.apple.com/us/app/revtracky/id6761134342\n\n\ud83e\udd16 Google Play:\nhttps://play.google.com/store/apps/details?id=co.median.android.rdzrxaa&hl=en_GB\n\nRevTracky fixes that by turning revision for young ones into a system you can stick to \u2014 with rewards, structure, and real accountability.\n\nRevTracky turns revision into a game.\n\nStay consistent, track your progress, and level up your study habits with a companion that reflects how well you\u2019re doing.\n\n\ud83c\udfaf Set targets for your subjects\n\u23f1\ufe0f Track your revision time\n\ud83d\udcc5 Plan your study timetable\n\ud83e\ude99 Earn coins and unlock rewards\n\ud83c\udfc6 Compete with friends\n\ud83e\udde0 Build real study habits\n\nYour progress isn\u2019t just tracked \u2014 it\u2019s lived.",
+  "thumbnailUrl": "/objects/uploads/cb6b50d3-a240-4844-9191-3296bd7dc3e7",
+  "demoUrl": "https://rev-track.replit.app",
+  "replitProjectUrl": "https://replit.com/@53680903/Rev-Track",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "53680903",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 34,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-31T08:49:02.030Z",
+  "updatedAt": "2026-04-17T16:52:14.626Z",
+  "tags": [
+    {
+      "id": "27089a27-49d0-41f7-9c3c-feb4207de238",
+      "name": "revision"
+    },
+    {
+      "id": "f800ce09-e814-4b3b-bd3f-56d627726f39",
+      "name": "study"
+    },
+    {
+      "id": "81e6c627-d2b4-4d53-be53-dbc95ae70804",
+      "name": "educational app"
+    },
+    {
+      "id": "f48ae25d-d494-4623-9733-16f531cf29dc",
+      "name": "kidseducation"
+    },
+    {
+      "id": "db4c6e50-2ce7-416e-aa90-fabce9c97364",
+      "name": "kids"
+    }
+  ],
+  "user": {
+    "id": "53680903",
+    "firstName": "Martina",
+    "lastName": null,
+    "displayName": "RevTracky",
+    "profileImageUrl": "https://storage.googleapis.com/replit/images/1775938833765_417ab3b7a29685919ce4e4b52097362b.jpeg"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "231f671e-e25a-4e01-9995-7c7b7114d031",
+      "title": "Students lose focus easily and struggle to build long-term study routines \u2014 RevTracky reinforces daily habits with structure, tracking, and visible progress.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@53680903/Rev-Track",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53680903",
+      "projectId": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-31T15:53:35.775Z",
+      "isLate": true,
+      "createdAt": "2026-03-31T15:53:32.642Z",
+      "updatedAt": "2026-03-31T15:53:36.038Z"
+    },
+    {
+      "id": "1cfc12be-81b5-4f4a-9030-868a326c9e59",
+      "title": "Students lose focus easily and struggle to build long-term study routines \u2014 RevTracky reinforces daily habits with structure, tracking, and visible progress.",
+      "description": "Loom Video: https://www.loom.com/share/df414aed0f6149e79d57ffba976d1fd4\n\nProduct Advert: https://youtu.be/w9LJLV7k8y8\n\nMade the social media page, refined revision functionality made login more stable. Configured push to get engagement up.\nApp in Ios App store: https://apps.apple.com/us/app/revtracky/id6761134342\nthere is skip to join app or you can login with details: \ntest\ntest",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@53680903/Rev-Track",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53680903",
+      "projectId": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T16:50:42.933Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T16:26:23.251Z",
+      "updatedAt": "2026-03-31T16:50:43.205Z"
+    },
+    {
+      "id": "bbf283e6-a98f-45fd-8ce8-6a41934b374c",
+      "title": "Week 3 - Launch",
+      "description": "I\u2019ve taken a multi-channel approach to distributing the product and building early traction. We are now live in App stores: \nios: https://apps.apple.com/us/app/revtracky/id6761134342\nAndroid: https://play.google.com/store/apps/details?id=co.median.android.rdzrxaa&hl=en_GB\n\nSo far, I\u2019ve launched the app publicly and onboarded 60 registered users, with around 20 actively using it. This has given me early validation and insight into user behaviour.\n\nI\u2019ve also started leveraging platforms where my target audience already spends time \u2014 particularly TikTok \u2014 to drive awareness and engagement through organic content.\n\nAlongside this, I\u2019m developing a structured outreach strategy for schools. I\u2019m creating a clear, informative document that explains the app, its benefits, and how students can use it to improve their revision habits. The plan is to distribute this directly to schools to encourage adoption at scale and position the app as a valuable study tool.\n\nOverall, my focus is on combining direct user acquisition, social distribution, and institutional partnerships to drive growth and long-term engagement.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@53680903/Rev-Track",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "53680903",
+      "projectId": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:57:15.781Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:14:08.038Z",
+      "updatedAt": "2026-04-09T15:57:16.110Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "e86c77d7-571a-49d1-9c17-66bd0ecd014d",
+      "projectId": "f0b4b573-db14-4b11-82c5-d5968c2a8dc5",
+      "prizeId": "094dcec5-2d2b-46c8-af85-b2124e52de54",
+      "checkpointId": null,
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-17T16:26:12.151Z",
+      "prize": {
+        "id": "094dcec5-2d2b-46c8-af85-b2124e52de54",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Category Winners - Best Mobile App",
+        "description": "Replit Credits Each",
+        "subtitle": null,
+        "category": "grand",
+        "amount": "$2,000",
+        "categoryTag": "Best Mobile App",
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 8,
+        "createdAt": "2026-03-26T18:56:51.929Z"
+      }
+    }
+  ]
+}

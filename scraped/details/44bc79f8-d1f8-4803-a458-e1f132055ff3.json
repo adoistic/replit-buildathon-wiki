@@ -1,0 +1,254 @@
+{
+  "id": "44bc79f8-d1f8-4803-a458-e1f132055ff3",
+  "name": "Memorizer",
+  "description": "THE PROBLEM\n\nPeople have material they need to remember \u2014 notes, definitions, lists, key concepts \u2014 but they don\u2019t know how to study it effectively.\nSo they do what feels natural: they re-read it. Maybe highlight it. Maybe read it again the night before.\nIt doesn\u2019t work. Re-reading creates the illusion of knowing without building real memory. The result: they forget, they blank, they underperform \u2014 despite putting in the time.\n\n\nTHE SOLUTION\nAn app that takes any text a person needs to memorise, and automatically turns it into a personalised set of daily practice activities \u2014 built on the science of how memory actually works.\n\nThe user does three things:\n1. Paste (or upload, or photograph) their text\n2. Set the date they need to know it by\n3. Follow today\u2019s activities\n\nThe app does the rest: it applies spaced repetition, active recall, and other proven techniques behind the scenes \u2014 generating activities like flashcards, fill-in-the-blank, free recall, and more \u2014 adapted daily based on what the deadline requires and how the user is progressing.",
+  "thumbnailUrl": "/objects/uploads/ec17496f-58d4-480a-b44c-5693ab013139",
+  "demoUrl": "https://memorizer.replit.app/",
+  "replitProjectUrl": "https://replit.com/@gregorymaverick/MemorizeAnyText",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "19026905",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 7,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T17:26:52.454Z",
+  "updatedAt": "2026-04-07T11:16:10.743Z",
+  "tags": [
+    {
+      "id": "2ae81e7a-eb90-4a5d-96e3-266ad176ff69",
+      "name": "education"
+    },
+    {
+      "id": "1e8b0071-f8b0-408a-96e1-64f6d2253902",
+      "name": "learning"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "3d02a77f-cc38-437f-a16c-d4c45623e206",
+      "name": "academic"
+    },
+    {
+      "id": "769ad8a1-2c31-458e-9bc3-49ddc15bc8ce",
+      "name": "memory"
+    }
+  ],
+  "user": {
+    "id": "19026905",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Gregory",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "05b13777-73bf-48b4-ad29-a7927415c77d",
+      "title": "People have many texts they would like to memorise but they don't do it effectively, are not aware of the various memorization techniques and how to apply them to their material",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@gregorymaverick/Memory-Ace",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "19026905",
+      "projectId": "44bc79f8-d1f8-4803-a458-e1f132055ff3",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T15:55:33.197Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T15:55:33.235Z",
+      "updatedAt": "2026-03-26T15:55:33.235Z"
+    },
+    {
+      "id": "181317b1-e9ad-4baf-b78c-a128586d4d09",
+      "title": "Most people who need to memorise something word-for-word \u2014 a speech, a script, a law, a scripture \u2014 have no tool built for that job, so they re-read it and hope for the best, which doesn't work.",
+      "description": "I did not pivot my idea. I still worked with the same idea. I only just improved it further and changed the name.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@gregorymaverick/MemorizeAnyText",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "19026905",
+      "projectId": "44bc79f8-d1f8-4803-a458-e1f132055ff3",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-09T12:57:09.035Z",
+      "isLate": true,
+      "createdAt": "2026-04-09T12:57:04.669Z",
+      "updatedAt": "2026-04-09T12:57:09.296Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,254 @@
+{
+  "id": "8c5448aa-0b13-4c29-8971-45a1b69f7466",
+  "name": "Spontaneo",
+  "description": "The ultimate digital assistant for improv coaches and theater teachers.\n\nSpontaneo is a full-stack web application designed to take the heavy mental load off of improv coaches, teachers, and directors. Instead of constantly burning mental energy trying to invent fresh setups, characters, and scenarios mid-rehearsal, Spontaneo acts as a brilliant, instant co-director.\n\nBuilt specifically for the high-energy, fast-paced environment of a black box theater or rehearsal studio, it provides the perfect blend of classic game mechanics and highly creative, non-clich\u00e9 prompts at the push of a button.\n\nKey Features\nThe Game Encyclopedia & Quick-Launcher: Access a vast database of classic improv games (like Party Quirks, Late to Work, and Freeze Tag). Selecting a game instantly shows the coach the rules and auto-generates the exact, specialized audience suggestions required to start the scene.\n\nThe OPERA Prompt Generator: Instantly generate incredibly rich scene starters based on the core pillars of improv: Objective, Places, Emotions, Relationships, and Actions.\n\nSmart AI Engine: Powered by advanced AI, the app is calibrated to avoid stale, overused tropes (like \"doctor and patient\"). It delivers active, high-stakes, and wildly imaginative prompts that spark immediate chemistry on stage.",
+  "thumbnailUrl": "/objects/uploads/28373431-1654-4bfa-8f51-1b210b8f6dbc",
+  "demoUrl": "https://spontaneo.replit.app/",
+  "replitProjectUrl": "https://replit.com/@beckettzittlau/Spontaneo",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "52791399",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 2,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-30T21:20:23.413Z",
+  "updatedAt": "2026-04-09T17:48:32.770Z",
+  "tags": [
+    {
+      "id": "773f3430-3771-4e50-8bd6-a1aa6f714272",
+      "name": "improvcoach"
+    },
+    {
+      "id": "6364a95b-8f74-4f07-b0b4-b856bc29a5f5",
+      "name": "theatergames"
+    },
+    {
+      "id": "f122f1f7-da56-4eb1-9b03-e96eca7a97e0",
+      "name": "scenestarters"
+    },
+    {
+      "id": "a087e408-384c-41c7-990a-9800bfb4f40c",
+      "name": "creativeprompts"
+    },
+    {
+      "id": "810fc344-df48-48fe-b3b1-df462f0d7fa9",
+      "name": "actingtools"
+    }
+  ],
+  "user": {
+    "id": "52791399",
+    "firstName": "Beckett",
+    "lastName": "Zittlau-Johnson",
+    "displayName": "Beckett Zittlau-Johnson",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ93gtvNpO9PSR9tf50_DH53Vry_HKDgrH22BH9l98rn-G-6w=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "558d7bc8-ee45-4c52-ab97-b2a40f2e79c5",
+      "title": "Improv students get stuck in repetitive patterns because their coaches and teachers lack a fast, structured way to inject fresh objectives, relationships, and constraints mid-scene.",
+      "description": "Yes I completely changed the name and republished with a new name after all the changes I made.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@beckettzittlau/Spontaneo",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52791399",
+      "projectId": "8c5448aa-0b13-4c29-8971-45a1b69f7466",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-04T04:05:46.478Z",
+      "isLate": true,
+      "createdAt": "2026-03-31T01:31:48.279Z",
+      "updatedAt": "2026-04-04T04:05:46.738Z"
+    },
+    {
+      "id": "98a29dc8-e123-4b12-9a0a-e3ba03963291",
+      "title": "Suggestions for improv prompts so teachers aren't burdened with having to prepare a mas quantity of suggestions during improv activities",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@beckettzittlau/Spontaneo",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "52791399",
+      "projectId": "8c5448aa-0b13-4c29-8971-45a1b69f7466",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-04T03:30:54.312Z",
+      "isLate": true,
+      "createdAt": "2026-03-31T01:37:05.159Z",
+      "updatedAt": "2026-04-04T03:30:54.635Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

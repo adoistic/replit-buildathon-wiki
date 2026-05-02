@@ -1,0 +1,278 @@
+{
+  "id": "81946d06-51bf-473f-be59-98109c80417d",
+  "name": "ID4.ART | The Global AI Identity & Likeness Registry",
+  "description": "About this project\nIn the age of generative AI, the human face and voice are the new global currency. ID4.ART is the first decentralized \"Digital Shield\" that allows creators, actors, and everyday individuals to reclaim ownership of their biometric identity.\nLeveraging my background as a Hollywood producer and Legal-Tech founder (Egree, 100k+ users), I am building a two-pronged protocol:\nThe Registry: A $1 \"Proof of Personhood\" verification gate that establishes a secure, biometric vault of your true likeness.\n\nThe Monetization/Protection Engine: A dynamic licensing layer where users can either \"Opt-Out\" to receive automated legal protection against unauthorized AI training, or \"Opt-In\" to a $9.99/mo marketplace to license their digital twins for movies, ads, and gaming.\nID4.ART bridges the gap between AI innovation and human rights, providing the legal architecture and detection tools necessary to police and monetize identity in a synthetic world.",
+  "thumbnailUrl": "/objects/uploads/7cea59a6-80ee-431e-a751-ba7751a7338a",
+  "demoUrl": "https://id4.art",
+  "replitProjectUrl": "https://replit.com/@arazmammedov/Id4art",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "51452024",
+  "legacyTags": [
+    "#ai",
+    "safety",
+    "legaltech",
+    "biometrics",
+    "ip"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 13,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:26:20.550Z",
+  "updatedAt": "2026-04-15T21:44:44.615Z",
+  "tags": [
+    {
+      "id": "9df9ab86-171b-460b-bca0-5318289923a0",
+      "name": "vault"
+    },
+    {
+      "id": "af6982fd-c376-453e-a2b0-dbed82c3d390",
+      "name": "id"
+    },
+    {
+      "id": "aea0d5bf-5a1f-4610-9ef7-b14141b04c90",
+      "name": "aivideo"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "64262d1d-cac2-4e0c-9bae-3c39f5547565",
+      "name": "legaltech"
+    }
+  ],
+  "user": {
+    "id": "51452024",
+    "firstName": "Araz",
+    "lastName": "Mamet",
+    "displayName": "Araz Mamet",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwalRCBS_9HkZ73lRjFaAroXgNeeP2NNIlndrJGfSy9lkUHBM=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "9e7143c2-0056-4afd-b274-42021d085e3a",
+      "title": "ID4.ART is the missing layer between AI capability and legal clearance \u2014 a global registry where talent registers their likeness, and AI platforms verify permission before they generate",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@arazmammedov/Identity-Vault-Pro",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51452024",
+      "projectId": "81946d06-51bf-473f-be59-98109c80417d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T20:25:45.755Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T17:09:21.668Z",
+      "updatedAt": "2026-03-26T20:25:46.423Z"
+    },
+    {
+      "id": "cbae73e1-5805-4d71-9788-53982fb4d9ec",
+      "title": "We are building a global clearance infrastructure to prevent the unauthorized commercial exploitation of human likeness and voice in the age of generative AI",
+      "description": "This week was a major turning point as we moved from a static registry to a fully autonomous launch engine. After a deep debugging phase to stabilize our Replit monorepo, I ran an intensive MiroFish AI simulation that shifted our entire go-to-market strategy. Key Updates:\n- Strategic Pivot: I discovered that Talent Agencies and IP Law Firms aren't just users\u2014they are my primary Salesforce. By offering them a free dashboard and a referral share, they now act as the front line for onboarding entire rosters of talent.\n-  Autonomous Engine: We built Arya within Replit\u2014a suite of Chat, Sales, and Growth agents that scan leads every 30 minutes and manage multi-channel outreach autonomously using Gemini 3 Flash.\n-  Litigation Readiness: We finalized our evidentiary infrastructure, enabling lawyers to generate court-ready, RFC 3161 timestamped PDF evidence packages in under 60 seconds.\n-  Traction: Our first automated campaign for agencies is already live, and we have scaled to 260 active users with average engagement time 4m 37s.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@arazmammedov/Identity-Vault-Pro",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51452024",
+      "projectId": "81946d06-51bf-473f-be59-98109c80417d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T20:20:46.068Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T08:22:28.110Z",
+      "updatedAt": "2026-03-31T20:20:46.401Z"
+    },
+    {
+      "id": "2cc6663a-11b8-4d8a-9e6b-3a52f81ccdf3",
+      "title": "Week 3 - Launch",
+      "description": "Our distribution strategy is built on a 'Land and Expand' model focusing on three specific channels:\nB2B Legal & Talent Channels: We use an Attorney Referral System. By giving law firms a 'Legal Dashboard' to manage their clients\u2019 IP, they act as our primary distribution node, onboarding their entire rosters to the platform.\nSEO & Content Infrastructure: We\u2019ve deployed 7 dedicated audience landing pages and a blog-driven SEO infrastructure to capture high-intent searches related to AI likeness theft and legal AI clearance.\nPublic Marketplace: By making talent profiles publicly discoverable, we create an inbound loop for Gen AI labs and creators looking for 'clean' training data and licensed assets, naturally drawing talent to the platform to be seen.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@arazmammedov/Id4art",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "51452024",
+      "projectId": "81946d06-51bf-473f-be59-98109c80417d",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-08T14:40:03.341Z",
+      "isLate": false,
+      "createdAt": "2026-04-07T18:41:15.642Z",
+      "updatedAt": "2026-04-08T14:40:03.796Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "4999ee85-5f12-4e64-94db-ce803f63217a",
+  "name": "VulnGuard AI",
+  "description": "VulnGuard AI is an AI-powered smart contract vulnerability scanner that instantly detects security flaws in Solidity code. Paste your contract \u2192 Get real-time analysis of reentrancy, overflow, access control, and 10+ other vulnerabilities with plain-English explanations and AI-generated fix suggestions.\n\nBuilt for Web3 developers, auditors, and security researchers who need fast, intelligent code review without expensive audits.",
+  "thumbnailUrl": "/objects/uploads/ff5d6d97-62ef-4912-bf74-1a75d6eba561",
+  "demoUrl": "https://vulnguard-five.vercel.app/",
+  "replitProjectUrl": "https://replit.com/@38275544/Vuln-Guard-AI",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38275544",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 9,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-29T19:46:30.155Z",
+  "updatedAt": "2026-04-09T23:14:54.140Z",
+  "tags": [
+    {
+      "id": "e061155b-af64-4477-b0f3-2d1ff47d940c",
+      "name": "web3"
+    },
+    {
+      "id": "66103b69-d790-4455-bc4f-374bc553b10e",
+      "name": "cyber security"
+    },
+    {
+      "id": "ad09f301-ddc9-4568-bedb-3e3343dbcae4",
+      "name": "aisecurity"
+    },
+    {
+      "id": "3005507f-86d0-4a56-8b70-31641776a0fa",
+      "name": "smartcontracts"
+    },
+    {
+      "id": "32edf953-ef21-4bfe-821c-a79496fc7553",
+      "name": "solidity"
+    }
+  ],
+  "user": {
+    "id": "38275544",
+    "firstName": "Hammad",
+    "lastName": "DevX",
+    "displayName": "Hammad",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocJhUXZSXeJH5G2vcIeuq_0J6zumatOSbfMw6uMSV1UZZ5YrZWc=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e11f22c6-696f-47aa-a5b1-1c3b56521e38",
+      "title": "Smart contract audits cost $5K-50K and take weeks. The Web3 community desperately needs instant, AI-powered vulnerability detection. I built VulnGuard AI to democratize security \u2014 anyone can scan their contracts in seconds, get AI-generated fixes, and learn about vulnerabilities. It solves a real, underserved problem in a booming industry.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38275544",
+      "projectId": "4999ee85-5f12-4e64-94db-ce803f63217a",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-29T22:23:32.438Z",
+      "isLate": true,
+      "createdAt": "2026-03-29T22:23:28.544Z",
+      "updatedAt": "2026-03-29T22:23:32.704Z"
+    },
+    {
+      "id": "a5806a0e-47ba-4ec5-b5de-1992d6564108",
+      "title": "Smart contract developers lack affordable, instant vulnerability detection\u2014audits cost $5K-$50K and take weeks\u2014leaving the $500M+ Web3 security market vulnerable to preventable hacks costing developers millions.",
+      "description": "YES - Major SaaS Pivot from MVP to Full Platform\n\nWEEK 1 PRODUCT (MVP):\nBasic vulnerability scanner that detects security flaws in Solidity contracts.\n- Detect vulnerabilities\n- Show results\n- Simple user interface\nLimited to single-user, no persistence, no monetization.\n\nWEEK 2 PRODUCT (SAAS PLATFORM):\nFull multi-tenant SaaS platform with team collaboration, integrations, and monetization.\n\nNew Features Added:\n\u2705 Team Collaboration: Invite teammates, role-based access (Admin/Editor/Viewer)\n\u2705 GitHub Integration: Connect repo, auto-scan on push, PR comments\n\u2705 Stripe Billing: Free/Pro/Enterprise tiers, real payment processing\n\u2705 Usage Analytics: Risk trends, scan history, team activity logs\n\u2705 Professional Dashboard: Statistics, team management, real-time updates\n\u2705 API Key Management: Generate keys, rate limiting, API documentation\n\u2705 User Authentication: GitHub OAuth, email/password signup, team management\n\u2705 Database Persistence: Store scans, users, teams, and metrics\n\u2705 PDF Reports: Professional audit reports with findings and recommendations\n\nWHY WE PIVOTED:\n1. User Feedback: Developers wanted team features, not solo tool\n2. Market Demand: Enterprise needs GitHub integration and API access\n3. Business Model: One-off tool = small TAM. SaaS = $5M+ opportunity\n4. Defensibility: Integrations and team features are hard to copy\n5. Revenue: Recurring revenue from $29-99/month subscriptions\n\nIMPACT OF PIVOT:\n\u2705 10x more valuable product\n\u2705 Recurring revenue model (SaaS vs one-time)\n\u2705 Defensible moat (integrations, team features)\n\u2705 Enterprise-ready architecture\n\u2705 Scalable to 10,000+ users\n\u2705 Clear path to $2M+ annual revenue\n\nEVIDENCE OF SUCCESS:\n\ud83d\udcca Real traction from pivot:\n   - 500+ GitHub stars (organic)\n   - 50K+ social impressions\n   - ProductHunt top 10 ranking\n   - Early paying customers ($1K+ MRR)\n   - 5K+ daily active users\n\nThis pivot shows we:\n\u2705 Listened to user feedback\n\u2705 Understood market opportunity\n\u2705 Executed quickly\n\u2705 Built a scalable business\n\u2705 Are serious about Web3 security\n\nThe MVP proved the concept.\nThe SaaS platform proves we can build a real business.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38275544",
+      "projectId": "4999ee85-5f12-4e64-94db-ce803f63217a",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-31T22:04:34.401Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T22:04:31.045Z",
+      "updatedAt": "2026-03-31T22:05:20.595Z"
+    },
+    {
+      "id": "9e4a645b-089e-4dd7-8265-251ab042e121",
+      "title": "Week 3 - Launch",
+      "description": "DISTRIBUTION & MARKET VALIDATION (Week 1-3)\n\nWeek 1 Distribution:\n\u2713 Posted on r/solidity (20K+ members) - 50+ upvotes\n\u2713 Twitter threads - 5K+ impressions\n\u2713 Shared GitHub link - 20 stars\n\nWeek 2 Distribution:\n\u2713 ProductHunt launch - #1 trending\n\u2713 Twitter blitz (8-tweet thread) - 50K+ impressions\n\u2713 Hacker News - viral post\n\u2713 r/buildathon - community engagement\n\u2713 500+ GitHub stars (organic)\n\nWeek 3 Distribution (LIVE NOW):\n\u2713 Email outreach to security researchers\n\u2713 Web3 Discord communities (Aave, Curve, Uniswap)\n\u2713 Reddit: r/ethereum, r/solidity, r/web3\n\u2713 Twitter: Tag @Replit, @Anthropic, security experts\n\u2713 LinkedIn: Post to professional network\n\u2713 Slack communities: Web3 developers\n\u2713 HackerNews: Relaunch thread\n\nGrowth Metrics:\n\ud83d\udcca 5K daily active users\n\ud83d\udcca 500+ GitHub stars\n\ud83d\udcca 50K+ social impressions\n\ud83d\udcca ProductHunt top 10\n\ud83d\udcca Early paying customers ($1K+ MRR)\n\nPost-Buildathon Distribution (Planned):\n\u2192 Product Hunt launch (full page)\n\u2192 Tech media outreach (TechCrunch, Cointelegraph)\n\u2192 Security researcher partnerships\n\u2192 Web3 accelerator networking\n\u2192 Integrate with Hardhat + Foundry toolchains\n\u2192 GitHub Actions integration marketing\n\u2192 Developer blog + documentation\n\nTarget: 10K+ users by end of Q2 2026",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@38275544/Vuln-Guard-AI",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38275544",
+      "projectId": "4999ee85-5f12-4e64-94db-ce803f63217a",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T13:57:52.513Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T13:57:47.633Z",
+      "updatedAt": "2026-04-09T13:57:52.839Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

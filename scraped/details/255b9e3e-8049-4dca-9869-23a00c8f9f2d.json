@@ -1,0 +1,273 @@
+{
+  "id": "255b9e3e-8049-4dca-9869-23a00c8f9f2d",
+  "name": "Leer (Save it. Find it. Read it)",
+  "description": "Every link you save, summarised and searchable. Nothing lost again.\n\nYou save links like articles, threads, newsletters  across WhatsApp, email, Slack, and bookmarks. Then they disappear into the noise, never read, never found again.\n\nLeer fixes that. \n\nPaste any link and AI instantly reads it, extracts a summary and key points, and adds it to a searchable archive. Ask it \"what did I save about pricing last month?\" and get a real answer across everything you've ever saved.\n\nBuilt for individuals and want to actually retain it.",
+  "thumbnailUrl": "/objects/uploads/47c7d5cf-10b2-4f49-a6b4-5cb4772d39a2",
+  "demoUrl": "https://leeer.replit.app/",
+  "replitProjectUrl": "https://replit.com/@shaunssou/Leer",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "38983439",
+  "legacyTags": [
+    "#readingcommunity",
+    "#aipoweredreading",
+    "#productivity",
+    "#notetaking"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 40,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T16:19:19.872Z",
+  "updatedAt": "2026-04-16T20:15:17.415Z",
+  "tags": [
+    {
+      "id": "b9500f18-0091-4835-8400-699dabd4e84d",
+      "name": "notetaking"
+    },
+    {
+      "id": "f3642952-d691-41b9-9c22-20dbe597823a",
+      "name": "readingcommunity"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "75e16df2-57db-497e-bcbb-bab5c1c8e6cb",
+      "name": "aipoweredreading"
+    }
+  ],
+  "user": {
+    "id": "38983439",
+    "firstName": "Shaun",
+    "lastName": "Pereira",
+    "displayName": "Shaun Pereira",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e2761704-26c2-4674-b74c-fcb0e49e54bd",
+      "title": "People save dozens of links every week and never read them again because they're scattered, unsearchable, and forgotten.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38983439",
+      "projectId": "255b9e3e-8049-4dca-9869-23a00c8f9f2d",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T16:43:47.130Z",
+      "isLate": false,
+      "createdAt": "2026-03-25T16:43:47.166Z",
+      "updatedAt": "2026-03-25T16:43:47.166Z"
+    },
+    {
+      "id": "c76431c5-b23f-49c5-a864-4b5e34c51f28",
+      "title": "People save dozens of links every week and never read them again because they're scattered across WhatsApp, Slack, bookmarks and email. Unsearchable and forgotten, Leer solves that",
+      "description": "No major pivot. The core concept has stayed the same and early feedback has validated the problem strongly.\n\nA few interesting developments this week. Spoke to several people who flagged they'd specifically want to save Instagram videos and reels, not just articles. So I've added that to the roadmap as a near-term feature.\n\nAlso had a conversation with a VP at HPE who said this would solve a real pain at the enterprise level. Their team has documentation and links scattered everywhere, and when someone asks for a specific resource they have to search for it manually. The use case they described: being able to ask Leer \"give me the PCAI documentation link\" and get it instantly. Rather than digging through Slack history or email threads.\n\nThe challenge they raised is that many of those links are private or internal. So I'm thinking through a workaround and the best approach right now is letting users add private notes to any saved link, and making those notes searchable via AI chat. That way even a private link surfaces through its context, not the URL itself.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@shaunssou/Leer",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38983439",
+      "projectId": "255b9e3e-8049-4dca-9869-23a00c8f9f2d",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T18:35:41.476Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T18:35:36.916Z",
+      "updatedAt": "2026-04-01T18:35:41.808Z"
+    },
+    {
+      "id": "cf25446d-2278-4754-9455-4ca3c6151b5e",
+      "title": "Week 3 - Launch",
+      "description": "I've taken a simple approach focused on real communities rather than paid channels.\n\nI spoke to two universities about Leer as a knowledge management tool for students. One of them showed strong interest in using it as a knowledge base. Specifically to help students save and organise links for their thesis research, so nothing gets lost across WhatsApp, bookmarks, and email.\n\nI also work out of a coworking space in Madrid and I'm putting up a poster across all their Madrid locations. This gives me physical presence in front of exactly the kind of knowledge workers and founders the product is built for.\n\nSo far I have around 10 registered users and the early feedback has been positive, particularly around saving YouTube videos and recipes, which is a feature users found genuinely useful and unexpected.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@shaunssou/Leer",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "38983439",
+      "projectId": "255b9e3e-8049-4dca-9869-23a00c8f9f2d",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:47:24.913Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:47:21.141Z",
+      "updatedAt": "2026-04-09T15:47:25.243Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

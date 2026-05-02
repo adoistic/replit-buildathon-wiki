@@ -1,0 +1,272 @@
+{
+  "id": "b7f7a599-baf6-4072-8be6-6b31fb1427e9",
+  "name": "KitReady",
+  "description": "KitReady \u2014 Your family's emergency plan, in 90 seconds. Free.\n\n80% of families have no emergency kit. Not because they don't care \u2014 because making one is overwhelming. KitReady removes every excuse.\n\nEnter your family's details and five Claude agents run in parallel to produce a complete, print-ready emergency plan: real local emergency numbers for your city, a 72-hour go-bag and 7-day home stock list sized for your exact family (halal, vegan, gluten-free, diabetic, kosher, dairy-free \u2014 all handled), a medical section that names your conditions and medications, the official government guidelines for your country, and a personalised product recommendations booklet with 3 options per kit item, location-aware. Five PDFs. 90 seconds. Free, always, no account needed.\n\nBased on international emergency preparedness standards \u2014 adapted for every country.\n\nFamily Plan \u2014 \u20ac4.99/month: digital dashboard, expiry tracking, medicine tracker, family health profiles (blood group, GP, conditions, allergies), and location-aware product recommendations \u2014 powered by a fifth agent that runs once and caches to the database, so zero repeat API calls.\n\nGDPR Article 9 compliant from day one. AES-256 health data encryption. EHDS-ready (EU Regulation 2025/327). No cookies, no banner needed.",
+  "thumbnailUrl": "/objects/uploads/29c109db-a3ee-4863-81b4-7f2c586e0622",
+  "demoUrl": "https://kitready.app/",
+  "replitProjectUrl": "https://replit.com/@varundogar/KitReady",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "40916858",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 45,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T22:21:55.021Z",
+  "updatedAt": "2026-04-09T23:23:09.966Z",
+  "tags": [
+    {
+      "id": "dbdf6b9e-1ad5-48ff-9571-0e7b709244d0",
+      "name": "community"
+    },
+    {
+      "id": "53a37133-5f4c-409f-b8da-e277d36bc055",
+      "name": "healthcare"
+    },
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "5330bc7e-80a8-4810-a6e7-a57f0f9ee5d1",
+      "name": "family"
+    },
+    {
+      "id": "7f98212f-b12d-445d-bd66-e9a15383819c",
+      "name": "social"
+    }
+  ],
+  "user": {
+    "id": "40916858",
+    "firstName": "Varun",
+    "lastName": "Dogar",
+    "displayName": "Varun Dogar",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocKbz_JdLRCVkDvD5W0GzaE2R-DiYknpmthzlC3ZeJ_gVw7EEA=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "f5e69699-f7ad-40e1-8ace-4cb7cebb7489",
+      "title": "Most families have no emergency plan, no kit, and no idea what their government actually recommends \u2014 KitReady fixes that in 60 seconds with a free, personalised, AI-generated emergency preparedness booklet.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40916858",
+      "projectId": "b7f7a599-baf6-4072-8be6-6b31fb1427e9",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T23:34:30.161Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T23:34:27.077Z",
+      "updatedAt": "2026-03-26T23:34:30.434Z"
+    },
+    {
+      "id": "1d4aa28e-e03c-4bbf-9a8f-7b6cc37fc88f",
+      "title": "In a world full of uncertainties, KitReady  empowers families worldwide with a personalised  emergency plan \u2014 based on government guidelines,  free, in 90 seconds.",
+      "description": "Yes \u2014 significantly expanded and improved across every dimension of the product.\n\nWORLDWIDE COVERAGE \u2014 NO COUNTRY LIMIT\nRemoved the original 10-country limit entirely. KitReady now generates accurate, locally-specific guidance for any city in the world \u2014 correct utility providers, city-specific hazards, local agency names, and government alert systems. Tested across Rotterdam, Munich, Mumbai, Tokyo, S\u00e3o Paulo, Kuala Lumpur, Doha, Milan, and Bangalore. Each city returned genuinely localised knowledge \u2014 not templates.\n\nPRACTICAL KIT LOGIC \u2014 ENGINEER REVIEW\nAs a Chartered Engineer with 22 years in safety-critical systems, I reviewed the AI output critically and found a fundamental error: the kit \nwas recommending 27 litres of bottled water in the go-bag for a family of three. That is 27kg \u2014 which exceeds the total carry weight of two adults combined and defeats the purpose of an evacuation bag.\n\nThe fix: 1L pre-filled per person for the journey, plus collapsible bottles and purification tablets. Total water system weight: 3.3kg. Purification capacity: 100+ litres from any water source.\n\nHome stock water corrected from 63L to 42L stored bottles plus two 20L food-grade containers filled on demand when an alert is issued.\n\nGo-bag food replaced: tins, sachets and dried goods removed. Now compact emergency ration bars only \u2014 under 500g per person, no cooking required. Tins and bulk food moved to home stock only.\n\nHome stock food corrected from a 30-40kg survival bunker to 15-18kg of pantry additions that supplement what a normal household already has. \nEstimated cost: \u20ac80-120. Fits in two kitchen cupboard shelves.\n\nAGE-SPECIFIC ITEMS \u2014 INFANT TO ELDERLY\nThe original agent treated all family members as identical units. This week I added comprehensive age-specific logic across all age groups:\nInfants (formula-fed): Ready-to-feed cartons in the go-bag \u2014 not powdered formula. Powdered formula requires boiling water to 70\u00b0C minimum. \nDuring a power outage this is often impossible. Wrong preparation causes life-threatening illness in infants. The kit now includes a specific Page 3 warning and ready-to-feed cartons as a MUST HAVE life-critical item.\n\nInfants (breastfed): Breastfeeding support items, guidance to continue breastfeeding during emergencies, and extra water allocation for the nursing mother.\n\nToddlers (age 1-3): Food pouches, sippy cup, nappies, comfort item. Familiar brands specified because children under stress refuse unfamiliar food.\n\nElderly (age 65+): 7-day medicine supply not 3-day, hearing aid batteries, walking aid noted in go-bag checklist, ring-pull tins only for reduced grip strength, municipality vulnerable persons registration reminder.\n\nPregnant: Maternity notes in go-bag documents, pregnancy-safe medicines only (paracetamol \u2014 explicitly not ibuprofen or aspirin), maternity unit contact on Page 1, warning that stress and exertion can trigger early labour during evacuation.\n\nNATIONALITY FIELD AND DUAL EMBASSY LOGIC\nAdded nationality as a field per family member. When family nationality differs from the country of residence, the agent automatically adds the home country embassy number to Page 1 emergency contacts and a Key Reminder to register for consular alerts.\n\nTested with a mixed-nationality family in Milan (Indian father, Spanish mother and child): the PDF returned both the Indian Embassy in Rome and the Spanish Embassy in Rome \u2014 correct numbers, separate Key Reminders, nationality column in the \nfamily members table. All correct on first generation.\n\nDIGITAL DASHBOARD \u2014 FULL PAID TIER\nBuilt the complete Family Plan dashboard: kit readiness score, item tracking per status, multiple location support, tab navigation across go-bag, home stock, medicines, and family profiles. \nIndividual PDF download per booklet plus combined download. 7-day free trial with correct countdown \n(the day-zero expiry bug was fixed).\n\nEMERGENCY MEDICAL CARD AND SHOPPING LIST\nOne-click Emergency Medical Card generated from family health profiles. Displays name, age, blood group, allergies, conditions, GP and emergency contact. Export as PNG, WhatsApp, or email. \nDesigned for first responders \u2014 critical information in 3 seconds, not 4 pages.\n\nOne-click shopping list export showing only items not yet in the kit, grouped by category with quantities. WhatsApp and email export. Every shared list carries \"Generated by kitready.app\" \u2014 an organic referral loop built into the core feature.\n\nBoth features are paid tier only \u2014 the shopping list requires knowing what is already in the dashboard kit, and the medical card requires saved health profile data. The gate is architecturally logical, not artificial.\n\nPRIVACY AND LEGAL COMPLIANCE\nFull GDPR Article 9 compliance for health data: explicit consent screen before profile creation, AES-256 encryption, Plausible.io analytics \n(cookie-free, no banner needed), full privacy and cookie policy pages, newsletter double opt-in, cancel button (EU Directive 2023/2673), one-click account deletion, and EHDS-ready data model (EU Regulation 2025/327). Health data is never sent to the Claude API.\n\nREAL-TIME ALERTS ON PDF PAGE 4\nAgent 4 now uses web search to inject live emergency alerts for the user's city on PDF Page 4. Every PDF is time-stamped and reflects current conditions on the day of generation.\n\nTHE CORE INSIGHT\nThe free PDF is the acquisition channel. The health vault, emergency card, and shopping list are the business. The upgrade gate is \narchitecturally logical \u2014 neither feature can exist without the paid tier's data layer. The upgrade moment comes immediately after PDF \ndownload, when the user has just experienced the product's full value.\n\nPricing: Free PDF always. Family Plan \u20ac3.99/month up to 6 members. Extra members \u20ac1/month each. \nBusiness Plan \u20ac49/month. 7-day free trial, no card required. EU 14-day right of withdrawal built in.\n\nLive: kit-ready.replit.app",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40916858",
+      "projectId": "b7f7a599-baf6-4072-8be6-6b31fb1427e9",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T20:57:18.861Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T20:57:10.941Z",
+      "updatedAt": "2026-04-01T22:44:04.149Z"
+    },
+    {
+      "id": "4da9fa00-3a22-4927-8c2a-51342c719ff5",
+      "title": "Week 3 - Launch",
+      "description": "KitReady's distribution strategy targets three specific channels:\n\n1. EXPAT COMMUNITIES (primary)\n\u00a0 \u00a0Sharing in Facebook groups serving expat families in the Netherlands, UAE, Japan, and South Korea \u2014 our highest-converting audience. These families face language barriers with local emergency guidance and have the most complex family profiles (mixed\n\u00a0 \u00a0nationality, multiple medical conditions).\n\n2. ORGANIC REFERRAL LOOP (built in)\n\u00a0 \u00a0Every shared PDF footer says \"Generated by kitready.app\". Every shopping list exported to WhatsApp carries the same attribution. Every Emergency Medical Card shared with a first responder or family member shows the kitready.app brand. For the paid users, we also have referral program to earn free months. Distribution is built into the product.\n\n3. GOVERNMENT AND NGO PARTNERSHIPS\n\u00a0 \u00a0Outreach to Veiligheidsregio Rotterdam-Rijnmond (regional safety authority) and Rijksoverheid to position KitReady as the activation\n\u00a0 \u00a0layer for their existing denkvooruit.nl guidelines. A government partnership would provide instant credibility and distribution to millions of Dutch residents who already receive emergency preparedness communications.\n\n4. CONTENT AND SEO\n\u00a0 \u00a0Blog posts targeting high-intent search terms: \"emergency kit Netherlands expats\", \"go bag family Netherlands\", \"noodpakket Rotterdam\". Each post features a real PDF output as proof of personalization.\n\n5. AFFILIATE PARTNERS\n\u00a0 \u00a0Outreach to Prepoos.com and Klaarvoornood.nl \u2014 Dutch emergency supply retailers \u2014 for affiliate codes embedded in PDF recommendations and dashboard product suggestions.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@varundogar/KitReady",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "40916858",
+      "projectId": "b7f7a599-baf6-4072-8be6-6b31fb1427e9",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:30:37.859Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T08:35:24.345Z",
+      "updatedAt": "2026-04-09T15:30:38.307Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

@@ -1,0 +1,272 @@
+{
+  "id": "689920f8-2e97-4a33-9c3e-e6669985c851",
+  "name": "Rettle",
+  "description": "Instead of searching for answers or switching between apps, you can paste or upload any situation (email, screenshot, document, or text), and Rettle will understand it, organise it into a trackable item, and help you take the next step.\n\nTrack subscriptions, manage issues with companies, understand bills, and follow through on things that would normally get ignored or forgotten.\n\nRettle is built to reduce friction \u2014 giving you clarity on what\u2019s happening, what matters, and what to do next. AI doesn\u2019t just interpret your inputs; it helps you act, with drafts, suggestions, and guided next steps.\n\nFrom \u201cwhat is this?\u201d to \u201cit\u2019s handled.\u201d",
+  "thumbnailUrl": "/objects/uploads/7ff4b6a5-777a-4a52-8058-847c7a2bbae3",
+  "demoUrl": "https://rettle.co.za",
+  "replitProjectUrl": "https://replit.com/@farhaandaniels/Rettle",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "43349496",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 25,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-26T21:02:42.236Z",
+  "updatedAt": "2026-03-28T22:02:39.002Z",
+  "tags": [
+    {
+      "id": "41a33d8d-e414-4b32-be40-fe2772bf81bf",
+      "name": "productivity"
+    },
+    {
+      "id": "66c60551-000c-4f92-9cb9-f1788c4b1bc4",
+      "name": "ai assistant"
+    },
+    {
+      "id": "ba2e91f7-3b74-4cbc-9931-69eec9d32df7",
+      "name": "automation"
+    },
+    {
+      "id": "07bc4716-faea-4b04-82ab-91f09d94b23c",
+      "name": "life admin"
+    },
+    {
+      "id": "d08649d2-fe26-48e6-bb90-cdebec7d4dc6",
+      "name": "decision support"
+    }
+  ],
+  "user": {
+    "id": "43349496",
+    "firstName": "Farhaan",
+    "lastName": "Daniels",
+    "displayName": "Farhaan Daniels",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLBsN6uVWEIOjpjCKR4zo4z6fdglgPFfy1ZF2-QiKyeJLvA0w=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "e9612b86-2c26-4f2c-b869-a5f25ccf1038",
+      "title": "People struggle to keep track of and act on everyday life admin (emails, subscriptions, bills, and issues), causing important tasks to be forgotten, delayed, or mishandled.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43349496",
+      "projectId": "689920f8-2e97-4a33-9c3e-e6669985c851",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-26T21:47:09.726Z",
+      "isLate": false,
+      "createdAt": "2026-03-26T21:47:06.971Z",
+      "updatedAt": "2026-03-26T21:47:09.996Z"
+    },
+    {
+      "id": "a4e847b1-e8cf-495d-9b73-d26af07c26d6",
+      "title": "People struggle to consistently follow through on important real-world actions (like cancelling subscriptions, resolving complaints, or handling admin), leading to financial loss, stress, and unresolved issues.",
+      "description": "This week I refined Rettle from a general task management concept into a focused personal action system specifically targeting real-world responsibilities like subscriptions, complaints, and bills.\n\nThis shift was driven by the realization that existing tools already solve generic task tracking well, but there is a clear gap in helping people follow through on high-friction, real-world actions that have financial and emotional impact.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@farhaandaniels/Rettle",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43349496",
+      "projectId": "689920f8-2e97-4a33-9c3e-e6669985c851",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-03-30T12:54:31.000Z",
+      "isLate": false,
+      "createdAt": "2026-03-30T12:54:27.430Z",
+      "updatedAt": "2026-03-30T12:54:31.268Z"
+    },
+    {
+      "id": "52e73229-f21f-45a5-8d13-b63cbaf2a6ee",
+      "title": "Week 3 - Launch",
+      "description": "Right now I\u2019m focusing on sharing Rettle publicly as I build it, mainly on platforms like LinkedIn and X. I\u2019m using real-life scenarios and examples to show how it helps manage things like subscriptions, complaints, and follow-ups the kinds of tasks that usually fall through the cracks. At this stage, the goal is to get early users, understand how people actually use the product, and improve it based on real feedback. I\u2019m keeping distribution simple and hands-on, focusing on visibility, clarity of the problem, and word of mouth rather than complex marketing strategies. As the product matures, I plan to make it easier to adopt by integrating with tools people already use, like email, so it naturally fits into their daily workflow.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@farhaandaniels/Rettle",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "43349496",
+      "projectId": "689920f8-2e97-4a33-9c3e-e6669985c851",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:01:41.343Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:01:37.097Z",
+      "updatedAt": "2026-04-09T15:01:41.667Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

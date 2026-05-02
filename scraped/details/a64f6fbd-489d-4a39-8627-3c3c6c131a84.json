@@ -1,0 +1,236 @@
+{
+  "id": "a64f6fbd-489d-4a39-8627-3c3c6c131a84",
+  "name": "1000 Ways To Become A Better Human",
+  "description": "1000 Ways To Become A Better Human is a personal development platform that delivers 1000 curated daily insights over 1000 days, guiding users on a structured journey of self-improvement.\n\nBuilt as a full-stack product with a React + Vite website and an Expo React Native mobile app, the platform offers a progressive daily experience where users unlock one insight per day across 9 categories including Mindset, Health, Relationships, and more. Each insight includes a guiding principle, practical example, actionable step, and a personal reflection prompt.\n\nKey features include:\n\nPersonal timeline and streaks that track daily progress and keep users motivated\nPrivate notes and reflections on every insight for deeper self-engagement\nFavorites system to bookmark meaningful insights for quick access\nDaily email reminders powered by Brevo, delivered each morning with the user's current insight\nBuilt-in admin analytics with page views, unique visitors, referrer tracking, and daily traffic charts\nSelf-service refund flow with a 30-day money-back guarantee handled entirely in-app\nCross-platform sync so users can pick up right where they left off on web or mobile\nMonetization is handled through Stripe (web) and RevenueCat (mobile) with monthly ($9.99) and yearly ($79.99) subscription plans, both starting with a 7-day free trial. The backend runs on Node.js with Express, PostgreSQL, and JWT authentication.\n\nThe project also includes a series of branded TikTok promotional videos built as animated React components for social media marketing.",
+  "thumbnailUrl": "/objects/uploads/ce38ea0f-a46d-43c3-a92c-779833613344",
+  "demoUrl": "https://1000waystobecomeabetterhuman.com/",
+  "replitProjectUrl": "https://replit.com/@Lucru/1000-Ways-To-Become-A-Better-Human",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "56196466",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 0,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-04-07T16:53:17.370Z",
+  "updatedAt": "2026-04-09T17:47:12.843Z",
+  "tags": [
+    {
+      "id": "5fd47ce8-6e63-4a93-a2f9-0798bd6f3291",
+      "name": "self improvement"
+    },
+    {
+      "id": "7afefafb-d234-45d7-9e18-68ddc26da554",
+      "name": "daily habits"
+    },
+    {
+      "id": "53ff023c-2191-40ad-b079-092a18651745",
+      "name": "personal develop"
+    },
+    {
+      "id": "d5c713bb-b761-4b8b-ab96-24d913da8060",
+      "name": "subscription"
+    },
+    {
+      "id": "09dc1ed1-6ab5-42b6-bedc-6a77c5a59e25",
+      "name": "cross platform"
+    }
+  ],
+  "user": {
+    "id": "56196466",
+    "firstName": "Aleksej",
+    "lastName": "Djokic",
+    "displayName": "Lucru Inc.",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-aa3edfZQiCXyQq_GTP5mSCnZCY2WEhpIoHIZCfZmxtkbanI=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "008a09c8-b727-421c-a166-6e953318bfdd",
+      "title": "Week 3 - Launch",
+      "description": "We are distributing the product primarily through organic short-form content, especially daily videos on TikTok and other social platforms. Our strategy is to use content as the top of funnel, drive traffic to the website, convert users through a 7-day free trial, and retain them through the daily structure of the product and upcoming app. The product is highly shareable because each day delivers one actionable insight grounded in neuroscience, habit formation, and reflection.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@Lucru/1000-Ways-To-Become-A-Better-Human",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "56196466",
+      "projectId": "a64f6fbd-489d-4a39-8627-3c3c6c131a84",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T15:59:41.263Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T15:59:35.515Z",
+      "updatedAt": "2026-04-09T15:59:41.529Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": []
+}

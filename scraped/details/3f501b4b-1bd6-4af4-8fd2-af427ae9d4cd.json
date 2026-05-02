@@ -1,0 +1,283 @@
+{
+  "id": "3f501b4b-1bd6-4af4-8fd2-af427ae9d4cd",
+  "name": "SOPwise",
+  "description": "Most companies call their SOPs \"training materials.\" They are not. They are 40-page compliance documents that sit on shared drives while experienced staff spend days walking new hires through procedures in person. SOPwise takes a standard operating procedure and redesigns it into a genuine training package \u2014 task-centred modules, scenario-based questions, critical-mistake checklists, and supervisor sign-off checks. Not a summary. Not a reformatted PDF. A learning experience built around how frontline workers actually retain safe behaviour on the job.",
+  "thumbnailUrl": "/objects/uploads/709543ae-9fc3-4844-a392-e23c42259280",
+  "demoUrl": "https://so-pwise.replit.app/",
+  "replitProjectUrl": "https://replit.com/@vincehruby/SOPwise",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "37577233",
+  "legacyTags": [
+    "#ai",
+    "#operations",
+    "#training",
+    "#saas",
+    "#interactive"
+  ],
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 12,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-24T20:54:00.103Z",
+  "updatedAt": "2026-04-15T21:31:10.874Z",
+  "tags": [
+    {
+      "id": "a4a1a17f-436e-41d2-9c8c-5fd4b54b20a2",
+      "name": "training"
+    },
+    {
+      "id": "6cc7c7dd-d47a-41a3-8bc6-afc928d22eb6",
+      "name": "ai"
+    },
+    {
+      "id": "ad499868-29fd-4490-989d-58829940f6c7",
+      "name": "saas"
+    },
+    {
+      "id": "fb0a805c-9d9f-4eb2-8d34-a4fc6d9f88a7",
+      "name": "operations"
+    }
+  ],
+  "user": {
+    "id": "37577233",
+    "firstName": "Vince",
+    "lastName": "Hruby",
+    "displayName": "Vince Hruby",
+    "profileImageUrl": null
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "d57e1e5d-ea17-4fab-838e-be702dd10aec",
+      "title": "Companies treat SOPs as training materials, but a 20-page compliance document has never taught a new warehouse operative how to do their job safely.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "37577233",
+      "projectId": "3f501b4b-1bd6-4af4-8fd2-af427ae9d4cd",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-03-25T21:52:31.038Z",
+      "isLate": false,
+      "createdAt": "2026-03-24T22:22:51.619Z",
+      "updatedAt": "2026-03-26T10:30:09.898Z"
+    },
+    {
+      "id": "c0cde3f7-38c2-4ea4-8cf5-3a5f76732f4f",
+      "title": "We are building a system that turns static industrial SOPs into interactive AI training so new hires can learn faster, ask questions safely, and prove they\u2019re ready before doing the job for real.",
+      "description": "We did not pivot. The idea is strong and the initial approach has lead to the MVP which was our goal.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@vincehruby/SOPwise",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "37577233",
+      "projectId": "3f501b4b-1bd6-4af4-8fd2-af427ae9d4cd",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T22:13:04.535Z",
+      "isLate": false,
+      "createdAt": "2026-04-01T21:24:47.016Z",
+      "updatedAt": "2026-04-01T22:13:04.867Z"
+    },
+    {
+      "id": "0e44eb23-5805-49e3-a759-946dcd7c0aa7",
+      "title": "Week 3 - Launch",
+      "description": "LinkedIn is the primary channel. I have been building an audience of operations managers, L&D professionals, and business owners in industrial sectors since before the buildathon started. These are people who deal with the SOP training problem every day \u2014 they know the pain but have not seen a tool that addresses it.\n\nThe distribution strategy follows the following model: agents + software + media working together. SOPwise the product is the demo. SOPwise the service is what I sell first \u2014 manual SOP-to-training conversions using the tool as the accelerator, while I collect the edge cases that make the product better. The LinkedIn content documents what I am building and why, which attracts the exact people who would use it.\n\nSpecific actions:\n- LinkedIn posts 4-5x/week showing real before/after SOP transformations, reaching operations professionals\n- Direct outreach to 5 pilot candidates from my existing network \u2014 people I have worked with in chemical distribution and manufacturing who live this problem\n- A pilot programme offer: I convert one SOP for a company at a fixed price, deliver the training package, and use the feedback to improve the tool\n- The buildathon itself is distribution \u2014 a public URL I can put in front of real prospects and say \"upload your SOP, see what happens\"\n\nThe goal is not mass adoption in month one. It is 2-3 paying pilot clients who validate the product with real SOPs from real operations. Every pilot becomes a case study, every case study becomes content, and the content attracts the next client. That is the flywheel.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "37577233",
+      "projectId": "3f501b4b-1bd6-4af4-8fd2-af427ae9d4cd",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T07:27:02.775Z",
+      "isLate": false,
+      "createdAt": "2026-04-09T06:51:38.295Z",
+      "updatedAt": "2026-04-09T07:27:31.197Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [
+    {
+      "id": "33943907",
+      "firstName": null,
+      "lastName": null,
+      "displayName": "User-33943907",
+      "profileImageUrl": null,
+      "inviteId": "3be06754-835f-4296-86ac-5d21cef3a588"
+    }
+  ],
+  "awards": []
+}

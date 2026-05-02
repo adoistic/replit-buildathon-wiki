@@ -1,0 +1,302 @@
+{
+  "id": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
+  "name": "HI-in-5",
+  "description": "HI-in-5 connects you with another person for a focused 5-minute session to get unstuck, make a decision, or think through an idea.\n\nIf both people leave with clarity, both win.\n\nNow with communities!",
+  "thumbnailUrl": "/objects/uploads/a5248499-7dbe-46aa-8407-0902e33f8cc1",
+  "demoUrl": "https://Hi-in-5.replit.app",
+  "replitProjectUrl": "https://replit.com/@huntervance1995/HI-in-5",
+  "videoUrl": null,
+  "websiteUrl": null,
+  "teamName": null,
+  "teamMembers": null,
+  "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+  "userId": "55471521",
+  "legacyTags": null,
+  "legacyAdminTags": null,
+  "displayOrder": 0,
+  "peakFavorites": 63,
+  "communityTagSyncedAt": null,
+  "createdAt": "2026-03-31T15:50:24.408Z",
+  "updatedAt": "2026-04-16T20:49:15.676Z",
+  "tags": [
+    {
+      "id": "5b0b135c-bf2d-49df-b17e-4ba5a6d06540",
+      "name": "humanfirst"
+    },
+    {
+      "id": "d85799db-8632-4d9b-b4e0-7d682993f8d2",
+      "name": "collaboration"
+    },
+    {
+      "id": "5c04cecf-66cf-459e-ad38-1048a114022a",
+      "name": "realtime"
+    },
+    {
+      "id": "e5c26ced-0b43-4670-901b-4cfced709bb4",
+      "name": "decision"
+    },
+    {
+      "id": "5b6d7b57-9b18-4aff-8df3-c77152f5fe39",
+      "name": "brainstorming"
+    }
+  ],
+  "user": {
+    "id": "55471521",
+    "firstName": null,
+    "lastName": null,
+    "displayName": "Hunter | HI-in-5",
+    "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLCuXA0fQ8IUHrGH9M7loKURZ4mGVMTWcFrL4qRCsfv0po85A=s96-c"
+  },
+  "buildathon": {
+    "id": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+    "name": "Agent 4 Buildathon",
+    "slug": "agent-4-buildathon",
+    "headline": "Bring Your Creative Ideas to Life",
+    "description": "Three weeks from idea-to-launch. Explore. Build. Ship.",
+    "heroImageUrl": "/objects/uploads/e2184671-7322-4c93-a845-1b974068e0ad",
+    "heroVideoUrl": "https://www.youtube.com/watch?v=hp-_TRMIdGY",
+    "startDate": "2026-03-24T16:00:00.000Z",
+    "endDate": "2026-04-18T23:59:00.000Z",
+    "isActive": true,
+    "isFeatured": false,
+    "isVisible": true,
+    "customStatuses": [
+      "draft",
+      "submitted",
+      "qualified",
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner",
+      "disqualified",
+      "missing_checkpoint",
+      "complete_nw"
+    ],
+    "topQualifierStatuses": [
+      "under_review",
+      "second_look?",
+      "finalist",
+      "winner"
+    ],
+    "bucksPerVotingPeriod": 1000,
+    "economyEnabled": false,
+    "checkpointVideoUrl": "https://www.loom.com/share/b964c3fa3c4143e2b56c6aadf64a79f3",
+    "heroCallouts": null,
+    "teamsEnabled": true,
+    "enforceProjectEligibility": true,
+    "requireReplitProject": true,
+    "eligibilityCutoffDate": null,
+    "judgeWeight": 25,
+    "adminWeight": 50,
+    "crowdWeight": 25,
+    "communityTag": null,
+    "rulesContent": null,
+    "submissionGracePeriodMinutes": null,
+    "createdBy": null,
+    "createdAt": "2026-03-18T19:10:29.422Z"
+  },
+  "submissions": [
+    {
+      "id": "4edc9b76-78b0-42f6-8c7d-6f71efc4134d",
+      "title": "People get stuck overthinking ideas or decisions and need a fast, low-pressure way to get a real second perspective.",
+      "description": "Yes. The original concept was broader brainstorming, but I refined it into a structured 5-minute session with clear outcomes.\n\nI also tested it live with a real user, which validated the core experience but exposed key friction points like onboarding, requiring mic/camera, and the empty room problem.\n\nBased on that, I\u2019m simplifying the experience, adding lower-friction entry (text optional), and starting to think about making the system usable as a backend or API for other products.",
+      "demoUrl": null,
+      "replitProjectUrl": null,
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55471521",
+      "projectId": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
+      "formId": "2d1e960a-1dc4-4b5d-a101-b1008adbce4b",
+      "submittedAt": "2026-04-01T02:59:59.833Z",
+      "isLate": false,
+      "createdAt": "2026-03-31T18:15:13.314Z",
+      "updatedAt": "2026-04-02T03:50:55.403Z"
+    },
+    {
+      "id": "dd45b704-d89b-4111-9d75-ed47a27ec236",
+      "title": "HI-in-5 connects you with another person for a focused five-minute session where, if you both agree it was a win, you both earn the win together.",
+      "description": null,
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@55471521/Bravo-Builder",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55471521",
+      "projectId": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
+      "formId": "73f25a60-f77d-4fda-bad3-a4a27e10bf7f",
+      "submittedAt": "2026-04-01T03:01:44.379Z",
+      "isLate": true,
+      "createdAt": "2026-04-01T03:01:41.303Z",
+      "updatedAt": "2026-04-01T03:01:44.647Z"
+    },
+    {
+      "id": "bf690872-5926-4e7b-b0c0-356f4d83e896",
+      "title": "Week 3 - Launch",
+      "description": "Right now, I\u2019m focused on rapid validation and real user feedback.\n\nI\u2019ve been sharing HI-in-5 directly with communities (Discord, peers, and early users) to test first impressions and usability. The goal is to understand where people hesitate, what makes them engage, and how quickly they reach clarity.\n\nShort term:\n- Direct outreach and community feedback loops\n- Iterating based on real usage, not assumptions\n\nNext phase:\n- Expanding into content-driven distribution (short-form demos, real session outcomes)\n- Targeting audiences who actively seek clarity (founders, operators, people making decisions)\n\nThe focus is not just acquiring users, but proving that the core loop (conversation \u2192 clarity \u2192 recap) creates real value.",
+      "demoUrl": null,
+      "replitProjectUrl": "https://replit.com/@huntervance1995/HI-in-5",
+      "teamName": null,
+      "teamMembers": null,
+      "thumbnailUrl": null,
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "userId": "55471521",
+      "projectId": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
+      "formId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "submittedAt": "2026-04-09T02:41:46.282Z",
+      "isLate": false,
+      "createdAt": "2026-04-08T01:54:42.114Z",
+      "updatedAt": "2026-04-09T02:41:46.669Z"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "fe4a13c2-de61-45e6-a4a8-f61292b8d02d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Clarity of Concept",
+      "description": "How easy is it to understand what the user is trying to do?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 0,
+      "lowIndicators": [
+        "Unclear messaging",
+        "Generic concepts"
+      ],
+      "highIndicators": [
+        "Clear messaging",
+        "Unique & novel concepts",
+        "Defined audience & voice"
+      ]
+    },
+    {
+      "id": "99c73436-8838-4aea-b0bf-47fb670418f9",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Design & Aesthetics",
+      "description": "Does this submission capture my attention or evoke emotion?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 1,
+      "lowIndicators": [
+        "Generic designs",
+        "No images or details",
+        "No defined brand voice/strategy"
+      ],
+      "highIndicators": [
+        "Eye catching design",
+        "Unique layouts",
+        "Compelling brand voice",
+        "Feels premium"
+      ]
+    },
+    {
+      "id": "62d5ab11-331e-4b43-80c3-306814012a48",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Functionality & Features",
+      "description": "How functional or useful is this submission?",
+      "maxScore": 5,
+      "weight": 1,
+      "sortOrder": 2,
+      "lowIndicators": [
+        "Unclear use case",
+        "App crashes or does not work",
+        "Hard to use/understand"
+      ],
+      "highIndicators": [
+        "Obvious use case",
+        "Functional and feature complete",
+        "Easy to use/understand"
+      ]
+    },
+    {
+      "id": "f1fe77fb-bf14-4acb-8a8f-a8d043ed9cb6",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Marketing & Distribution",
+      "description": "How well was this idea distributed",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 3,
+      "lowIndicators": [
+        "Low audience engagement",
+        "No defined audience"
+      ],
+      "highIndicators": [
+        "Social traction",
+        "Clear market validation",
+        "Paying customers",
+        "Growing waitlist"
+      ]
+    },
+    {
+      "id": "12ae8cb2-aee8-4343-bb2f-c725f033bc6d",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Adherence to checkpoint rules",
+      "description": "How well did a participant follow the guidelines for this week's check-in?",
+      "maxScore": 5,
+      "weight": 0.5,
+      "sortOrder": 4,
+      "lowIndicators": [
+        "Unclear entries & short answers",
+        "Broken links & low effort",
+        "Content that feels robotic"
+      ],
+      "highIndicators": [
+        "Clear communication and content",
+        "High effort submissions",
+        "Showcases your creativity"
+      ]
+    },
+    {
+      "id": "f8472727-ff86-47ad-a8f6-1756caa8df30",
+      "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+      "name": "Use of Replit",
+      "description": "How well did the user leverage Replit capabilities?",
+      "maxScore": 5,
+      "weight": 1.5,
+      "sortOrder": 5,
+      "lowIndicators": [
+        "Single artifact submissions",
+        "No connectors"
+      ],
+      "highIndicators": [
+        "Multi-artifact submissions",
+        "Creative uses of connectors & AI",
+        "Pushing the limits of Agent 4"
+      ]
+    }
+  ],
+  "averageScore": null,
+  "teamMembersLinked": [],
+  "awards": [
+    {
+      "id": "4260a138-5b21-4f9a-b4ab-183599009669",
+      "projectId": "12c14fa9-4ce3-48c3-bd7a-8273991fb4d1",
+      "prizeId": "006f4aee-54d3-41e0-9237-33371287715e",
+      "checkpointId": "88cc45d3-9b1f-489c-9d3f-ce94c5325776",
+      "awardedBy": "49930869",
+      "awardedAt": "2026-04-10T15:43:36.654Z",
+      "prize": {
+        "id": "006f4aee-54d3-41e0-9237-33371287715e",
+        "buildathonId": "c137b0d5-81b0-424e-9f61-7bf583bee433",
+        "name": "Weekly Prizes - 1st Place",
+        "description": "Weeks 1-3",
+        "subtitle": null,
+        "category": "weekly",
+        "amount": "$3,500 Cash",
+        "categoryTag": null,
+        "iconName": null,
+        "imageUrl": null,
+        "displaySize": "small",
+        "gridX": 0,
+        "gridY": 0,
+        "gridW": 2,
+        "gridH": 2,
+        "backgroundColor": null,
+        "accentColor": null,
+        "sortOrder": 11,
+        "createdAt": "2026-03-26T18:56:52.400Z"
+      }
+    }
+  ]
+}
